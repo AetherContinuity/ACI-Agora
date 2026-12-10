@@ -1,0 +1,53 @@
+name: Municipal accounts sample
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-sample.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-collection
+          run-id: 48582030181
+          github-token: ${{ github.token }}
+          path: catalogue
+      - run: |
+          mkdir -p municipal-sample
+          python - <<'PY'
+          import json, pathlib, hashlib, collections, urllib.request
+          p = pathlib.Path('catalogue/collection.json')
+          raw = p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == p.with_suffix('.sha256').read_text().strip()
+          rows = json.loads(raw)['aineistot']
+          final = [r for r in rows if r['hyvaksymisvaihe']=='Lopullinen' and r['raportointikausi'] in [str(y) for y in range(2021,2026)]]
+          print('Catalogue rows',len(rows),'Final annual rows',len(final))
+          print(collections.Counter(r['raportointikokonaisuus'] for r in final))
+          out = pathlib.Path('municipal-sample')
+          for code in ('KKTR','KKOTR','KTPE'):
+              candidates = [r for r in final if r['raportointikokonaisuus']==code]
+              if not candidates:
+                  print('Missing',code)
+                  continue
+              r = candidates[0]
+              url = r['tunnusluvut']
+              assert url.startswith('https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/')
+              with urllib.request.urlopen(url,timeout=90) as response:
+                  raw = response.read(10000001)
+              assert len(raw)<=10000000
+              obj=json.loads(raw)
+              (out/(code+'.json')).write_bytes(raw)
+              (out/(code+'-source.json')).write_text(json.dumps(r,ensure_ascii=False))
+              (out/(code+'.sha256')).write_text(hashlib.sha256(raw).hexdigest())
+              print(code, str(r),str(obj)[:3500])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-sample
+          path: municipal-sample/

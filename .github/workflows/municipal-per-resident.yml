@@ -1,0 +1,50 @@
+name: Municipal finance and population
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-per-resident.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-cashflow-comparison
+          run-id: 48596388818
+          github-token: ${{ github.token }}
+          path: finance
+      - run: |
+          python scripts/replay.py
+          mkdir -p joined
+          python - <<'PY'
+          import csv
+          from decimal import Decimal
+          p={(r['area'].removeprefix('KU'),r['year']):r for r in csv.DictReader(open('municipal-replay.csv'))}
+          assert len(p)==96
+          out=[]
+          for r in csv.DictReader(open('finance/cashflow.csv')):
+              k=r['area'],r['year']
+              q=p.get(k)
+              if q is None:
+                  assert r['year']=='2025'
+                  continue
+              n=Decimal(q['residents'])
+              assert n>0
+              row={**r,**{a:b for a,b in q.items() if a not in ('area','year')}}
+              for field in ('parent_margin','parent_cashflow','parent_investment','parent_cash','group_margin','group_cashflow','group_investment','group_cash','group_tax','group_transfers'):
+                  row[field+'_per_resident']=str((Decimal(r[field])/n).quantize(Decimal('0.01'))) if r[field] else ''
+              out.append(row)
+              print('RESULT',k,n,row['parent_cashflow_per_resident'],row['group_cashflow_per_resident'],row['parent_cash_per_resident'],row['group_cash_per_resident'])
+          assert len(out)==24
+          with open('joined/finance-population.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: municipal-finance-population
+          path: joined/

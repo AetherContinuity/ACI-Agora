@@ -1,0 +1,60 @@
+name: P1 income source audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/p1-income.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-household-data
+          run-id: 48557270198
+          github-token: ${{ github.token }}
+          path: household-data
+      - run: |
+          mkdir -p p1
+          python - <<'PY'
+          import json, pathlib, hashlib, csv
+          from agora.jsonstat import rows
+          p=pathlib.Path('household-data')
+          for t in ('118w','14ww'):
+              for suffix in ('-metadata.json','-query.json','.json'):
+                  f=p/(t+suffix)
+                  print('SHA256',f.name,hashlib.sha256(f.read_bytes()).hexdigest())
+              m=json.loads((p/(t+'-metadata.json')).read_text(encoding='utf-8-sig'))
+              print('METADATA',t,json.dumps(m,ensure_ascii=False))
+              d=json.loads((p/(t+'.json')).read_text(encoding='utf-8-sig'))
+              print('DATA DEFINITIONS',t,json.dumps({k:v for k,v in d.items() if k not in ('value','status')},ensure_ascii=False))
+          d=json.loads((p/'118w.json').read_text(encoding='utf-8-sig'))
+          groups={}
+          for row in rows(d):
+              c=row['coordinates']
+              groups.setdefault((c['alue_23_20250101'],c['timeperiod_y']),{})[c['contentscode']]=row['value']
+          assert len(groups)==128
+          fields=['tjt-palk','tjt-yrtu','tjt-omtu','tuotektu','saatusi','tjt-vanel','bruttotu','makstu','kturaha','asuntok','tjt-henkiloita']
+          out=[]
+          for (area,year),v in sorted(groups.items()):
+              a={k:v.get(k) for k in fields}
+              if any(x is None for x in a.values()):
+                  print('MISSING',area,year,a)
+                  continue
+              a.update(area=area,year=year,primary_residual=a['tuotektu']-sum(a[k] for k in fields[:3]),gross_residual=a['bruttotu']-a['tuotektu']-a['saatusi'],disposable_residual=a['kturaha']-a['bruttotu']+a['makstu'])
+              out.append(a)
+              if area in ('KU263','KU402') and year in ('2009','2021','2024'):
+                  print('AUDIT',a)
+          assert out
+          with open('p1/balance-audit.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+          print('MAX RESIDUALS',{k:max(abs(a[k]) for a in out) for k in ('primary_residual','gross_residual','disposable_residual')})
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-source-audit
+          path: p1/

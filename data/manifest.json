@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": 16295222906,
+      "name": "nkt-income-source",
+      "size_in_bytes": 211796,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16295222906",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16295222906/zip",
+      "expired": false,
+      "created_at": "2026-12-09T14:37:59Z",
+      "expires_at": "2027-03-09T14:37:46Z",
+      "updated_at": "2026-12-09T14:37:59Z",
+      "digest": "sha256:1d9760ef96e89ae1fed5dba6a1514ae250d25ff17ced2c1234128f0726f7b159",
+      "workflow_run": {
+        "id": 48326165214,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "fb4e4c2a42327ff89109238a4592d46080a49062"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16296823927,
+      "name": "nkt-income-source",
+      "size_in_bytes": 610757,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16296823927",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16296823927/zip",
+      "expired": false,
+      "created_at": "2026-12-09T14:53:27Z",
+      "expires_at": "2027-03-09T14:52:19Z",
+      "updated_at": "2026-12-09T14:53:27Z",
+      "digest": "sha256:dbf6e213a75dfb80ad6957dc79fb3afff6d51d53fa3d87466e9eae43d7ac9df9",
+      "workflow_run": {
+        "id": 48329163091,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "6100e2180a4416e74fa5db466f14bad8b6d14ef8"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16300994859,
+      "name": "nkt-income-source",
+      "size_in_bytes": 2588447,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16300994859",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16300994859/zip",
+      "expired": false,
+      "created_at": "2026-12-09T15:49:34Z",
+      "expires_at": "2027-03-09T15:47:51Z",
+      "updated_at": "2026-12-09T15:49:34Z",
+      "digest": "sha256:d0a686425bd2f13af336c7ff7c04321153ccf118f5f09e2e62b9f4ea13724631",
+      "workflow_run": {
+        "id": 48340842724,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "01c6d50e6c01cd21017517f71baccc744b14d62a"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16373876243,
+      "name": "nkt-income-source",
+      "size_in_bytes": 2621336,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16373876243",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16373876243/zip",
+      "expired": false,
+      "created_at": "2026-12-10T06:30:56Z",
+      "expires_at": "2027-03-10T06:29:02Z",
+      "updated_at": "2026-12-10T06:30:56Z",
+      "digest": "sha256:d99954ee6362cf9f1c508bd2d77870ff4a9319e782c3ae270398ed5b99009ed8",
+      "workflow_run": {
+        "id": 48487699602,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "bd676014a718736db057dbcd5f2e241aca1c9fad"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16373843227,
+      "name": "nkt-income-source",
+      "size_in_bytes": 4030,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16373843227",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16373843227/zip",
+      "expired": false,
+      "created_at": "2026-12-10T06:39:51Z",
+      "expires_at": "2027-03-10T06:39:35Z",
+      "updated_at": "2026-12-10T06:39:51Z",
+      "digest": "sha256:01b7be3a9972776b39ca4403894dd028e0f99356531872616e8079f6d0d3b93a",
+      "workflow_run": {
+        "id": 48489133315,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "727b151b3e30d5ced1369c5e8bf2775c7e1dae5c"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16374349995,
+      "name": "nkt-income-source",
+      "size_in_bytes": 2440420,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16374349995",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16374349995/zip",
+      "expired": false,
+      "created_at": "2026-12-10T06:53:53Z",
+      "expires_at": "2027-03-10T06:41:59Z",
+      "updated_at": "2026-12-10T06:53:53Z",
+      "digest": "sha256:8af321a995921a136ae23eed88f825d098ee5c6260a25a73cbdc252ae8c53342",
+      "workflow_run": {
+        "id": 48489461670,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "c89dde147efdc8b83f47d111dd7d57578e896c03"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16375153085,
+      "name": "nkt-income-source",
+      "size_in_bytes": 438077,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16375153085",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16375153085/zip",
+      "expired": false,
+      "created_at": "2026-12-10T07:02:11Z",
+      "expires_at": "2027-03-10T07:00:52Z",
+      "updated_at": "2026-12-10T07:02:11Z",
+      "digest": "sha256:0fe9fe2514f9b4773375f9dcd5b0f211ffc29e67e1061bcc13a64eb7ece30823",
+      "workflow_run": {
+        "id": 48492035517,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "48ea764a25987f6e859523d797129bbad2b4acd0"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    },
+    {
+      "id": 16377456538,
+      "name": "nkt-income-source",
+      "size_in_bytes": 230195,
+      "url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16377456538",
+      "archive_download_url": "https://api.github.com/repos/AetherContinuity/aethercontinuity.github.io/actions/artifacts/16377456538/zip",
+      "expired": false,
+      "created_at": "2026-12-10T07:38:56Z",
+      "expires_at": "2027-03-10T07:37:42Z",
+      "updated_at": "2026-12-10T07:38:56Z",
+      "digest": "sha256:197e8d2cdefe43be6bb6fbe9b536e5bfe57cfbe313818f1a2088a6aed6967103",
+      "workflow_run": {
+        "id": 48497262563,
+        "repository_id": 1166578226,
+        "head_repository_id": 1166578226,
+        "head_branch": "research/nkt-income-series",
+        "head_sha": "8053bccc45b0e9b614b2542c9e465fba5ec54ce0"
+      },
+      "source_repository": "AetherContinuity/aethercontinuity.github.io",
+      "archive_status": "located_not_copied"
+    }
+  ]
+}

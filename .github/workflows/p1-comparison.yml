@@ -1,0 +1,47 @@
+name: P1 municipal comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/p1-comparison.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: p1-context
+          run-id: 48647181081
+          github-token: ${{ github.token }}
+          path: data
+      - run: |
+          python - <<'PY'
+          import csv,json
+          d={(r['area'],int(r['year'])):r for r in csv.DictReader(open('data/context.csv'))}
+          assert len(d)==96
+          out=[]
+          for a in sorted({k[0] for k in d}):
+              for start in (2010,2021):
+                  x,y=d[a,start],d[a,2024]
+                  row=dict(area=a,start=start,end=2024)
+                  for f in ('residents','working_age_15_64','age_65_plus','employed_residents','jobs','inbound','outbound_derived','old_age_total','wages_total','disposable_total','disposable_person','entrepreneur_person','other_received_person'):
+                      u,v=float(x[f]),float(y[f])
+                      row[f+'_change']=v-u
+                      row[f+'_pct']=100*(v/u-1) if u else None
+                  for f in ('age_65_share','outbound_share'):
+                      row[f+'_start_pct']=100*float(x[f])
+                      row[f+'_end_pct']=100*float(y[f])
+                      row[f+'_change_pp']=100*(float(y[f])-float(x[f]))
+                  out.append(row)
+                  print('COMPARISON',json.dumps(row))
+          assert len(out)==12
+          with open('comparison.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-municipal-comparison
+          path: comparison.csv

@@ -10,3 +10,6 @@ Avoin: ulkoisten rahavirtojen määrä, paikallinen arvonlisän jäämä, kuntie
 
 ## 10.12.2026 – toistettu vertailu
 Ajo 48617998964: Kuopion työpaikat +5998, terveys- ja sosiaalipalvelut +3106; Vieremän teollisuus +293, työpaikat yhteensä +59, työikäiset -655 (2009–24). Mediaanitulot laskivat kaikissa kuudessa kunnassa 2021–24 aineiston hintatasossa. Havainto ei osoita yksilöiden tulokehitystä eikä julkisen rahoituksen vakauttavaa kausaalivaikutusta. Ensimmäinen oppimispolku: työpaikat vs työlliset asukkaat; pendelöinnin kokonaismäärät eivät osoita lähtö- ja kohdekuntia tai fyysistä etätyöpaikkaa.
+
+## Investointien elinkaari – avoin tutkimussuunta
+Kanta- ja jakeluverkot, tuuli- ja aurinkovoima, akkuvarastot ja datakeskukset voivat synnyttää tilapäistä paikallista kysyntää rakentamisvaiheessa. Tutkitaan erikseen rakentamisen henkilötyövuodet, pysyvät työpaikat, paikallinen arvonlisä, palkkojen ja omistustulojen kohdentuminen, kiinteistöverot, maanvuokrat, kuntien nettokustannukset ja hyödyn kesto. Ulkomaisen alihankinnan osuus on avoin empiirinen kysymys, ei oletusarvo. Vaihtoehtoiset mekanismit: investointiaalto voi peittää pysyvän tuotantopohjan heikkenemistä tai luoda pysyviä tuloja ja uudistumisen edellytyksiä. Kytkentä WP-021/Satama/Agora. Ei uutta moduulia eikä P1-kokeen keskeytystä.

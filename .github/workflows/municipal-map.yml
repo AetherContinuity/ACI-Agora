@@ -1,0 +1,66 @@
+name: Municipal taxonomy mapping
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-map.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-accounts-complete
+          run-id: 48588932659
+          github-token: ${{ github.token }}
+          path: accounts
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-dimensions
+          run-id: 48581548236
+          github-token: ${{ github.token }}
+          path: dimensions
+      - run: |
+          mkdir -p mapped
+          python - <<'PY'
+          import json,pathlib,hashlib,csv,collections
+          p=pathlib.Path('accounts')
+          manifest=json.loads((p/'manifest.json').read_text())
+          index=collections.defaultdict(list)
+          for code in ('KKTR','KKOTR'):
+              files=list(pathlib.Path('dimensions').rglob(code+'.json'))
+              assert len(files)==1
+              for d in json.loads(files[0].read_text()):
+                  k=(code,str(d.get('osakokonaisuus')),str(d.get('solutunniste')),str(d.get('versio'))+'/'+str(d.get('tekninen_versio')))
+                  index[k].append(d)
+          counts=collections.Counter()
+          unmapped=collections.Counter()
+          with open('mapped/accounts.csv','w',encoding='utf-8',newline='') as f:
+              w=csv.writer(f)
+              w.writerow(['area','year','report','section','code','taxonomy','language','value','mapping_status','dimension_json','comment','warnings','source_file'])
+              for m in manifest:
+                  raw=(p/m['file']).read_bytes()
+                  assert hashlib.sha256(raw).hexdigest()==m['sha256']
+                  code=m['source']['raportointikokonaisuus']
+                  if code not in ('KKTR','KKOTR'):
+                      continue
+                  for x in json.loads(raw):
+                      k=(code,str(x.get('osakokonaisuus')),str(x.get('tunnusluku')),str(x.get('taksonomia')))
+                      ds=index.get(k,[])
+                      status='matched' if len(ds)==1 else 'ambiguous' if ds else 'unmapped'
+                      counts[(code,status)]+=1
+                      if status!='matched':
+                          unmapped[k]+=1
+                      w.writerow([m['area'],x['raportointikausi'],code,k[1],k[2],k[3],x.get('kieli'),x.get('arvo'),status,json.dumps(ds,ensure_ascii=False),x.get('kommentti'),json.dumps(x.get('tarkastushavainnot'),ensure_ascii=False),m['file']])
+          print('Mapping counts',dict(counts))
+          print('Unresolved keys',dict(unmapped))
+          pathlib.Path('mapped/summary.json').write_text(json.dumps({'counts':[[*k,v] for k,v in counts.items()],'unresolved':[[*k,v] for k,v in unmapped.items()]},ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-mapped
+          path: mapped/

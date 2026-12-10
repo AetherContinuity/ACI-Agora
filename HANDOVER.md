@@ -1,8 +1,6 @@
 # Vahdinvaihto 10.12.2026
-Lue MANUAL.md ja DATA_REGISTER.md ensin.
+Lue MANUAL.md, DATA_REGISTER.md ja EXPERIMENTS.md.
 
-Viimeisin tarkistettu ajo: kuntatalouden katalogi 48582030181, success. Seuraava konkreettinen tehtävä: tarkasta katalogin rakenne ja hyväksyntästatus, varmista kuuden kunnan Y-tunnukset ja nouda vuosien 2021–2025 tilinpäätösluvut. Tarkista KKTR/KKOTR ja tarvittava tuloslaskelma/tase ennen M05-kytkentää. Historialliset 2009–2020 lähteet myöhemmin.
+Viimeisin tarkistettu historiallinen vertailu 48617998964 success; yhdistelmä 48601418088 success, 96 kuntavuotta. Kuntatalous 90/90 raporttia, 5110/5110 taksonomiakytkentää. M04/M05 havaintoaineistot yhdistetty, ei vielä dynaamista moduulikytkentää. Varmenna Y-tunnukset, rahayksiköt, hintavuosi ja aluejaot; arkistoi vanhenevat artefaktit.
 
-M04: toista yhdistetty kunta-vuosi-aineisto repossa, tarkista tilastoyksiköt ja aluejako. Aiemmat keskustelussa esitetyt luvut eivät ole hyväksyttyjä repo-tuloksia. Arkistoi vanhenevat artefaktit.
-
-Ei uusia moduuleja ennen kuin nykyiset aineistot toimivat. Tutkimuksen suunta vapaa. Päivitä tämä tiedosto seuraavassa vahdinvaihdossa.
+Seuraava oppimispolku: työpaikat vs työlliset asukkaat, suoraan scripts/replay.py:n tuottamasta CSV:stä. Ei uusia laskentamoduuleja. Erota havainto, oletus ja tulkinta. Ei kuntaparikohtaisia virtoja ilman aineistoa.

@@ -1,0 +1,45 @@
+name: Historical regional comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/historical-comparison.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: regional-observed
+          run-id: 48601418088
+          github-token: ${{ github.token }}
+          path: regional
+      - run: |
+          python - <<'PY'
+          import csv
+          rows=list(csv.DictReader(open('regional/observed.csv')))
+          d={(r['area'],int(r['year'])):r for r in rows}
+          assert len(d)==96
+          fields=['residents','working_age_15_64','jobs','employed_residents','jobs_A','jobs_C','jobs_O','jobs_P','jobs_Q','employer_1','employer_2','employer_3','14ww_tjt-ekvikturaha_med','14ww_rpt_aste_rkoy5']
+          out=[]
+          for a in sorted({k[0] for k in d}):
+              for start,end in [(2009,2015),(2015,2019),(2019,2021),(2021,2024),(2009,2024)]:
+                  row={'area':a,'start':start,'end':end}
+                  for f in fields:
+                      x,y=(d[a,t][f] for t in (start,end))
+                      row[f+'_start']=x
+                      row[f+'_end']=y
+                      row[f+'_change']=round(float(y)-float(x),2) if x and y else ''
+                      row[f+'_pct']=round(100*(float(y)/float(x)-1),2) if x and y and float(x) and f!='14ww_rpt_aste_rkoy5' else ''
+                  out.append(row)
+                  print('PERIOD',a,start,end,[(f,row[f+'_change'],row[f+'_pct']) for f in fields])
+          with open('historical-comparison.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-comparison
+          path: historical-comparison.csv

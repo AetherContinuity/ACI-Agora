@@ -1,0 +1,49 @@
+name: Household observed indicators
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/household-indicators.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-household-data
+          run-id: 48557270198
+          github-token: ${{ github.token }}
+          path: household-data
+      - run: |
+          mkdir -p household-observed
+          python - <<'PY'
+          import json,csv,pathlib,collections
+          from agora.jsonstat import rows
+          for table in ('118w','14ww'):
+              p=pathlib.Path('household-data')
+              d=json.loads((p/(table+'.json')).read_text(encoding='utf-8-sig'))
+              dim=d['dimension']['contentscode']
+              print('TABLE',table,d.get('label'))
+              print('CONTENTS',json.dumps(dim,ensure_ascii=False))
+              rr=list(rows(d))
+              print('CELLS',len(rr),'MISSING',sum(r['value'] is None for r in rr))
+              assert len(rr)=={'118w':4992,'14ww':3328}[table]
+              with open('household-observed/'+table+'.csv','w',newline='',encoding='utf-8') as f:
+                  w=csv.writer(f)
+                  w.writerow([*d['id'],'value','status'])
+                  for r in rr:
+                      c=r['coordinates']
+                      w.writerow([*[c[k] for k in d['id']],r['value'],r.get('status')])
+              for r in rr:
+                  c=r['coordinates']
+                  if c['timeperiod_y'] in ('2009','2021','2024'):
+                      print('OBS',table,json.dumps(c,ensure_ascii=False),r['value'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: household-observed
+          path: household-observed/

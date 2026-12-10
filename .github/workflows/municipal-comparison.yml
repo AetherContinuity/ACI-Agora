@@ -1,0 +1,50 @@
+name: Municipal cash flow comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-comparison.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-indicators
+          run-id: 48591395872
+          github-token: ${{ github.token }}
+          path: indicators
+      - run: |
+          mkdir -p comparison
+          python - <<'PY'
+          import csv, decimal, collections
+          D=decimal.Decimal
+          codes={('KKTR','k-t02','1400'):'parent_margin',('KKTR','k-t02','967'):'parent_cashflow',('KKTR','k-t02','1374'):'parent_investment',('KKTR','k-t02','1456'):'parent_cash',('KKOTR','kk-t01','72'):'group_margin',('KKOTR','kk-t02','1678'):'group_cashflow',('KKOTR','kk-t02','796'):'group_investment',('KKOTR','kk-t02','1246'):'group_cash',('KKOTR','kk-t01','1072'):'group_tax',('KKOTR','kk-t01','60'):'group_transfers',('KKOTR','kk-t01','272'):'group_result',('KKOTR','kk-t02','72'):'group_margin_check'}
+          groups=collections.defaultdict(dict)
+          for r in csv.DictReader(open('indicators/comparison.csv',encoding='utf-8')):
+              name=codes.get((r['report'],r['section'],r['code']))
+              if not name: continue
+              assert r['taxonomy']=='jhs-2019-01/2020-01-07'
+              k=(r['area'],r['year'])
+              assert name not in groups[k], (k,name)
+              groups[k][name]=D(r['numeric_value']) if r['numeric_value'] else None
+          assert len(groups)==30
+          fields=list(codes.values())
+          with open('comparison/cashflow.csv','w',newline='',encoding='utf-8') as f:
+              w=csv.writer(f)
+              w.writerow(['area','year',*fields,'group_margin_residual'])
+              for k,v in sorted(groups.items()):
+                  assert set(v)==set(fields), (k,v)
+                  a,b=v['group_margin'],v['group_margin_check']
+                  residual=a-b if a is not None and b is not None else None
+                  w.writerow([*k,*[v[x] for x in fields],residual])
+                  print('RESULT',*k,*[str(v[x]) for x in fields], 'residual',residual)
+          print('FIELDS',fields)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: municipal-cashflow-comparison
+          path: comparison/

@@ -1,0 +1,72 @@
+name: P1 income decomposition
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/p1-decomposition.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-household-data
+          run-id: 48557270198
+          github-token: ${{ github.token }}
+          path: household-data
+      - run: |
+          mkdir -p p1
+          python - <<'PY'
+          import json,csv,pathlib,hashlib
+          from agora.jsonstat import rows
+          p=pathlib.Path('household-data/118w.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='98507ef4602c7b6c564b62b0f3785e22ff4e96fecff23ee64cfddd4708b78565'
+          d=json.loads(p.read_text(encoding='utf-8-sig'))
+          assert any('viimeisimmän tilastovuoden rahassa' in n for n in d['note'])
+          g={}
+          for row in rows(d):
+              c=row['coordinates']
+              g.setdefault((c['alue_23_20250101'],int(c['timeperiod_y'])),{})[c['contentscode']]=row['value']
+          assert len(g)==128
+          out={}
+          components=['wages','entrepreneur','property','old_age','other_received','paid_transfers','residual']
+          for (a,y),v in sorted(g.items()):
+              n,h=v['tjt-henkiloita'],v['asuntok']
+              assert n>0 and h>0
+              z=dict(wages=v['tjt-palk'],entrepreneur=v['tjt-yrtu'],property=v['tjt-omtu'],old_age=v['tjt-vanel'],other_received=v['saatusi']-v['tjt-vanel'],paid_transfers=-v['makstu'])
+              z['residual']=v['kturaha']-sum(z.values())
+              if abs(z['residual'])>3: print('BALANCE EXCEPTION',a,y,z['residual'])
+              z.update(disposable=v['kturaha'],gross=v['bruttotu'])
+              o=dict(area=a,year=y,persons=n,households=h,price_year=2024,classification_break=y==2009)
+              for k,x in z.items():
+                  o[k+'_household']=x
+                  o[k+'_person']=x*h/n
+                  o[k+'_total']=x*h
+                  if k in components[:5]: o[k+'_gross_share']=x/v['bruttotu']
+              assert abs(sum(o[k+'_person'] for k in components)-o['disposable_person'])<1e-7
+              out[a,y]=o
+          changes=[]
+          for a in sorted({a for a,y in out}):
+              for start in (2009,2010,2021):
+                  x,y=out[a,start],out[a,2024]
+                  c=dict(area=a,start=start,end=2024,classification_break=start==2009)
+                  for unit in ('household','person','total'):
+                      for k in components+['disposable']:
+                          f=k+'_'+unit
+                          c[f+'_change']=y[f]-x[f]
+                      assert abs(sum(c[k+'_'+unit+'_change'] for k in components)-c['disposable_'+unit+'_change'])<0.01
+                  changes.append(c)
+                  if a in ('KU263','KU402'): print('CHANGE',json.dumps(c))
+          for name,data in [('annual',list(out.values())),('changes',changes)]:
+              with open('p1/'+name+'.csv','w',newline='') as f:
+                  w=csv.DictWriter(f,fieldnames=list(data[0]));w.writeheader();w.writerows(data)
+          print('ROWS',len(out),len(changes))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-decomposition
+          path: p1/

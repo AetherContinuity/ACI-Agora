@@ -33,7 +33,7 @@ jobs:
           for code in ('KKTR','KKOTR'):
               files=list(pathlib.Path('dimensions').rglob(code+'.json'))
               assert len(files)==1
-              for d in json.loads(files[0].read_text()):
+              for d in json.loads(files[0].read_text(encoding='utf-8-sig')):
                   k=(code,str(d.get('osakokonaisuus')),str(d.get('solutunniste')),str(d.get('versio'))+'/'+str(d.get('tekninen_versio')))
                   index[k].append(d)
           counts=collections.Counter()

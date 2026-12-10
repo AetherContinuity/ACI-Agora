@@ -1,0 +1,58 @@
+name: Household data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/household-data.yml'
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and preserve official data
+        run: |
+          python - <<'PY'
+          import urllib.request as u, json, pathlib, hashlib, time
+          out=pathlib.Path("household-data")
+          out.mkdir()
+          areas={"Kuopio","Siilinjärvi","Iisalmi","Vieremä","Kiuruvesi","Lapinlahti","Pohjois-Savo","KOKO MAA"}
+          for table in ("118w","14ww"):
+              url="https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/tjt/statfin_tjt_pxt_"+table+".px"
+              def fetch(body=None):
+                  req=u.Request(url,data=None if body is None else json.dumps(body).encode(),headers={"Content-Type":"application/json","User-Agent":"ACI-Agora research"})
+                  with u.urlopen(req,timeout=90) as r: return r.read()
+              raw=fetch()
+              (out/(table+"-metadata.json")).write_bytes(raw)
+              meta=json.loads(raw)
+              query=[]
+              for v in meta["variables"]:
+                  code=v["code"]
+                  if code.lower().startswith("alue"):
+                      vals=[x for x,t in zip(v["values"],v["valueTexts"]) if t in areas or t=="MK11 Pohjois-Savo"]
+                      print("Selected areas:",[(x,t) for x,t in zip(v["values"],v["valueTexts"]) if x in vals])
+                      assert len(vals)==8, vals
+                  elif code.lower().startswith(("vuosi","time")):
+                      vals=[x for x in v["values"] if x.isdigit() and 2009<=int(x)<=2024]
+                      assert len(vals)==16, vals
+                  else:
+                      vals=v["values"]
+                  query.append({"code":code,"selection":{"filter":"item","values":vals}})
+              body={"query":query,"response":{"format":"json-stat2"}}
+              (out/(table+"-query.json")).write_text(json.dumps(body,ensure_ascii=False))
+              time.sleep(3)
+              raw=fetch(body)
+              data=json.loads(raw)
+              assert data.get("class")=="dataset", data.keys()
+              assert len(data["value"])>0
+              (out/(table+".json")).write_bytes(raw)
+              print(table,data["id"],data["size"],"values",len(data["value"]))
+              time.sleep(3)
+          manifest={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.iterdir())}
+          (out/"sha256.json").write_text(json.dumps(manifest,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agora-household-data
+          path: household-data/

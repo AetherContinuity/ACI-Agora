@@ -1,0 +1,58 @@
+name: Municipal accounts audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-audit.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-accounts
+          run-id: 48584274966
+          github-token: ${{ github.token }}
+          path: accounts
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-collection
+          run-id: 48582030181
+          github-token: ${{ github.token }}
+          path: catalogue
+      - run: |
+          mkdir -p audit
+          python - <<'PY'
+          import json, pathlib, hashlib, collections
+          p=pathlib.Path('accounts')
+          manifest=json.loads((p/'manifest.json').read_text())
+          catalog=pathlib.Path('catalogue/collection.json')
+          assert hashlib.sha256(catalog.read_bytes()).hexdigest()==catalog.with_suffix('.sha256').read_text().strip()
+          rows=json.loads(catalog.read_bytes())['aineistot']
+          report=[]
+          for m in manifest:
+              raw=(p/m['file']).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==m['sha256']
+              data=json.loads(raw)
+              assert len(data)==m['rows']
+              source=m['source']
+              assert all(x['ytunnus']==source['ytunnus'] and x['raportointikausi']==source['raportointikausi'] and x['raportointikokonaisuus']==source['raportointikokonaisuus'] for x in data)
+              keys=collections.Counter((x.get('osakokonaisuus'),x.get('tunnusluku'),x.get('kieli')) for x in data)
+              report.append(dict(file=m['file'],sections=dict(collections.Counter(x.get('osakokonaisuus') for x in data)),versions=sorted(set(x.get('taksonomia','') for x in data)),duplicates=[list(k) for k,v in keys.items() if v>1],identity_rows=[x for x in data if x.get('tunnusluku') in ('62','492','511')]))
+          missing=[r for r in rows if r['ytunnus']=='0172127-2' and r['raportointikausi'] in ('2024','2025')]
+          print('Verified reports',len(report))
+          print('Lapinlahti catalogue',json.dumps(missing,ensure_ascii=False))
+          for r in report:
+              if r['file'].endswith('2024-KKTR.json') or r['file'].endswith('2024-KKOTR.json'):
+                  print(r['file'],r['sections'],r['versions'],r['identity_rows'])
+          pathlib.Path('audit/report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          pathlib.Path('audit/lapinlahti.json').write_text(json.dumps(missing,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-audit
+          path: audit/

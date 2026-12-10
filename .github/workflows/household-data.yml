@@ -18,18 +18,19 @@ jobs:
           out.mkdir()
           areas={"Kuopio","Siilinjärvi","Iisalmi","Vieremä","Kiuruvesi","Lapinlahti","Pohjois-Savo","KOKO MAA"}
           for table in ("118w","14ww"):
-              url="https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/tjt/statfin_tjt_pxt_"+table+".px"
+              url="https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=StatFin/tjt/"+table+".px"
               def fetch(body=None):
-                  req=u.Request(url,data=None if body is None else json.dumps(body).encode(),headers={"Content-Type":"application/json","User-Agent":"ACI-Agora research"})
+                  req=u.Request(url,data=None if body is None else json.dumps(body).encode(),headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
                   with u.urlopen(req,timeout=90) as r: return r.read()
               raw=fetch()
               (out/(table+"-metadata.json")).write_bytes(raw)
               meta=json.loads(raw)
+              print("Metadata:", [(v["code"],len(v["values"])) for v in meta["variables"]])
               query=[]
               for v in meta["variables"]:
                   code=v["code"]
                   if code.lower().startswith("alue"):
-                      vals=[x for x,t in zip(v["values"],v["valueTexts"]) if t in areas or t=="MK11 Pohjois-Savo"]
+                      vals=[x for x,t in zip(v["values"],v["valueTexts"]) if x.removeprefix("KU") in ("297","749","140","925","263","402","MK11","SSS") or t in areas]
                       print("Selected areas:",[(x,t) for x,t in zip(v["values"],v["valueTexts"]) if x in vals])
                       assert len(vals)==8, vals
                   elif code.lower().startswith(("vuosi","time")):

@@ -7,3 +7,6 @@ Alustavat havainnot: työpaikat ja väestö voivat eriytyä; Kuopion ja Vieremä
 Hypoteesi: ulkopuolisesti rahoitetut instituutiot voivat vakauttaa alueen taloutta. Niuvanniemen lakisääteinen tehtävä on kiinnostava, mutta sijainti ja rahoitus eivät ole riskittömiä. Kunnan talous ja alueen elinvoima voivat eriytyä. Kuopion Energia yhdistää Sataman ja Agoran omistajuuskysymykset.
 
 Avoin: ulkoisten rahavirtojen määrä, paikallinen arvonlisän jäämä, kuntien veropohja, häiriöiden vaikutukset ja uudistuminen. Poliittinen tyytymättömyys mahdollinen seuraus, ei ennalta määrätty tulos.
+
+## 10.12.2026 – toistettu vertailu
+Ajo 48617998964: Kuopion työpaikat +5998, terveys- ja sosiaalipalvelut +3106; Vieremän teollisuus +293, työpaikat yhteensä +59, työikäiset -655 (2009–24). Mediaanitulot laskivat kaikissa kuudessa kunnassa 2021–24 aineiston hintatasossa. Havainto ei osoita yksilöiden tulokehitystä eikä julkisen rahoituksen vakauttavaa kausaalivaikutusta. Ensimmäinen oppimispolku: työpaikat vs työlliset asukkaat; pendelöinnin kokonaismäärät eivät osoita lähtö- ja kohdekuntia tai fyysistä etätyöpaikkaa.

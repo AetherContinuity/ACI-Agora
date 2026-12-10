@@ -1,0 +1,37 @@
+name: Municipal finance dimensions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-dimensions.yml'
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and inspect dimensions
+        run: |
+          mkdir -p municipal-dimensions
+          for code in KKTR KKOTR; do
+            curl --fail-with-body --location --max-time 180 --max-filesize 100000000 --retry 2 -D "municipal-dimensions/$code.headers.txt" "https://tkdpprodjrpstacc02.blob.core.windows.net/kuntataloudentaksonomia/$code.json" -o "municipal-dimensions/$code.json"
+          done
+          python - <<'PY'
+          import json, hashlib, pathlib
+          root = pathlib.Path('municipal-dimensions')
+          for p in sorted(root.glob('*.json')):
+              raw = p.read_bytes()
+              obj = json.loads(raw)
+              print(p.name, len(raw), type(obj).__name__, len(obj))
+              if isinstance(obj, dict):
+                  for k,v in obj.items():
+                      print(k, type(v).__name__, str(v)[:1500])
+              elif isinstance(obj, list):
+                  print(json.dumps(obj[:3], ensure_ascii=False)[:6000])
+              p.with_suffix('.sha256').write_text(hashlib.sha256(raw).hexdigest() + '\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-dimensions
+          path: municipal-dimensions/

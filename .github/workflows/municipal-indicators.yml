@@ -1,0 +1,54 @@
+name: Municipal financial indicators
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-indicators.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  indicators:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-mapped
+          run-id: 48591237846
+          github-token: ${{ github.token }}
+          path: mapped
+      - run: |
+          mkdir -p indicators
+          python - <<'PY'
+          import csv,json,pathlib,collections,decimal
+          rows=list(csv.DictReader(open('mapped/accounts.csv',encoding='utf-8')))
+          assert len(rows)==5110
+          definitions={}
+          groups=collections.defaultdict(list)
+          for r in rows:
+              assert r['mapping_status']=='matched'
+              d=json.loads(r['dimension_json'])[0]
+              k=(r['report'],r['section'],r['code'],r['taxonomy'])
+              definitions[k]=d
+              groups[k].append(r)
+          with open('indicators/definitions.json','w',encoding='utf-8') as f:
+              json.dump([dict(key=k,definition=d,observations=len(groups[k])) for k,d in sorted(definitions.items())],f,ensure_ascii=False,indent=2)
+          for k,d in sorted(definitions.items()):
+              print('Definition',k,json.dumps(d,ensure_ascii=False), 'n=',len(groups[k]))
+          with open('indicators/comparison.csv','w',encoding='utf-8',newline='') as f:
+              w=csv.writer(f)
+              w.writerow(['report','section','code','taxonomy','area','year','language','value','numeric_value','comment','warnings'])
+              for k,rs in sorted(groups.items()):
+                  for r in rs:
+                      try:
+                          v=decimal.Decimal(r['value'])
+                          n=str(v) if v.is_finite() else ''
+                      except decimal.InvalidOperation:
+                          n=''
+                      w.writerow([*k,r['area'],r['year'],r['language'],r['value'],n,r['comment'],r['warnings']])
+          print('Definitions',len(definitions),'Observations',len(rows))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: municipal-indicators
+          path: indicators/

@@ -1,0 +1,70 @@
+name: Complete municipal accounts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-complete.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-accounts
+          run-id: 48584274966
+          github-token: ${{ github.token }}
+          path: accounts
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-collection
+          run-id: 48582030181
+          github-token: ${{ github.token }}
+          path: catalogue
+      - run: |
+          python - <<'PY'
+          import json,pathlib,hashlib,urllib.request
+          p=pathlib.Path('accounts')
+          c=pathlib.Path('catalogue/collection.json')
+          assert hashlib.sha256(c.read_bytes()).hexdigest()==c.with_suffix('.sha256').read_text().strip()
+          rows=json.loads(c.read_bytes())['aineistot']
+          manifest=json.loads((p/'manifest.json').read_text())
+          for m in manifest:
+              assert hashlib.sha256((p/m['file']).read_bytes()).hexdigest()==m['sha256']
+          ids={m['area']:m['source']['ytunnus'] for m in manifest}
+          index={m['file']:m for m in manifest}
+          errors=[]
+          for area,bid in ids.items():
+              for year in range(2021,2026):
+                  for code in ('KKTR','KKOTR','KKTPA'):
+                      name=f'{area}-{year}-{code}.json'
+                      matches=[r for r in rows if r['ytunnus']==bid and r['raportointikausi']==str(year) and r['raportointikokonaisuus']==code and r['hyvaksymisvaihe'] in ('Lopullinen','Jälkikorjattu')]
+                      if not matches:
+                          errors.append(name)
+                          continue
+                      r=max(matches,key=lambda r:r['julkaisupvm'])
+                      if name in index and index[name]['source']==r:
+                          continue
+                      url=r['tunnusluvut']
+                      assert url.startswith('https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/')
+                      with urllib.request.urlopen(url,timeout=90) as response:
+                          raw=response.read(20000001)
+                      assert len(raw)<=20000000
+                      data=json.loads(raw)
+                      assert isinstance(data,list) and data
+                      assert all(x['ytunnus']==bid and x['raportointikausi']==str(year) and x['raportointikokonaisuus']==code for x in data)
+                      (p/name).write_bytes(raw)
+                      index[name]=dict(file=name,area=area,source=r,sha256=hashlib.sha256(raw).hexdigest(),rows=len(data),catalogue_matches=len(matches))
+                      print('Fetched',name,r['hyvaksymisvaihe'],len(data))
+          (p/'manifest.json').write_text(json.dumps(list(index.values()),ensure_ascii=False,indent=2))
+          (p/'errors.json').write_text(json.dumps(errors))
+          print('Reports',len(index),'Missing',errors)
+          assert len(ids)==6 and len(index)==90 and not errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-accounts-complete
+          path: accounts/

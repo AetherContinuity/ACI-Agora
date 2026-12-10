@@ -1,0 +1,31 @@
+name: Municipal finance taxonomy
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-taxonomy.yml'
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch taxonomy
+        run: |
+          mkdir -p municipal-taxonomy
+          curl --fail-with-body --location --max-time 120 --retry 2 -D municipal-taxonomy/headers.txt 'https://api.tutkihallintoa.fi/kuntatalous/v1/taksonomia' -o municipal-taxonomy/taxonomy.json
+          python - <<'PY'
+          import json, hashlib, pathlib
+          p = pathlib.Path('municipal-taxonomy/taxonomy.json')
+          links = json.loads(p.read_bytes())
+          assert isinstance(links, list) and all(isinstance(x, str) for x in links)
+          print('Links:', len(links))
+          for link in links:
+              print(link)
+          p.with_name('sha256.txt').write_text(hashlib.sha256(p.read_bytes()).hexdigest() + '\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-taxonomy
+          path: municipal-taxonomy/

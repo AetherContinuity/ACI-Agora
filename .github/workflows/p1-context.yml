@@ -1,0 +1,61 @@
+name: P1 age and commuting context
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/p1-context.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  context:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: p1-decomposition
+          run-id: 48643807378
+          github-token: ${{ github.token }}
+          path: p1
+      - run: |
+          python scripts/replay.py
+          python - <<'PY'
+          import csv,json,zipfile,io
+          from agora.jsonstat import rows
+          base=list(csv.DictReader(open('municipal-replay.csv')))
+          income={(r['area'],r['year']):r for r in csv.DictReader(open('p1/annual.csv'))}
+          ages={}
+          with zipfile.ZipFile('ACI-Agora-research-archive.zip') as outer:
+              with zipfile.ZipFile(io.BytesIO(outer.read('archive/github-actions-artifact-16377456538.zip'))) as z:
+                  d=json.loads(z.read('population.json'))
+                  for r in rows(d):
+                      c=r['coordinates']
+                      a,y,i=c['alue_23_20260101'],c['timeperiod_y'],c['ikaryhma_10_20180101']
+                      if c['sukupuoli_9_20180101']!='SSS' or not i.isdigit() or (a,y) not in income: continue
+                      assert r['value'] is not None
+                      k=a,y
+                      v=ages.setdefault(k,[0,0,0])
+                      age=int(i)
+                      v[0 if age<15 else 1 if age<65 else 2]+=r['value']
+          out=[]
+          for b in base:
+              k=b['area'],b['year']
+              v=ages[k]
+              n=int(b['residents'])
+              assert sum(v)==n,(k,v,n)
+              assert v[1]==int(b['working_age_15_64'])
+              e=int(b['employed_residents'])
+              o=int(b['outbound_derived'])
+              x=dict(b,age_0_14=v[0],age_65_plus=v[2],age_65_share=v[2]/n,outbound_share=o/e,area_vintage_income=2025,area_vintage_population_jobs=2026)
+              x.update({f:income[k][f] for f in ('persons','old_age_person','old_age_total','wages_person','wages_total','disposable_person','disposable_total','entrepreneur_person','other_received_person')})
+              out.append(x)
+              if k[0] in ('KU263','KU402') and k[1] in ('2010','2021','2024'): print('CONTEXT',json.dumps(x))
+          assert len(out)==96
+          with open('p1/context.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(out[0]));w.writeheader();w.writerows(out)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-context
+          path: p1/context.csv

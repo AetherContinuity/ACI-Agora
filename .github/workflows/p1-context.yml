@@ -21,7 +21,7 @@ jobs:
       - run: |
           python scripts/replay.py
           python - <<'PY'
-          import csv,json,zipfile,io
+          import csv,json,zipfile,io,re
           from agora.jsonstat import rows
           base=list(csv.DictReader(open('municipal-replay.csv')))
           income={(r['area'],r['year']):r for r in csv.DictReader(open('p1/annual.csv'))}
@@ -29,14 +29,23 @@ jobs:
           with zipfile.ZipFile('ACI-Agora-research-archive.zip') as outer:
               with zipfile.ZipFile(io.BytesIO(outer.read('archive/github-actions-artifact-16377456538.zip'))) as z:
                   d=json.loads(z.read('population.json'))
+                  labels=d['dimension']['ikaryhma_10_20180101']['category']['label']
+                  print('AGE CLASSIFICATION',json.dumps(labels,ensure_ascii=False))
+                  age_map={}
+                  for code,label in labels.items():
+                      if code.isdigit():
+                          age_map[code]=int(code)
+                      elif re.fullmatch(r'\s*\d+\s*(?:[-–+]|ja yli|vuotta täyttäneet)\s*',label):
+                          age_map[code]=int(re.search(r'\d+',label).group())
+                  print('OPEN AGE CLASSES',{k:labels[k] for k in age_map if not k.isdigit()})
                   for r in rows(d):
                       c=r['coordinates']
                       a,y,i=c['alue_23_20260101'],c['timeperiod_y'],c['ikaryhma_10_20180101']
-                      if c['sukupuoli_9_20180101']!='SSS' or not i.isdigit() or (a,y) not in income: continue
+                      if c['sukupuoli_9_20180101']!='SSS' or i not in age_map or (a,y) not in income: continue
                       assert r['value'] is not None
                       k=a,y
                       v=ages.setdefault(k,[0,0,0])
-                      age=int(i)
+                      age=age_map[i]
                       v[0 if age<15 else 1 if age<65 else 2]+=r['value']
           out=[]
           for b in base:

@@ -1,0 +1,80 @@
+name: Regional structure and household join
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/regional-structure.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: household-observed
+          run-id: 48599377095
+          github-token: ${{ github.token }}
+          path: household
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-finance-population
+          run-id: 48597018328
+          github-token: ${{ github.token }}
+          path: finance
+      - run: |
+          python scripts/replay.py
+          python scripts/structure.py
+          mkdir -p regional
+          python - <<'PY'
+          import csv,collections,json,zipfile,io
+          from pathlib import Path
+          with zipfile.ZipFile('ACI-Agora-research-archive.zip') as z:
+              with zipfile.ZipFile(io.BytesIO(z.read('archive/github-actions-artifact-16377456538.zip'))) as inner:
+                  for t in ('jobs','employer'):
+                      d=json.loads(inner.read(t+'.json'))
+                      print('DIMENSIONS',t,d['id'])
+                      for k in d['id']:
+                          if k.startswith(('toimiala','tyonantajasekt','contentscode')):
+                              print('CODES',t,k,json.dumps(d['dimension'][k]['category']['label'],ensure_ascii=False))
+          def read(p): return list(csv.DictReader(open(p,encoding='utf-8')))
+          base={(r['area'],r['year']):r for r in read('municipal-replay.csv')}
+          for t in ('jobs','employer'):
+              rr=read(t+'-structure.csv')
+              print('BALANCE',t,collections.Counter(r['balance_residual'] for r in rr))
+              for r in rr:
+                  k=r['area'],r['year']
+                  if k in base:
+                      field=t+'_'+r['code']
+                      assert field not in base[k]
+                      base[k][field]=r['jobs']
+                      base[k][t+'_residual']=r['balance_residual']
+              for r in rr:
+                  if r['year'] in ('2009','2021','2024') and r['area'] in ('KU297','KU925','KU263'):
+                      print('STRUCTURE',t,r)
+          for t in ('118w','14ww'):
+              for r in read('household/'+t+'.csv'):
+                  k=r['alue_23_20250101'],r['timeperiod_y']
+                  if k in base:
+                      field=t+'_'+r['contentscode']
+                      assert field not in base[k]
+                      base[k][field]=r['value']
+          for r in read('finance/finance-population.csv'):
+              k='KU'+r['area'],r['year']
+              assert k in base
+              for f,v in r.items():
+                  if f.startswith(('parent_','group_')):
+                      base[k][f]=v
+          assert len(base)==96
+          fields=list(dict.fromkeys(f for r in base.values() for f in r))
+          with open('regional/observed.csv','w',newline='',encoding='utf-8') as f:
+              w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(base.values())
+          print('JOIN',len(base),len(fields))
+          PY
+          cp jobs-structure.csv employer-structure.csv regional/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regional-observed
+          path: regional/

@@ -1,0 +1,1 @@
+"""Annual regional accounting model."""

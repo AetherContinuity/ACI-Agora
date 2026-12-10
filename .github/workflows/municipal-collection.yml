@@ -1,0 +1,33 @@
+name: Municipal accounts catalogue
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipal-collection.yml'
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p municipal-collection
+          curl --fail-with-body --location --max-time 300 --max-filesize 200000000 --retry 2 -D municipal-collection/headers.txt 'https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/aineistot' -o municipal-collection/collection.json
+          python - <<'PY'
+          import json, pathlib, hashlib
+          p = pathlib.Path('municipal-collection/collection.json')
+          raw = p.read_bytes()
+          obj = json.loads(raw)
+          print(type(obj).__name__, len(obj), len(raw))
+          if isinstance(obj, list):
+              print(json.dumps(obj[:2], ensure_ascii=False))
+          elif isinstance(obj, dict):
+              for k,v in obj.items():
+                  print(k, type(v).__name__, str(v)[:2500])
+          p.with_suffix('.sha256').write_text(hashlib.sha256(raw).hexdigest()+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: municipal-collection
+          path: municipal-collection/

@@ -1,0 +1,45 @@
+name: Ownership metadata probe
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/ownership-metadata.yml]
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Discover official tables and metadata
+        run: |
+          mkdir -p output
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,datetime
+          root="https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/"
+          records=[]
+          for group,table in [("ulkoy","13wr"),("stu","13la"),("ssij",None),("mata",None),("yrti",None)]:
+              for path in [group+"/"]+([group+"/"+table+".px"] if table else []):
+                  rec={"url":root+path,"retrieved":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(rec["url"],headers={"User-Agent":"curl/8.5.0"}),timeout=60) as res:
+                          data=res.read()
+                          rec["status"]=res.status
+                      obj=json.loads(data)
+                      name=path.strip("/").replace("/","_")+".json"
+                      pathlib.Path("output",name).write_bytes(data)
+                      rec["sha256"]=hashlib.sha256(data).hexdigest()
+                      rec["file"]=name
+                      if isinstance(obj,dict):
+                          rec["title"]=obj.get("title")
+                          rec["variables"]=[{"code":v["code"],"text":v["text"],"count":len(v["values"])} for v in obj.get("variables",[])]
+                  except Exception as e:
+                      rec["error"]=str(e)
+                  records.append(rec)
+          pathlib.Path("output/manifest.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
+          print(json.dumps(records,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ownership-metadata
+          path: output/
+      - name: Validate completeness
+        run: python -c 'import json; assert all("sha256" in r for r in json.load(open("output/manifest.json")))'

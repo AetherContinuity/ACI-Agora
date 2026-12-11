@@ -1504,3 +1504,6 @@ StatFin mata/12gj, ajo 48890676186, 2880 havaintopaikkaa, M€, vuoden lopun kan
 2025 S14 LEA: 34353
 2025 S14 LEL: 7213
 2025 S14 LEN: 27140
+
+## 12.12.2026 – Kotimaisen reaalipääoman ja ulkomaisen rahoitusaseman rinnakkaistarkastelu
+Lähteet: aiemmin varmennetut ajot 48857832954, 48860362121, 48863289201, 48890676186. Ei uusi aineistohaku. 2008–2025 reaalinen nettopääomakanta +21,8 %, BKT +4,2 %, NKT +0,6 %. Ulkomainen nettovarallisuus nimellisesti -9436 → 42601 M€, ulkomaiset rahoitusvarat 455431 → 980725 M€. Nimellisiä ja reaalisia kasvuprosentteja ei rinnasteta suoraan. 2008–2024 teollisuuden reaalikanta -19,9 %, nettoarvonlisä -27,4 %; puu/paperi -33,9 % ja -46,6 %; energia +65,9 % ja +33,9 %; kiinteistöt +31,0 % ja +10,0 %; rakentaminen +53,3 % ja -24,1 %; informaatio/viestintä +24,3 % ja +105,4 %. Ei osoita eläkevarojen ulkomaisen sijoittamisen syrjäyttäneen kotimaisia investointeja. Seuraava koe: ulkomaisen varallisuusaseman muutoksen erittely transaktioihin, arvonmuutoksiin ja muihin muutoksiin; vasta sitten rahoitusvirtojen ja kotimaisen kiinteän pääoman muodostuksen yhteys. Raaka-arkistointi avoin.

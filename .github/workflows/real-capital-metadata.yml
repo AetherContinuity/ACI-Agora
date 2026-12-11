@@ -9,7 +9,7 @@ jobs:
           python - <<'PY'
           import urllib.request,json,hashlib,pathlib
           for table in ('15a9','15af'):
-              url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/statfin_ntp_pxt_'+table+'.px'
+              url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'+table+'.px'
               with urllib.request.urlopen(url,timeout=60) as r:
                   raw=r.read()
               pathlib.Path(table+'.json').write_bytes(raw)

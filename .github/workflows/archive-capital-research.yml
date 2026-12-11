@@ -1,5 +1,9 @@
 name: Archive capital research
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/archive-capital-research.yml]
 permissions:
   actions: read
   contents: write

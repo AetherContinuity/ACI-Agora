@@ -1,0 +1,55 @@
+name: Energy trade replay
+on:
+  push:
+    paths:
+      - '.github/workflows/energy-trade-replay.yml'
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p energy-trade
+          python - <<'PY'
+          import urllib.request,json,hashlib,itertools,collections
+          datasets={}
+          for table in ('13gn','13j9'):
+              url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ehk/'+table+'.px'
+              raw=urllib.request.urlopen(url,timeout=60).read()
+              open('energy-trade/'+table+'-metadata.json','wb').write(raw)
+              query=[]
+              for v in json.loads(raw)['variables']:
+                  code=v['code']
+                  vals=v['values']
+                  if code=='energia_39_20220228': vals=['A']
+                  elif code=='energia_44_20220309': vals=['SSS','RU']
+                  elif code in ('energia_26_20220228','energia_40_20220307'): vals=['E','F','G','T']
+                  query.append({'code':code,'selection':{'filter':'item','values':vals}})
+                  print(table,code,vals)
+              payload=json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
+              open('energy-trade/'+table+'-query.json','wb').write(payload)
+              raw=urllib.request.urlopen(urllib.request.Request(url,data=payload,headers={'Content-Type':'application/json'}),timeout=120).read()
+              open('energy-trade/'+table+'.json','wb').write(raw)
+              d=json.loads(raw)
+              print('SOURCE',table,hashlib.sha256(raw).hexdigest(),d.get('label'),d.get('updated'))
+              axes=[list(sorted(d['dimension'][k]['category']['index'],key=d['dimension'][k]['category']['index'].get)) for k in d['id']]
+              rows=collections.defaultdict(list)
+              for i,coords in enumerate(itertools.product(*axes)):
+                  m=dict(zip(d['id'],coords))
+                  year=next(x[:4] for x in coords if x[:4].isdigit() and len(x)>=4)
+                  product=m.get('energia_26_20220228',m.get('energia_40_20220307'))
+                  country=m['energia_44_20220309']
+                  value=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+                  rows[year,product,country].append(value)
+              datasets[table]={k:sum(v) if len(v)==4 and all(isinstance(x,(int,float)) for x in v) else None for k,v in rows.items()}
+          out=[]
+          for k in sorted(datasets['13gn']):
+              q=datasets['13gn'][k]; v=datasets['13j9'].get(k)
+              row=dict(year=k[0],product=k[1],country=k[2],quantity=q,value=v)
+              out.append(row)
+              print('OBS',json.dumps(row))
+          open('energy-trade/annual.json','w').write(json.dumps(out,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energy-trade-replay
+          path: energy-trade

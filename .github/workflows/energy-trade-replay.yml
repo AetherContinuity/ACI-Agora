@@ -23,6 +23,7 @@ jobs:
                   if code=='energia_39_20220228': vals=['A']
                   elif code=='energia_44_20220309': vals=['SSS','RU']
                   elif code in ('energia_26_20220228','energia_40_20220307'): vals=['E','F','G','T']
+                  if code.lower()=='tiedot': vals=vals[:1]
                   query.append({'code':code,'selection':{'filter':'item','values':vals}})
                   print(table,code,vals)
               payload=json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
@@ -36,11 +37,15 @@ jobs:
               for i,coords in enumerate(itertools.product(*axes)):
                   m=dict(zip(d['id'],coords))
                   year=next(x[:4] for x in coords if x[:4].isdigit() and len(x)>=4)
+                  if i<8: print('DEBUG',coords,d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i)))
                   product=m.get('energia_26_20220228',m.get('energia_40_20220307'))
                   country=m['energia_44_20220309']
                   value=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
                   rows[year,product,country].append(value)
+              print('GROUP_COUNTS',collections.Counter(len(v) for v in rows.values()))
               datasets[table]={k:sum(v) if len(v)==4 and all(isinstance(x,(int,float)) for x in v) else None for k,v in rows.items()}
+          assert any(v is not None for v in datasets['13gn'].values()), 'No valid quantity aggregates'
+          assert any(v is not None for v in datasets['13j9'].values()), 'No valid value aggregates'
           out=[]
           for k in sorted(datasets['13gn']):
               q=datasets['13gn'][k]; v=datasets['13j9'].get(k)

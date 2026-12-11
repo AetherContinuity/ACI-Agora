@@ -1,0 +1,59 @@
+name: Ownership data acquisition
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/ownership-data.yml]
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch metadata and data
+        run: |
+          mkdir -p output
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,math,datetime
+          root="https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/"
+          records=[]
+          for group,table in [("ulkoy","13wr"),("stu","13la"),("yrti","13w7"),("ssij","12gu"),("ssij","12pi"),("mata","12gf")]:
+              url=root+group+"/"+table+".px"
+              rec={"table":table,"url":url,"retrieved":datetime.datetime.now(datetime.timezone.utc).isoformat(),"files":{}}
+              def save(suffix,data):
+                  name=table+suffix
+                  pathlib.Path("output",name).write_bytes(data)
+                  rec["files"][name]=hashlib.sha256(data).hexdigest()
+              try:
+                  with urllib.request.urlopen(url,timeout=60) as r: raw=r.read()
+                  save("-metadata.json",raw)
+                  meta=json.loads(raw)
+                  rec["title"]=meta.get("title")
+                  variables=meta["variables"]
+                  rec["variables"]=[{"code":v["code"],"text":v["text"],"count":len(v["values"])} for v in variables]
+                  cells=math.prod(len(v["values"]) for v in variables)
+                  rec["requested_cells"]=cells
+                  if cells>100000:
+                      rec["status"]="requires targeted selection"
+                  else:
+                      query={"query":[{"code":v["code"],"selection":{"filter":"item","values":v["values"]}} for v in variables],"response":{"format":"json-stat2"}}
+                      body=json.dumps(query).encode()
+                      save("-query.json",body)
+                      req=urllib.request.Request(url,data=body,headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
+                      with urllib.request.urlopen(req,timeout=120) as r: raw=r.read()
+                      save("-data.json",raw)
+                      obj=json.loads(raw)
+                      assert obj["class"]=="dataset" and math.prod(obj["size"])==cells
+                      rec["status"]="validated"
+              except Exception as e:
+                  rec["status"]="error"
+                  rec["error"]=str(e)
+              records.append(rec)
+          pathlib.Path("output/manifest.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
+          print(json.dumps(records,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ownership-data
+          path: output/
+      - name: Check acquisition status
+        run: python -c 'import json; r=json.load(open("output/manifest.json")); assert all(x["status"]=="validated" for x in r), "Incomplete acquisition; inspect manifest"'

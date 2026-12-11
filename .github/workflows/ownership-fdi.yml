@@ -1,0 +1,47 @@
+name: National FDI totals
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/ownership-fdi.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ownership-data
+          run-id: 48833065579
+          github-token: ${{ github.token }}
+          path: source
+      - run: |
+          mkdir -p output
+          python - <<'PY'
+          import json,hashlib,pathlib,urllib.request,math
+          p=pathlib.Path("source/12gu-metadata.json")
+          manifest=json.loads(pathlib.Path("source/manifest.json").read_text())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==next(r for r in manifest if r["table"]=="12gu")["files"][p.name]
+          meta=json.loads(p.read_bytes())
+          fixed={"toimiala_79_20180101":["SSS"],"varojenluokitus_5_20180101":["F0"],"valtio_27_20180101":["ULK"]}
+          query=[]
+          for v in meta["variables"]:
+              values=fixed.get(v["code"],v["values"])
+              assert set(values)<=set(v["values"])
+              query.append({"code":v["code"],"selection":{"filter":"item","values":values}})
+          body=json.dumps({"query":query,"response":{"format":"json-stat2"}}).encode()
+          url="https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ssij/12gu.px"
+          req=urllib.request.Request(url,data=body,headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
+          with urllib.request.urlopen(req,timeout=120) as r: raw=r.read()
+          d=json.loads(raw)
+          assert d["class"]=="dataset" and math.prod(d["size"])==math.prod(len(q["selection"]["values"]) for q in query)
+          files={"metadata.json":p.read_bytes(),"query.json":body,"data.json":raw}
+          for n,b in files.items(): pathlib.Path("output",n).write_bytes(b)
+          pathlib.Path("output/manifest.json").write_text(json.dumps({"url":url,"cells":math.prod(d["size"]),"sha256":{n:hashlib.sha256(b).hexdigest() for n,b in files.items()}},indent=2))
+          print(json.dumps(d,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-fdi
+          path: output/

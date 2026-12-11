@@ -1,0 +1,59 @@
+name: Industry capital replay
+on: [push, workflow_dispatch]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Acquire all common industries
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,math
+          out=pathlib.Path('industry-data'); out.mkdir()
+          base='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'
+          meta={}
+          for t in ['15ad','15af']:
+              raw=urllib.request.urlopen(base+t+'.px',timeout=60).read()
+              (out/(t+'-metadata.json')).write_bytes(raw)
+              meta[t]=json.loads(raw)
+          dim='toimiala_79_20180101'
+          def values(t,k):
+              return next(v['values'] for v in meta[t]['variables'] if v['code']==k)
+          industries=[c for c in values('15ad',dim) if c in values('15af',dim)]
+          print('COMMON',len(industries),'ONLY_AD',sorted(set(values('15ad',dim))-set(industries)),'ONLY_AF',sorted(set(values('15af',dim))-set(industries)))
+          years=[str(y) for y in range(1975,2026)]
+          rows={}
+          for t,codes,extra in [('15ad',['B1GPH','B1NPH','P51CK'],{}),('15af',['NKANTA','P51CK','P51K'],{'varojenluokitus_5_20180101':['N0']})]:
+              sel={'taloustoimi_1_20180101':codes,'sektoriluokitus_7_20230101':['S1'],dim:industries,'timeperiod_y':years,'contentscode':['ntp-cp','ntp-vv_hinta_2015'],**extra}
+              for k,v in sel.items(): assert set(v)<=set(values(t,k)),(t,k)
+              q={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in meta[t]['variables']],'response':{'format':'json-stat2'}}
+              body=json.dumps(q).encode()
+              (out/(t+'-query.json')).write_bytes(body)
+              raw=urllib.request.urlopen(urllib.request.Request(base+t+'.px',data=body,headers={'Content-Type':'application/json'}),timeout=120).read()
+              (out/(t+'-data.json')).write_bytes(raw)
+              d=json.loads(raw); assert d['class']=='dataset'
+              assert math.prod(d['size'])==math.prod(map(len,sel.values()))
+              missing=0
+              for i in range(math.prod(d['size'])):
+                  n=i; keys={}
+                  for k,size in reversed(list(zip(d['id'],d['size']))):
+                      idx=d['dimension'][k]['category']['index']
+                      labels=sorted(idx,key=idx.get) if isinstance(idx,dict) else idx
+                      keys[k]=labels[n%size]; n//=size
+                  v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+                  if v is None: missing+=1
+                  key=(keys[dim],keys['timeperiod_y'],keys['contentscode'])
+                  rows.setdefault(key,{})[t+'_'+keys['taloustoimi_1_20180101']]=v
+              print('CELLS',t,math.prod(d['size']),'MISSING',missing)
+          result=[]
+          for (industry,year,price),s in sorted(rows.items()):
+              k=s.get('15af_NKANTA'); ndp=s.get('15ad_B1NPH'); gdp=s.get('15ad_B1GPH'); c=s.get('15af_P51CK'); inv=s.get('15af_P51K')
+              row={'industry':industry,'year':year,'price':price,**s,'net_stock_ratio':ndp/k if ndp is not None and k is not None and k>0 else None,'gross_stock_ratio':gdp/k if gdp is not None and k is not None and k>0 else None,'investment_CFC':inv/c if inv is not None and c is not None and c>0 else None}
+              result.append(row)
+              if year in ('2008','2025') and price=='ntp-vv_hinta_2015': print('OBS',json.dumps(row))
+          (out/'results.json').write_text(json.dumps(result))
+          (out/'manifest.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: industry-capital-replay
+          path: industry-data/

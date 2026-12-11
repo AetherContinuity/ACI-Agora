@@ -45,3 +45,9 @@ Panos-tuotos: branch experiment/pt-metadata-20261211, commit 421c7d0e650e9b88417
 Infrastruktuuri: aci-pxweb-proxy/worker.js tukee GET/POST StatFin ja Vero, JSON-stat2/CSV. aci-haka-proxy/wrangler.toml sitoo PXWEB-palvelun. Lähdekoodi tarkastettu, toimivaa verkkopäätepistettä ei varmennettu tässä istunnossa. Haka autentikoitu; älä pyydä salaisuuksia keskusteluun. Geno/Satama ja Tikka eivät ole automaattisesti Agoraan kytkettyjä. Ei uutta proxya ilman osoitettua tarvetta.
 
 Työtapa: jatka toteutuksesta, älä aloita inventaariota uudelleen. Tarkista RESEARCH_LOG.md ja DATA_REGISTER.md sekä ajot. Erota tehty, raportoitu, varmennettu ja avoin. Älä ilmoita laskentaa, arkistointia tai testejä onnistuneiksi ilman näyttöä. Päivitä vahdinvaihto ennen keskustelun täyttymistä.
+
+## Uusin jatkopiste – 11.12.2026, iltasessio
+
+Lue RESEARCH_LOG.md:n viimeinen osio ”Kansallisvarallisuuden käyttöhistoria ja yritystapaukset”. Se säilyttää Yaran, Tuiken, Meyer Turun, Fortumin ja Soneran tutkimuspolut, tutkimusten tilaajat ja rajaukset sekä lähdevarmennuksen rajat. Meyer on tärkeä mahdollinen vastatapaus. Kansallinen nettotulo ja kertyneen pääoman uudelleenkohdentaminen ovat yhdistävä kysymys.
+
+Jatka olemassa olevasta international-income-metadata.yml-ajosta (kokeiluhaara experiment/pt-metadata-20261211, commit 04c577afe0fd112fd118d8f616d6a1b84e23f62b), ei uutta inventaariota. Tarkista ajon tila ja metadata ennen poimintaa. Yritystapausten luvut eivät ole tässä varmennettuja. Reaalisen pääomakannan ja toimialojen aineistot on arkistoitu kokeiluhaaraan ajossa 48862583556; hajotelmien arkistointi vielä avoin. Tämä jatkopiste täydentää aiempaa vahdinvaihtoa.

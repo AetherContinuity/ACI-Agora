@@ -1,0 +1,50 @@
+name: Real capital replay
+on: [push, workflow_dispatch]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and calculate
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,math
+          out=pathlib.Path('real-capital'); out.mkdir()
+          series={}
+          for table,codes,extra in [('15a9',['B1GMH','B1NMH'],{}),('15af',['NKANTA','P51CK','P51K'],{'sektoriluokitus_7_20230101':['S1'],'toimiala_79_20180101':['SSS'],'varojenluokitus_5_20180101':['N0']})]:
+              url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'+table+'.px'
+              raw=urllib.request.urlopen(url,timeout=60).read()
+              (out/(table+'-metadata.json')).write_bytes(raw)
+              meta=json.loads(raw)
+              sel={'taloustoimi_1_20180101':codes,'timeperiod_y':[str(y) for y in range(1975,2026)],'contentscode':['ntp-vv_hinta_2015'],**extra}
+              query={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in meta['variables']],'response':{'format':'json-stat2'}}
+              body=json.dumps(query).encode()
+              (out/(table+'-query.json')).write_bytes(body)
+              raw=urllib.request.urlopen(urllib.request.Request(url,data=body,headers={'Content-Type':'application/json'}),timeout=90).read()
+              (out/(table+'-data.json')).write_bytes(raw)
+              d=json.loads(raw)
+              assert d['class']=='dataset'
+              assert len(d['value'])==math.prod(d['size'])==len(codes)*51
+              for c in codes:
+                  for y in sel['timeperiod_y']:
+                      keys={k:v[0] for k,v in sel.items()}
+                      keys.update(taloustoimi_1_20180101=c,timeperiod_y=y)
+                      i=0
+                      for dim,n in zip(d['id'],d['size']):
+                          idx=d['dimension'][dim]['category']['index']
+                          i=i*n+(idx[keys[dim]] if isinstance(idx,dict) else idx.index(keys[dim]))
+                      val=d['value'][i]
+                      assert isinstance(val,(int,float)),(c,y,val)
+                      series.setdefault(y,{})[c]=val
+          rows=[]
+          for y,s in sorted(series.items()):
+              assert s['NKANTA']>0 and s['P51CK']>0
+              row={'year':y,**s,'GDP_stock':s['B1GMH']/s['NKANTA'],'NDP_stock':s['B1NMH']/s['NKANTA'],'investment_CFC':s['P51K']/s['P51CK']}
+              rows.append(row)
+              print('OBS',json.dumps(row))
+          (out/'results.json').write_text(json.dumps(rows,indent=2))
+          (out/'manifest.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-capital-replay
+          path: real-capital/

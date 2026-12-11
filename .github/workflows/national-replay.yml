@@ -1,0 +1,66 @@
+name: National income replay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/national-replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-national-data
+          run-id: 48737999094
+          github-token: ${{ github.token }}
+          path: national-data
+      - name: Extract annual observations
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib,itertools,csv
+          from decimal import Decimal
+          p=pathlib.Path("national-data")
+          for n,h in json.loads((p/"sha256.json").read_text()).items():
+              assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h,n
+          def rows(table):
+              d=json.loads((p/(table+".json")).read_text(),parse_float=Decimal)
+              dims=d["id"]
+              cats=[]
+              for k in dims:
+                  idx=d["dimension"][k]["category"]["index"]
+                  cats.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+              for i,coords in enumerate(itertools.product(*cats)):
+                  yield dict(zip(dims,coords)),d["value"][i]
+          codes={"B1GMH":"gdp","B5G":"gni","B5N":"nni","P51CK":"consumption_fixed_capital","D1_D4N":"net_primary_income_abroad","P51K":"gross_fixed_investment","D11R":"wages_received"}
+          annual={}
+          for c,v in rows("15a9"):
+              if c["contentscode"]!="ntp-cp": continue
+              k=c["taloustoimi_1_20180101"]
+              if k in codes: annual.setdefault(c["timeperiod_y"],{})[codes[k]]=v
+          for c,v in rows("15af"):
+              if c["contentscode"]=="ntp-cp" and c["varojenluokitus_5_20180101"]=="N0":
+                  annual.setdefault(c["timeperiod_y"],{})["capital_"+c["taloustoimi_1_20180101"]]=v
+          assert len(annual)==51
+          output=[]
+          for y,a in sorted(annual.items()):
+              assert all(a.get(k) is not None for k in codes.values()),(y,a)
+              gdp,gni,nni,dep,foreign,inv=[Decimal(a[k]) for k in ("gdp","gni","nni","consumption_fixed_capital","net_primary_income_abroad","gross_fixed_investment")]
+              # Determine expense sign from the published identity, not from its label.
+              assert abs(abs(dep)-(gni-nni))<=2,(y,dep,gni,nni)
+              assert abs(gni-gdp-foreign)<=2,(y,gni,gdp,foreign)
+              a.update(year=y,net_fixed_investment=abs(inv)-abs(dep),gni_identity_residual=gni-gdp-foreign,nni_identity_residual=nni-gni+abs(dep))
+              output.append(a)
+              print("OBS",json.dumps(a,default=str))
+          with open("national-replay.csv","w") as f:
+              w=csv.DictWriter(f,fieldnames=list(output[0]))
+              w.writeheader()
+              w.writerows(output)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: national-replay
+          path: national-replay.csv

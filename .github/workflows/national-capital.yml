@@ -1,0 +1,62 @@
+name: National capital structure
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/national-capital.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-national-data
+          run-id: 48737999094
+          github-token: ${{ github.token }}
+          path: national-data
+      - name: Extract asset series
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib,itertools,csv
+          from decimal import Decimal
+          p=pathlib.Path("national-data")
+          for n,h in json.loads((p/"sha256.json").read_text()).items():
+              assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h,n
+          d=json.loads((p/"15af.json").read_text(),parse_float=Decimal)
+          dims=d["id"]
+          cats=[]
+          for k in dims:
+              idx=d["dimension"][k]["category"]["index"]
+              cats.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+          annual={}
+          for i,coords in enumerate(itertools.product(*cats)):
+              c=dict(zip(dims,coords))
+              assert c["sektoriluokitus_7_20230101"]=="S1"
+              assert c["toimiala_79_20180101"]=="SSS"
+              basis=c["contentscode"]
+              if basis not in ("ntp-cp","ntp-vv_hinta_2015","ntp-vv_hinta_uusin_inv","ntp-fp"): continue
+              key=(c["timeperiod_y"],c["varojenluokitus_5_20180101"],basis)
+              annual.setdefault(key,{})[c["taloustoimi_1_20180101"]]=d["value"][i]
+          fields=["year","asset","basis","P51K","P51CK","BKANTA","NKANTA","POISTUMA","net_investment"]
+          with open("capital-structure.csv","w") as f:
+              w=csv.DictWriter(f,fieldnames=fields)
+              w.writeheader()
+              for (y,asset,basis),a in sorted(annual.items()):
+                  row=dict(year=y,asset=asset,basis=basis,**a)
+                  # Chain-linked volume series are not generally additive.
+                  row["net_investment"]=None
+                  if basis in ("ntp-cp","ntp-fp") and a.get("P51K") is not None and a.get("P51CK") is not None:
+                      row["net_investment"]=abs(a["P51K"])-abs(a["P51CK"])
+                  w.writerow(row)
+                  if y in ("2000","2007","2015","2019","2022","2023","2024","2025"):
+                      print("OBS",json.dumps(row,default=str))
+          print("ROWS",len(annual))
+          assert len(annual)==51*15*4
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-capital-structure
+          path: capital-structure.csv

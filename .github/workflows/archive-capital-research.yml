@@ -24,11 +24,29 @@ jobs:
           run-id: 48857832954
           github-token: ${{ github.token }}
           path: research-archive/2026-12-11/real-capital
+      - uses: actions/download-artifact@v4
+        with:
+          name: energy-trade-replay
+          run-id: 48883580750
+          github-token: ${{ github.token }}
+          path: research-archive/2026-12-11/energy-trade
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-fdi
+          run-id: 48844536808
+          github-token: ${{ github.token }}
+          path: research-archive/2026-12-11/national-fdi
       - name: Verify and archive
         run: |
           python - <<'PY'
           import pathlib,json,hashlib
           for p in pathlib.Path('research-archive/2026-12-11').iterdir():
+              if p.name in ('energy-trade','national-fdi'):
+                  files=[f for f in p.rglob('*') if f.is_file()]
+                  assert files,p
+                  (p/'archive-sha256.json').write_text(json.dumps({str(f.relative_to(p)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.name!='archive-sha256.json'},indent=2))
+                  print('ARCHIVED FILE HASHES',p,len(files))
+                  continue
               for f,h in json.loads((p/'manifest.json').read_text()).items():
                   assert hashlib.sha256((p/f).read_bytes()).hexdigest()==h,f
               print('VERIFIED',p)
@@ -36,5 +54,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research-archive/2026-12-11
-          git diff --cached --quiet || git commit -m "Archive verified capital research datasets"
+          git diff --cached --quiet || git commit -m "Archive capital, energy trade and FDI research datasets"
           git push origin HEAD

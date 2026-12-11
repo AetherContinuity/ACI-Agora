@@ -1,0 +1,42 @@
+name: Archive research checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-checkpoint.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p checkpoint
+          python - <<'PY'
+          import json,subprocess,hashlib,pathlib,zipfile
+          ids=[(48588932659,16426137978),(48591395872,16427061353),(48557270198,16411063087),(48643807378,16453324859),(48648932375,16455849204),(48722109595,16489924078),(48737999094,16497499408),(48738390716,16497729349),(48740285468,16498299101),(48742040083,16499323126)]
+          root=pathlib.Path('checkpoint')
+          manifest=[]
+          for run,aid in ids:
+              p=root/f'artifact-{aid}.zip'
+              meta=json.loads(subprocess.check_output(['gh','api',f'repos/{__import__("os").environ["GITHUB_REPOSITORY"]}/actions/artifacts/{aid}']))
+              assert not meta['expired'] and meta['workflow_run']['id']==run
+              with p.open('wb') as f:
+                  subprocess.run(['gh','api',f'repos/{__import__("os").environ["GITHUB_REPOSITORY"]}/actions/artifacts/{aid}/zip'],stdout=f,check=True)
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None
+              digest=hashlib.sha256(p.read_bytes()).hexdigest()
+              if meta.get('digest'): assert meta['digest']=='sha256:'+digest
+              manifest.append(dict(run=run,artifact=aid,name=meta['name'],file=p.name,sha256=digest,bytes=p.stat().st_size))
+          (root/'manifest.json').write_text(json.dumps(manifest,indent=2))
+          for name in ['DATA_REGISTER.md','RESEARCH_LOG.md','HANDOVER.md']:
+              (root/name).write_bytes(pathlib.Path(name).read_bytes())
+          print('ARCHIVED',len(manifest))
+          PY
+          zip -q -r agora-checkpoint-2026-12-11.zip checkpoint
+          sha256sum agora-checkpoint-2026-12-11.zip > agora-checkpoint-2026-12-11.zip.sha256
+          gh release create archive-2026-12-11 agora-checkpoint-2026-12-11.zip agora-checkpoint-2026-12-11.zip.sha256 --target "$GITHUB_SHA" --title "Research archive 2026-12-11" --notes "Ten original Actions artifacts with manifest and SHA-256. Taxonomy semantic equivalence remains open; includes incomplete national acquisition." --prerelease

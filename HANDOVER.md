@@ -57,3 +57,6 @@ Lue RESEARCH_LOG.md:n osio ”Energiantuonti ja systeemin kumuloituva muutos”.
 
 ## Jatkopiste – maksutase 12.12.2026
 Energia ja FDI arkistoitu ajossa 48887277935, branch commit b6bf1e7. FDI-kannan jäännöslaskenta kirjattu RESEARCH_LOG.md commit 674a96e. Maksutaseen 12gg ULK 2006–2025 bruttovirrat: ajo 48888049278 success, 200 vuosiriviä tallennettu tutkimuslokiin commit b896683. Suurin credit-debit-net poikkeama 4 M€, syy tarkistettava. Vuonna 2025 sijoitustulot 28670/28596/75 M€, FDI-suuntaperiaatteen nettotulo 5058 M€ eri rajauksella; erotusta ei nimetä suoraan portfolio- tai korkotuloksi ilman täsmäytystä. Seuraava: arkistoi 12gg raakadata, tarkastele 12gl konsernivelkoja ja etsi sijoitustulojen tarkempi erittely. Ei uutta inventaariota.
+
+### 12.12.2026 jatko
+Konsernivelka 48888324561, sektorivelka 48889887297, ulkomainen varallisuusasema 48890676186 onnistuneet; havainnot ja rinnakkaistarkastelu RESEARCH_LOG.md. Seuraavaksi 12gj:n transaktiot, arvonmuutokset ja muut muutokset, vuositaseen täsmäytys. Arkistoi myös gross-primary-income, group-debt, sector-debt, external-balance aiemmalla arkistotyönkululla. Älä tulkitse varallisuuskannan kasvua sijoitusvirraksi tai syy-yhteydeksi.

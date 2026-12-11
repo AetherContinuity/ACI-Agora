@@ -1,0 +1,43 @@
+name: Input output metadata
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/input-output-metadata.yml'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p metadata
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,datetime
+          base='https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=StatFin/pt'
+          root=pathlib.Path('metadata')
+          manifest=[]
+          for path in ['', '/14yp.px','/14yg.px']:
+              url=base+path
+              try:
+                  with urllib.request.urlopen(url,timeout=60) as res:
+                      raw=res.read()
+                  obj=json.loads(raw)
+                  name=path.strip('/').replace('.px','') or 'catalogue'
+                  (root/(name+'.json')).write_bytes(raw)
+                  manifest.append(dict(url=url,sha256=hashlib.sha256(raw).hexdigest(),retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat()))
+                  if isinstance(obj,list):
+                      print('CATALOGUE',json.dumps(obj,ensure_ascii=False))
+                  else:
+                      print('TABLE',name,obj.get('title'),[(v['code'],v.get('text'),len(v.get('values',[]))) for v in obj.get('variables',[])])
+              except Exception as e:
+                  print('ERROR',url,str(e))
+                  manifest.append(dict(url=url,error=str(e)))
+          (root/'manifest.json').write_text(json.dumps(manifest,indent=2))
+          assert any('sha256' in m for m in manifest), 'No metadata retrieved'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: input-output-metadata
+          path: metadata/

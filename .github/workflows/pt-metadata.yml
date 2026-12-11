@@ -1,0 +1,43 @@
+name: Input-output metadata probe
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/pt-metadata.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch metadata
+        run: |
+          mkdir -p metadata
+          python - <<'PY'
+          import urllib.request, json, hashlib, pathlib, datetime
+          root = "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/"
+          manifest = []
+          for table in ["14yn","14yp","14yg","14yq","14yr"]:
+              url = root + table + ".px"
+              record = {"table":table,"url":url,"retrieved":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"curl/8.5.0"}),timeout=45) as response:
+                      data = response.read()
+                      record["status"] = response.status
+                  obj = json.loads(data)
+                  assert isinstance(obj.get("variables"),list)
+                  pathlib.Path("metadata",table+".json").write_bytes(data)
+                  record["sha256"] = hashlib.sha256(data).hexdigest()
+                  record["variables"] = [{"code":v["code"],"text":v["text"],"count":len(v["values"])} for v in obj["variables"]]
+              except Exception as e:
+                  record["error"] = str(e)
+              manifest.append(record)
+          pathlib.Path("metadata/manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+          print(json.dumps(manifest,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pt-metadata
+          path: metadata/
+      - name: Validate completeness
+        run: python -c 'import json; assert all("sha256" in r for r in json.load(open("metadata/manifest.json")))'

@@ -1,0 +1,44 @@
+name: External balance sheet replay
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/external-balance.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch year-end external debt
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,itertools
+          p=pathlib.Path('external-balance');p.mkdir()
+          url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/mata/12gj.px'
+          raw=urllib.request.urlopen(url,timeout=60).read()
+          (p/'metadata.json').write_bytes(raw)
+          meta=json.loads(raw)
+          sel={'sektoriluokitus_7_20230101':['S1','S11','S121','S122','S13','S14','S127','S13141'],'valtio_27_20180101':['ULK'],'timeperiod_q':[str(y)+'Q4' for y in range(2006,2026)],'sijoituslaji_1_20180101':['SSS','D','P','O','F','R'],'contentscode':['LEA','LEL','LEN']}
+          query={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in meta['variables']],'response':{'format':'json-stat2'}}
+          body=json.dumps(query).encode();(p/'query.json').write_bytes(body)
+          raw=urllib.request.urlopen(urllib.request.Request(url,data=body,headers={'Content-Type':'application/json'}),timeout=120).read()
+          (p/'source.json').write_bytes(raw);d=json.loads(raw)
+          axes=[]
+          for k in d['id']:
+              idx=d['dimension'][k]['category']['index']
+              axes.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+          rows=[]
+          for i,coords in enumerate(itertools.product(*axes)):
+              c=dict(zip(d['id'],coords))
+              v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+              rows.append(dict(year=c['timeperiod_q'][:4],sector=c['sektoriluokitus_7_20230101'],kind=c['sijoituslaji_1_20180101'],measure=c['contentscode'],value=v))
+          assert len(rows)==2880
+          assert any(isinstance(r['value'],(int,float)) for r in rows if r['kind']=='D')
+          for r in rows: print('OBS',json.dumps(r))
+          (p/'annual.json').write_text(json.dumps(rows,indent=2))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-balance
+          path: external-balance

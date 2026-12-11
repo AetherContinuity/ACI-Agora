@@ -1,0 +1,67 @@
+name: Input output replay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/input-output-replay.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-input-output-data
+          run-id: 48754422602
+          github-token: ${{ github.token }}
+          path: raw
+      - run: |
+          mkdir -p output
+          python - <<'PY'
+          import json, pathlib, hashlib, itertools, csv, math
+          raw=pathlib.Path('raw')
+          out=pathlib.Path('output')
+          for name,digest in json.loads((raw/'sha256.json').read_text()).items():
+              assert hashlib.sha256((raw/name).read_bytes()).hexdigest()==digest,name
+          def rows(table):
+              d=json.loads((raw/(table+'.json')).read_text())
+              ids=d['id']
+              cats=[]
+              for k in ids:
+                  idx=d['dimension'][k]['category']['index']
+                  cats.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+              assert [len(c) for c in cats]==d['size']
+              values=d['value']
+              for i,coords in enumerate(itertools.product(*cats)):
+                  v=values.get(str(i)) if isinstance(values,dict) else values[i]
+                  yield coords,v
+          for table in ['14yg','14yh','14ym','14yn','14yp','14yq','14yr','14ys','14yt']:
+              rr=list(rows(table))
+              print('AUDIT',table,len(rr),sum(v is None for _,v in rr))
+              assert rr
+          selected={'SSS','F','C33','D35','E36','E37TE39','J62_J63','M71','M72','N78','O84','C28','L68202'}
+          for table in ['14yr','14ys']:
+              rr=list(rows(table))
+              with (out/(table+'.csv')).open('w',newline='') as f:
+                  w=csv.writer(f)
+                  w.writerow(['year','industry','contents','transaction','value'])
+                  for c,v in rr:
+                      w.writerow([*c,v])
+                      if c[1] in selected and c[0]=='2023':
+                          print('OBS',table,*c,v)
+          rr=list(rows('14yn'))
+          with (out/'14yn-selected.csv').open('w',newline='') as f:
+              w=csv.writer(f)
+              w.writerow(['year','row','contents','column','value'])
+              for c,v in rr:
+                  if c[1] in {'P1_USE','P7_USE','D21N','FIMUSE_OH','D1K','D29N','P51CK','B13N','B1GPH','P1R','P51K','NKANTA','E1'}:
+                      w.writerow([*c,v])
+                      if c[0]=='2023' and c[3] in selected|{'ATX'}:
+                          print('OBS', '14yn',*c,v)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agora-input-output-replay
+          path: output/

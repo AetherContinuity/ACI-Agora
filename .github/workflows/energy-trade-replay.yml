@@ -23,7 +23,8 @@ jobs:
                   if code=='energia_39_20220228': vals=['A']
                   elif code=='energia_44_20220309': vals=['SSS','RU']
                   elif code in ('energia_26_20220228','energia_40_20220307'): vals=['E','F','G','T']
-                  if code.lower()=='tiedot': vals=vals[:1]
+                  if 'paljous_ene' in vals: vals=['paljous_ene']
+                  elif 'arvo_ene' in vals: vals=['arvo_ene']
                   query.append({'code':code,'selection':{'filter':'item','values':vals}})
                   print(table,code,vals)
               payload=json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()

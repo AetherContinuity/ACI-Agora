@@ -26,7 +26,7 @@ jobs:
               catalog=fetch(group)
               for item in catalog:
                   title=item.get('text','').lower()
-                  if item.get('type')=='t' and (group=='ntp' and item['id'] in ['15a9.px','15ad.px'] or any(s in title for s in ['ensitulo','omaisuustulo','maksutase','suorat sijoitukset','tulonsiir','käytettävissä','ulkomaantal','sijoitustulo'])):
+                  if item.get('type')=='t' and (group=='mata' or group=='ntp' and item['id'] in ['15a9.px','15ad.px'] or any(s in title for s in ['ensitulo','omaisuustulo','maksutase','suorat sijoitukset','tulonsiir','käytettävissä','ulkomaantal','sijoitustulo'])):
                       meta=fetch(group+'/'+item['id'])
                       print('META',json.dumps(dict(group=group,id=item['id'],title=meta.get('title'),variables=meta.get('variables')),ensure_ascii=False))
           (p/'manifest.json').write_text(json.dumps(manifest,indent=2))

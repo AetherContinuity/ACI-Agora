@@ -1,0 +1,29 @@
+name: Industry capital metadata
+on: [push, workflow_dispatch]
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Discover national accounts industry tables
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib
+          base='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp'
+          out=pathlib.Path('industry-metadata'); out.mkdir()
+          raw=urllib.request.urlopen(base,timeout=60).read()
+          (out/'catalog.json').write_bytes(raw)
+          for t in json.loads(raw):
+              print('TABLE',json.dumps(t,ensure_ascii=False))
+              if t.get('type')!='t': continue
+              name=t.get('text','').lower()
+              if not any(w in name for w in ('toimiala','arvonlis','tuotanto','investoin')): continue
+              raw=urllib.request.urlopen(base+'/'+t['id'],timeout=60).read()
+              (out/(t['id']+'.json')).write_bytes(raw)
+              m=json.loads(raw)
+              print('META',json.dumps({'id':t['id'],'title':m['title'],'variables':[{'code':v['code'],'values':v['values'],'labels':v['valueTexts']} for v in m['variables'] if v['code'] not in ('timeperiod_y','toimiala_79_20180101')]},ensure_ascii=False))
+          (out/'manifest.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: industry-metadata
+          path: industry-metadata/

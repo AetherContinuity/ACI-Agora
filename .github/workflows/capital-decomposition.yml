@@ -1,0 +1,55 @@
+name: Capital structural decomposition
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/capital-decomposition.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  decomposition:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: industry-capital-replay
+          run-id: 48859799561
+          github-token: ${{ github.token }}
+          path: data
+      - name: Decompose nominal aggregate ratio
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          p=pathlib.Path('data')
+          for f,h in json.loads((p/'manifest.json').read_text()).items():
+              assert hashlib.sha256((p/f).read_bytes()).hexdigest()==h,f
+          rows=json.loads((p/'results.json').read_text())
+          r={(x['industry'],x['year']):x for x in rows if x['price']=='ntp-cp'}
+          codes=list('ABCDEFGHIJKLMNOPQRS')
+          def get(c,y,k): return r[c,str(y)][k]
+          def decompose(y0,y1):
+              K=[get('SSS',y,'15af_NKANTA') for y in (y0,y1)]
+              V=[get('SSS',y,'15ad_B1NPH') for y in (y0,y1)]
+              assert all(k>0 for k in K)
+              out=[]
+              for c in codes:
+                  k=[get(c,y,'15af_NKANTA') for y in (y0,y1)]
+                  v=[get(c,y,'15ad_B1NPH') for y in (y0,y1)]
+                  assert all(x is not None for x in k+v) and min(k)>0,c
+                  w=[k[i]/K[i] for i in range(2)]
+                  q=[v[i]/k[i] for i in range(2)]
+                  out.append(dict(industry=c,structure=(w[1]-w[0])*q[0],within=w[0]*(q[1]-q[0]),interaction=(w[1]-w[0])*(q[1]-q[0])))
+              delta=V[1]/K[1]-V[0]/K[0]
+              totals={k:sum(x[k] for x in out) for k in ('structure','within','interaction')}
+              residual=delta-sum(totals.values())
+              print('TOTAL',json.dumps(dict(start=y0,end=y1,ratio_start=V[0]/K[0],ratio_end=V[1]/K[1],delta=delta,residual=residual,**totals)))
+              for x in out: print('CONTRIBUTION',json.dumps(x))
+              return dict(start=y0,end=y1,delta=delta,residual=residual,totals=totals,industries=out)
+          result=[decompose(2008,2024),decompose(2008,2015),decompose(2015,2024)]
+          pathlib.Path('decomposition.json').write_text(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capital-decomposition
+          path: decomposition.json

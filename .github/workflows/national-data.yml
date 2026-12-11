@@ -1,0 +1,61 @@
+name: National accounts data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/national-data.yml'
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch official national accounts
+        run: |
+          python - <<'PY'
+          import urllib.request as u, json, pathlib, hashlib, time, datetime, math
+          out=pathlib.Path("national-data")
+          out.mkdir()
+          errors={}
+          for table in ("15a9","15ac","15ae","15af","15aj"):
+              url="https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=StatFin/ntp/"+table+".px"
+              def fetch(body=None):
+                  req=u.Request(url,data=None if body is None else json.dumps(body).encode(),headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
+                  with u.urlopen(req,timeout=90) as r: return r.read()
+              try:
+                  raw=fetch()
+                  (out/(table+"-metadata.json")).write_bytes(raw)
+                  meta=json.loads(raw)
+                  query=[]
+                  for v in meta["variables"]:
+                      code=v["code"]
+                      vals=v["values"]
+                      if table=="15af" and ("toimiala" in code.lower() or "sektori" in code.lower()):
+                          vals=[x for x,t in zip(vals,v["valueTexts"]) if x=="S1" or t.strip().lower() in ("yhteensä","koko kansantalous")]
+                          assert len(vals)==1,(code,vals)
+                      query.append({"code":code,"selection":{"filter":"item","values":vals}})
+                      print(table,code,len(vals),[(x,t) for x,t in zip(v["values"],v["valueTexts"]) if x in vals][:150])
+                  assert math.prod(len(q["selection"]["values"]) for q in query)<=300000
+                  body={"query":query,"response":{"format":"json-stat2"}}
+                  (out/(table+"-query.json")).write_text(json.dumps(body,ensure_ascii=False))
+                  time.sleep(3)
+                  raw=fetch(body)
+                  data=json.loads(raw)
+                  assert data.get("class")=="dataset"
+                  assert len(data["value"])==math.prod(data["size"])
+                  (out/(table+".json")).write_bytes(raw)
+                  print("RESULT",table,data["id"],data["size"],"missing",sum(x is None for x in data["value"]))
+              except Exception as e:
+                  errors[table]=repr(e)
+                  print("ERROR",table,repr(e))
+              time.sleep(4)
+          (out/"provenance.json").write_text(json.dumps({"retrieved_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source":"StatFin/ntp via existing ACI proxy","errors":errors},indent=2))
+          manifest={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.iterdir())}
+          (out/"sha256.json").write_text(json.dumps(manifest,indent=2))
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agora-national-data
+          path: national-data/

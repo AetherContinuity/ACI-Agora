@@ -4,22 +4,44 @@ Agora on avoimen alueellisen talouden oppimisalusta. A3 arvon kohdentuminen, A5 
 
 ## Toteutettu laskenta
 - P1 kuusi kuntaa: historiallinen vertailu 48617998964, alueellinen rakenne 48601418088 (96 kuntavuotta), kotitaloustulot 48641146833, tulohajotelma 48643807378, konteksti 48647181081, vertailu 48648932375. Aiemmin raportoidut onnistuneet ajot; ei tässä katselmuksessa uudelleen tarkastettu. 2021–24 reaalinen kotitalouksien yhteenlaskettu käytettävissä oleva tulo laski kaikissa kuudessa kunnassa; ei yksilö- tai kausaalipäätelmä. Tulohajotelman 10 yli 3 euron residuaalia avoinna. Aluejaot ja 2023 sote-katkos huomioitava.
-- A5 kuntatalous: 90 raporttia, 5110 taksonomiakytkentää; fiscal structure 48722109595 success tarkistettu tässä katselmuksessa. Tuloksia ei vielä katselmoitu; rahayksiköt ja tunnisteet varmennettava alkuperäislähteistä. Ei dynaamista M04/M05-kytkentää.
+- A5 kuntatalous: 90 raporttia, 5110 taksonomiakytkentää; fiscal structure 48722109595 success tarkistettu tässä katselmuksessa. Tulokset katselmoitu RESEARCH_LOG.md:ssa; DATA_REGISTER.md:ssa osittainen ulkoinen varmennus. Vuosittaisten taksonomioiden semanttinen vastaavuus avoin. Ei dynaamista M04/M05-kytkentää.
 - Kansantalous: national-data 48737999094, kolme onnistunutta taulua 15a9,15ae,15af; 71808 solua, 54392 ei-puuttuvaa. 15ac ja 15aj puuttuvat, completion 48738390716 HTTP403. Ei estä nykyistä laskentaa.
 - National income replay 48740285468 success, 51 vuotta 1975–2025. SHA-tarkastus ja taseidentiteetit läpäisty. Käypähintainen nettoinvestointi 2022 13,507 mrd €, 2024 4,050, 2025 4,413. Ulkomaiset nettoensitulot 2025 +0,495 mrd €. Ei reaalinen trendi eikä omistuksen kausaalivaikutus. 2024–25 ennakollisia.
-- National capital structure 48742040083 success tarkistettu tässä katselmuksessa; omaisuuslajit ja hintaperusteet eroteltu. Tulokset vielä katselmoimatta. Ketjutettuja volyymeja ei vähennetä eikä päällekkäisiä omaisuusluokkia summata. 15ae per capita vielä analysoimatta.
+- National capital structure 48742040083 success tarkistettu tässä katselmuksessa; omaisuuslajit ja hintaperusteet eroteltu. Tulokset katselmoitu RESEARCH_LOG.md:ssa. Ketjutettuja volyymeja ei vähennetä eikä päällekkäisiä omaisuusluokkia summata. 15ae per capita vielä analysoimatta.
 
 ## Avoimet tutkimushaarat
 - Pääomakannan reaalinen kehitys: asunnot, muut rakennukset, infrastruktuuri, koneet, T&K; erottele suhdanne ja pidempi kehitys.
 - Omistus ja rahoitus: kuvitteelliset Mutikainen ja Rami; Juankoski historiallinen vertailu, Yara/Mondi ja Ponsse/Olvi mahdollisia tapauksia. Kotimaisen pääoman organisointi, eläkevarat, ulkomaiset tulovirrat. Ei oletusta kotimaisen omistuksen paremmuudesta.
 - Kuopion Energia: omistajan varannot, virrat, päätösvalta ja myyntitulojen käyttö; Sataman I-kerros, Agora hyödyntää tuloksia.
 - Investointien elinkaari: Myllykosken atNorth-rakentaminen, käyttäjän toimittama Ylen artikkeli 5.12.2026; tilapäinen kysyntä vs pysyvä tuotanto ja paikallisten yritysten kapasiteettiriski. Ei vielä seurantasarjaa. Datakeskusten IT-uusiminen ja poistot, PtX, asuntorakentaminen. Ei oletettua verovaikutusta.
-- Panos-tuotos: kotimainen ja välillinen tuonti; tauluehdokkaat 14yp/14yg varmennettava metadatasta. Ei vielä noutoa.
+- Panos-tuotos: kotimainen ja välillinen tuonti; tauluehdokkaat 14yn/14yp/14yg/14yq/14yr varmennettava alkuperäisestä metadatasta. Hakukoe erillisessä haarassa; ei numeerista aineistoa.
 - Henkilöstövuokraus: research/staffing-sector.md, TOL 78200, palkkasumma, HTV, jalostusarvo, verot, omistus, ulkomaiset palvelut. Ei vielä aineistopoimintaa. Yritysyksikkö vs oikeushenkilö, historiallinen toimialajäsenyys, työntekijän verotus ja sosiaaliturva erotettava. Ulkomaiset tytäryhtiöt (ulkoy) tarkkuus avoin.
 
 ## Lähdevarmennus ja seuraava työ
 Aiemmissa keskusteluissa ja tutkimuspäiväkirjassa on lähdevarmennetuiksi kuvattuja lukuja, joiden alkuperäislähteiden tarkastusta ei pystytä tässä katselmuksessa osoittamaan. Juankoski, omistajanvaihdosbarometri, Finnvera, SKAL, eläkevarat, yritysverot (Barona/StaffPoint ja toimiala), kuntatalouden yksiköt ja Y-tunnukset sekä staffing-sector.md:n lähde- ja luokitusväitteet pidetään varmennusjonossa; ei käytetä empiirisinä tuloksina ennen alkuperäislähdetarkastusta. Ei väitteitä veronkierrosta. Arkistoi vanhenevat Actions-artefaktit.
 
-Ehdotettu järjestys: 1) katselmoi jo onnistuneet pääomarakenne- ja A5-ajot, 2) arkistoi aineistot ja varmista yksiköt/lähteet, 3) nouda panos-tuotos ja henkilöstövuokrauksen aineistot metadatasta lähtien, 4) täydennä sektoritulovirrat ja tapaustutkimukset. Ei uusia laskentamoduuleja ennen tarvetta. Etsi vastanäyttöä.
+Järjestys: 1) pääomarakenne- ja A5-katselmukset tehty, 2) viimeistele pysyvä arkistointi ja lähdevarmennus, 3) jatka panos-tuotos- ja henkilöstövuokrausaineistoja metadatasta lähtien, 4) täydennä sektoritulovirrat ja tapaustutkimukset. Ei uusia laskentamoduuleja ennen tarvetta. Etsi vastanäyttöä.
 
 Aiempi vahdinvaihto säilyy Git-historiassa. Lue myös MANUAL.md, DATA_REGISTER.md, EXPERIMENTS.md ja RESEARCH_LOG.md.
+
+## Tutkimuksellinen jatkuvuus – 11.12.2026
+
+Lähtökohta on ACI:n essee *Toistaako historia itseään?* (9.12.2026): kuinka nopeasti instituutiot tunnistavat muutoksen ja kuinka paljon aikaa niillä on? Historiallinen vertailu ei ole ennuste. BKT, nettokansantuote, kansantulo ja kotitalouksien käytettävissä oleva tulo mittaavat eri asioita. Agora tutkii alueellista uusiutumista eikä todista ennalta valittua poliittista selitystä.
+
+Ajatusketju: essee → kuusi kuntaa (Kuopio, Siilinjärvi, Iisalmi, Vieremä, Kiuruvesi, Lapinlahti) → Mutikainen ja Rami → omistajanvaihdokset ja Juankoski → Kuopion Energia → pääomien kohdentuminen → mittarit ja institutionaalinen havaintokyky. Mutikainen on kuvitteellinen tapaus: kannattavan yrityksen myynti ulkomaiselle omistajalle, myyjän sijoitus viinitilaan ja tuotantoketjun mahdollinen uudelleenjärjestely. Rami havainnollistaa osaamisen ja rahoituksen mahdollista eriytymistä. Erota omistajanvaihdos, rahoitusvarallisuuden kauppa, uusi kiinteä pääoma ja myyjän varojen myöhempi käyttö. Ei oletusta omistajan kansallisuuden vaikutussuunnasta.
+
+H6: rahoituksen, vakuuskäytäntöjen, osaamisen ja hankekehityksen järjestäytyminen voi hidastaa pääoman uudelleenkohdentumista. Vastanäyttöä olisi nopea uudelleenkohdentuminen tai korjausinvestointien toteutuminen ilman rahoitusrakenteen muutosta. Korjausvelka ei ole sama kuin poistot. Pääomakannan kasvu ei yksin osoita tarkoituksenmukaista kohdentumista.
+
+Käyttäjän tutkimushalliesimerkissä viisi henkilöä mittasi käyttöastetta kannattavuuden selvittämiseksi; laskutus ja rahamäärä olisivat olleet lähempänä tavoitetta, käyttöaste taas relevantti kapasiteettipulassa. Esimerkki on havainnollistus, ei näyttö julkishallinnon toiminnasta. Kysy, mitä mittari mittaa, mitä tavoitellaan ja mikä on rajoittava tekijä. Osatoimijat voivat toimia rationaalisesti omien tavoitteidensa mukaan ilman että kokonaisuus uusiutuu. Tarkastele ministeriöitä, virastoja, keskuspankkia, kuntia ja työmarkkinajärjestöjä tiedon, päätösvallan, resurssien ja aikajänteen kautta.
+
+A6 sisältää myös median, sosiaalisen median ja LLM:t. Erota alkuperäinen havainto, valikointi, tulkinta, kansalaisen tilannekuva, äänestys, päätös ja toteutus. Tiedonkäsittely voi tehostua samalla kun alkuperäinen tiedontuotanto heikkenee; vaihtoehtoisesti uudet välineet voivat parantaa havaintokykyä. Havaintovelka on alustava käsite, ei mitattu suure. Taloudellisen ja tiedollisen päätösvallan maantieteellinen eriytyminen on tutkimuskysymys. Älä päättele altistumisesta toteutunutta äänestysvaikutusta. Reuters- ja LLM-tutkimusluvut varmennettava alkuperäislähteistä. Myös Agoran omat LLM-tulkinnat kuuluvat kritiikin piiriin. Ei uutta moduulia tai indeksiä.
+
+## Konkreettinen jatkopiste
+
+Actions-artefaktit (ajo / artefakti): 48588932659 / 16426137978 municipal-accounts-complete; 48591237846 / 16425133195 municipal-mapped; 48591395872 / 16427061353 municipal-indicators; 48722109595 / 16489924078 a5-fiscal-structure; 48742040083 / 16499323126 national-capital-structure. Kaikki olivat saatavilla 11.12.2026, vanheneminen 10.–11.3.2027. Keskustelussa muodostettu Agora-aineistoarkisto-2026-12-11.zip; pysyvää repoarkistointia ei vahvistettu. Tarkista arkiston todellinen sisältö, tiivisteet ja julkaisuehdot ennen tallennusta.
+
+Panos-tuotos: branch experiment/pt-metadata-20261211, commit 421c7d0e650e9b884177f15d353daba775ee9a91, .github/workflows/pt-metadata.yml. GET suoraan StatFin API:sta, alkuperäinen metadata, hakuajat, SHA-256, muuttujakoodit, artifact pt-metadata. Tarkistuksessa ajot: 48820289618 completed success; 48820289885 completed success; 48820289456 completed success; 48820289665 completed success. Tarkista ajo ennen uuden työn luomista. Varmista taulujen sisältö metadatasta, älä luota keskustelussa esitettyihin taulunimikkeisiin. Sen jälkeen rajattu POST, taseet ja yksiköt; suora ja välillinen tuonti, arvonlisä ja työpanos erillään. Valtakunnalliset kertoimet eivät sellaisenaan ole kuntakohtaisia havaintoja.
+
+Infrastruktuuri: aci-pxweb-proxy/worker.js tukee GET/POST StatFin ja Vero, JSON-stat2/CSV. aci-haka-proxy/wrangler.toml sitoo PXWEB-palvelun. Lähdekoodi tarkastettu, toimivaa verkkopäätepistettä ei varmennettu tässä istunnossa. Haka autentikoitu; älä pyydä salaisuuksia keskusteluun. Geno/Satama ja Tikka eivät ole automaattisesti Agoraan kytkettyjä. Ei uutta proxya ilman osoitettua tarvetta.
+
+Työtapa: jatka toteutuksesta, älä aloita inventaariota uudelleen. Tarkista RESEARCH_LOG.md ja DATA_REGISTER.md sekä ajot. Erota tehty, raportoitu, varmennettu ja avoin. Älä ilmoita laskentaa, arkistointia tai testejä onnistuneiksi ilman näyttöä. Päivitä vahdinvaihto ennen keskustelun täyttymistä.

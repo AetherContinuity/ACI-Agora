@@ -1,0 +1,58 @@
+name: Input-output data acquisition
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/pt-data.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pt-metadata
+          run-id: 48820289885
+          github-token: ${{ github.token }}
+          path: metadata
+      - name: Fetch data
+        run: |
+          mkdir -p output
+          python - <<'PY'
+          import json, pathlib, hashlib, urllib.request, datetime, math, time
+          records = []
+          for m in json.loads(pathlib.Path("metadata/manifest.json").read_text()):
+              table = m["table"]
+              rec = {"table":table,"url":m["url"]}
+              try:
+                  raw = pathlib.Path("metadata",table+".json").read_bytes()
+                  assert hashlib.sha256(raw).hexdigest() == m["sha256"]
+                  variables = json.loads(raw)["variables"]
+                  cells = math.prod(len(v["values"]) for v in variables)
+                  assert cells <= 300000
+                  query = {"query":[{"code":v["code"],"selection":{"filter":"item","values":v["values"]}} for v in variables],"response":{"format":"json-stat2"}}
+                  body = json.dumps(query).encode()
+                  pathlib.Path("output",table+".query.json").write_bytes(body)
+                  req = urllib.request.Request(m["url"],data=body,headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
+                  with urllib.request.urlopen(req,timeout=120) as res:
+                      data = res.read()
+                      rec["status"] = res.status
+                  obj = json.loads(data)
+                  assert obj.get("class") == "dataset"
+                  assert math.prod(obj["size"]) == cells
+                  pathlib.Path("output",table+".json").write_bytes(data)
+                  rec.update(cells=cells,sha256=hashlib.sha256(data).hexdigest(),retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat())
+              except Exception as e:
+                  rec["error"] = str(e)
+              records.append(rec)
+              time.sleep(2)
+          pathlib.Path("output/manifest.json").write_text(json.dumps(records,indent=2))
+          print(json.dumps(records,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pt-data
+          path: output/
+      - name: Validate completeness
+        run: python -c 'import json; assert all("sha256" in r for r in json.load(open("output/manifest.json")))'

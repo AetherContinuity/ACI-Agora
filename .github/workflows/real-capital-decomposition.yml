@@ -1,0 +1,50 @@
+name: Real capital decomposition
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/real-capital-decomposition.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fixed 2015 reference weights
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          p=pathlib.Path('research-archive/2026-12-11/industry-capital')
+          for f,h in json.loads((p/'manifest.json').read_text()).items():
+              assert hashlib.sha256((p/f).read_bytes()).hexdigest()==h,f
+          rows=json.loads((p/'results.json').read_text())
+          r={(x['industry'],x['year'],x['price']):x for x in rows}
+          codes=list('ABCDEFGHIJKLMNOPQRS')
+          def get(c,y,k,price='ntp-vv_hinta_2015'):
+              return r[c,str(y),price][k]
+          def level(c,y,k):
+              base=get(c,2015,k)
+              assert base>0,(c,k)
+              return get(c,2015,k,'ntp-cp')*get(c,y,k)/base
+          def state(y):
+              k={c:level(c,y,'15af_NKANTA') for c in codes}
+              v={c:level(c,y,'15ad_B1NPH') for c in codes}
+              assert min(k.values())>0
+              return {c:(k[c]/sum(k.values()),v[c]/k[c]) for c in codes},sum(v.values())/sum(k.values())
+          out=[]
+          for a,b in [(2008,2024),(2008,2015),(2015,2024)]:
+              x,u=state(a); z,v=state(b)
+              structure=sum((z[c][0]-x[c][0])*x[c][1] for c in codes)
+              within=sum(x[c][0]*(z[c][1]-x[c][1]) for c in codes)
+              interaction=sum((z[c][0]-x[c][0])*(z[c][1]-x[c][1]) for c in codes)
+              official=[get('SSS',y,'15ad_B1NPH')/get('SSS',y,'15af_NKANTA') for y in (a,b)]
+              assert abs(v-u-structure-within-interaction)<1e-10
+              d=dict(start=a,end=b,synthetic_start=u,synthetic_end=v,structure=structure,within=within,interaction=interaction,official_start=official[0],official_end=official[1],official_change_gap=official[1]-official[0]-(v-u))
+              print('REAL',json.dumps(d));out.append(d)
+          pathlib.Path('real-decomposition.json').write_text(json.dumps(out,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-capital-decomposition
+          path: real-decomposition.json

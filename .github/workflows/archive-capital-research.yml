@@ -1,0 +1,36 @@
+name: Archive capital research
+on: workflow_dispatch
+permissions:
+  actions: read
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: industry-capital-replay
+          run-id: 48859799561
+          github-token: ${{ github.token }}
+          path: research-archive/2026-12-11/industry-capital
+      - uses: actions/download-artifact@v4
+        with:
+          name: real-capital-replay
+          run-id: 48857832954
+          github-token: ${{ github.token }}
+          path: research-archive/2026-12-11/real-capital
+      - name: Verify and archive
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib
+          for p in pathlib.Path('research-archive/2026-12-11').iterdir():
+              for f,h in json.loads((p/'manifest.json').read_text()).items():
+                  assert hashlib.sha256((p/f).read_bytes()).hexdigest()==h,f
+              print('VERIFIED',p)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research-archive/2026-12-11
+          git diff --cached --quiet || git commit -m "Archive verified capital research datasets"
+          git push origin HEAD

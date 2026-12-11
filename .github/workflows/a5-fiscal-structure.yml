@@ -1,0 +1,59 @@
+name: A5 fiscal structure
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/a5-fiscal-structure.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: municipal-indicators
+          run-id: 48591395872
+          github-token: ${{ github.token }}
+          path: indicators
+      - run: |
+          mkdir -p a5
+          python - <<'PY'
+          import csv,json,collections
+          from decimal import Decimal as D
+          codes={'1072':'tax','60':'transfers','1477':'operating_expenses','1507':'operating_revenue','1111':'operating_margin','72':'annual_margin','258':'other_financial_income','552':'associate_result','272':'result'}
+          defs=json.load(open('indicators/definitions.json'))
+          selected=[d for d in defs if d['key'][0:2]==['KKOTR','kk-t01'] and d['key'][2] in codes]
+          assert len(selected)==len(codes)
+          assert all(d['observations']==30 for d in selected)
+          json.dump(selected,open('a5/definitions.json','w'),ensure_ascii=False,indent=2)
+          g=collections.defaultdict(dict)
+          for r in csv.DictReader(open('indicators/comparison.csv')):
+              if (r['report'],r['section'])!=('KKOTR','kk-t01') or r['code'] not in codes: continue
+              assert r['taxonomy']=='jhs-2019-01/2020-01-07'
+              k=(r['area'],int(r['year']))
+              n=codes[r['code']]
+              assert n not in g[k]
+              g[k][n]=D(r['numeric_value']) if r['numeric_value'] else None
+          assert set(g)=={(a,y) for a in ['140','263','297','402','749','925'] for y in range(2021,2026)}
+          fields=list(codes.values())
+          with open('a5/annual.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['area','year','regime',*fields])
+              for (a,y),v in sorted(g.items()):
+                  assert set(v)==set(fields)
+                  w.writerow([a,y,'pre_sote' if y<2023 else 'post_sote',*[v[n] for n in fields]])
+                  print('ANNUAL',a,y,*[v[n] for n in fields])
+          with open('a5/changes.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['area','start','end','regime',*fields])
+              for a in sorted({k[0] for k in g}):
+                  for s,e in [(2021,2022),(2023,2025)]:
+                      v=[g[a,e][n]-g[a,s][n] if g[a,e][n] is not None and g[a,s][n] is not None else None for n in fields]
+                      w.writerow([a,s,e,'pre_sote' if s<2023 else 'post_sote',*v])
+                      print('CHANGE',a,s,e,*v)
+          print('FIELDS',fields,'nominal EUR; no causal attribution; no missing-to-zero conversion')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a5-fiscal-structure
+          path: a5/

@@ -1,0 +1,39 @@
+name: Industry coverage review
+on: [push, workflow_dispatch]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: industry-capital-replay
+          run-id: 48859799561
+          github-token: ${{ github.token }}
+          path: data
+      - name: Review coverage and compare industries
+        run: |
+          python - <<'PY'
+          import json,pathlib,hashlib
+          p=pathlib.Path('data')
+          for f,h in json.loads((p/'manifest.json').read_text()).items():
+              assert hashlib.sha256((p/f).read_bytes()).hexdigest()==h,f
+          rows=json.loads((p/'results.json').read_text())
+          codes=list('ABCDEFGHIJKLMNOPQRS')
+          r={(x['industry'],x['year']):x for x in rows if x['price']=='ntp-vv_hinta_2015'}
+          def valid(x):
+              return x and x['net_stock_ratio'] is not None
+          for y in range(2008,2026):
+              missing=[c for c in codes if not valid(r.get((c,str(y))))]
+              print('COVERAGE',y,len(codes)-len(missing),missing)
+          years=[y for y in range(2008,2026) if all(valid(r.get((c,str(y)))) for c in codes)]
+          assert years,'No common year'
+          y=str(max(years))
+          print('LATEST',y)
+          for c in codes+['SSS','C16_C17','C29_C30','J62_J63','D35','M72']:
+              a,b=r.get((c,'2008')),r.get((c,y))
+              if valid(a) and valid(b):
+                  print('COMPARE',json.dumps({'industry':c,'year':y,'stock_2008':a['15af_NKANTA'],'stock_end':b['15af_NKANTA'],'net_2008':a['15ad_B1NPH'],'net_end':b['15ad_B1NPH'],'ratio_2008':a['net_stock_ratio'],'ratio_end':b['net_stock_ratio']}))
+          PY

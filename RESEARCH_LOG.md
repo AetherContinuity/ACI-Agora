@@ -99,3 +99,20 @@ Keskustelussa muodostetut tapauspolut (ei vielä alkuperäislähteistä varmenne
 Institutionaalinen hypoteesi: tutkimuksen tilaajien perustellut tietotarpeet voivat jättää kokonaisuuden uusiutumiskyvyn tarkastelun ilman tilaajaa. Rahoittajan intressi ei osoita tutkimuksen puolueellisuutta; tarkista rajaukset ja menetelmät, myös vastanäyttö. Sataman puuttuvan keittäjän analogia, ei uusi moduuli. Käyttäjä korosti Meyer Turun positiivista puolta ja vientitakuiden vastapainoa. Tutkimus ei ole ulkomaista omistusta vastaan. Vertaa myös onnistuneita ulkomaisia sijoituksia ja vaihtoehtoista kehitystä.
 
 Seuraava empiirinen työ: kansantalouden pääomien käyttöhistoria 1990–2025 aineiston kattavuuden sallimissa rajoissa. Tarkista olemassa oleva international-income-metadata.yml kokeiluhaarassa experiment/pt-metadata-20261211, commit 04c577afe0fd112fd118d8f616d6a1b84e23f62b; ajon tulosta ei vielä varmennettu. Valitse metadatasta rajatut maksutaseen, suorien sijoitusten ja ulkomaisen varallisuusaseman sarjat. Erota sijoituskanta, transaktiot, tulot ja arvonmuutokset; tarkista täsmäytys ja aikasarjakatkokset. Arkistoi alkuperäisaineistot ja hajotelmien artefaktit. Älä aloita uutta moduulia tai inventaariota. Yritysluvut ja keskustelussa esitetyt viitteet ovat varmennusjonoa, eivät empiirisiä tuloksia.
+
+## 11.12.2026 – Suorien sijoitusten kansallinen vertailu
+Aiempi onnistunut ajo 48844536808, artefakti 16555930255, SHA256 ae2af43323632b2fb1fb31bb282767c6b6063ae1145625ef077b9c0c04efa4e7. StatFin 12gu, SSS/F0/ULK, 2013–2025, 104 solua, ei puuttuvia. Ajolokin JSON-stat2 luettu ja summattu. Sarakejärjestys LNI,LNO,NII,NIO,TNI,TNO,KNI,KNO; M€ käypähintaisia.
+2013: 64364, 105469, 4181, 5926, 621, -1812, -3905, -4197; nettotuotto 1745
+2014: 76625, 95768, 4983, 8264, 15188, 946, -1730, -10619; nettotuotto 3281
+2015: 75072, 86792, 4187, 6667, 3317, -10889, -3539, 5237; nettotuotto 2480
+2016: 75990, 103069, 5883, 7158, 5910, 19507, -6928, -5482; nettotuotto 1275
+2017: 75024, 104066, 7488, 7865, 8, -640, -3361, 1322; nettotuotto 377
+2018: 62822, 114055, 6595, 8676, -272, 9632, -10362, 205; nettotuotto 2081
+2019: 76538, 118911, 7453, 12234, 10760, 462, 883, 589; nettotuotto 4781
+2020: 73589, 118887, 5553, 11337, -2558, 2048, -1523, -5704; nettotuotto 5784
+2021: 75860, 126524, 8716, 14029, 8431, 1103, -8884, -777; nettotuotto 5313
+2022: 78388, 134632, 8315, 14844, 4341, 8075, -3126, -6191; nettotuotto 6529
+2023: 81052, 139481, 6099, 14436, 6023, 790, -3255, -210; nettotuotto 8337
+2024: 82660, 139626, 7232, 14018, 3017, -13, -1824, -6608; nettotuotto 6786
+2025: 92458, 143990, 8371, 13429, 8377, 4736, 1481, -4162; nettotuotto 5058
+Tuotot yhteensä Suomeen tehdyistä sijoituksista 85056, ulkomaille tehdyistä 138883, erotus 53827 M€. Suuntaperiaate, ei koko maksutase; tuotot eivät ole yksinomaan kotiutettua rahaa. Muut kannan muutokset eivät ole puhtaita tappioita. Pysyvä raaka-aineiston arkistointi ja kannan täsmäytys avoinna.

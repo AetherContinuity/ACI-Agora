@@ -1,0 +1,72 @@
+name: Complete national accounts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/national-complete.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: agora-national-data
+          run-id: 48737999094
+          github-token: ${{ github.token }}
+          path: national-data
+      - name: Complete missing tables
+        run: |
+          python - <<'PY'
+          import urllib.request as u,json,pathlib,hashlib,time,datetime,math
+          out=pathlib.Path("national-data")
+          old=json.loads((out/"sha256.json").read_text())
+          for name,digest in old.items():
+              assert hashlib.sha256((out/name).read_bytes()).hexdigest()==digest,name
+          errors={}
+          for table in ("15ac","15aj"):
+              url="https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=StatFin/ntp/"+table+".px"
+              def fetch(body=None):
+                  req=u.Request(url,data=None if body is None else json.dumps(body).encode(),headers={"Content-Type":"application/json","User-Agent":"curl/8.5.0"})
+                  with u.urlopen(req,timeout=90) as r: return r.read()
+              try:
+                  mp=out/(table+"-metadata.json")
+                  raw=mp.read_bytes() if mp.exists() else fetch()
+                  mp.write_bytes(raw)
+                  meta=json.loads(raw)
+                  query=[]
+                  for v in meta["variables"]:
+                      vals=v["values"]
+                      if table=="15ac" and v["code"]=="contentscode":
+                          vals=["ntp-cp"]
+                      if table=="15ac" and v["code"].startswith("taloustoimi"):
+                          vals=[x for x in vals if x.startswith(("D4","D5","D6","D2","D1","B5","B6","B8","P51","B9"))]
+                      assert vals and set(vals)<=set(v["values"])
+                      query.append({"code":v["code"],"selection":{"filter":"item","values":vals}})
+                      print(table,v["code"],len(vals))
+                  assert math.prod(len(q["selection"]["values"]) for q in query)<=300000
+                  body={"query":query,"response":{"format":"json-stat2"}}
+                  (out/(table+"-query.json")).write_text(json.dumps(body,ensure_ascii=False))
+                  time.sleep(4)
+                  raw=fetch(body)
+                  data=json.loads(raw)
+                  assert data.get("class")=="dataset"
+                  assert len(data["value"])==math.prod(data["size"])
+                  (out/(table+".json")).write_bytes(raw)
+                  print("RESULT",table,data["id"],data["size"],"missing",sum(x is None for x in data["value"]))
+              except Exception as e:
+                  errors[table]=repr(e)
+                  print("ERROR",table,repr(e))
+              time.sleep(5)
+          (out/"completion.json").write_text(json.dumps({"retrieved_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"parent_run":48737999094,"errors":errors},indent=2))
+          manifest={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.iterdir()) if p.name!="sha256.json"}
+          (out/"sha256.json").write_text(json.dumps(manifest,indent=2))
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agora-national-complete
+          path: national-data/

@@ -1,0 +1,53 @@
+name: Gross primary income replay
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/gross-primary-income.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and reconcile annual flows
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,itertools,collections
+          p=pathlib.Path('gross-income');p.mkdir()
+          url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/mata/12gg.px'
+          raw=urllib.request.urlopen(url,timeout=60).read()
+          (p/'metadata.json').write_bytes(raw)
+          meta=json.loads(raw)
+          selections={'taloustoimi_1_20180101':['CA','GS','G','S','IN1','D1','D4P','D4O','IN2','KA'],'valtio_27_20180101':['ULK'],'timeperiod_q':[str(y)+'Q'+str(q) for y in range(2006,2026) for q in range(1,5)],'contentscode':['C','mata-D','mata-B']}
+          query={'query':[{'code':v['code'],'selection':{'filter':'item','values':selections[v['code']]}} for v in meta['variables']],'response':{'format':'json-stat2'}}
+          body=json.dumps(query).encode()
+          (p/'query.json').write_bytes(body)
+          raw=urllib.request.urlopen(urllib.request.Request(url,data=body,headers={'Content-Type':'application/json'}),timeout=120).read()
+          (p/'source.json').write_bytes(raw)
+          d=json.loads(raw)
+          axes=[]
+          for k in d['id']:
+              idx=d['dimension'][k]['category']['index']
+              axes.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+          groups=collections.defaultdict(list)
+          for i,coords in enumerate(itertools.product(*axes)):
+              c=dict(zip(d['id'],coords))
+              v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+              groups[(c['timeperiod_q'][:4],c['taloustoimi_1_20180101'],c['contentscode'])].append(v)
+          annual={k:sum(v) if len(v)==4 and all(isinstance(x,(int,float)) for x in v) else None for k,v in groups.items()}
+          out=[]
+          for y in range(2006,2026):
+              for item in selections['taloustoimi_1_20180101']:
+                  c,m,n=[annual.get((str(y),item,k)) for k in selections['contentscode']]
+                  row=dict(year=y,item=item,credit=c,debit=m,net=n,residual=c-m-n if None not in (c,m,n) else None)
+                  out.append(row)
+                  print('OBS',json.dumps(row))
+          assert len(out)==200
+          assert all(r['net'] is not None for r in out if r['item']=='IN1')
+          (p/'annual.json').write_text(json.dumps(out,indent=2))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gross-primary-income
+          path: gross-income

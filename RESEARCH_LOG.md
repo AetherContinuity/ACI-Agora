@@ -60,3 +60,23 @@ Hypoteesi (työnimi H6, ei uusi moduuli): yhteiskunnan investointitarpeet voivat
 ## 11.12.2026 – A6: institutionaalinen havaintokyky ja demokraattinen palautekytkentä
 Paluu esseen Toistaako historia itseään? alkuperäiseen kysymykseen: kuinka nopeasti instituutiot tunnistavat muutoksen ja kuinka paljon aikaa niillä on? Mutikainen, Rami, pääomien kohdentuminen ja mittarien informaatioarvo ovat saman tutkimuspolun osia. Tarkastellaan ministeriöitä, virastoja, keskuspankkia, työnantaja- ja työntekijäjärjestöjä, kuntia sekä mediaa osana muuttuvaa institutionaalista järjestelmää. Hypoteesi: osatoimijoiden tavoitteiden saavuttaminen ei välttämättä takaa kokonaisuuden uudistumista. Tutkimushallin käyttöaste-esimerkki havainnollistaa mittarin ja tavoitteen mahdollista eriytymistä, ei empiiristä näyttöä julkishallinnosta.
 Käyttäjän hyväksymä laajennus: perinteinen media, sosiaalinen media ja LLM-mallit osaksi A6:n havaintokyvyn tarkastelua. Erota alkuperäinen tiedontuotanto, tiedon valikointi, tulkinta, kansalaisten tilannekuva, äänestyskäyttäytyminen, päätökset ja toteutus. Tutki median omistusta, rahoitusta, paikallisen journalismin kapasiteettia, alustojen jakelumekanismeja ja LLM-vastausten lähdepohjaa. Hypoteesi: tiedonkäsittelykapasiteetti voi kasvaa samalla kun alkuperäinen tiedontuotanto heikkenee. Vaihtoehto: uudet välineet parantavat tiedonsaantia, osallistumista ja virheiden korjaamista. Erota altistuminen, asennemuutos ja toteutunut äänestys; ei oletusta vaikutussuunnasta eikä näyttöä Suomen vaalituloksiin kohdistuvasta kausaalivaikutuksesta. Aiemmassa keskustelussa esitetyt Reuters-instituutin ja LLM-kokeiden luvut sekä viitteet varmennettava alkuperäislähteistä ennen empiiristä käyttöä. Myös Agoran omien LLM-avusteisten tulkintojen lähdevalinta ja virheet kuuluvat kriittiseen arviointiin. Ei uutta moduulia, indeksiä tai muutosta sovittuun empiiriseen työjärjestykseen.
+
+## 11.12.2026 – Reaalinen pääomakanta ja nettoarvonlisä toimialoittain
+
+Kysymys: onko pääomakannan ja nettotulon eriytyminen toimialarakenteen muutosta vai myös toimialojen sisäistä kehitystä?
+
+Lähteet: StatFin ntp 15a9, 15ad, 15af; vuoden 2015 viitehintaiset volyymisarjat. Kansallinen ajo 48857832954: 2008–2025 nettopääomakanta 633651 → 772089, BKT 222016 → 231397, NKT 184273 → 185353 (milj. euroa). Toimiala-aineisto: ajo 48859799561, artefakti 16561923054, SHA256 c933f00961fd91b2c2246e539ce4bc72c2273283f13e19d2b72314fc4c447aad (ajolokin ilmoittama). 138 yhteistä toimialakoodia, 84456 solua, 3581 puuttuvaa. Kattavuuskatselmus 48860362121 tarkisti sisäisen manifestin SHA256:t ja osoitti A–S:n 19 päätoimialan kattavuuden 2008–2024. Vuoden 2025 nettoarvonlisän volyymit puuttuvat. Kokeiluhaara experiment/pt-metadata-20261211; hankinta 9644e47365531e69218088817b1c81e012d3fd00, katselmus 94b04f494cd06e8a83c476c44b95d25c52c12e5e.
+
+Ajolokista varmennetut vertailut, milj. euroa, 2008 → 2024 (nettopääomakanta; nettoarvonlisä):
+- SSS: 633651 → 768705; 157836 → 155561. Suhde 24,91 % → 20,24 % (suhteellinen muutos −18,8 %).
+- C teollisuus: 71235 → 57048; 32549 → 23645.
+- D energiahuolto: 21808 → 36180; 2647 → 3545.
+- L kiinteistöala: 329036 → 430885; 12979 → 14283.
+- F rakentaminen: 4866 → 7461; 11511 → 8739.
+- J informaatio ja viestintä: 11157 → 13868; 5976 → 12272.
+- C16_C17 puu ja paperi: 16340 → 10803; 3731 → 1992.
+- C29_C30 kulkuneuvot: 1668 → 1336; 1077 → 979.
+- J62_J63 tietojenkäsittely: 1849 → 4568; 3581 → 6803.
+- M72 tutkimus ja kehittäminen: 4563 → 3763; 712 → 742.
+
+Suhde heikkeni 15/19 päätoimialalla; parani A, J, K, M. Havainto tukee jatkokysymystä sekä rakenteellisesta että toimialojen sisäisestä muutoksesta, ei osoita pääomien siirtymistä suoraan toimialalta toiselle eikä syytä. Pääomakanta ei ole rahoitusvirta. Nettoarvonlisä sisältää työn tulon, suhde ei ole pääoman tuotto eikä puhdas tuottavuusmittari. Ketjutetut volyymit eivät ole additiivisia; NKT markkinahintaan ja nettoarvonlisä perushintaan erotettava. 2024–2025 ennakollisia. Julkisten palvelujen ja asumisen mittaustavat huomioitava. Meyer Turku, Tuike Finland sekä tuuli- ja aurinkovoima ovat mahdollisia omistusrakenteen tapaustutkimuksia, ei näistä aggregaateista tunnistettavia yritysvaikutuksia. Ei uutta moduulia. Seuraavaksi säilytä aineistot pysyvästi ja tarkastele rakennemuutoksen ja toimialojen sisäisen muutoksen erottamista asianmukaisella menetelmällä; omistusrakenne erillisenä kysymyksenä. Aiemmat keskustelussa esitetyt panos-tuotos- ja omistusaineiston laskelmat sekä yrityskohtaiset luvut eivät ole tässä varmennettuja eikä niitä käytetä näyttönä. Actions-artefaktin pysyvä arkistointi vielä avoin.

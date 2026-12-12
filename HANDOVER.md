@@ -141,3 +141,6 @@ Kuopio rajattuna Geno-viitetapauksena tallennettu nykytilanteen lähtökuvaan. S
 
 ## 12.12.2026 — institutionaalinen vertailu
 Kuopio ja Kiuruvesi rinnastettu nykytilanteen lähtökuvassa. Seuraava: tunnistamisen, rahoituksen ja toimeenpanon erottelu olemassa olevissa tapauksissa. Ei uutta Niva-selvitystä. Alkuperäiset päätösasiakirjat ja toteuma avoimia.
+
+## 12.12.2026 — työttömyys ja väestö
+Nykytilanteen lähtökuva täydennetty lokakuun 2026 työttömyystiedoilla. Seuraava: aluepaneeli, työttömyyden kesto, kuntien etuusvastuut ja väestörakenne. Ei uutta moduulia eikä työttömyyden kokonaiskustannusarviota ilman vastaoletusta.

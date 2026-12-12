@@ -1507,3 +1507,128 @@ StatFin mata/12gj, ajo 48890676186, 2880 havaintopaikkaa, M€, vuoden lopun kan
 
 ## 12.12.2026 – Kotimaisen reaalipääoman ja ulkomaisen rahoitusaseman rinnakkaistarkastelu
 Lähteet: aiemmin varmennetut ajot 48857832954, 48860362121, 48863289201, 48890676186. Ei uusi aineistohaku. 2008–2025 reaalinen nettopääomakanta +21,8 %, BKT +4,2 %, NKT +0,6 %. Ulkomainen nettovarallisuus nimellisesti -9436 → 42601 M€, ulkomaiset rahoitusvarat 455431 → 980725 M€. Nimellisiä ja reaalisia kasvuprosentteja ei rinnasteta suoraan. 2008–2024 teollisuuden reaalikanta -19,9 %, nettoarvonlisä -27,4 %; puu/paperi -33,9 % ja -46,6 %; energia +65,9 % ja +33,9 %; kiinteistöt +31,0 % ja +10,0 %; rakentaminen +53,3 % ja -24,1 %; informaatio/viestintä +24,3 % ja +105,4 %. Ei osoita eläkevarojen ulkomaisen sijoittamisen syrjäyttäneen kotimaisia investointeja. Seuraava koe: ulkomaisen varallisuusaseman muutoksen erittely transaktioihin, arvonmuutoksiin ja muihin muutoksiin; vasta sitten rahoitusvirtojen ja kotimaisen kiinteän pääoman muodostuksen yhteys. Raaka-arkistointi avoin.
+
+## 12.12.2026 – Ulkomaisen varallisuusaseman täsmäytys
+Ajo 48935602453, StatFin 12gj. 2014–2025 summat M€, 2013 loppukanta lähtönä. Ei kausaalitulkintaa. Raaka-arkistointi avoin.
+[
+  {
+    "sector": "S1",
+    "side": "A",
+    "opening": 648964,
+    "closing": 980725,
+    "transactions": -1054061,
+    "revaluation": 1370997,
+    "other": null,
+    "residual": null
+  },
+  {
+    "sector": "S1",
+    "side": "L",
+    "opening": 642771,
+    "closing": 938124,
+    "transactions": -998193,
+    "revaluation": 1277675,
+    "other": null,
+    "residual": null
+  },
+  {
+    "sector": "S1",
+    "side": "N",
+    "opening": 6194,
+    "closing": 42601,
+    "transactions": -55869,
+    "revaluation": 93324,
+    "other": -1031,
+    "residual": -17
+  },
+  {
+    "sector": "S11",
+    "side": "A",
+    "opening": 125714,
+    "closing": 168901,
+    "transactions": -485086,
+    "revaluation": 534559,
+    "other": -6279,
+    "residual": -7
+  },
+  {
+    "sector": "S11",
+    "side": "L",
+    "opening": 166610,
+    "closing": 278951,
+    "transactions": -426205,
+    "revaluation": 558233,
+    "other": -19688,
+    "residual": 1
+  },
+  {
+    "sector": "S11",
+    "side": "N",
+    "opening": -40896,
+    "closing": -110050,
+    "transactions": -58881,
+    "revaluation": -23675,
+    "other": 13406,
+    "residual": -4
+  },
+  {
+    "sector": "S122",
+    "side": "A",
+    "opening": 239904,
+    "closing": 212601,
+    "transactions": -145251,
+    "revaluation": 97349,
+    "other": null,
+    "residual": null
+  },
+  {
+    "sector": "S122",
+    "side": "L",
+    "opening": 315315,
+    "closing": 337265,
+    "transactions": -104007,
+    "revaluation": 99077,
+    "other": null,
+    "residual": null
+  },
+  {
+    "sector": "S122",
+    "side": "N",
+    "opening": -75411,
+    "closing": -124664,
+    "transactions": -41242,
+    "revaluation": -1735,
+    "other": -6277,
+    "residual": 1
+  },
+  {
+    "sector": "S13141",
+    "side": "A",
+    "opening": 103079,
+    "closing": 229501,
+    "transactions": -336817,
+    "revaluation": 462855,
+    "other": null,
+    "residual": null
+  },
+  {
+    "sector": "S13141",
+    "side": "L",
+    "opening": 2175,
+    "closing": 3591,
+    "transactions": -380218,
+    "revaluation": 382570,
+    "other": -938,
+    "residual": 2
+  },
+  {
+    "sector": "S13141",
+    "side": "N",
+    "opening": 100903,
+    "closing": 225910,
+    "transactions": 43402,
+    "revaluation": 80289,
+    "other": null,
+    "residual": null
+  }
+]

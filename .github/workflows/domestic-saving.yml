@@ -1,0 +1,50 @@
+name: Domestic saving replay
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/domestic-saving.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch year-end external debt
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,itertools
+          p=pathlib.Path('domestic-saving');p.mkdir()
+          url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/15ac.px'
+          raw=urllib.request.urlopen(url,timeout=60).read()
+          (p/'metadata.json').write_bytes(raw)
+          meta=json.loads(raw)
+          sel={'sektoriluokitus_7_20230101':['S1','S11','S12','S13','S14','S13141'],'taloustoimi_1_20180101':['B8G','B8N','P51CK','P51K','B9','D9R','D9K'],'timeperiod_y':[str(y) for y in range(2006,2026)],'contentscode':['ntp-cp']}
+          query={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in meta['variables']],'response':{'format':'json-stat2'}}
+          body=json.dumps(query).encode();(p/'query.json').write_bytes(body)
+          raw=urllib.request.urlopen(urllib.request.Request(url,data=body,headers={'Content-Type':'application/json'}),timeout=120).read()
+          (p/'source.json').write_bytes(raw);d=json.loads(raw)
+          axes=[]
+          for k in d['id']:
+              idx=d['dimension'][k]['category']['index']
+              axes.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+          rows=[]
+          for i,coords in enumerate(itertools.product(*axes)):
+              c=dict(zip(d['id'],coords))
+              v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+              rows.append(dict(year=c['timeperiod_y'],sector=c['sektoriluokitus_7_20230101'],kind=c['taloustoimi_1_20180101'],value=v))
+          assert len(rows)==840
+          assert any(isinstance(r['value'],(int,float)) for r in rows if r['kind']=='B8N')
+          for r in rows: print('OBS',json.dumps(r))
+          lookup={(r['year'],r['sector'],r['kind']):r['value'] for r in rows}
+          for y in sel['timeperiod_y']:
+              for sector in sel['sektoriluokitus_7_20230101']:
+                  v={k:lookup[y,sector,k] for k in sel['taloustoimi_1_20180101']}
+                  if all(isinstance(v[k],(int,float)) for k in ['B8G','B8N','P51CK','P51K']):
+                      print('DERIVED',json.dumps(dict(year=y,sector=sector,net_investment=v['P51K']-v['P51CK'],saving_residual=v['B8G']-v['P51CK']-v['B8N'])))
+          (p/'annual.json').write_text(json.dumps(rows,indent=2))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: domestic-saving
+          path: domestic-saving

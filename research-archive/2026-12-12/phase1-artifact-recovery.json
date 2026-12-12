@@ -1,0 +1,22 @@
+{
+  "status": "incomplete",
+  "artifacts": [
+    {
+      "name": "national-capital-structure",
+      "run_id": 48742040083,
+      "artifact_id": 16499323126,
+      "zip_bytes": 52144,
+      "sha256": "357e6b709541dbf3dae89f2412cf5aeff675a9b8da4979194fccd85bc7342218",
+      "member": "capital-structure.csv",
+      "member_bytes": 164386,
+      "status": "downloaded and digest verified; payload not yet committed"
+    },
+    {
+      "name": "worked hours",
+      "run_id": 48489461670,
+      "artifact_id": 16374349995,
+      "status": "GitHub API 404; original repository and availability unresolved"
+    }
+  ],
+  "freeze": false
+}

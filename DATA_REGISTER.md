@@ -24,3 +24,6 @@ Y-tunnukset 6/6 täsmäävät vuoden 2023 Pohjois-Savon yhdyspintasopimukseen: 2
 
 ## 11.12.2026 – taksonomian vuosiversiot
 Valtiokonttorin raportointiohje tarkistettu: https://www.valtiokonttori.fi/maaraykset-ja-ohjeet/ohje-taloustietojen-toimittamisesta-kuntatalouden-tietopalveluun-ja-tietojen-kasittely-hyvaksyntapalvelussa/ . Euroyksikkö vahvistettu; 2023 SBR-2022-06-17, 2024 SBR-2023-06-21, 2025 SBR-2024-06-13, 2026 SBR-2025-06-16. A5 workflow a5-fiscal-structure.yml tarkistettu: edellyttää kaikilta vuosilta API-tunnistetta jhs-2019-01/2020-01-07. API-käsitteistön ja vuosittaisen SBR-raportointitaksonomian vastaavuus avoin, ei osoitettu virhe. 9 käsitteen vuosittainen semanttinen vertailu tarpeen. Viralliset taksonomiapaketit ja muutosluettelot: https://www.valtiokonttori.fi/palvelut/kuntien-ja-hyvinvointialueiden-talouden-palvelut/talousraportoinnin-koodistot-ja-taksonomiat/ . Aiemmat Y-tunnus- ja tilinpäätösristiintarkastukset eivät tässä ajossa uudelleen varmennettuja. Ei laskentamuutosta; arkistointi edelleen avoin.
+
+## 12.12.2026 — infrastruktuurin lähdetäydennys
+Väylävirasto 35/2026 taulukko 23 ja VVY 2020 investointitarveselvitys sekä HE40/2025; URL:t ja rajat research/current-baseline-2026.md. PDF-otteet tarkastettu, pysyvä arkistointi ja hintatasot avoimia.

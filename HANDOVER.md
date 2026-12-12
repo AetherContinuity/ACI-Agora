@@ -111,3 +111,6 @@ Nykytilanne ensisijainen, historia vertailuaineisto. DECISIONS.md commit 3f01c9c
 
 ## 12.12.2026 — velvoitteiden katselmus
 Puolustuksen aiempi näyttö koottu research/current-baseline-2026.md:hen. Seuraava: velanhoito, erääntymiset ja velkakäsitteiden rajaus olemassa olevista repoista. Ei tulkita sektorivelka-arkistoa EDP-velaksi ilman metatietoja. F35-ristiriita avoin.
+
+## 12.12.2026 — velanhoito
+Nykytilanteen lähtökuva täydennetty WP-017/SM-016-aineistolla. Erääntymisprofiili ja 2026 korkototeuma avoimia. Seuraava: infrastruktuurin uudistamistarpeet olemassa olevasta ACI-korpuksesta; ei summata ehdollisia vastuita velkaan.

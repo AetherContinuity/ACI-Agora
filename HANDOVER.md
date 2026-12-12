@@ -126,3 +126,6 @@ RT/VM lähdetäydennys tallennettu nykytilanteen lähtökuvaan, rekisteriin ja l
 
 ## 12.12.2026 — seuraava kapasiteettikoe
 Tutki olemassa olevista repoista toteutuneen datakeskusrakentamisen ja muun rakentamisen kysyntä sekä alihankintaketjujen siirtymä. Käyttäjän havainto painopisteen muutoksesta tallennettu. Ei oleteta vapautunutta kapasiteettia eikä syrjäytymistä.
+
+## 12.12.2026 — datakeskusrakentamisen vastakoe
+SM-023 §08 poimittu nykytilanteen lähtökuvaan. Googlen 2027–28 arvio ei toteuma. Seuraava: toteutuneet hankkeet ja urakoitsijasiirtymät, olemassa oleva aineisto ensin. Ei uusia mittareita.

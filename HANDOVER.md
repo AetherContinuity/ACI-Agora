@@ -117,3 +117,6 @@ Nykytilanteen lähtökuva täydennetty WP-017/SM-016-aineistolla. Erääntymispr
 
 ## 12.12.2026 — infrastruktuuri
 Nykytilanteen lähtökuva täydennetty v0.1 §20 ja CN-028:n perusteella. Fyysiset kunto- ja uusimistarpeet avoimia; seuraavaksi etsi olemassa olevista repoista niiden alkuperäisaineistot. Ei uutta korjausvelka-arviota.
+
+## 12.12.2026 — infrastruktuurin lähdetäydennys
+Nykytilanne, aineistorekisteri ja tutkimusloki päivitetty. Väylävirasto 35/2026, VVY 2020 ja HE40/2025. Seuraava: rakentamisen kapasiteetin siirrettävyys olemassa olevista työpanos- ja toimialatiedoista; PDF-arkistointi avoin.

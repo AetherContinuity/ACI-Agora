@@ -30,3 +30,6 @@ Väylävirasto 35/2026 taulukko 23 ja VVY 2020 investointitarveselvitys sekä HE
 
 ## 12.12.2026 — rakentamisen työvoima
 RT työvoimakysely 2023, VM 2024:12 s.36 ja RT 29.10.2025; lähdeosoitteet ja perusjoukot research/current-baseline-2026.md. Pysyvä arkistointi avoin.
+
+## 12.12.2026 — rakennusyritysten Q3-vastakoe
+VM 9.9.2026, SRV Q3 2026, YIT Q3 2026 ja 21.7.2026 sopimustiedote; URL:t ja rajaukset research/current-baseline-2026.md. Alkuperäislähteiden otteet, pysyvä arkistointi avoin.

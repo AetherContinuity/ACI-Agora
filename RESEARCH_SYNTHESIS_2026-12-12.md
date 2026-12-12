@@ -220,3 +220,14 @@ TP2020 s.104 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toim
 
 ### §20 Niva — 2019–2020 ristiinvarmennus ja 2021 konteksti
 TP2019 s.96 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2019.pdf#page=96 : 5423 TA ja muutettu TA 25000, toteuma 29518, ylitys 4518 euroa (18,1 %). TP2020 s.104 sivukuva tarkastettu: TP2019 29518, TP2020 0, sarakekohdistus vahvistettu. Arviointikertomus 2021 painettu s.30 https://kiuruvesi.fi/wp-content/uploads/2025/04/Arviointikertomus-2021.pdf#page=31 : Nivan ja yläkoulun tuntikehysten leikkausten yhteinen säästö 50000 euroa; ei kiinteistömeno eikä osoitus palvelukyvyn muutoksesta. TP2021 investointitaulukko edelleen avoin. Ei C-luokitusta.
+
+## 21. H6 — ajallinen vastakoe olemassa olevasta arkistosta (12.12.2026)
+Lähde: experiment/pt-metadata-20261211, research-archive/2026-12-11/industry-capital/15ad-data.json ja 15af-data.json. JSON-stat ulottuvuuksien indeksien perusteella S1, B1NPH, NKANTA, N0, ntp-vv_hinta_2015; vuosittaiset arvot 2008–2024 poimittu, ei uutta ulkoista hakua. 2024 ennakollinen. Reaaliset M€, sarjat erikseen, ei ketjuvolyymien summaamista.
+| Toimiala | NVA 2008/2015/2024 | Nettokanta 2008/2015/2024 |
+|---|---|---|
+| C | 32549 / 22872 / 23645 | 71235 / 56841 / 57048 |
+| F | 11511 / 10662 / 8739 | 4866 / 5240 / 7461 |
+| J | 5976 / 8174 / 12272 | 11157 / 11370 / 13868 |
+| C26 | 6218 / 914 / 2811 | 17075 / 12091 / 9835 |
+| C16_C17 | 3731 / 3208 / 1992 | 16340 / 10264 / 10803 |
+C:n NVA putosi 2009 noin 29,6 %, kanta 1,3 %. C26 NVA 2012 −834 M€. F:n NVA 2018 11669, kanta 5861; 2024 vastaavasti 8739 ja 7461. J:n NVA 2008–24 +105,4 %, kanta +24,3 %. F tarkoittaa rakennustoimialan omaa pääomaa, ei koko rakennuskantaa. H6:n vastanäyttöehdokas J; C:n osittainen elpyminen 2015–19 ja C16_C17:n jaksojen erisuuntaisuus haastavat yhden yleisen mekanismin. Havaittu eriytyminen ei yksin osoita viivettä, väärää investointia tai C-luokkaa. Seuraava rajattu koe F:n olemassa olevista 15af-sarjoista: bruttomuodostus ja kuluminen, ajallinen suhde NVA:han; ei uusia moduuleja tai yritysinventaariota. Aiemman reaalisen hajotelman 2008–15 muutos −4,14674 pp ja 2015–24 −0,49088 pp; noin 89,4 % laskusta ensimmäisellä jaksolla. Ei riippumatonta replikaatiota.

@@ -95,3 +95,7 @@ Repo on pysyvä muisti. Pienet työvaiheet, tarkista tulos ennen onnistumisväit
 
 ## Ensisijainen jatkopiste — tutkimuksellinen välikatselmus 12.12.2026
 Lue DECISIONS.md:n 12.12.2026 merkintä (commit edcc5f29249dd9e453a186e0d1cb8de765eb4bc6). Käyttäjä hyväksyi paluun alkuperäiseen tutkimuskysymykseen. Aiemmat työjonot säilyvät historiassa, mutta Kiuruveden yksityiskohtainen menohaku ja muut uudet aineistohaut ovat tauolla. Seuraava työ: olemassa olevien kokeiden näyttö- ja vastanäyttökatselmus, tutkimuskysymysten priorisointi ja vasta sitten v0.2. Ei uusia moduuleja tai mittareita. Nivan viimeisin tallennettu tarkastelu synteesin §20, commit d3e8ce7. A/B/C määritelmät synteesin §10, ei uudelleennimeämistä. Reagointiajan ja sopeutumisajan suhdetta ei vielä osoitettu.
+
+
+### Jatkopisteen tarkennus — H6
+DECISIONS.md:n H6-priorisointi, commit 096b0a87a4232192f486acfac9bd45cb48eac15d. Tarkista olemassa olevista tapauksista muutos, tunnistaminen, uudelleenkohdentamisen alku ja valmistuminen sekä vastanäyttö. Puuttuva ajankohta jää avoimeksi. Ei uusia hakuja tai moduuleja ennen katselmuksen valmistumista. H6 ei ole validoitu.

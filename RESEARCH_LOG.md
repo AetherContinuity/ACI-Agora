@@ -6355,3 +6355,6 @@ WP-017:n velka-aineisto ja SM-016:n korko-, takaus- ja verkkoinvestointiluvut ko
 
 ## 12.12.2026 — infrastruktuurin näyttöraja
 Kuntakonsernien rakennusten tasearvot eivät mittaa korjausvelkaa. CN-028 tarkastettu, omistus ja fyysinen kapasiteetti erotettu. Nykytilanteen lähtökuva päivitetty.
+
+## 12.12.2026 — fyysinen infrastruktuuri
+Rajattu lähdetäydennys: väyläkorjausvelka 2025 4278 M€, vesihuollon investointitarvearvio 777 M€/v. Varanto ja virta erotettu. H6:n kapasiteettisiirtymä avoin.

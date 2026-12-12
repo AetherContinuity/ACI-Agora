@@ -138,3 +138,6 @@ research/current-baseline-2026.md sisältää synteesin. Seuraava: miten tunnist
 
 ## 12.12.2026 — institutionaalinen mekanismi
 Kuopio rajattuna Geno-viitetapauksena tallennettu nykytilanteen lähtökuvaan. Seuraava: vertaa tunnistetun tarpeen rahoitus- ja päätösketjua olemassa olevaan Agora/OGAS3-tapaukseen. Ei uutta Kuopio-mallia. Päätösstatus ja alkuperäislähteet avoimia.
+
+## 12.12.2026 — institutionaalinen vertailu
+Kuopio ja Kiuruvesi rinnastettu nykytilanteen lähtökuvassa. Seuraava: tunnistamisen, rahoituksen ja toimeenpanon erottelu olemassa olevissa tapauksissa. Ei uutta Niva-selvitystä. Alkuperäiset päätösasiakirjat ja toteuma avoimia.

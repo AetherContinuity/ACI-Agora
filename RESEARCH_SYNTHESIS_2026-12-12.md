@@ -198,3 +198,14 @@ RHS 24.10.2024, painetut s.1,4 (PDF s.2,5 nollapohjaisina): https://kiuruvesi.fi
 
 ### §20 Niva — historiallisten menojen lähdehaku
 Talousarvio 2015 s.65 https://kiuruvesi.fi/wp-content/uploads/2025/04/Talousarvio-2015.pdf#page=65 : Nivan koulun kunnostus TP2013 10705 euroa, TA2014 ja TA2015 10000 euroa/v, TS2016 ja TS2017 10000 euroa/v. Tilinpäätös 2016 s.82 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2016.pdf#page=82 : hankekoodi 5423, TA10000, muutos5000, muutettu TA15000 euroa. Toteumasarakkeen kohdistus tarkistettava sivukuvasta; ei oleteta toteumaa eikä alapohjakorjausten kokonaismenoja. Kaavaselostus 22.1.2025 https://kiuruvesi.fi/wp-content/uploads/2025/04/2.-keskutaajama_akmuutos_selostus_22012025_ehdotus-Print.pdf.pdf#page=25 : vanhan osan alapohja- ja maanvastaiset seinärakenteet, kosteusvauriot ja uusittujen ikkunoiden saumojen tiivistystarve. Nuorisovaltuusto 9.10.2023 §10 https://kiuruvesi.fi/wp-content/uploads/2025/04/Nuorisovaltuuston-poytakirja-9.10.2023.pdf#page=3 : oireilua, väistötiloja, kiireellinen korjaustarve. Lähdehakujen näkyvät otteet tarkastettu, ei koko asiakirjoja. 2003–04 ja 2015–17 korjausten kokonaiskustannukset ja käyttöikä avoinna. Seuraava: TP2016 sivukuva ja TP2015/2017 hankekoodi 5423 sekä mahdolliset erilliset korjaushankkeet. Ei C-luokitusta.
+
+### §20 Niva — toteutuneet investointimenot 2015–2018
+Alkuperäisten tilinpäätösten taulukot: 2015 s.75 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2015.pdf#page=75 (koodi 3203); 2016 s.82 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2016.pdf#page=82 (sivukuva tarkastettu); 2017 s.84 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2017.pdf#page=84 ; 2018 s.86 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2018.pdf#page=86 (2016–18 koodi 5423). Sama nimike Nivan koulun kunnostus. Menot positiivisina:
+| Vuosi | TA | Muutettu TA | Toteuma |
+|---|---:|---:|---:|
+|2015|10000|260000|265349|
+|2016|10000|15000|17763|
+|2017|10000|60000|54692|
+|2018|150000|202000|206837|
+|Yhteensä|180000|537000|544641|
+2015–18 nimellinen investointimeno 544641 euroa, ei koko elinkaarikustannus eikä yksinomaan alapohjakorjaus. Alkuperäisten vuosibudjettien summa ei ole yhden hankkeen alkuperäinen kustannusarvio. Vuoden 2018 taulukko vahvistaa myös 2017 toteuman. 2019–2025 ja 2003–04 menot sekä korjausten sisältö ja käyttövuodet avoinna. Ei C-luokitusta.

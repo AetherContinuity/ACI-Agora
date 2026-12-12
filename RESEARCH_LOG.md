@@ -6364,3 +6364,6 @@ Käyttäjän alihankinta- ja kansainvälisen työvoiman huomio täydennetty RT:n
 
 ## 12.12.2026 — rakentamisen painopiste
 Käyttäjän havainto asuin/toimitilarakentamisesta datakeskuksiin siirtymisestä kirjattu mahdolliseksi H6-vastanäytöksi. Toteutunut kapasiteettisiirtymä ja sen määrä avoimia.
+
+## 12.12.2026 — datakeskusrakentamisen vastakoe
+SM-023 §08:n ennusteet ja hankintarakenneskenaariot erotettu toteutuneesta kapasiteettisiirtymästä. Main-tiedostopuiden nimihaku ei löytänyt erillistä toteumasarjaa. H6 avoin.

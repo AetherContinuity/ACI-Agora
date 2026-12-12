@@ -1,0 +1,1442 @@
+[
+  {
+    "file": "297-2021-KKTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2022-04-07 08:45:19.317",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-07 08:45:19.307",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0171450-7/2021",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "a0e5446acabc3b1916ef6f067a4cc9b5269d1899ba19388321f8ac579f4a7629",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2021-KKOTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2022-04-14 15:36:18.957",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-14 15:36:18.947",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0171450-7/2021",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "559ab6ec4d609bd1d2f602e3e362339445dac392ffd2ba61a5e82914878eef1e",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2021-KKTPA.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2022-01-24 16:34:32.84",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-12-14 10:40:40.5",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0171450-7/2021",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "d4d889ad49af9b1c1f45f39e8065bd7a2e8d4f670d9ad5fbf3aa7b1114e0b53b",
+    "rows": 1812,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2022-KKTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2023-03-29 10:14:47.783",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-03-29 10:14:47.773",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0171450-7/2022",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "c58e90d08a710d642a30761b0455f64129b3ed56f88e7aa754e62760125f909c",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2022-KKOTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2023-04-13 09:36:28.01",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-13 09:36:28.0",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0171450-7/2022",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "82e74f54c2fa7775d5996f8ed85af3861bde938807b3706e0b281fe295e72286",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2022-KKTPA.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2023-01-27 11:00:53.35",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-12-08 12:55:46.63",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0171450-7/2022",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "3f933dd6f19604a761fc421a75cbe26176a90df38df099d128ea641101ddcd69",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2023-KKTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2024-04-09 09:57:52.37",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-09 09:57:52.37",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0171450-7/2023",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "ad17e8bbcd8c5804203329ca1a402e997dcc1f2b639aab9b87e53eb7dfd73494",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2023-KKOTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2024-03-26 14:52:52.37",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-03-26 14:52:52.37",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0171450-7/2023",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "7fa540df8a191756a60419052a1a01173f19ec826940d9a7eb214db6185a9778",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2023-KKTPA.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2024-02-07 10:12:41.72",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-02-07 10:12:41.72",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0171450-7/2023",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "14d22f060d7b4f274281c9eb130eab6ac22780253fe8408cac00eafc97c14a92",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2024-KKTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2025-04-14 10:54:31.5",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-14 10:54:55.277",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0171450-7/2024",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "e20862132988278dd0bd3d0860a71d279cce9d493cfcb06b57275c77a574fc21",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2024-KKOTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2025-04-07 10:12:26.317",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-07 10:12:59.853",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0171450-7/2024",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "b793c53c4d486901a9771db7bd001eba98cd8077a9f75a5638c6573d0ed7be87",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2024-KKTPA.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2025-01-30 13:58:20.37",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-30 13:58:47.583",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0171450-7/2024",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "74cfa8f6ea4dfb76422f926b308affbfcef7df52c052e2d6bc203abab908bc24",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2025-KKTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2026-04-08 08:58:47.88",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-08 08:59:10.59",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0171450-7/2025",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "70915d8744c64c5e3265ea6abaec7761167cb7e615a276f86bfeb3af08cc4957",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2025-KKOTR.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2026-04-09 10:10:15.497",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-09 10:10:41.277",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0171450-7/2025",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "b2f52623f29461bb242912f896b7c854a5332b512bed1f736b0a1db5d6679cf1",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "297-2025-KKTPA.json",
+    "area": "297",
+    "source": {
+      "hyvaksymispvm": "2026-02-03 16:31:54.947",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-02-03 16:32:45.547",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0171450-7/2025",
+      "ytunnus": "0171450-7"
+    },
+    "sha256": "70200ed631c03bf86a149b0d9545b12fd75db30971b80308552644d967cbd9d5",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2021-KKTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2022-04-12 15:15:46.577",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-12 15:15:46.567",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172718-0/2021",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "bfd22f780ec4e5c966d8aea0059c6e749702d26ee1e153cc68f4aa9f10f8879f",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2021-KKOTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2022-04-12 15:16:09.763",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-12 15:16:09.753",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172718-0/2021",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "53ff91cfc442893260526811dd692b9a5e631f9f8594f35ea862d0be6ece347e",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2021-KKTPA.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2022-01-24 09:58:03.64",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-01-24 09:58:03.62",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172718-0/2021",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "03608c35fdbe3ed4d7a3f40f37625af972ac6670bbdf48abda5c0a21c789d1f5",
+    "rows": 1812,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2022-KKTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2023-04-05 10:35:08.837",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-05 10:35:08.823",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172718-0/2022",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "2fa44b60d9433cc28bfc8fb2a9413861b31409de6ee2a1d95d3789dfda8c7ef3",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2022-KKOTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2023-04-05 09:07:31.577",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-05 09:07:31.563",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172718-0/2022",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "65efcf164aa7007dee69c9b7b3d8bed5ce991725389cd7b7ef1f4e964c685005",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2022-KKTPA.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2023-01-20 11:48:58.593",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-12-08 12:55:46.63",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172718-0/2022",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "6992c3b40adff78e45bfec465fd332826ac6ba29a2c9b93b23d0257891603e8e",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2023-KKTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2024-04-08 07:24:33.947",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-08 07:24:33.947",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172718-0/2023",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "3af3f3ae3c4452cd8e470553baaa27bb99a8e8fbc2d482287e9a015a6ae90a6b",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2023-KKOTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2024-04-04 07:08:59.757",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-04 07:08:59.757",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172718-0/2023",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "84e00520048f60bb87dc926e99136683a432c8e73bf6ef94f30960745341f512",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2023-KKTPA.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2024-01-22 12:31:21.817",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-01-22 12:31:21.817",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172718-0/2023",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "af540ced76dce777b89a28d79c885081549a13a56ccd18ed818dc8a123107d84",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2024-KKTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2025-04-08 12:55:52.103",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-08 12:56:14.907",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172718-0/2024",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "263c3d230a920cd7fd5b2607315d84b4e7d296afd5881be3d6c963b3b32a0740",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2024-KKOTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2025-04-09 10:59:34.133",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-09 11:00:20.467",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172718-0/2024",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "f9b03f88c74c8ccd7c54614e1632d955d4f67870efcd418617d670047c70721d",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2024-KKTPA.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2025-01-15 13:23:12.91",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-15 13:23:32.17",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172718-0/2024",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "8412be2621f9306ad6b1778eaba24c24d95382ff3803db487fddeeac7abbf0f3",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2025-KKTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2026-04-01 13:24:17.27",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-01 13:24:52.327",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172718-0/2025",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "ca8e980aab7e6f5930b957bf5f8a95a93942b4a7c14d72cd693cca2bc9178015",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2025-KKOTR.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2026-04-08 10:19:33.62",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-08 10:20:02.357",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172718-0/2025",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "e5cb905ce86b4ecf1d32fbf697e086bd4b94711c95e88479c07d429f90ca9c14",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "749-2025-KKTPA.json",
+    "area": "749",
+    "source": {
+      "hyvaksymispvm": "2026-01-22 07:44:02.837",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-01-22 07:44:24.88",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172718-0/2025",
+      "ytunnus": "0172718-0"
+    },
+    "sha256": "96ef4ab893daf01b2160cdc5ba117d2ee32aa8e2982fb44b18fd7a4def7052b4",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2021-KKTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2022-04-01 11:05:11.333",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-01 11:05:11.323",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/9086071-6/2021",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "c8d953bc0e2f1287f07919f2bf84235c339add98bf7a3c0d6c1ca6c8b0c7d2a4",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2021-KKOTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2022-04-01 10:59:51.613",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-01 10:59:51.603",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/9086071-6/2021",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "cf1d779a88044e4b64f6f20a99dc372cd6db865351568ce7b7ad72c645598d56",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2021-KKTPA.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2022-01-24 16:09:59.21",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-01-24 16:09:59.2",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/9086071-6/2021",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "163523af88de93118a571ec7a3e0d601cc0f4a8e92c98b73c630049a8406320f",
+    "rows": 1813,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2022-KKTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2023-03-28 09:46:52.987",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-03-28 09:46:52.973",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/9086071-6/2022",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "ac919f24126e6603380b4e7885e6c51ba00ded924d6361f7f0f8bc25a244d536",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2022-KKOTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2023-03-28 09:19:35.97",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-03-28 09:19:35.96",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/9086071-6/2022",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "2ec331c4ac9aa6186ab87a9b3e316bf3768ef7a9df5c32bf915b81e398085a39",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2022-KKTPA.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2023-01-25 11:37:27.94",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-01-25 11:37:27.037",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/9086071-6/2022",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "c6bc4c054aa4057c01557386d755d9699c871111807420e1655ec15db387e0bf",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2023-KKTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2024-04-09 13:31:32.027",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-09 13:31:32.027",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/9086071-6/2023",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "f65c42993ac0ced26d917d7816b5a17fd632a3dadd96bfa818c06a24fd5051a0",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2023-KKOTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2024-04-09 13:22:39.787",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-09 13:22:39.787",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/9086071-6/2023",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "cd18f42b67947c98e2d6a48ade8a6ae2e17b4cc5be41e02bc63630a1b5086934",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2023-KKTPA.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2024-01-25 21:48:56.727",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-01-25 21:48:56.727",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/9086071-6/2023",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "44ac37071b46286de31375691fe47f3858c06e676fe1ad9408fe060e16af996b",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2024-KKTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2025-04-08 13:07:46.453",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-08 13:08:18.213",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/9086071-6/2024",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "4ba83d07f4b437d88957d77fd0769671bec2e016292f07c99bcbdadaab59ec09",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2024-KKOTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2025-04-02 14:10:09.067",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-02 14:10:40.003",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/9086071-6/2024",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "33b7818ee914b60566eac57f771ae142c516c5d260bcd67756d98fe25c5a6331",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2024-KKTPA.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2025-01-24 17:37:18.013",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-24 17:37:27.037",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/9086071-6/2024",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "d359e4680f7fd96cfe7bc3607c08384dae900c2b61faea6c8994de6c29cd9a72",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2025-KKTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2026-03-23 13:14:57.28",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-03-23 13:17:58.997",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/9086071-6/2025",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "a5594dfab9e83f57accc0240820ed3cdd6bcc4ec74990baa33e5056a5e2af0e8",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2025-KKOTR.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2026-03-23 12:58:07.807",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-03-23 12:58:35.393",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/9086071-6/2025",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "233c0fa424f428b18d177c4a1d664b7599d6a6501effd32eaefd8aa00221e191",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "140-2025-KKTPA.json",
+    "area": "140",
+    "source": {
+      "hyvaksymispvm": "2026-01-22 15:15:29.907",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-01-22 15:15:49.91",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/9086071-6/2025",
+      "ytunnus": "9086071-6"
+    },
+    "sha256": "8ec86e81cdc2ce73918b688e771db5a7d2d39971e045454a6f9f2611a2e03cc7",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2021-KKTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2022-04-08 13:32:30.957",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-08 13:32:30.947",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0173835-7/2021",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "d064113de2da8f8fe5b384d7d9edc3f2972fa3808796447855189fe16cbaf0fc",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2021-KKOTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2022-04-08 13:10:35.647",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-08 13:10:35.637",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0173835-7/2021",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "2fadbf595c26adb1accf3fb0f8254ad77eb0b2475e713c8ac8b89ebb73155288",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2021-KKTPA.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2022-01-26 08:13:34.31",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-01-26 08:13:34.297",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0173835-7/2021",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "a687e207e15e7a53e9fc544e6b8f4f772ba6411f7381774e521c7f09aac66c32",
+    "rows": 1813,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2022-KKTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2023-04-12 19:53:25.53",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-12 19:53:25.513",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0173835-7/2022",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "856189cc451bb01780b59e436bd56cd41abc275f17e0518b65f9d587020d7529",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2022-KKOTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2023-04-12 20:10:07.71",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-12 20:10:07.697",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0173835-7/2022",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "5a0ecf5b51d49ab49dc18aaf7aa8bbf89eade63c466c6853aea03fe8c9a31dc6",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2022-KKTPA.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2023-01-24 14:16:16.62",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-01-24 14:16:16.61",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0173835-7/2022",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "309d5fcffec93fe34e444ba2a19745926bdf48e7b2a7d47bc28759bdf208f414",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2023-KKTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2024-04-09 14:33:18.747",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-09 14:33:18.747",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0173835-7/2023",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "8a3fdadb156ee9b46fa9ecd8c4f03660808aec612cd1221184f163923fb300db",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2023-KKOTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2024-04-09 14:57:07.443",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-09 14:57:07.443",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0173835-7/2023",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "11cecce69139e4c19461d7e2568daf053154d7c03b5aa5438349451abfc48787",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2023-KKTPA.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2024-01-25 16:20:08.01",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-01-25 16:20:08.01",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0173835-7/2023",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "070c773d3b68c34a995448b334bb90b32537b4d07f9f11e1d436a4d8f1bc4ba0",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2024-KKTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2025-04-04 14:10:09.373",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-04 14:10:45.693",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0173835-7/2024",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "f1bc2c4d5e6d2649d47c58cd990f30d48c3316684454e27cbb80140dd6c80b08",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2024-KKOTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2025-04-04 14:31:52.187",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-04-04 14:32:24.487",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0173835-7/2024",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "1eeb41a61e583750136dcff7deed4b56d9f52921379714dd5f2683ec6b91d723",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2024-KKTPA.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2025-01-24 20:43:06.763",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-24 20:43:16.303",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0173835-7/2024",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "013db7646c726ff277160f7d607feb271d73cafb2faac55fb3bfce2d0ecb56fa",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2025-KKTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2026-03-31 12:46:40.937",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-03-31 12:47:00.963",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0173835-7/2025",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "8dfa139e18691112dbf513df9c8fefd14b896f7053df031db9da6af1a2cfcaf9",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2025-KKOTR.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2026-03-31 12:45:56.223",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-03-31 12:46:42.83",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0173835-7/2025",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "7ed480de7de7960a62ef82a2eccd6460d4aade7a0f7283b23e4566f61984d492",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "925-2025-KKTPA.json",
+    "area": "925",
+    "source": {
+      "hyvaksymispvm": "2026-01-23 11:40:39.967",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-01-23 11:41:10.603",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0173835-7/2025",
+      "ytunnus": "0173835-7"
+    },
+    "sha256": "11eb37896c36cf4fd730d08de112c28d84731ecc263ee9f05738c96247d1bb67",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2021-KKTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2022-04-08 15:04:42.523",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-08 15:04:42.513",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0170843-0/2021",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "09c75cfd8624ad8a1b1a456c5a0b3f9c34e9d565e21af15ccd05b8433f991d71",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2021-KKOTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2022-04-08 15:03:47.02",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-08 15:03:47.007",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0170843-0/2021",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "e207f390351767cf770f07eef4cade673f9b0b0ac55d1ab2a8d2f336e17a28c4",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2021-KKTPA.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2022-01-25 15:06:49.493",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-01-25 15:06:49.48",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0170843-0/2021",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "b8d6be61bdd6505395ad28e03aa0ec383456cf526f99bb5ce1cde22c4dfb9002",
+    "rows": 1813,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2022-KKTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2023-04-13 13:16:22.197",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-13 13:16:22.18",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0170843-0/2022",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "58c09f6a706a7caef0efa4561c5aec443e3aec55627b360b01ff476e96d17e29",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2022-KKOTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2023-04-13 13:21:18.727",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-13 13:21:18.717",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0170843-0/2022",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "5920dcfaa07b5d071f3ad96d58449b1d0c2352209345b641c0efdc750a143ff7",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2022-KKTPA.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2023-01-25 13:32:38.86",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-01-25 13:32:38.84",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0170843-0/2022",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "a2c6b20939795eeb7627c534b67f3031460e9cbbeadbb162cac2887db9dcbf75",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2023-KKTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2024-04-08 12:54:05.357",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-08 12:54:05.357",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0170843-0/2023",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "c5e1d2969b68480c8456b793b03df14ee2acd0f86e2fa7f4ae30fc5b30d3040c",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2023-KKOTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2024-04-08 12:53:31.323",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-04-08 12:53:31.323",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0170843-0/2023",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "8b3832c08fd0ff191eb76420365c7bf488c719d4c6e0bd01eefff5cdb0361c88",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2023-KKTPA.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2024-01-25 11:54:25.21",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-01-25 11:54:25.21",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0170843-0/2023",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "182cf73da5969a56cf9bbc0f0c931862d24fe05abd25d2fb09fa698c067085de",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2024-KKTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2025-03-21 14:15:16.863",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-03-21 14:15:57.29",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0170843-0/2024",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "34374dd91e7c14124f32e76ac8b48ba710efa33b821965817dc62cfea580e107",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2024-KKOTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2025-03-21 15:43:51.607",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-03-21 15:44:20.11",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0170843-0/2024",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "70e99a72b099500184fdbcbc78892d52a4bce7796f4d048ea8e043c975cd27c1",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2024-KKTPA.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2025-01-23 12:47:58.18",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-23 12:48:07.65",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0170843-0/2024",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "e388a9ed88934a1bba158d0b92bc30a7a6f170bee63e49461e55ee5631c7d979",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2025-KKTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2026-04-01 13:23:20.967",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-01 13:23:53.12",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0170843-0/2025",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "3e551567e6155a97fa603ec6dcd8844ff0d98d2996fbaffc50c23d9d884074d4",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2025-KKOTR.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2026-03-31 15:33:21.12",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-03-31 15:35:27.467",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0170843-0/2025",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "45a48b5d4fb70a5e3811ea1772815d7775e5fb8831176ffda3b3d56d9546fde3",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "263-2025-KKTPA.json",
+    "area": "263",
+    "source": {
+      "hyvaksymispvm": "2026-01-22 09:12:42.803",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-01-22 09:13:07.66",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0170843-0/2025",
+      "ytunnus": "0170843-0"
+    },
+    "sha256": "f9235aab9fb9ed8d5ecfc51e2dd6cd8db925e4e0d119cfce88a545532fe2b7cd",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2021-KKTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2022-04-11 22:19:44.55",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-11 22:19:44.54",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172127-2/2021",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "2b797aab04461c94f8ef587aaf09cad480349c40621d4cc7c5535ebab37ffbc7",
+    "rows": 30,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2021-KKOTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2022-04-11 23:27:13.83",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-04-11 23:27:13.77",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172127-2/2021",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "65573839f84df66ba1389b9f061d8198d1035e7a5f49711271868f0509244b1e",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2021-KKTPA.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2022-01-24 21:56:07.4",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2022-01-24 21:56:07.39",
+      "raportointikausi": "2021",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172127-2/2021",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "4b180047cced736ed25a44c01671599c2ba72d751620fdec471afbf9a8418544",
+    "rows": 1813,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2022-KKTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2023-04-17 11:19:36.633",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-17 11:19:36.617",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172127-2/2022",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "e493c5ad164ce4490bd17bb9e8e557287f8ec38fa07fe89cdc5665f516ec498f",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2022-KKOTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2023-04-20 18:00:34.737",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-04-20 18:00:34.72",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172127-2/2022",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "3832d0f660956c4a8fc7f6a4c93e2c324caa6a270c15f3d515fa84192f73e946",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2022-KKTPA.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2023-01-25 12:37:30.123",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2023-01-25 12:37:30.113",
+      "raportointikausi": "2022",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172127-2/2022",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "aa3205bbf844193fe7ca3ba1143293a6ebbcc55d26c000ac4510d457ca36fd13",
+    "rows": 1863,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2023-KKTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2024-07-15 15:12:28.977",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-07-15 15:12:47.527",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172127-2/2023",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "076053feaf8afb8548dcc8a39692eb115eb9bb1bf03a0315f3b930f2127e9dda",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2023-KKOTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2024-07-15 15:11:55.093",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-07-15 15:12:03.123",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKOTR/0172127-2/2023",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "e5aae822711b2d48052486fb3e5d040fd266109dc0f2dd339a967a35648f7505",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2023-KKTPA.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2024-02-07 08:30:34.69",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2024-02-07 08:30:34.69",
+      "raportointikausi": "2023",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172127-2/2023",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "906ebeb61c72a46135dff9a4dd32155a68c32562020e8e005fd3a27fd5f82702",
+    "rows": 1506,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2024-KKTPA.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2025-01-31 14:41:49.19",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2025-01-31 14:42:41.84",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172127-2/2024",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "9921c58516a35df1b909cc2241614f1f4f955acbb34f325987bdb5f7e2dfbf9b",
+    "rows": 1504,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2025-KKTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2026-04-09 15:00:25.017",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-04-09 15:01:03.85",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTR/0172127-2/2025",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "658b5781ddb177902ccf8b7ddb83595567c6d8a8e9ae69bab66305e6290e5ecb",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2025-KKTPA.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2026-01-26 10:41:25.813",
+      "hyvaksymisvaihe": "Lopullinen",
+      "julkaisupvm": "2026-01-26 10:41:45.58",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKTPA",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/lopullinen/KKTPA/0172127-2/2025",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "e98048c740f7f899a65b9e266961029ef96905897d3c0b85a9f92bff125e0e9e",
+    "rows": 1507,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2024-KKTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2025-06-26 08:09:06.78",
+      "hyvaksymisvaihe": "Jälkikorjattu",
+      "julkaisupvm": "2025-06-26 08:09:55.103",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/jalkikorjattu/KKTR/0172127-2/2024",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "246b0ceabc20f7c9f280d8bc140a65e2b99e0bd3de48febc05bcae90114bc406",
+    "rows": 26,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2024-KKOTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2025-06-26 08:06:40.173",
+      "hyvaksymisvaihe": "Jälkikorjattu",
+      "julkaisupvm": "2025-06-26 08:07:18.28",
+      "raportointikausi": "2024",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/jalkikorjattu/KKOTR/0172127-2/2024",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "26217bf90f4df7779bb220158f7899269efce97c00131a5c9aaebc98a73ed71a",
+    "rows": 143,
+    "catalogue_matches": 1
+  },
+  {
+    "file": "402-2025-KKOTR.json",
+    "area": "402",
+    "source": {
+      "hyvaksymispvm": "2026-06-02 09:55:58.65",
+      "hyvaksymisvaihe": "Jälkikorjattu",
+      "julkaisupvm": "2026-06-02 09:56:31.06",
+      "raportointikausi": "2025",
+      "raportointikokonaisuus": "KKOTR",
+      "tunnusluvut": "https://prodkuntarest.westeurope.cloudapp.azure.com/rest/v1/json/dokumentti/jalkikorjattu/KKOTR/0172127-2/2025",
+      "ytunnus": "0172127-2"
+    },
+    "sha256": "1aed748025e0ef83fed1ac4cdaf4ac6451b8c3e700e7fd91a836114602fe9795",
+    "rows": 143,
+    "catalogue_matches": 1
+  }
+]

@@ -147,3 +147,6 @@ Nykytilanteen lähtökuva täydennetty lokakuun 2026 työttömyystiedoilla. Seur
 
 ## 12.12.2026 — vältä työmarkkinatutkimuksen toistoa
 DA-006 ja WP-TBD päärepossa, WP-008 viite. Hyödynnä olemassa oleva teoria ja Agora-ajo 48722109595. Täydennä vain nykytilanteen puuttuvat kuntakohtaiset etuusvastuut ja nettomenot; alkuperäislähteiden varmennus. Ei uutta indikaattoria tai moduulia.
+
+## 12.12.2026 — etuusvastuu
+Valtakunnallinen 2025 781,133 M€, 2026 tammi–elokuu 593,871 M€ (+23 %). Seuraava THL Sotkanet 6419 kuusi kuntaa, kompensaatio ja nettomenot. Ei tulkita bruttomaksua uudistuksen nettokustannukseksi.

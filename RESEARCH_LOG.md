@@ -6327,3 +6327,6 @@ StatFin rtp/11qp.px run 48943309890. Immediate counterpart S11, creditor assets,
 {"year":"2025","sector":"S2","counterpart":"S11","instrument":"F8","measure":"rtp-K","value":15078}
 {"year":"2025","sector":"S2","counterpart":"S11","instrument":"F8","measure":"V","value":640}
 ```
+
+## Yara Suomi Oy — 2026-12-12
+Y-tunnus 0948865-5. Signed 2023 accounts: https://regnskaber.cvrapi.dk/89310903/amNsb3VkczovLzAzL2FhL2NiLzI1LzZlLzY5OTEtNDRkMy05NDYzLWE0YjlhNjdiYjRlMQ.pdf ; printed pp. 2,15,23. Signed 2022 accounts: https://regnskaber.cvrapi.dk/89310903/amNsb3VkczovLzAzLzAwLzM1LzY1L2I1L2RmZWUtNDdjMC1iMzExLTY1NTU0NDZlNzNhMA.pdf p.15. Long-term group interest expense EUR 2021 5590519, 2022 5533166, 2023 22067084; short-term group interest 31725,139644,326749. 2023 group dividend income 32705000, group interest income 2886886. Parent Yara International ASA provides financing; new loans 2023 EUR230m. Gross investments 2022 160m, 2023 177m; depreciation 76.8m,83.5m; EBIT 328.4m,-9.0m. Contractual rate unknown; no inference of non-arm's-length pricing. Next obtain long-term loan balances and timing, dividends paid, tax and group service flows. Source excerpts checked; original PDFs not archived. Earlier 2020 interest figure not reverified.

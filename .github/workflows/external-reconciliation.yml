@@ -1,0 +1,63 @@
+name: External position reconciliation
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/external-reconciliation.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch year-end external debt
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,itertools
+          p=pathlib.Path('external-reconciliation');p.mkdir()
+          url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/mata/12gj.px'
+          raw=urllib.request.urlopen(url,timeout=60).read()
+          (p/'metadata.json').write_bytes(raw)
+          meta=json.loads(raw)
+          sel={'sektoriluokitus_7_20230101':['S1','S11','S121','S122','S13','S14','S127','S13141'],'valtio_27_20180101':['ULK'],'timeperiod_q':[str(y)+'Q'+str(q) for y in range(2006,2026) for q in range(1,5)],'sijoituslaji_1_20180101':['SSS','D','P','O','F','R'],'contentscode':['LEA','LEL','LEN','TA','TL','TN','K7A','K7L','K7N','KAA','KAL','KAN']}
+          query={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in meta['variables']],'response':{'format':'json-stat2'}}
+          body=json.dumps(query).encode();(p/'query.json').write_bytes(body)
+          raw=urllib.request.urlopen(urllib.request.Request(url,data=body,headers={'Content-Type':'application/json'}),timeout=120).read()
+          (p/'source.json').write_bytes(raw);d=json.loads(raw)
+          axes=[]
+          for k in d['id']:
+              idx=d['dimension'][k]['category']['index']
+              axes.append(sorted(idx,key=idx.get) if isinstance(idx,dict) else idx)
+          rows=[]
+          for i,coords in enumerate(itertools.product(*axes)):
+              c=dict(zip(d['id'],coords))
+              v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+              rows.append(dict(quarter=c['timeperiod_q'],sector=c['sektoriluokitus_7_20230101'],kind=c['sijoituslaji_1_20180101'],measure=c['contentscode'],value=v))
+          assert len(rows)==46080
+          assert any(isinstance(r['value'],(int,float)) for r in rows if r['kind']=='D')
+          lookup={(r['quarter'],r['sector'],r['kind'],r['measure']):r['value'] for r in rows}
+          out=[]
+          for y in range(2007,2026):
+              for sector in sel['sektoriluokitus_7_20230101']:
+                  for kind in sel['sijoituslaji_1_20180101']:
+                      for suffix in ['A','L','N']:
+                          def get(q,m): return lookup.get((q,sector,kind,m+suffix))
+                          def flow(m):
+                              v=[get(str(y)+'Q'+str(q),m) for q in range(1,5)]
+                              return sum(v) if all(isinstance(x,(int,float)) for x in v) else None
+                          a,b=get(str(y-1)+'Q4','LE'),get(str(y)+'Q4','LE')
+                          t,k,o=flow('T'),flow('K7'),flow('KA')
+                          residual=b-a-t-k-o if all(isinstance(x,(int,float)) for x in [a,b,t,k,o]) else None
+                          r=dict(year=y,sector=sector,kind=kind,side=suffix,opening=a,closing=b,transactions=t,revaluation=k,other=o,residual=residual)
+                          out.append(r)
+                          if kind=='SSS': print('OBS',json.dumps(r))
+          (p/'reconciliation.json').write_text(json.dumps(out,indent=2))
+          valid=[abs(r['residual']) for r in out if r['residual'] is not None]
+          print('CHECK',len(out),len(valid),max(valid) if valid else None)
+          assert valid
+          (p/'annual.json').write_text(json.dumps(rows,indent=2))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-reconciliation
+          path: external-reconciliation

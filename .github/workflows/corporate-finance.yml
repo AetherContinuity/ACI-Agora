@@ -1,0 +1,42 @@
+name: Corporate finance replay
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/corporate-finance.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,itertools
+          p=pathlib.Path('corporate-finance');p.mkdir()
+          url='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/rtp/11qp.px'
+          raw=urllib.request.urlopen(url,timeout=60).read()
+          (p/'metadata.json').write_bytes(raw)
+          m=json.loads(raw)
+          sel={'varojenluokitus_5_20180101':['F0','F2','F3','F4','F5','F51','F511','F52','F6','F7','F8'],'sektoriluokitus_7_20230101-rtp-sektori':['S0','S1','S11','S12','S122','S124','S13','S14','S15','S2','S13141'],'sektoriluokitus_7_20230101-vastinsektori':['S11','S111','S112'],'timeperiod_y':[str(y) for y in range(2006,2026)],'contentscode':['rtp-K','V']}
+          q={'query':[{'code':v['code'],'selection':{'filter':'item','values':sel[v['code']]}} for v in m['variables']],'response':{'format':'json-stat2'}}
+          b=json.dumps(q).encode();(p/'query.json').write_bytes(b)
+          raw=urllib.request.urlopen(urllib.request.Request(url,data=b,headers={'Content-Type':'application/json'}),timeout=120).read()
+          (p/'source.json').write_bytes(raw);d=json.loads(raw)
+          axes=[]
+          for k in d['id']:
+              ix=d['dimension'][k]['category']['index'];axes.append(sorted(ix,key=ix.get) if isinstance(ix,dict) else ix)
+          rows=[]
+          for i,coords in enumerate(itertools.product(*axes)):
+              c=dict(zip(d['id'],coords));v=d['value'][i] if isinstance(d['value'],list) else d['value'].get(str(i))
+              rows.append(dict(year=c['timeperiod_y'],sector=c['sektoriluokitus_7_20230101-rtp-sektori'],counterpart=c['sektoriluokitus_7_20230101-vastinsektori'],instrument=c['varojenluokitus_5_20180101'],measure=c['contentscode'],value=v))
+          assert len(rows)==14520
+          (p/'rows.json').write_text(json.dumps(rows))
+          print('CHECK',len(rows),sum(r['value'] is None for r in rows))
+          for r in rows:
+              if r['counterpart']=='S11' and (r['instrument']=='F0' or r['year'] in ['2008','2013','2021','2025']): print('OBS',json.dumps(r))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corporate-finance
+          path: corporate-finance

@@ -92,3 +92,6 @@ StatFin 15ac, ajo 48936691734, RESEARCH_LOG.md. Käyvin hinnoin M€, S1. CFC ei
 
 ### Koe 2b — tulos
 Tutkimuslokin 15af-yhteenveto, ajo 48742040083: nettoinvestointi M€ 2022/2025 yhteensä 13507/4413, asuinrakennukset 6394/−1208, muu 7113/5621. Muutos muu -1492 M€ (-21.0 %), asuinrakennukset −7602 M€, yhteensä −9094 M€. Asuntojen osuus laskusta 83,6 %, muun 16,4 %. Muut talorakennukset −1043, koneet/ICT −1278, muut rakennelmat +189, IP +160 M€; nämä eivät kata koko muun pääoman muutosta, jäännös +480 M€, ei kohdisteta ilman täydellistä erittelyä. Asuntosykli dominoi kirjanpidollisesti, mutta muu nettoinvestointi myös pieneni nimellisesti. Ei osoita syytä eikä C:tä. Omaisuuslajikohtaiset bruttoinvestoinnit eivät olleet käytetyssä lokiyhteenvedossa, joten muun pääoman netto/brutto-marginaalia ei laskettu. Ennakkokirjaus bdd3ae5; ei riippumaton sokkotesti eikä uusi lähdehaku. T1–T5 avoimia.
+
+## 13. Koe 2a — ennakkokirjaus
+StatFin 15ad/15af, 2008–2024, reaalinen nettokanta ja nettoarvonlisä, A–S. Lasketaan prosenttimuutokset ja nettoarvonlisä/kanta. Erityinen seulontaehto kanta kasvaa ja nettoarvonlisä laskee. Ei C:n todiste; huomioitava palvelut, varautuminen, kysyntä, kapasiteetin käyttö ja mittaus. Aiemmin tunnetun aineiston jatkoanalyysi, ei sokkotesti.

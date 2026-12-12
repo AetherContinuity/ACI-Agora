@@ -6352,3 +6352,6 @@ Nykytilanteen lähtökuvaan lisätty v0.1 §8–9 puolustusmenojen toteumat ja r
 
 ## 12.12.2026 — velanhoidon korpuspoiminta
 WP-017:n velka-aineisto ja SM-016:n korko-, takaus- ja verkkoinvestointiluvut koottu nykytilanteen lähtökuvaan. Erota velka, korkovirta, ehdollinen vastuu ja yhtiön investointiohjelma. Ei uutta ulkoista hakua.
+
+## 12.12.2026 — infrastruktuurin näyttöraja
+Kuntakonsernien rakennusten tasearvot eivät mittaa korjausvelkaa. CN-028 tarkastettu, omistus ja fyysinen kapasiteetti erotettu. Nykytilanteen lähtökuva päivitetty.

@@ -6343,3 +6343,6 @@ Signed 2024 accounts https://regnskaber.cvrapi.dk/89310903/amNsb3VkczovLzAzLzRhL
 
 ### Recovered GrowHow research history — 2026-12-12
 Prior conversation research recovered from 2025-05-07 (Finnish Corporate Transactions Report EN PDF), 2025-11-25 (ownership and strategic minerals), 2026-09-15 (transaction and state ownership policy), 2026-12-11 (Agora). Historical assistant-reported figures, NOT independently source-verified in this recovery: 24 May 2007 state sold 30.05%, 17,188,480 shares at EUR12.12, implied EUR208,324,377.60; earlier rounded figure EUR207m; total offer value EUR671.8m. Distinguish state share sale from direct mine sale. Siilinjärvi and Sokli rights discussed. Original citations and PDF not recovered; cumulative dividends/investments since 2007 not recovered. Do not treat as new verified evidence. Next recover original report and citations before repeating research. No assumption of wrongdoing or counterfactual loss.
+
+## 12.12.2026 – nykytilanteen rahoitusasema
+[Nykytilanteen lähtökuva](research/current-baseline-2026.md), commit 2465482fc45f91f56581b09c3c43e62584f932a3. Arkistopoiminta 2025: S1 B9 +3374 M€, S13 −10745 M€, maksutase CA+KA +3379 M€. Ero 5 M€. Sektorien ja pääomatilin jäännökset sekä nimellinen tuloketju avoimia. Ei uutta ulkoista hakua eikä kausaalipäätelmää.

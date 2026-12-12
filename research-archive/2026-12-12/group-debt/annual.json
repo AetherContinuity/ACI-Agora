@@ -1,0 +1,3362 @@
+[
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 209323
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 65729
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 224464
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 76289
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 253707
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 89868
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 295710
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 87114
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 350681
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 89580
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 420304
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 87848
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 456632
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 88967
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 424151
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 87596
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 449432
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 89368
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 445111
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 105342
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 423534
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 98129
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 409646
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 110346
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 509682
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 118260
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 538217
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 133194
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 529995
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 133720
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 521463
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 142945
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 574182
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 154725
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 591503
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 148494
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 563381
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 151449
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 586264
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 154521
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 44235
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 40452
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 53358
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 49378
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 69687
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 65422
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 63705
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 57931
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 65402
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 59780
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 64663
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 58361
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 67556
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 58684
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 63001
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 54121
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 69082
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 59697
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 82019
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 73137
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 73696
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 62851
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 86972
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 74752
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 83999
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 73279
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 93649
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 82773
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 94966
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 82668
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 100264
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 89737
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 106344
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 95297
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 103529
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 89959
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 100031
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 88482
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 100183
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSS",
+    "asset": "F4",
+    "value": 88852
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29896
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29884
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 37850
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 37838
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 50099
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 50025
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43848
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43848
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 47399
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 47399
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43844
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43844
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 45994
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 45992
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 39042
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 39042
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 46095
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 46095
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60423
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60423
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 48886
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 48886
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 57320
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 57320
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 51632
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 51632
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60176
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60176
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 56256
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 56256
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 65504
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 65504
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 69526
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 69526
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60803
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 60803
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 58325
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 58325
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 58858
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 58858
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 26929
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 26929
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 34155
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 34155
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 44447
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 44447
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 37701
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 37701
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 41263
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 41263
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 38517
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 38517
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 41729
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 41727
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 35989
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 35989
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 43347
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 43347
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 58177
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 58177
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 44450
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 44450
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 53152
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 53152
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 45461
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 45461
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 53833
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 53833
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 49496
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 49496
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 58215
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 58215
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 62047
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 62047
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 54249
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 54249
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 51432
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 51432
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D",
+    "asset": "F4",
+    "value": 51085
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D",
+    "asset": "F4",
+    "value": 51085
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 16565
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 16553
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 19896
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 19884
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21721
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21647
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21182
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21182
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21727
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21727
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23980
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23980
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25139
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25137
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 13246
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 13246
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17562
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17562
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17235
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17235
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 11437
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 11437
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 14882
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 14882
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 14119
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 14119
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21960
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21960
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 20574
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 20574
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23078
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23078
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25918
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25918
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 26571
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 26571
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23128
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 23128
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24630
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24630
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 14925
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 14925
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 17653
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 17653
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 18779
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 18779
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 18915
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 18915
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 19509
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 19509
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21090
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21090
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 23305
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 23303
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 12838
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 12838
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 17072
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 17072
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 16933
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 16933
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 10526
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 10526
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 13244
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 13244
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 12067
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 12067
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 20046
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 20046
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 19410
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 19410
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21555
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21555
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 24331
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 24331
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 25109
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 25109
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21874
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 21874
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 23275
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D1",
+    "asset": "F4",
+    "value": 23275
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 13331
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 13331
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17954
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17954
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 28378
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 28378
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 22667
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 22667
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25672
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25672
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 19864
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 19864
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 20855
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 20855
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17225
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 17225
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21134
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 21134
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 35644
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 35644
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 28159
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 28159
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 35295
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 35295
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29702
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29702
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29060
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 29060
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 27469
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 27469
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 34303
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 34303
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 31332
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 31332
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24218
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24218
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25578
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 25578
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24273
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 24273
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 12004
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 12004
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 16502
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 16502
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 25668
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 25668
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 18786
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 18786
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 21754
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 21754
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 17427
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 17427
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 18424
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 18424
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 15654
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 15654
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 20040
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 20040
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 34999
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 34999
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 27446
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 27446
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 34407
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 34407
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 28410
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 28410
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 27828
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 27828
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 25648
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 25648
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 32578
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 32578
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 29399
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 29399
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 22419
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 22419
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 23449
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 23449
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 22101
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D2",
+    "asset": "F4",
+    "value": 22101
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 0
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8570
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8570
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7398
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7398
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7544
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7544
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9289
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9289
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7144
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7144
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7812
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 7812
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9156
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9156
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8213
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8213
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8124
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 8124
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 12275
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 12275
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 10014
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 10014
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9619
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9619
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9955
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 9955
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 0
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 7497
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 7497
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6235
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6235
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6245
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6245
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6478
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6478
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5500
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5500
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4985
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4985
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5959
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5959
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4438
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4438
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4082
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 4082
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 8317
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 8317
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6721
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6721
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6109
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 6109
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5708
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "D3",
+    "asset": "F4",
+    "value": 5708
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 179426
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 35845
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 186614
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 38451
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 203608
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 39843
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 251862
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43266
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 303282
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 42181
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 376460
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 44004
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 410639
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 42975
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 385109
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 48554
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 403337
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 43273
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 384687
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 44919
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 374648
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 49244
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 352326
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 53026
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 458050
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 66628
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 478041
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 73019
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 473739
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 77464
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 455959
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 77441
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 504656
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 85199
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 530701
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 87691
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 505056
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 93124
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 527405
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F12_F2TF4_F6_F8",
+    "value": 95662
+  },
+  {
+    "year": "2006",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 17307
+  },
+  {
+    "year": "2006",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 13523
+  },
+  {
+    "year": "2007",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 19204
+  },
+  {
+    "year": "2007",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 15224
+  },
+  {
+    "year": "2008",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 25240
+  },
+  {
+    "year": "2008",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 20975
+  },
+  {
+    "year": "2009",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 26004
+  },
+  {
+    "year": "2009",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 20230
+  },
+  {
+    "year": "2010",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 24139
+  },
+  {
+    "year": "2010",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 18517
+  },
+  {
+    "year": "2011",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 26146
+  },
+  {
+    "year": "2011",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 19844
+  },
+  {
+    "year": "2012",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 25827
+  },
+  {
+    "year": "2012",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 16957
+  },
+  {
+    "year": "2013",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 27012
+  },
+  {
+    "year": "2013",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 18132
+  },
+  {
+    "year": "2014",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 25735
+  },
+  {
+    "year": "2014",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 16349
+  },
+  {
+    "year": "2015",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 23842
+  },
+  {
+    "year": "2015",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 14959
+  },
+  {
+    "year": "2016",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 29247
+  },
+  {
+    "year": "2016",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 18401
+  },
+  {
+    "year": "2017",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 33821
+  },
+  {
+    "year": "2017",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 21601
+  },
+  {
+    "year": "2018",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 38537
+  },
+  {
+    "year": "2018",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 27818
+  },
+  {
+    "year": "2019",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 39816
+  },
+  {
+    "year": "2019",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 28940
+  },
+  {
+    "year": "2020",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 45471
+  },
+  {
+    "year": "2020",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 33173
+  },
+  {
+    "year": "2021",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 42049
+  },
+  {
+    "year": "2021",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 31523
+  },
+  {
+    "year": "2022",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 44298
+  },
+  {
+    "year": "2022",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 33250
+  },
+  {
+    "year": "2023",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 49279
+  },
+  {
+    "year": "2023",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 35709
+  },
+  {
+    "year": "2024",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 48599
+  },
+  {
+    "year": "2024",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 37049
+  },
+  {
+    "year": "2025",
+    "sector": "S1",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 49099
+  },
+  {
+    "year": "2025",
+    "sector": "S11_S14_S15_S123TS129",
+    "kind": "SSSXD",
+    "asset": "F4",
+    "value": 37768
+  }
+]

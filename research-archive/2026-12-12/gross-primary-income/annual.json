@@ -1,0 +1,1602 @@
+[
+  {
+    "year": 2006,
+    "item": "CA",
+    "credit": 91539,
+    "debit": 84741,
+    "net": 6797,
+    "residual": 1
+  },
+  {
+    "year": 2006,
+    "item": "GS",
+    "credit": 74472,
+    "debit": 67271,
+    "net": 7201,
+    "residual": 0
+  },
+  {
+    "year": 2006,
+    "item": "G",
+    "credit": 64993,
+    "debit": 51881,
+    "net": 13113,
+    "residual": -1
+  },
+  {
+    "year": 2006,
+    "item": "S",
+    "credit": 9478,
+    "debit": 15392,
+    "net": -5912,
+    "residual": -2
+  },
+  {
+    "year": 2006,
+    "item": "IN1",
+    "credit": 16208,
+    "debit": 14658,
+    "net": 1550,
+    "residual": 0
+  },
+  {
+    "year": 2006,
+    "item": "D1",
+    "credit": 550,
+    "debit": 348,
+    "net": 202,
+    "residual": 0
+  },
+  {
+    "year": 2006,
+    "item": "D4P",
+    "credit": 14850,
+    "debit": 14134,
+    "net": 717,
+    "residual": -1
+  },
+  {
+    "year": 2006,
+    "item": "D4O",
+    "credit": 808,
+    "debit": 176,
+    "net": 632,
+    "residual": 0
+  },
+  {
+    "year": 2006,
+    "item": "IN2",
+    "credit": 858,
+    "debit": 2812,
+    "net": -1954,
+    "residual": 0
+  },
+  {
+    "year": 2006,
+    "item": "KA",
+    "credit": 168,
+    "debit": 10,
+    "net": 158,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "CA",
+    "credit": 101972,
+    "debit": 94437,
+    "net": 7535,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "GS",
+    "credit": 81988,
+    "debit": 73018,
+    "net": 8973,
+    "residual": -3
+  },
+  {
+    "year": 2007,
+    "item": "G",
+    "credit": 71714,
+    "debit": 55958,
+    "net": 15756,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "S",
+    "credit": 10274,
+    "debit": 17059,
+    "net": -6785,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "IN1",
+    "credit": 19063,
+    "debit": 18611,
+    "net": 452,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "D1",
+    "credit": 559,
+    "debit": 404,
+    "net": 155,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "D4P",
+    "credit": 17705,
+    "debit": 18007,
+    "net": -302,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "D4O",
+    "credit": 799,
+    "debit": 200,
+    "net": 599,
+    "residual": 0
+  },
+  {
+    "year": 2007,
+    "item": "IN2",
+    "credit": 920,
+    "debit": 2810,
+    "net": -1889,
+    "residual": -1
+  },
+  {
+    "year": 2007,
+    "item": "KA",
+    "credit": 162,
+    "debit": 20,
+    "net": 142,
+    "residual": 0
+  },
+  {
+    "year": 2008,
+    "item": "CA",
+    "credit": 106059,
+    "debit": 101121,
+    "net": 4940,
+    "residual": -2
+  },
+  {
+    "year": 2008,
+    "item": "GS",
+    "credit": 87225,
+    "debit": 80201,
+    "net": 7025,
+    "residual": -1
+  },
+  {
+    "year": 2008,
+    "item": "G",
+    "credit": 71310,
+    "debit": 58350,
+    "net": 12961,
+    "residual": -1
+  },
+  {
+    "year": 2008,
+    "item": "S",
+    "credit": 15914,
+    "debit": 21851,
+    "net": -5936,
+    "residual": -1
+  },
+  {
+    "year": 2008,
+    "item": "IN1",
+    "credit": 17894,
+    "debit": 17915,
+    "net": -21,
+    "residual": 0
+  },
+  {
+    "year": 2008,
+    "item": "D1",
+    "credit": 617,
+    "debit": 466,
+    "net": 151,
+    "residual": 0
+  },
+  {
+    "year": 2008,
+    "item": "D4P",
+    "credit": 16441,
+    "debit": 17243,
+    "net": -801,
+    "residual": -1
+  },
+  {
+    "year": 2008,
+    "item": "D4O",
+    "credit": 835,
+    "debit": 206,
+    "net": 629,
+    "residual": 0
+  },
+  {
+    "year": 2008,
+    "item": "IN2",
+    "credit": 941,
+    "debit": 3005,
+    "net": -2064,
+    "residual": 0
+  },
+  {
+    "year": 2008,
+    "item": "KA",
+    "credit": 173,
+    "debit": 19,
+    "net": 154,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "CA",
+    "credit": 78915,
+    "debit": 75288,
+    "net": 3629,
+    "residual": -2
+  },
+  {
+    "year": 2009,
+    "item": "GS",
+    "credit": 65576,
+    "debit": 61871,
+    "net": 3705,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "G",
+    "credit": 51257,
+    "debit": 41663,
+    "net": 9593,
+    "residual": 1
+  },
+  {
+    "year": 2009,
+    "item": "S",
+    "credit": 14320,
+    "debit": 20208,
+    "net": -5888,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "IN1",
+    "credit": 12467,
+    "debit": 10262,
+    "net": 2205,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "D1",
+    "credit": 628,
+    "debit": 517,
+    "net": 111,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "D4P",
+    "credit": 11007,
+    "debit": 9592,
+    "net": 1415,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "D4O",
+    "credit": 832,
+    "debit": 153,
+    "net": 679,
+    "residual": 0
+  },
+  {
+    "year": 2009,
+    "item": "IN2",
+    "credit": 872,
+    "debit": 3155,
+    "net": -2284,
+    "residual": 1
+  },
+  {
+    "year": 2009,
+    "item": "KA",
+    "credit": 160,
+    "debit": 16,
+    "net": 144,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "CA",
+    "credit": 88584,
+    "debit": 86021,
+    "net": 2563,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "GS",
+    "credit": 72276,
+    "debit": 69706,
+    "net": 2570,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "G",
+    "credit": 56515,
+    "debit": 49082,
+    "net": 7433,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "S",
+    "credit": 15760,
+    "debit": 20625,
+    "net": -4864,
+    "residual": -1
+  },
+  {
+    "year": 2010,
+    "item": "IN1",
+    "credit": 15345,
+    "debit": 12883,
+    "net": 2462,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "D1",
+    "credit": 639,
+    "debit": 540,
+    "net": 99,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "D4P",
+    "credit": 13923,
+    "debit": 12191,
+    "net": 1734,
+    "residual": -2
+  },
+  {
+    "year": 2010,
+    "item": "D4O",
+    "credit": 785,
+    "debit": 152,
+    "net": 633,
+    "residual": 0
+  },
+  {
+    "year": 2010,
+    "item": "IN2",
+    "credit": 962,
+    "debit": 3432,
+    "net": -2469,
+    "residual": -1
+  },
+  {
+    "year": 2010,
+    "item": "KA",
+    "credit": 390,
+    "debit": 277,
+    "net": 113,
+    "residual": 0
+  },
+  {
+    "year": 2011,
+    "item": "CA",
+    "credit": 94585,
+    "debit": 97653,
+    "net": -3067,
+    "residual": -1
+  },
+  {
+    "year": 2011,
+    "item": "GS",
+    "credit": 77022,
+    "debit": 78564,
+    "net": -1543,
+    "residual": 1
+  },
+  {
+    "year": 2011,
+    "item": "G",
+    "credit": 59370,
+    "debit": 57062,
+    "net": 2307,
+    "residual": 1
+  },
+  {
+    "year": 2011,
+    "item": "S",
+    "credit": 17651,
+    "debit": 21502,
+    "net": -3851,
+    "residual": 0
+  },
+  {
+    "year": 2011,
+    "item": "IN1",
+    "credit": 16182,
+    "debit": 15334,
+    "net": 846,
+    "residual": 2
+  },
+  {
+    "year": 2011,
+    "item": "D1",
+    "credit": 661,
+    "debit": 588,
+    "net": 73,
+    "residual": 0
+  },
+  {
+    "year": 2011,
+    "item": "D4P",
+    "credit": 14749,
+    "debit": 14555,
+    "net": 193,
+    "residual": 1
+  },
+  {
+    "year": 2011,
+    "item": "D4O",
+    "credit": 773,
+    "debit": 191,
+    "net": 582,
+    "residual": 0
+  },
+  {
+    "year": 2011,
+    "item": "IN2",
+    "credit": 1382,
+    "debit": 3753,
+    "net": -2370,
+    "residual": -1
+  },
+  {
+    "year": 2011,
+    "item": "KA",
+    "credit": 315,
+    "debit": 174,
+    "net": 141,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "CA",
+    "credit": 95597,
+    "debit": 100066,
+    "net": -4469,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "GS",
+    "credit": 78018,
+    "debit": 81142,
+    "net": -3123,
+    "residual": -1
+  },
+  {
+    "year": 2012,
+    "item": "G",
+    "credit": 59483,
+    "debit": 57063,
+    "net": 2420,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "S",
+    "credit": 18536,
+    "debit": 24080,
+    "net": -5544,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "IN1",
+    "credit": 16046,
+    "debit": 15152,
+    "net": 894,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "D1",
+    "credit": 698,
+    "debit": 608,
+    "net": 90,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "D4P",
+    "credit": 14574,
+    "debit": 14359,
+    "net": 213,
+    "residual": 2
+  },
+  {
+    "year": 2012,
+    "item": "D4O",
+    "credit": 775,
+    "debit": 185,
+    "net": 590,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "IN2",
+    "credit": 1532,
+    "debit": 3771,
+    "net": -2239,
+    "residual": 0
+  },
+  {
+    "year": 2012,
+    "item": "KA",
+    "credit": 308,
+    "debit": 403,
+    "net": -95,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "CA",
+    "credit": 93770,
+    "debit": 97604,
+    "net": -3832,
+    "residual": -2
+  },
+  {
+    "year": 2013,
+    "item": "GS",
+    "credit": 77838,
+    "debit": 79841,
+    "net": -2003,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "G",
+    "credit": 58585,
+    "debit": 56232,
+    "net": 2353,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "S",
+    "credit": 19252,
+    "debit": 23609,
+    "net": -4357,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "IN1",
+    "credit": 14863,
+    "debit": 13704,
+    "net": 1159,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "D1",
+    "credit": 732,
+    "debit": 629,
+    "net": 103,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "D4P",
+    "credit": 13344,
+    "debit": 12908,
+    "net": 436,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "D4O",
+    "credit": 787,
+    "debit": 167,
+    "net": 620,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "IN2",
+    "credit": 1072,
+    "debit": 4059,
+    "net": -2987,
+    "residual": 0
+  },
+  {
+    "year": 2013,
+    "item": "KA",
+    "credit": 293,
+    "debit": 54,
+    "net": 243,
+    "residual": -4
+  },
+  {
+    "year": 2014,
+    "item": "CA",
+    "credit": 94757,
+    "debit": 97551,
+    "net": -2793,
+    "residual": -1
+  },
+  {
+    "year": 2014,
+    "item": "GS",
+    "credit": 75768,
+    "debit": 77858,
+    "net": -2089,
+    "residual": -1
+  },
+  {
+    "year": 2014,
+    "item": "G",
+    "credit": 56061,
+    "debit": 54646,
+    "net": 1414,
+    "residual": 1
+  },
+  {
+    "year": 2014,
+    "item": "S",
+    "credit": 19708,
+    "debit": 23212,
+    "net": -3504,
+    "residual": 0
+  },
+  {
+    "year": 2014,
+    "item": "IN1",
+    "credit": 17501,
+    "debit": 15259,
+    "net": 2241,
+    "residual": 1
+  },
+  {
+    "year": 2014,
+    "item": "D1",
+    "credit": 728,
+    "debit": 576,
+    "net": 152,
+    "residual": 0
+  },
+  {
+    "year": 2014,
+    "item": "D4P",
+    "credit": 15916,
+    "debit": 14512,
+    "net": 1402,
+    "residual": 2
+  },
+  {
+    "year": 2014,
+    "item": "D4O",
+    "credit": 857,
+    "debit": 171,
+    "net": 686,
+    "residual": 0
+  },
+  {
+    "year": 2014,
+    "item": "IN2",
+    "credit": 1487,
+    "debit": 4433,
+    "net": -2946,
+    "residual": 0
+  },
+  {
+    "year": 2014,
+    "item": "KA",
+    "credit": 220,
+    "debit": 88,
+    "net": 132,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "CA",
+    "credit": 92294,
+    "debit": 94201,
+    "net": -1909,
+    "residual": 2
+  },
+  {
+    "year": 2015,
+    "item": "GS",
+    "credit": 75213,
+    "debit": 76048,
+    "net": -835,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "G",
+    "credit": 53014,
+    "debit": 51103,
+    "net": 1910,
+    "residual": 1
+  },
+  {
+    "year": 2015,
+    "item": "S",
+    "credit": 22199,
+    "debit": 24944,
+    "net": -2745,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "IN1",
+    "credit": 15768,
+    "debit": 13919,
+    "net": 1849,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "D1",
+    "credit": 704,
+    "debit": 606,
+    "net": 98,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "D4P",
+    "credit": 14315,
+    "debit": 13070,
+    "net": 1245,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "D4O",
+    "credit": 749,
+    "debit": 243,
+    "net": 506,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "IN2",
+    "credit": 1313,
+    "debit": 4235,
+    "net": -2922,
+    "residual": 0
+  },
+  {
+    "year": 2015,
+    "item": "KA",
+    "credit": 562,
+    "debit": 29,
+    "net": 533,
+    "residual": 0
+  },
+  {
+    "year": 2016,
+    "item": "CA",
+    "credit": 93928,
+    "debit": 98178,
+    "net": -4251,
+    "residual": 1
+  },
+  {
+    "year": 2016,
+    "item": "GS",
+    "credit": 76220,
+    "debit": 78497,
+    "net": -2276,
+    "residual": -1
+  },
+  {
+    "year": 2016,
+    "item": "G",
+    "credit": 52723,
+    "debit": 52699,
+    "net": 24,
+    "residual": 0
+  },
+  {
+    "year": 2016,
+    "item": "S",
+    "credit": 23497,
+    "debit": 25799,
+    "net": -2300,
+    "residual": -2
+  },
+  {
+    "year": 2016,
+    "item": "IN1",
+    "credit": 16296,
+    "debit": 15364,
+    "net": 934,
+    "residual": -2
+  },
+  {
+    "year": 2016,
+    "item": "D1",
+    "credit": 702,
+    "debit": 565,
+    "net": 137,
+    "residual": 0
+  },
+  {
+    "year": 2016,
+    "item": "D4P",
+    "credit": 14762,
+    "debit": 14523,
+    "net": 241,
+    "residual": -2
+  },
+  {
+    "year": 2016,
+    "item": "D4O",
+    "credit": 832,
+    "debit": 276,
+    "net": 556,
+    "residual": 0
+  },
+  {
+    "year": 2016,
+    "item": "IN2",
+    "credit": 1410,
+    "debit": 4319,
+    "net": -2908,
+    "residual": -1
+  },
+  {
+    "year": 2016,
+    "item": "KA",
+    "credit": 190,
+    "debit": 16,
+    "net": 178,
+    "residual": -4
+  },
+  {
+    "year": 2017,
+    "item": "CA",
+    "credit": 103734,
+    "debit": 105205,
+    "net": -1472,
+    "residual": 1
+  },
+  {
+    "year": 2017,
+    "item": "GS",
+    "credit": 85760,
+    "debit": 84876,
+    "net": 884,
+    "residual": 0
+  },
+  {
+    "year": 2017,
+    "item": "G",
+    "credit": 59456,
+    "debit": 57803,
+    "net": 1653,
+    "residual": 0
+  },
+  {
+    "year": 2017,
+    "item": "S",
+    "credit": 26305,
+    "debit": 27073,
+    "net": -769,
+    "residual": 1
+  },
+  {
+    "year": 2017,
+    "item": "IN1",
+    "credit": 16446,
+    "debit": 16378,
+    "net": 66,
+    "residual": 2
+  },
+  {
+    "year": 2017,
+    "item": "D1",
+    "credit": 728,
+    "debit": 652,
+    "net": 76,
+    "residual": 0
+  },
+  {
+    "year": 2017,
+    "item": "D4P",
+    "credit": 14953,
+    "debit": 15429,
+    "net": -478,
+    "residual": 2
+  },
+  {
+    "year": 2017,
+    "item": "D4O",
+    "credit": 763,
+    "debit": 297,
+    "net": 466,
+    "residual": 0
+  },
+  {
+    "year": 2017,
+    "item": "IN2",
+    "credit": 1528,
+    "debit": 3952,
+    "net": -2424,
+    "residual": 0
+  },
+  {
+    "year": 2017,
+    "item": "KA",
+    "credit": 241,
+    "debit": 8,
+    "net": 233,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "CA",
+    "credit": 109957,
+    "debit": 113693,
+    "net": -3736,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "GS",
+    "credit": 90787,
+    "debit": 92747,
+    "net": -1961,
+    "residual": 1
+  },
+  {
+    "year": 2018,
+    "item": "G",
+    "credit": 62926,
+    "debit": 62492,
+    "net": 435,
+    "residual": -1
+  },
+  {
+    "year": 2018,
+    "item": "S",
+    "credit": 27862,
+    "debit": 30257,
+    "net": -2395,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "IN1",
+    "credit": 17560,
+    "debit": 16622,
+    "net": 937,
+    "residual": 1
+  },
+  {
+    "year": 2018,
+    "item": "D1",
+    "credit": 636,
+    "debit": 624,
+    "net": 12,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "D4P",
+    "credit": 16124,
+    "debit": 15767,
+    "net": 357,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "D4O",
+    "credit": 796,
+    "debit": 230,
+    "net": 566,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "IN2",
+    "credit": 1610,
+    "debit": 4323,
+    "net": -2713,
+    "residual": 0
+  },
+  {
+    "year": 2018,
+    "item": "KA",
+    "credit": 370,
+    "debit": 56,
+    "net": 317,
+    "residual": -3
+  },
+  {
+    "year": 2019,
+    "item": "CA",
+    "credit": 120658,
+    "debit": 120987,
+    "net": -329,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "GS",
+    "credit": 96883,
+    "debit": 95275,
+    "net": 1606,
+    "residual": 2
+  },
+  {
+    "year": 2019,
+    "item": "G",
+    "credit": 64928,
+    "debit": 62426,
+    "net": 2502,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "S",
+    "credit": 31955,
+    "debit": 32849,
+    "net": -894,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "IN1",
+    "credit": 22045,
+    "debit": 21197,
+    "net": 848,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "D1",
+    "credit": 676,
+    "debit": 638,
+    "net": 38,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "D4P",
+    "credit": 20609,
+    "debit": 20155,
+    "net": 453,
+    "residual": 1
+  },
+  {
+    "year": 2019,
+    "item": "D4O",
+    "credit": 760,
+    "debit": 403,
+    "net": 357,
+    "residual": 0
+  },
+  {
+    "year": 2019,
+    "item": "IN2",
+    "credit": 1732,
+    "debit": 4513,
+    "net": -2782,
+    "residual": 1
+  },
+  {
+    "year": 2019,
+    "item": "KA",
+    "credit": 364,
+    "debit": 104,
+    "net": 260,
+    "residual": 0
+  },
+  {
+    "year": 2020,
+    "item": "CA",
+    "credit": 106946,
+    "debit": 105945,
+    "net": 1000,
+    "residual": 1
+  },
+  {
+    "year": 2020,
+    "item": "GS",
+    "credit": 85606,
+    "debit": 85027,
+    "net": 578,
+    "residual": 1
+  },
+  {
+    "year": 2020,
+    "item": "G",
+    "credit": 58958,
+    "debit": 56039,
+    "net": 2917,
+    "residual": 2
+  },
+  {
+    "year": 2020,
+    "item": "S",
+    "credit": 26648,
+    "debit": 28989,
+    "net": -2340,
+    "residual": -1
+  },
+  {
+    "year": 2020,
+    "item": "IN1",
+    "credit": 19745,
+    "debit": 16147,
+    "net": 3597,
+    "residual": 1
+  },
+  {
+    "year": 2020,
+    "item": "D1",
+    "credit": 448,
+    "debit": 570,
+    "net": -123,
+    "residual": 1
+  },
+  {
+    "year": 2020,
+    "item": "D4P",
+    "credit": 18584,
+    "debit": 15170,
+    "net": 3416,
+    "residual": -2
+  },
+  {
+    "year": 2020,
+    "item": "D4O",
+    "credit": 712,
+    "debit": 409,
+    "net": 303,
+    "residual": 0
+  },
+  {
+    "year": 2020,
+    "item": "IN2",
+    "credit": 1594,
+    "debit": 4769,
+    "net": -3175,
+    "residual": 0
+  },
+  {
+    "year": 2020,
+    "item": "KA",
+    "credit": 364,
+    "debit": 144,
+    "net": 220,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "CA",
+    "credit": 124431,
+    "debit": 123608,
+    "net": 823,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "GS",
+    "credit": 99313,
+    "debit": 99176,
+    "net": 135,
+    "residual": 2
+  },
+  {
+    "year": 2021,
+    "item": "G",
+    "credit": 70237,
+    "debit": 68042,
+    "net": 2195,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "S",
+    "credit": 29076,
+    "debit": 31134,
+    "net": -2059,
+    "residual": 1
+  },
+  {
+    "year": 2021,
+    "item": "IN1",
+    "credit": 23389,
+    "debit": 19367,
+    "net": 4023,
+    "residual": -1
+  },
+  {
+    "year": 2021,
+    "item": "D1",
+    "credit": 488,
+    "debit": 589,
+    "net": -101,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "D4P",
+    "credit": 22054,
+    "debit": 18303,
+    "net": 3751,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "D4O",
+    "credit": 848,
+    "debit": 475,
+    "net": 373,
+    "residual": 0
+  },
+  {
+    "year": 2021,
+    "item": "IN2",
+    "credit": 1729,
+    "debit": 5066,
+    "net": -3336,
+    "residual": -1
+  },
+  {
+    "year": 2021,
+    "item": "KA",
+    "credit": 525,
+    "debit": 381,
+    "net": 144,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "CA",
+    "credit": 150094,
+    "debit": 156992,
+    "net": -6897,
+    "residual": -1
+  },
+  {
+    "year": 2022,
+    "item": "GS",
+    "credit": 122896,
+    "debit": 128665,
+    "net": -5768,
+    "residual": -1
+  },
+  {
+    "year": 2022,
+    "item": "G",
+    "credit": 88574,
+    "debit": 89272,
+    "net": -698,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "S",
+    "credit": 34322,
+    "debit": 39392,
+    "net": -5070,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "IN1",
+    "credit": 25251,
+    "debit": 22886,
+    "net": 2365,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "D1",
+    "credit": 552,
+    "debit": 690,
+    "net": -138,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "D4P",
+    "credit": 23875,
+    "debit": 21578,
+    "net": 2299,
+    "residual": -2
+  },
+  {
+    "year": 2022,
+    "item": "D4O",
+    "credit": 824,
+    "debit": 617,
+    "net": 207,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "IN2",
+    "credit": 1947,
+    "debit": 5440,
+    "net": -3493,
+    "residual": 0
+  },
+  {
+    "year": 2022,
+    "item": "KA",
+    "credit": 628,
+    "debit": 663,
+    "net": -35,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "CA",
+    "credit": 148351,
+    "debit": 151122,
+    "net": -2771,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "GS",
+    "credit": 116881,
+    "debit": 117089,
+    "net": -209,
+    "residual": 1
+  },
+  {
+    "year": 2023,
+    "item": "G",
+    "credit": 82759,
+    "debit": 74847,
+    "net": 7912,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "S",
+    "credit": 34121,
+    "debit": 42243,
+    "net": -8121,
+    "residual": -1
+  },
+  {
+    "year": 2023,
+    "item": "IN1",
+    "credit": 29141,
+    "debit": 28589,
+    "net": 552,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "D1",
+    "credit": 616,
+    "debit": 693,
+    "net": -78,
+    "residual": 1
+  },
+  {
+    "year": 2023,
+    "item": "D4P",
+    "credit": 27913,
+    "debit": 27426,
+    "net": 486,
+    "residual": 1
+  },
+  {
+    "year": 2023,
+    "item": "D4O",
+    "credit": 612,
+    "debit": 468,
+    "net": 144,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "IN2",
+    "credit": 2329,
+    "debit": 5443,
+    "net": -3114,
+    "residual": 0
+  },
+  {
+    "year": 2023,
+    "item": "KA",
+    "credit": 751,
+    "debit": 749,
+    "net": 2,
+    "residual": 0
+  },
+  {
+    "year": 2024,
+    "item": "CA",
+    "credit": 147915,
+    "debit": 149441,
+    "net": -1527,
+    "residual": 1
+  },
+  {
+    "year": 2024,
+    "item": "GS",
+    "credit": 114824,
+    "debit": 114533,
+    "net": 291,
+    "residual": 0
+  },
+  {
+    "year": 2024,
+    "item": "G",
+    "credit": 76415,
+    "debit": 70641,
+    "net": 5773,
+    "residual": 1
+  },
+  {
+    "year": 2024,
+    "item": "S",
+    "credit": 38408,
+    "debit": 43892,
+    "net": -5483,
+    "residual": -1
+  },
+  {
+    "year": 2024,
+    "item": "IN1",
+    "credit": 30332,
+    "debit": 30177,
+    "net": 156,
+    "residual": -1
+  },
+  {
+    "year": 2024,
+    "item": "D1",
+    "credit": 700,
+    "debit": 750,
+    "net": -50,
+    "residual": 0
+  },
+  {
+    "year": 2024,
+    "item": "D4P",
+    "credit": 28896,
+    "debit": 29245,
+    "net": -349,
+    "residual": 0
+  },
+  {
+    "year": 2024,
+    "item": "D4O",
+    "credit": 740,
+    "debit": 183,
+    "net": 557,
+    "residual": 0
+  },
+  {
+    "year": 2024,
+    "item": "IN2",
+    "credit": 2759,
+    "debit": 4730,
+    "net": -1973,
+    "residual": 2
+  },
+  {
+    "year": 2024,
+    "item": "KA",
+    "credit": 768,
+    "debit": 452,
+    "net": 316,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "CA",
+    "credit": 153896,
+    "debit": 150974,
+    "net": 2922,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "GS",
+    "credit": 120741,
+    "debit": 116499,
+    "net": 4241,
+    "residual": 1
+  },
+  {
+    "year": 2025,
+    "item": "G",
+    "credit": 80889,
+    "debit": 72224,
+    "net": 8665,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "S",
+    "credit": 39852,
+    "debit": 44276,
+    "net": -4424,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "IN1",
+    "credit": 30131,
+    "debit": 29634,
+    "net": 497,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "D1",
+    "credit": 700,
+    "debit": 850,
+    "net": -150,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "D4P",
+    "credit": 28670,
+    "debit": 28596,
+    "net": 75,
+    "residual": -1
+  },
+  {
+    "year": 2025,
+    "item": "D4O",
+    "credit": 760,
+    "debit": 189,
+    "net": 571,
+    "residual": 0
+  },
+  {
+    "year": 2025,
+    "item": "IN2",
+    "credit": 3025,
+    "debit": 4839,
+    "net": -1815,
+    "residual": 1
+  },
+  {
+    "year": 2025,
+    "item": "KA",
+    "credit": 881,
+    "debit": 423,
+    "net": 457,
+    "residual": 1
+  }
+]

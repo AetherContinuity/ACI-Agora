@@ -105,3 +105,6 @@ DECISIONS.md:n H6-priorisointi, commit 096b0a87a4232192f486acfac9bd45cb48eac15d.
 
 ## 12.12.2026 — viimeisin käyttäjän rajaus
 Nykytilanne ensisijainen, historia vertailuaineisto. DECISIONS.md commit 3f01c9c92afe9b841d7813223ae59a50fd0ab568. V0.2 §6:n historiallinen jatkopolku väistyy tämän rajauksen tieltä. Seuraava: nykyisten voimavarojen, velvoitteiden, uudistumistarpeiden ja reagoinnin näyttökatselmus olemassa olevista aineistoista. Ei uutta historiallista lähdehakua. Tikka-katselmuksen tiivistelmä tallennettu päätöslokiin, ei sanatarkkaa kopiota.
+
+## 12.12.2026 — nykytilanteen lähtökuva ja tallennus
+[research/current-baseline-2026.md](research/current-baseline-2026.md) luotu ja täydennetty, viimeisin tutkimuscommit 2465482fc45f91f56581b09c3c43e62584f932a3. Käyttäjä edellyttää tutkimuksen tallennuksen ylläpitoa työn rinnalla. Seuraava: olemassa olevien aineistojen sidotut velvoitteet ja uudistumistarpeet; nimellinen NDP/NNI/B6N ja täsmäytysjäännökset edelleen avoimia. Päivitä tutkimustulos, lähdeviite, rajat ja handover työvaiheittain; varmista takaisinluvulla. Ei rinnakkaista mallia.

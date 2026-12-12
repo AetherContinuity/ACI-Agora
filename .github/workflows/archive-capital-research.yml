@@ -12,40 +12,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: municipal-accounts-complete
-          run-id: 48588932659
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/municipal/municipal-accounts-complete
-      - uses: actions/download-artifact@v4
-        with:
-          name: municipal-mapped
-          run-id: 48591237846
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/municipal/municipal-mapped
-      - name: Inventory municipal building data and archive
+      - name: Extract building concept coverage
         run: |
           python - <<'PY'
-          import pathlib,json,hashlib,re
+          import csv,json,pathlib,re,collections
           root=pathlib.Path('research-archive/2026-12-12/municipal')
-          files=sorted(f for f in root.rglob('*') if f.is_file() and f.name not in ('archive-sha256.json','building-inventory.json'))
-          assert files
-          hashes={str(f.relative_to(root)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files}
-          (root/'archive-sha256.json').write_text(json.dumps(hashes,indent=2))
-          pattern=re.compile(r'rakennus|kiinteist|huoneisto|toimitila|neliö|sisäilma|kunnossapito|pinta.ala|floor.area|building',re.I)
-          hits=[]
-          for f in files:
-              if f.suffix.lower() not in ('.csv','.json','.txt','.xml','.tsv','.md'): continue
-              s=f.read_text(encoding='utf-8-sig',errors='replace')
-              matches=list(pattern.finditer(s))
-              if matches:
-                  hits.append({'file':str(f.relative_to(root)),'count':len(matches),'examples':[s[max(0,m.start()-80):m.end()+100] for m in matches[:12]]})
-          (root/'building-inventory.json').write_text(json.dumps({'source_runs':[48588932659,48591237846],'files':len(files),'matches':hits},ensure_ascii=False,indent=2))
-          print('INVENTORY',len(files),'files',len(hits),'matching files')
+          groups=collections.defaultdict(list)
+          with (root/'municipal-mapped/accounts.csv').open(encoding='utf-8-sig',newline='') as f:
+              for r in csv.DictReader(f):
+                  for d in json.loads(r['dimension_json'] or '[]') or []:
+                      label=d.get('tunnusluku') or ''
+                      if not re.search(r'rakennus|kiinteist|huoneisto|toimitila|neliö|sisäilma|kunnossapito|pinta.ala',label,re.I): continue
+                      key=(label,r['report'],r['section'],d.get('tehtava') or '',d.get('palvelu') or '')
+                      groups[key].append({k:r[k] for k in ('area','year','code','taxonomy','value','mapping_status')})
+          out=[{'label':k[0],'report':k[1],'section':k[2],'period':k[3],'service':k[4],'rows':v} for k,v in sorted(groups.items())]
+          (root/'building-concepts.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          print('CONCEPT GROUPS',len(out))
+          for x in out:
+              print('COVERAGE',x['label'],x['report'],x['period'],len(x['rows']),sorted({r['year'] for r in x['rows']}),sorted({r['area'] for r in x['rows']}))
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research-archive/2026-12-12/municipal
-          git diff --cached --quiet || git commit -m "Archive municipal raw data and screen building concepts"
+          git add research-archive/2026-12-12/municipal/building-concepts.json
+          git diff --cached --quiet || git commit -m "Extract municipal building concept coverage"
           git push origin HEAD

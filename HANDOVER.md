@@ -108,3 +108,6 @@ Nykytilanne ensisijainen, historia vertailuaineisto. DECISIONS.md commit 3f01c9c
 
 ## 12.12.2026 — nykytilanteen lähtökuva ja tallennus
 [research/current-baseline-2026.md](research/current-baseline-2026.md) luotu ja täydennetty, viimeisin tutkimuscommit 2465482fc45f91f56581b09c3c43e62584f932a3. Käyttäjä edellyttää tutkimuksen tallennuksen ylläpitoa työn rinnalla. Seuraava: olemassa olevien aineistojen sidotut velvoitteet ja uudistumistarpeet; nimellinen NDP/NNI/B6N ja täsmäytysjäännökset edelleen avoimia. Päivitä tutkimustulos, lähdeviite, rajat ja handover työvaiheittain; varmista takaisinluvulla. Ei rinnakkaista mallia.
+
+## 12.12.2026 — velvoitteiden katselmus
+Puolustuksen aiempi näyttö koottu research/current-baseline-2026.md:hen. Seuraava: velanhoito, erääntymiset ja velkakäsitteiden rajaus olemassa olevista repoista. Ei tulkita sektorivelka-arkistoa EDP-velaksi ilman metatietoja. F35-ristiriita avoin.

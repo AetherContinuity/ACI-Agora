@@ -36,3 +36,6 @@ VM 9.9.2026, SRV Q3 2026, YIT Q3 2026 ja 21.7.2026 sopimustiedote; URL:t ja raja
 
 ## 12.12.2026 — työttömyys
 KEHA lokakuu 2026, Itä-Suomen elinvoimakeskus Pohjois-Savo s.11, Tilastokeskus työvoimatutkimus lokakuu 2026. URL:t ja rajaukset research/current-baseline-2026.md; pysyvä arkistointi avoin.
+
+## 12.12.2026 — kuntien etuusvastuu
+Kela työttömyysturvatilasto 2025 taulukot 14–15 ja KEHA tammi–elokuu 2026 s42 tarkistettu verkkolähteistä; URL:t current-baseline-2026.md. Sotkanet 6419 tunnistettu, kuntaluvut ja pysyvä arkistointi avoimia.

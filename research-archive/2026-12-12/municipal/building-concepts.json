@@ -1,1 +1,251 @@
-[]
+[
+  {
+    "label": "Rakennukset",
+    "report": "KKOTR",
+    "section": "kk-t03",
+    "period": "Päättyneen tilikauden lopussa",
+    "service": "",
+    "rows": [
+      {
+        "area": "297",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "1036010369.20",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "297",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "917872810.37",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "297",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "735822116.71",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "297",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "769084949.17",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "297",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "756033994.67",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "749",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "111347857.22",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "749",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "117552020.71",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "749",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "89801740.39",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "749",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "94349229.25",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "749",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "91755590.93",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "140",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "120364029.84",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "140",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "125909803.60",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "140",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "150220658.05",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "140",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "146567326.93",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "140",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "140981171.40",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "925",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "33902852.15",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "925",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "34757285.88",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "925",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "27689526.49",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "925",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "26173344.78",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "925",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "21810837.79",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "263",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "48164244.13",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "263",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "46353305.31",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "263",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "31054199.41",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "263",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "28478040.24",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "263",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "26073624.25",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "402",
+        "year": "2021",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "62744817.63",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "402",
+        "year": "2022",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "67081192.01",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "402",
+        "year": "2023",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "52125568.69",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "402",
+        "year": "2024",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "48759789.69",
+        "mapping_status": "matched"
+      },
+      {
+        "area": "402",
+        "year": "2025",
+        "code": "1625",
+        "taxonomy": "jhs-2019-01/2020-01-07",
+        "value": "46335908.30",
+        "mapping_status": "matched"
+      }
+    ]
+  }
+]

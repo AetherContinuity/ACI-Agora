@@ -120,3 +120,6 @@ Nykytilanteen lähtökuva täydennetty v0.1 §20 ja CN-028:n perusteella. Fyysis
 
 ## 12.12.2026 — infrastruktuurin lähdetäydennys
 Nykytilanne, aineistorekisteri ja tutkimusloki päivitetty. Väylävirasto 35/2026, VVY 2020 ja HE40/2025. Seuraava: rakentamisen kapasiteetin siirrettävyys olemassa olevista työpanos- ja toimialatiedoista; PDF-arkistointi avoin.
+
+## 12.12.2026 — kapasiteetin liikkuvuus
+RT/VM lähdetäydennys tallennettu nykytilanteen lähtökuvaan, rekisteriin ja lokiin. Seuraava: rakentamisen alatoimialojen työpanos ja yrityskanta, siirtymät vs poistuma. Ei oleteta ulkomaalaisten poistuneen Suomesta kansalaisuuden perusteella.

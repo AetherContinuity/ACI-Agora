@@ -6358,3 +6358,6 @@ Kuntakonsernien rakennusten tasearvot eivät mittaa korjausvelkaa. CN-028 tarkas
 
 ## 12.12.2026 — fyysinen infrastruktuuri
 Rajattu lähdetäydennys: väyläkorjausvelka 2025 4278 M€, vesihuollon investointitarvearvio 777 M€/v. Varanto ja virta erotettu. H6:n kapasiteettisiirtymä avoin.
+
+## 12.12.2026 — kapasiteetin liikkuvuus
+Käyttäjän alihankinta- ja kansainvälisen työvoiman huomio täydennetty RT:n ja VM:n aineistolla. Työtuntien lasku ei osoita vapaata kapasiteettia; H6:n siirrettävyys testattava. Ei uutta moduulia.

@@ -9,7 +9,10 @@
       "sha256": "357e6b709541dbf3dae89f2412cf5aeff675a9b8da4979194fccd85bc7342218",
       "member": "capital-structure.csv",
       "member_bytes": 164386,
-      "status": "downloaded and digest verified; payload not yet committed"
+      "status": "archived; Git blob matches main on readback",
+      "archive_path": "research-archive/2026-12-12/github-actions-artifact-16499323126.zip",
+      "git_blob_sha": "3d06f2f68a74c402d4e69d9df94463af0144610a",
+      "archive_commit": "6d83d9b306aa912c095b9f883e196bf85c1a2632"
     },
     {
       "name": "worked hours",

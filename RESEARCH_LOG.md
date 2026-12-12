@@ -6370,3 +6370,6 @@ SM-023 §08:n ennusteet ja hankintarakenneskenaariot erotettu toteutuneesta kapa
 
 ## 12.12.2026 — kysynnän uudelleenkohdentuminen
 VM:n suhdannearvio ja SRV/YIT Q3 vahvistavat datakeskuskysynnän kasvun ja yritystason liiketoiminnan kohdentumisen. Ei näyttöä yksilöidystä työvoimasiirtymästä tai syrjäytymisestä.
+
+## 12.12.2026 — nykytilanteen välikatselmus
+Synteesi lisätty nykytilanteen tutkimustiedostoon. VM 2026:34 tiivistelmä ja TEM 2026:34 otteet tarkistettu; ennusteet erotettu toteumista. H6 ja vaihtoehtoinen mekanismi avoimia.

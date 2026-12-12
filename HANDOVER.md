@@ -132,3 +132,6 @@ SM-023 §08 poimittu nykytilanteen lähtökuvaan. Googlen 2027–28 arvio ei tot
 
 ## 12.12.2026 — Q3-vastakoe
 Nykytilanne täydennetty VM/SRV/YIT alkuperäislähdeotteilla. Kysyntärakenteen muutos tuettu, H6:n resurssisiirtymä avoin. Seuraava: yhteenveto nykytilanteen näytöstä, ei laajaa yritysinventaariota.
+
+## 12.12.2026 — nykytilanteen välikatselmus valmis
+research/current-baseline-2026.md sisältää synteesin. Seuraava: miten tunnistettu uudistamistarve muuttuu rahoitetuksi päätökseksi ja toteutukseksi; olemassa olevat tapaukset ensin. Väestö ja energia vielä katselmoimatta. Ei laajaa yritysinventaariota eikä uutta mallia.

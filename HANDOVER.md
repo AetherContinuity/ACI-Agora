@@ -114,3 +114,6 @@ Puolustuksen aiempi näyttö koottu research/current-baseline-2026.md:hen. Seura
 
 ## 12.12.2026 — velanhoito
 Nykytilanteen lähtökuva täydennetty WP-017/SM-016-aineistolla. Erääntymisprofiili ja 2026 korkototeuma avoimia. Seuraava: infrastruktuurin uudistamistarpeet olemassa olevasta ACI-korpuksesta; ei summata ehdollisia vastuita velkaan.
+
+## 12.12.2026 — infrastruktuuri
+Nykytilanteen lähtökuva täydennetty v0.1 §20 ja CN-028:n perusteella. Fyysiset kunto- ja uusimistarpeet avoimia; seuraavaksi etsi olemassa olevista repoista niiden alkuperäisaineistot. Ei uutta korjausvelka-arviota.

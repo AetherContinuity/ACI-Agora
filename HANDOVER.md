@@ -123,3 +123,6 @@ Nykytilanne, aineistorekisteri ja tutkimusloki päivitetty. Väylävirasto 35/20
 
 ## 12.12.2026 — kapasiteetin liikkuvuus
 RT/VM lähdetäydennys tallennettu nykytilanteen lähtökuvaan, rekisteriin ja lokiin. Seuraava: rakentamisen alatoimialojen työpanos ja yrityskanta, siirtymät vs poistuma. Ei oleteta ulkomaalaisten poistuneen Suomesta kansalaisuuden perusteella.
+
+## 12.12.2026 — seuraava kapasiteettikoe
+Tutki olemassa olevista repoista toteutuneen datakeskusrakentamisen ja muun rakentamisen kysyntä sekä alihankintaketjujen siirtymä. Käyttäjän havainto painopisteen muutoksesta tallennettu. Ei oleteta vapautunutta kapasiteettia eikä syrjäytymistä.

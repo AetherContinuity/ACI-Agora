@@ -60,3 +60,34 @@ Energia ja FDI arkistoitu ajossa 48887277935, branch commit b6bf1e7. FDI-kannan 
 
 ### 12.12.2026 jatko
 Konsernivelka 48888324561, sektorivelka 48889887297, ulkomainen varallisuusasema 48890676186 onnistuneet; havainnot ja rinnakkaistarkastelu RESEARCH_LOG.md. Seuraavaksi 12gj:n transaktiot, arvonmuutokset ja muut muutokset, vuositaseen täsmäytys. Arkistoi myös gross-primary-income, group-debt, sector-debt, external-balance aiemmalla arkistotyönkululla. Älä tulkitse varallisuuskannan kasvua sijoitusvirraksi tai syy-yhteydeksi.
+
+
+## Vahdinvaihto — 12.12.2026, uusin ensisijainen jatkopiste
+Tämä osio ohittaa aiempien jatkopisteiden vanhentuneet työjonot, ei poista tutkimushistoriaa. Käyttäjä pyysi vähentämään keskeneräistä työtä ja varmistamaan vahdinvaihdon sovelluksen toistuvien virheilmoitusten vuoksi. Virheen syytä ei tunneta.
+
+### Lue ensin
+- main: RESEARCH_SYNTHESIS_2026-12-12.md (§11–19), RESEARCH_LOG.md tarvittaessa, DATA_REGISTER.md.
+- tutkimushaara experiment/pt-metadata-20261211: research-archive/2026-12-12/source-runs.json ja municipal/building-inventory.json.
+- Älä aloita uutta inventaariota tai moduulia. Tarkista lähteet ja toteuta seuraava rajattu työ.
+
+### Varmennettu tila
+- Reaalinen pääomakanta 2008–2025 +21,8 %, reaalinen NDP +0,6 %. Koe 1, 2a ja 2b laskettu; syyt avoimia. C ei ole tilastollinen jäännös eikä automaattinen luokitus.
+- Rahoitusarkisto: ajo 48951645928 success, push be187a8, 11 aineistoa, 61 alkuperäistä tiedostoa + 11 tarkistelistaa + lähderekisteri = 73 tiedostoa. Lähderekisteri luettu reposta. Alkuperäisten manifestien vastaavuus vielä tarkastamatta. Konsernirahoitusajo 48945200781 success, tuloslokia ei vielä analysoitu; aineisto ei yksin tunnista konsernin sisäisiä lainoja.
+- Kuntatalous: ajo 48951775433 success. Arkisto tutkimushaarassa research-archive/2026-12-12/municipal. Lähdeajot 48588932659 (municipal-accounts-complete, 90 raporttia) ja 48591237846 (municipal-mapped). building-inventory.json luettu: 94 tiedostoa, 7 hakusanaosumia sisältävää tiedostoa. Seulonta ei osoita kattavuutta. Raakaraportit sisältävät koodeja, joten sanahaku yksin ei riitä.
+- municipal-mapped/accounts.csv: 32 hakusanaosumaa, mm. Rakennukset / Buildings. Koko CSV:n hakuyritys ei palauttanut näkyvää tulosta ennen käyttäjän virheilmoitusta. Älä väitä tarkastaneesi sitä.
+- Lapinlahti 402-2025-KKTR.json: kommentti "Arvo OK. Lapinlahden kunta on myynyt tytäryhtiölleen sotekiinteistöt lainarahalla." Kommentti ei vielä osoita kauppahintaa, rahoittajaa tai konsernin nettovaikutusta. 402-2021-KKOTR.json: kommentti tytäryhteisön kiinteistön alaskirjauksesta. Ei oletusta samasta kiinteistöstä.
+- Kiuruvesi §18: alustava kouluverkkotapaus, ei toteutuneen investoinnin jälkiarviointi. §19 ennakkokirjaus, commit 3f12128: tekninen vs toteutunut käyttöikä, viisi kustannuserää erikseen, ei kaksoislaskentaa, kysynnän ja teknisen vaurion erottelu. Alkuperäiset kuntotutkimukset tarkastamatta.
+
+### Seuraava tehtävä (P1)
+1. Lue accounts.csv rajatuissa osissa tai käytä olemassa olevaa Actions-työnkulkua tuottamaan pieni yhteenveto CSV:n sarakkeista, rakennuskäsitteiden koodeista, yksiköistä, raportointikokonaisuuksista ja kunta-vuosi-kattavuudesta. Älä nouda koko suurta tiedostoa keskusteluun. Selvitä myös koodien avulla alkuperäisten 90 raportin sisältö. Erota tasearvo, investoinnit, pinta-ala, ylläpito, käyttöaste ja kunta/konserni.
+2. Selvitä mitä voidaan laskea kuudelle kunnalle (Kuopio, Siilinjärvi, Iisalmi, Vieremä, Kiuruvesi, Lapinlahti). Alkuperäinen 2009–2024 paneeli säilyy; lyhyempi aineistokattavuus ilmoitetaan. Sote 2023 ja TE 2025 katkokset.
+3. Lapinlahden kiinteistökaupan alkuperäiset päätökset ja tilinpäätökset; Kiuruveden kuntotutkimukset ja investointipäätökset. Vasta sitten laskenta ja tulosten kirjaus synteesiin. Ei C-luokitusta ilman realistista vaihtoehtoa ja näyttöä vältettävissä olleesta menetyksestä.
+
+### Muu työjono
+P2 Koe 3 Länsirata (§17): alkuperäisten lähteiden varmennus, Veikkolan rajaus, H/K vs BKT vs fiskaalinen nettovaikutus, takausvaltuus vs myönnetty takaus, EDP vs budjetti. OGAS3 traces/lansirata-trace-2026-09-07.json luettu, sen lähteitä ei vielä uudelleen varmennettu.
+P3 Yara/GrowHow ja tytäryhtiötalous: OGAS3 traces/kronikka-paattyneet-2026-09-16.json vielä lukematta; yritysten tilinpäätösluvut varmennettava alkuperäisistä PDF:istä. Myös aiemmin raportoidut Pyhäjoen ja puolustusmenojen luvut vaativat alkuperäislähteiden tarkistuksen. Älä toista niitä varmennettuina.
+P4 Agora v0.2: kokoa tulokset ja vastanäyttö, ei ennen aineistotarkastusta. Arkistojen yhdistäminen mainiin erillisen katselmoinnin jälkeen.
+Muut ACI-linjat (Satama S2, WEM, HEM, SM-024, AMOC, SEFI-R, Tikka/CORVUS) eivät ole tämän vahdinvaihdon aktiivinen työjono; niiden live-tilaa ei tarkastettu.
+
+### Protokolla
+Repo on pysyvä muisti. Pienet työvaiheet, tarkista tulos ennen onnistumisväitettä, kirjaa lähde, ajotunniste, commit, rajaukset ja seuraava konkreettinen tehtävä. Erottele havainto, tulkinta, hypoteesi ja varmennus. Päivitä HANDOVER.md työvaiheen päättyessä. Ei uusia tutkimuslinjoja ilman käyttäjän päätöstä. Emme etsi syyllisiä vaan ymmärrämme systeemin toimintaa.

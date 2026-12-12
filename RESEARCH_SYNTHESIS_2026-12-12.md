@@ -86,3 +86,6 @@ StatFin 15ac, ajo 48936691734, RESEARCH_LOG.md. Käyvin hinnoin M€, S1. CFC ei
 | 2025 | 61739 | 57326 | 4413 | 92.9 |
 
 2008–25 suhde 73,2→92,9 %. 2015 jo 88,4 %, 2019 77,8 %, 2022 79,4 %: kehitys ei monotoninen. 2022–25 nettoinvestointien laskusta 83,6 % liittyy asuinrakennuksiin (aiempi 15af-koe); vastanäyttö yksinkertaiselle pakollisten menojen syrjäytysselitykselle. Reaalinen 15a9 vertailu 2008/2025 brutto/kuluminen 1,348/1,060 tukee suunnan havaintoa. T1–T5 edelleen avoimia; havainto osoittaa marginaalin kaventumisen, ei jonomekanismia. Ei uutta aineistohakua.
+
+## 12. Koe 2b — ennakkokirjaus
+12.12.2026. Aiemmin tunnetun aineiston jatkoanalyysi, ei sokkoennuste. StatFin 15af, ajo 48742040083. Erotetaan asuinrakennukset ja muu kiinteä pääoma. Lasketaan nettoinvestointi yhteensä miinus asuinrakennukset vuosina 2022 ja 2025 sekä muutos; jos bruttoerittely saatavilla, myös netto/brutto. Muu nettoinvestointi ennallaan tukee asuntosykliselitystä, lasku osoittaa laajempaa kaventumista, kasvu osoittaa muun pääoman vahvistumista nettoinvestointimielessä. Ei kausaalista näyttöä A/B/C-jonosta. Nimelliset luvut, ei reaalivertailu. Ei uutta aineistohakua.

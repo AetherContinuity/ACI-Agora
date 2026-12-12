@@ -6361,3 +6361,6 @@ Rajattu lähdetäydennys: väyläkorjausvelka 2025 4278 M€, vesihuollon invest
 
 ## 12.12.2026 — kapasiteetin liikkuvuus
 Käyttäjän alihankinta- ja kansainvälisen työvoiman huomio täydennetty RT:n ja VM:n aineistolla. Työtuntien lasku ei osoita vapaata kapasiteettia; H6:n siirrettävyys testattava. Ei uutta moduulia.
+
+## 12.12.2026 — rakentamisen painopiste
+Käyttäjän havainto asuin/toimitilarakentamisesta datakeskuksiin siirtymisestä kirjattu mahdolliseksi H6-vastanäytöksi. Toteutunut kapasiteettisiirtymä ja sen määrä avoimia.

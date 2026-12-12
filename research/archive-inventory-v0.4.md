@@ -1,0 +1,6 @@
+# Pysyvän arkiston inventaario — 12.12.2026
+GitHub tree luettu haarasta experiment/pt-metadata-20261211, recursive, truncated=false. research-archive/ sisältää 199 blobia.
+- 2026-12-11: energy-trade 8, industry-capital 8, national-fdi 5, real-capital 8.
+- 2026-12-12: bop-crosscheck 11, corporate-finance 6, domestic-saving 6, external-balance 6, external-reconciliation 7, fund-allocation 6, gross-primary-income 6, group-debt 6, household-finance 6, intercompany-finance 6, municipal 97, sector-debt 6, source-runs.json 1.
+source-runs.json luettu: gross-primary-income 48888049278, group-debt 48888324561, sector-debt 48889887297, external-balance 48890676186, external-reconciliation 48935602453, bop-crosscheck 48935972116, domestic-saving 48936691734, household-finance 48938246509, fund-allocation 48940936763, corporate-finance 48943309890, intercompany-finance 48945200781.
+Tämä osoittaa tiedostojen olemassaolon Git-haarassa, ei kaikkien sisältöä, SHA256-täsmäystä tai täydellistä kattavuutta. Katselmoijien arkistointihuoli on osittain vanhentunut, mutta jäljellä oleva aukko on inventoitava väitekohtaisesti. Erityisesti työtunnit (NKT 48489461670), nettoinvestointien ajo 48742040083, hajotelma ja kuntatalouden semanttinen vertailu tarkistettava. Ei uutta ulkoista aineistohakua. Arkistohaaran säilyminen varmistettava ennen vaihepäätöstä.

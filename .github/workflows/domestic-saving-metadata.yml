@@ -1,0 +1,34 @@
+name: Domestic saving metadata
+on:
+  push:
+    branches: [experiment/pt-metadata-20261211]
+    paths: [.github/workflows/domestic-saving-metadata.yml]
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib
+          p=pathlib.Path('domestic-saving-metadata');p.mkdir()
+          base='https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/'
+          for group in ['ntp','rtp']:
+              raw=urllib.request.urlopen(base+group,timeout=60).read()
+              (p/(group+'-catalog.json')).write_bytes(raw)
+              print('CATALOG',group,raw.decode())
+              for item in json.loads(raw):
+                  if item.get('type')!='t': continue
+                  name=item['id']
+                  if group=='ntp' and not any(k in item.get('text','').lower() for k in ['sektor','tulo','pääoma']): continue
+                  raw=urllib.request.urlopen(base+group+'/'+name,timeout=60).read()
+                  (p/(group+'-'+name+'.json')).write_bytes(raw)
+                  d=json.loads(raw)
+                  print('META',group,name,json.dumps(d,ensure_ascii=False))
+          (p/'manifest.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in p.iterdir()},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: domestic-saving-metadata
+          path: domestic-saving-metadata

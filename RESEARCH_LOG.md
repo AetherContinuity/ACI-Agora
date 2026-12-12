@@ -6349,3 +6349,6 @@ Prior conversation research recovered from 2025-05-07 (Finnish Corporate Transac
 
 ## 12.12.2026 — sidotut velvoitteet
 Nykytilanteen lähtökuvaan lisätty v0.1 §8–9 puolustusmenojen toteumat ja resurssitarve erillisinä. F35-ristiriita säilyy avoimena. Velka-arkiston rajaus tarkistettava ennen käyttöä. Ei uutta ulkoista hakua.
+
+## 12.12.2026 — velanhoidon korpuspoiminta
+WP-017:n velka-aineisto ja SM-016:n korko-, takaus- ja verkkoinvestointiluvut koottu nykytilanteen lähtökuvaan. Erota velka, korkovirta, ehdollinen vastuu ja yhtiön investointiohjelma. Ei uutta ulkoista hakua.

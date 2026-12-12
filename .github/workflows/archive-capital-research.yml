@@ -22,11 +22,12 @@ jobs:
               for r in csv.DictReader(f):
                   for d in json.loads(r['dimension_json'] or '[]') or []:
                       label=d.get('tunnusluku') or ''
-                      if not re.search(r'rakennus|kiinteist|huoneisto|toimitila|neliö|sisäilma|kunnossapito|pinta.ala',label,re.I): continue
+                      if not re.search(r'rakennu|kiinteist|huoneisto|toimitila|neliö|sisäilma|kunnossapito|pinta.ala|building',label+' '+str(d.get('tunnusluku_en') or ''),re.I): continue
                       key=(label,r['report'],r['section'],d.get('tehtava') or '',d.get('palvelu') or '')
                       groups[key].append({k:r[k] for k in ('area','year','code','taxonomy','value','mapping_status')})
           out=[{'label':k[0],'report':k[1],'section':k[2],'period':k[3],'service':k[4],'rows':v} for k,v in sorted(groups.items())]
           (root/'building-concepts.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          assert out, 'No building concepts extracted despite prior keyword hits'
           print('CONCEPT GROUPS',len(out))
           for x in out:
               print('COVERAGE',x['label'],x['report'],x['period'],len(x['rows']),sorted({r['year'] for r in x['rows']}),sorted({r['area'] for r in x['rows']}))

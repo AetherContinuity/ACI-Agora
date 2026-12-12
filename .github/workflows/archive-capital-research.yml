@@ -14,87 +14,38 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: gross-primary-income
-          run-id: 48888049278
+          name: municipal-accounts-complete
+          run-id: 48588932659
           github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/gross-primary-income
+          path: research-archive/2026-12-12/municipal/municipal-accounts-complete
       - uses: actions/download-artifact@v4
         with:
-          name: group-debt
-          run-id: 48888324561
+          name: municipal-mapped
+          run-id: 48591237846
           github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/group-debt
-      - uses: actions/download-artifact@v4
-        with:
-          name: sector-debt
-          run-id: 48889887297
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/sector-debt
-      - uses: actions/download-artifact@v4
-        with:
-          name: external-balance
-          run-id: 48890676186
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/external-balance
-      - uses: actions/download-artifact@v4
-        with:
-          name: external-reconciliation
-          run-id: 48935602453
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/external-reconciliation
-      - uses: actions/download-artifact@v4
-        with:
-          name: bop-crosscheck
-          run-id: 48935972116
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/bop-crosscheck
-      - uses: actions/download-artifact@v4
-        with:
-          name: domestic-saving
-          run-id: 48936691734
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/domestic-saving
-      - uses: actions/download-artifact@v4
-        with:
-          name: household-finance
-          run-id: 48938246509
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/household-finance
-      - uses: actions/download-artifact@v4
-        with:
-          name: fund-allocation
-          run-id: 48940936763
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/fund-allocation
-      - uses: actions/download-artifact@v4
-        with:
-          name: corporate-finance
-          run-id: 48943309890
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/corporate-finance
-      - uses: actions/download-artifact@v4
-        with:
-          name: intercompany-finance
-          run-id: 48945200781
-          github-token: ${{ github.token }}
-          path: research-archive/2026-12-12/intercompany-finance
-      - name: Hash and archive
+          path: research-archive/2026-12-12/municipal/municipal-mapped
+      - name: Inventory municipal building data and archive
         run: |
           python - <<'PY'
-          import pathlib,json,hashlib
-          root=pathlib.Path('research-archive/2026-12-12')
-          expected=["gross-primary-income","group-debt","sector-debt","external-balance","external-reconciliation","bop-crosscheck","domestic-saving","household-finance","fund-allocation","corporate-finance","intercompany-finance"]
-          for name in expected:
-              p=root/name
-              files=[f for f in p.rglob('*') if f.is_file() and f.name!='archive-sha256.json']
-              assert files,p
-              hashes={str(f.relative_to(p)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(files)}
-              (p/'archive-sha256.json').write_text(json.dumps(hashes,indent=2)+'\n')
-              print('ARCHIVED FILE HASHES',name,len(files))
-          (root/'source-runs.json').write_text(json.dumps({"gross-primary-income":48888049278,"group-debt":48888324561,"sector-debt":48889887297,"external-balance":48890676186,"external-reconciliation":48935602453,"bop-crosscheck":48935972116,"domestic-saving":48936691734,"household-finance":48938246509,"fund-allocation":48940936763,"corporate-finance":48943309890,"intercompany-finance":48945200781},indent=2)+'\n')
+          import pathlib,json,hashlib,re
+          root=pathlib.Path('research-archive/2026-12-12/municipal')
+          files=sorted(f for f in root.rglob('*') if f.is_file() and f.name not in ('archive-sha256.json','building-inventory.json'))
+          assert files
+          hashes={str(f.relative_to(root)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files}
+          (root/'archive-sha256.json').write_text(json.dumps(hashes,indent=2))
+          pattern=re.compile(r'rakennus|kiinteist|huoneisto|toimitila|neliö|sisäilma|kunnossapito|pinta.ala|floor.area|building',re.I)
+          hits=[]
+          for f in files:
+              if f.suffix.lower() not in ('.csv','.json','.txt','.xml','.tsv','.md'): continue
+              s=f.read_text(encoding='utf-8-sig',errors='replace')
+              matches=list(pattern.finditer(s))
+              if matches:
+                  hits.append({'file':str(f.relative_to(root)),'count':len(matches),'examples':[s[max(0,m.start()-80):m.end()+100] for m in matches[:12]]})
+          (root/'building-inventory.json').write_text(json.dumps({'source_runs':[48588932659,48591237846],'files':len(files),'matches':hits},ensure_ascii=False,indent=2))
+          print('INVENTORY',len(files),'files',len(hits),'matching files')
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research-archive/2026-12-12
-          git diff --cached --quiet || git commit -m "Archive eleven financial research datasets"
+          git add research-archive/2026-12-12/municipal
+          git diff --cached --quiet || git commit -m "Archive municipal raw data and screen building concepts"
           git push origin HEAD

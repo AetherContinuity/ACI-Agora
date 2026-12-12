@@ -38,3 +38,23 @@ Toteutuneet sotilaallisen maanpuolustuksen menot M€, 2022/2023/2024/2025: F-35
 
 ## 9. Parlamentaarinen puolustuksen resurssitarve — alkuperäislähde tarkistettu 12.12.2026
 PLM 2026:2, Maanpuolustuksen kehittämis- ja resurssitarpeet 2030-luvulla, 2.6.2026, pj Jukka Kopra. https://urn.fi/URN:ISBN:978-951-663-214-1 . [PDF](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/e3b688a8-692e-4728-baea-ca27650f4e06/content). Tarkistettu alkuperäinen teksti s.5,26–32,34 ja kuvat 6–7 visuaalisesti. S.5 rajaa muiden hallinnonalojen kokonaismaanpuolustuksen ja valtiontalouden menojen keskinäisen priorisoinnin raportin ulkopuolelle; työryhmä informoi, ei muodosta yhteistä poliittista kantaa. S.26 puolustusmenot 2026 noin 7,7 mrd €, hallinnonala 6,4 mrd €. Kuva 6 s.27: vuosien 2026/27/28/29/30 F-35 M€ 1355/1368/2006/978/611, materiaalihankinnat 1452/1632/1781/3661/3974, toimintamenot 2622/2592/2823/3125/3138. 2026 TA ml LTA, 2027–30 JTS, ei toteutumia. Kuvan 7 s.30 visuaalinen arvio resurssitarpeesta 2029–36 noin 14–15,3 mrd €/v, selvästi yli 3,5 % vertailu-uran; ei päätetty budjetti. S.32 Ukrainaan luovutetun materiaalin korvausarvio 3,2 mrd €, ei lisätä automaattisesti muihin lukuihin. S.34 maapuolustuksen uudistaminen 10–15 vuoden painopiste. Raportti huomioi siviiliyhteiskunnan kriisinkestävyyden puolustuksen osana. Agora-tulkinta: hankintojen ajallinen siirtymä ja eri hallinnonalojen yhtäaikaiset tarpeet muodostavat yhteisen rahoituspohjan tutkimuskysymyksen, ei osoitettu syrjäytysvaikutus. Kuvan 6 vuoden 2025 F-35 TP 1266 M€ poikkeaa edellisen täydennyksen 1790 M€ luvusta; rajaus tai lähdevirhe selvitettävä ennen yhdistämistä, ei harmonisoitu. PDF ei vielä arkistoitu. Aiempi raporttikeskustelu palautettu, ei uusi tutkimusmoduuli.
+
+
+## 10. Mitä ylläpidetään? — Agoran jono
+12.12.2026 · käyttäjän välittämän Tikka-katselmuksen ehdotus, ACI:n tarkennukset. Hypoteesi, ei empiirinen luokittelu.
+A = tarpeellisen toimintakyvyn ylläpito; B = uudistaminen, jonka hyöty testataan; C = rakenteellinen inertia, jonka vaihtoehtoiskustannus ja nettovaikutus osoitettava. Luokat koskevat käyttötarkoitusta, eivät organisaatiota. Sekakohteet eritellään ilman kaksinkertaista laskentaa; velanhoito A:n rinnalla erillisenä sopimusvelvoitteena, ei kiinteän pääoman ylläpitona.
+
+| Jonon kohta | Ehdokasluokat | Testattava erottelu |
+|---|---|---|
+| Puolustus | A/B/C | Nykyisen kyvyn ylläpito, uusi uhkakuva, vanhentuva kyky; turvallisuushyöty ja elinkaari |
+| Väylät | A/B/C | Käyttö, kriittisyys, varareitit, vaihtoehtoiset yhteydet, ylläpito vs sulkeminen |
+| Hyvinvointialueet | A/B/C | Terveys, työkyky, hoidon viiveen vaikutus, palvelurakenteen uudistus |
+| Kunnat | A/B/C | Rakennusten käyttö, väestö, saavutettavuus, muunto- ja luopumiskustannus |
+| Teollisuus | A/B/C | Korvausinvestointi, uusi nettoarvonlisä, vanhentuva kapasiteetti, kysyntä |
+| Energia | A/B/C | Toimitusvarmuus, uusi tuotanto, verkon käyttö, vaihtoehdot ja elinkaari |
+| Koulutus ja tutkimus | A/B/C | Osaamisen säilyminen, uusi osaaminen, vaikuttavuus ja pitkä viive |
+| Valtio, velanhoito | Sopimusvelvoite | Korot, erääntyminen, jälleenrahoitus; lyhennys ei ole alijäämämeno |
+
+### Jonohypoteesi (tunnus avoin)
+Pakottavat ylläpito- ja sopimusmenot voivat saada etusijan. Inertian kustannukset voivat jäädä tunnistamatta. Uudistaminen voi lykkääntyä, jolloin tuleva tulonmuodostus ja toimintakyky heikkenevät ja ylläpitotarve kasvaa. Ei oletusta, että näin aina tapahtuu tai että vain teollisuus kasvattaa jaettavaa.
+Testaa jokainen nuoli erikseen: 1) menojen sitovuus ja priorisointi, 2) C:n todellinen vaihtoehtoiskustannus, 3) B:n toteutuneet lykkäykset ja niiden syyt, 4) lykkäyksen vaikutus nettotuloon tai toimintakykyyn, 5) vaikutus myöhempiin ylläpitotarpeisiin. Vertailu realistiseen vaihtoehtoon, viiveet, turvallisuus ja muut ei-rahalliset hyödyt erillään. Vastanäyttö: onnistunut uudistaminen kasvavien ylläpitomenojen rinnalla, ylläpidon tuottavuushyödyt, kannattamattoman B:n karsiminen, C:n purkaminen ilman palveluhaittaa. Ei uusia moduuleja, ei yhdistelmäindeksiä. H5-tunnusta ei lukita ennen koko hypoteesirekisterin tarkistusta. V0.1:n täydennys, ei vielä validoitu v0.2.

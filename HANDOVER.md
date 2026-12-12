@@ -91,3 +91,7 @@ Muut ACI-linjat (Satama S2, WEM, HEM, SM-024, AMOC, SEFI-R, Tikka/CORVUS) eivät
 
 ### Protokolla
 Repo on pysyvä muisti. Pienet työvaiheet, tarkista tulos ennen onnistumisväitettä, kirjaa lähde, ajotunniste, commit, rajaukset ja seuraava konkreettinen tehtävä. Erottele havainto, tulkinta, hypoteesi ja varmennus. Päivitä HANDOVER.md työvaiheen päättyessä. Ei uusia tutkimuslinjoja ilman käyttäjän päätöstä. Emme etsi syyllisiä vaan ymmärrämme systeemin toimintaa.
+
+
+## Ensisijainen jatkopiste — tutkimuksellinen välikatselmus 12.12.2026
+Lue DECISIONS.md:n 12.12.2026 merkintä (commit edcc5f29249dd9e453a186e0d1cb8de765eb4bc6). Käyttäjä hyväksyi paluun alkuperäiseen tutkimuskysymykseen. Aiemmat työjonot säilyvät historiassa, mutta Kiuruveden yksityiskohtainen menohaku ja muut uudet aineistohaut ovat tauolla. Seuraava työ: olemassa olevien kokeiden näyttö- ja vastanäyttökatselmus, tutkimuskysymysten priorisointi ja vasta sitten v0.2. Ei uusia moduuleja tai mittareita. Nivan viimeisin tallennettu tarkastelu synteesin §20, commit d3e8ce7. A/B/C määritelmät synteesin §10, ei uudelleennimeämistä. Reagointiajan ja sopeutumisajan suhdetta ei vielä osoitettu.

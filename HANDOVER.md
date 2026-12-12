@@ -144,3 +144,6 @@ Kuopio ja Kiuruvesi rinnastettu nykytilanteen lähtökuvassa. Seuraava: tunnista
 
 ## 12.12.2026 — työttömyys ja väestö
 Nykytilanteen lähtökuva täydennetty lokakuun 2026 työttömyystiedoilla. Seuraava: aluepaneeli, työttömyyden kesto, kuntien etuusvastuut ja väestörakenne. Ei uutta moduulia eikä työttömyyden kokonaiskustannusarviota ilman vastaoletusta.
+
+## 12.12.2026 — vältä työmarkkinatutkimuksen toistoa
+DA-006 ja WP-TBD päärepossa, WP-008 viite. Hyödynnä olemassa oleva teoria ja Agora-ajo 48722109595. Täydennä vain nykytilanteen puuttuvat kuntakohtaiset etuusvastuut ja nettomenot; alkuperäislähteiden varmennus. Ei uutta indikaattoria tai moduulia.

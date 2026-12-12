@@ -6379,3 +6379,6 @@ Geno-viite: Kuopion omistus ja K-PÄÄTÖS v0.4. Ulkopuolisen maksajan skenaario
 
 ## 12.12.2026 — Kiuruvesi institutionaalisena vertailuna
 V0.1 §18–20: järjestämisvastuu tunnettu, 2025 kouluverkkopäätös havaittu aiemmassa aineistossa. Rahoitus ja toteuma avoimia. Ei vältettävän viiveen laskentaa eikä C-luokitusta.
+
+## 12.12.2026 — työttömyys
+Käyttäjän rajaus: työttömyyden vaikutukset mukaan väestötarkasteluun. Lokakuun 2026 rekisteri- ja otostiedot erotettu; pitkäaikaistyöttömyyden kasvu havaittu, vaikutus toimintakykyyn testattava.

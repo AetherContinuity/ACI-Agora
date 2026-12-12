@@ -181,3 +181,6 @@ Lähde: tutkimushaara experiment/pt-metadata-20261211, research-archive/2026-12-
 | Vieremä | 33.90 | 34.76 | 27.69 | 26.17 | 21.81 | -35.7 | -20.3 |
 
 Viidessä kunnassa lasku 2022–23, Iisalmessa nousu. Sote-uudistus, poistot, luovutukset, arvonalennukset, investoinnit ja konsernirakenteen muutokset erotettava. Ei näyttöä fyysisestä vähenemisestä, C:stä tai syy-yhteydestä. Väestövertailu vielä tekemättä; käytä olemassa olevaa 2009–24 aineistoa, älä ekstrapoloi 2025. Seuraava: varmista KKOTR:n määritelmä ja täsmäytä vähintään yksi tilinpäätös, sitten väestövertailu 2021–24.
+
+### §20 täsmennys: konsernirajaus varmennettu
+Valtiokonttorin AURA 1.11.2021 v2.1 §7.7 ja Kunta-AURA 23.5.2025 v3.4 §7.7 vahvistavat KKOTR:n konsernitilinpäätösrajauksen: tytäryhteisöt, suhteelliset kuntayhtymäosuudet ja osakkuusyhteisöjen pääomaosuusmenetelmä. Lähteet https://cdn.valtiokonttori.fi/wordpress/2020/04/AURA-kasikirja-01112021.pdf#page=161 ja https://cdn.valtiokonttori.fi/wordpress/2020/04/Kunta-AURA-23.5.2025.pdf#page=169 . Konsernin sisäinen kiinteistökauppa ei itsessään poista rakennusta konsernitaseesta. Yksittäisen tase-erän tilinpäätösristiintarkastus ja väestöliitos edelleen avoinna.

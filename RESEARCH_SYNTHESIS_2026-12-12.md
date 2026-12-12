@@ -216,3 +216,7 @@ Lähteiden näkyvät otteet tarkastettu 12.12.2026. Lapsivaikutusten arviointi h
 
 ### §20 Niva — 2019–2020 investointimenot
 TP2020 s.104 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2020.pdf#page=104 : hakutuloksen alkuperäistaulukon tekstipoiminnassa koodi 5423, TP2019 29518 euroa, TP2020 0 euroa (menot positiivisina). 2015–2020 summa 574159 euroa. Sivukuvaa ei vielä tarkastettu; sarakekohdistus varmennettava. S.103 koodi 3653 piha-alue TP2020 20030 euroa, erillinen rakennuksen kunnostuksesta. Nolla koskee vain hankekoodia, ei kaikkia korjausmenoja. Seuraava TP2021 ja 2020 sivukuvan tarkistus. Ei C-luokitusta.
+
+
+### §20 Niva — 2019–2020 ristiinvarmennus ja 2021 konteksti
+TP2019 s.96 https://kiuruvesi.fi/wp-content/uploads/2025/04/Tilinpaatos-ja-toimintakertomus-2019.pdf#page=96 : 5423 TA ja muutettu TA 25000, toteuma 29518, ylitys 4518 euroa (18,1 %). TP2020 s.104 sivukuva tarkastettu: TP2019 29518, TP2020 0, sarakekohdistus vahvistettu. Arviointikertomus 2021 painettu s.30 https://kiuruvesi.fi/wp-content/uploads/2025/04/Arviointikertomus-2021.pdf#page=31 : Nivan ja yläkoulun tuntikehysten leikkausten yhteinen säästö 50000 euroa; ei kiinteistömeno eikä osoitus palvelukyvyn muutoksesta. TP2021 investointitaulukko edelleen avoin. Ei C-luokitusta.

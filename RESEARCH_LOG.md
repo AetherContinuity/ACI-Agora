@@ -6367,3 +6367,6 @@ Käyttäjän havainto asuin/toimitilarakentamisesta datakeskuksiin siirtymisest�
 
 ## 12.12.2026 — datakeskusrakentamisen vastakoe
 SM-023 §08:n ennusteet ja hankintarakenneskenaariot erotettu toteutuneesta kapasiteettisiirtymästä. Main-tiedostopuiden nimihaku ei löytänyt erillistä toteumasarjaa. H6 avoin.
+
+## 12.12.2026 — kysynnän uudelleenkohdentuminen
+VM:n suhdannearvio ja SRV/YIT Q3 vahvistavat datakeskuskysynnän kasvun ja yritystason liiketoiminnan kohdentumisen. Ei näyttöä yksilöidystä työvoimasiirtymästä tai syrjäytymisestä.

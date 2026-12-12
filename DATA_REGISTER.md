@@ -27,3 +27,6 @@ Valtiokonttorin raportointiohje tarkistettu: https://www.valtiokonttori.fi/maara
 
 ## 12.12.2026 — infrastruktuurin lähdetäydennys
 Väylävirasto 35/2026 taulukko 23 ja VVY 2020 investointitarveselvitys sekä HE40/2025; URL:t ja rajat research/current-baseline-2026.md. PDF-otteet tarkastettu, pysyvä arkistointi ja hintatasot avoimia.
+
+## 12.12.2026 — rakentamisen työvoima
+RT työvoimakysely 2023, VM 2024:12 s.36 ja RT 29.10.2025; lähdeosoitteet ja perusjoukot research/current-baseline-2026.md. Pysyvä arkistointi avoin.

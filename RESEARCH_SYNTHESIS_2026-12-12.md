@@ -165,3 +165,19 @@ Vuosisummat: {"2021":1412534170.1700003,"2022":1309526417.88,"2023":1086713809.7
 
 ## 20. Koe 2c — olemassa olevan aineiston tarkastus (12.12.2026)
 Rahoitusarkisto 11 aineistoa, 61 alkuperäistä tiedostoa, 73 uutta tiedostoa, run 48951645928, commit be187a8 tutkimushaarassa. Alkuperäisten manifestien vertailu avoin. Kuntatalouden arkistointi ja seulonta run 48951775433 onnistui; research-archive/2026-12-12/municipal tutkimushaarassa, 94 tiedostoa, 7 hakusanaosumatiedostoa. accounts.csv avattu: KKOTR kk-t03 koodi 1625, Rakennukset, konsernitase, päättyneen tilikauden lopussa, nimelliset eurot. Poimitut arvot kuntakoodin ja vuoden mukaan: {"140":{"2021":120364029.84,"2022":125909803.6,"2023":150220658.05,"2024":146567326.93,"2025":140981171.4},"263":{"2021":48164244.13,"2022":46353305.31,"2023":31054199.41,"2024":28478040.24,"2025":26073624.25},"297":{"2021":1036010369.2,"2022":917872810.37,"2023":735822116.71,"2024":769084949.17,"2025":756033994.67},"402":{"2021":62744817.63,"2022":67081192.01,"2023":52125568.69,"2024":48759789.69,"2025":46335908.3},"749":{"2021":111347857.22,"2022":117552020.71,"2023":89801740.39,"2024":94349229.25,"2025":91755590.93},"925":{"2021":33902852.15,"2022":34757285.88,"2023":27689526.49,"2024":26173344.78,"2025":21810837.79}}. Ei fyysistä pinta-alaa, käyttöastetta eikä teknistä käyttöikää tästä kentästä. Sote 2023 ja konsernirajauksen muutokset estävät suoran fyysisen tulkinnan. Lapinlahti 402-2025-KKTR.json kommentti: 'Arvo OK. Lapinlahden kunta on myynyt tytäryhtiölleen sotekiinteistöt lainarahalla.' Ei vielä kaupan ehtojen tai velkojen varmennusta. Hakusanaseulonta ei osoita muiden kenttien puuttumista. Kiuruveden kuntotutkimukset edelleen avoinna.
+
+
+## 20. Koe 2c — rakennusten raportoidut arvot 2021–2025
+
+Lähde: tutkimushaara experiment/pt-metadata-20261211, research-archive/2026-12-12/municipal/building-concepts.json, ajo 48954110226. 30/30 havaintoa, KKOTR kk-t03, koodi 1625, sama API-taksonomia, päättyneen tilikauden lopussa. DATA_REGISTER.md:n mukaan rahamäärät euroina ja kuntatunnukset varmennettu aiemmin. Konsernirajaus ja nimenomainen tase-erän määritelmä vielä tarkistettava alkuperäisestä raportointiohjeesta. Nimelliset M€, ei fyysinen kanta.
+
+| Kunta | 2021 | 2022 | 2023 | 2024 | 2025 | Muutos 2021–25 % | Muutos 2022–23 % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Iisalmi | 120.36 | 125.91 | 150.22 | 146.57 | 140.98 | 17.1 | 19.3 |
+| Kiuruvesi | 48.16 | 46.35 | 31.05 | 28.48 | 26.07 | -45.9 | -33.0 |
+| Kuopio | 1036.01 | 917.87 | 735.82 | 769.08 | 756.03 | -27.0 | -19.8 |
+| Lapinlahti | 62.74 | 67.08 | 52.13 | 48.76 | 46.34 | -26.2 | -22.3 |
+| Siilinjärvi | 111.35 | 117.55 | 89.80 | 94.35 | 91.76 | -17.6 | -23.6 |
+| Vieremä | 33.90 | 34.76 | 27.69 | 26.17 | 21.81 | -35.7 | -20.3 |
+
+Viidessä kunnassa lasku 2022–23, Iisalmessa nousu. Sote-uudistus, poistot, luovutukset, arvonalennukset, investoinnit ja konsernirakenteen muutokset erotettava. Ei näyttöä fyysisestä vähenemisestä, C:stä tai syy-yhteydestä. Väestövertailu vielä tekemättä; käytä olemassa olevaa 2009–24 aineistoa, älä ekstrapoloi 2025. Seuraava: varmista KKOTR:n määritelmä ja täsmäytä vähintään yksi tilinpäätös, sitten väestövertailu 2021–24.

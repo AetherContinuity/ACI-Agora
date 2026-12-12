@@ -10,3 +10,16 @@ Arkistohaara experiment/pt-metadata-20261211. Ei uutta ulkoista hakua.
 | Rakentamisen työtunnit | NKT ajo 48489461670 | pysyvä arkistokattavuus vielä osoittamatta |
 | Kuntatalous | 2026-12-12/municipal | semanttinen vertailu avoin |
 V2 ei tarkoita tuoretta alkuperäislähdehakua tai riippumatonta replikaatiota. SHA256-manifestien sisältöä ei tässä kierroksessa verrattu tiedostotavuihin. v0.4 ei vielä valmis.
+
+## Toimialahajotelman uusintalaskenta
+Arkiston industry-capital/results.json 14076 riviä; A–S 19 toimialaa, pääomakantapainot, r=NVA/kanta. Rakenne=sum((w1-w0)*r0), sisäinen=sum(w0*(r1-r0)), yhteisvaikutus=sum((w1-w0)*(r1-r0)). Prosenttiyksikköä:
+| Hintaperusta | Jakso | Rakenne | Sisäinen | Yhteisvaikutus | Yhteensä |
+|---|---|---:|---:|---:|---:|
+| Reaalinen 2015 | 2008–15 | -1.842 | -2.385 | +0.081 | -4.147 |
+| Reaalinen 2015 | 2015–24 | +0.505 | -0.763 | -0.232 | -0.491 |
+| Reaalinen 2015 | 2008–24 | -1.237 | -3.131 | -0.270 | -4.638 |
+| Nimellinen | 2008–15 | -1.689 | -0.645 | +0.170 | -2.165 |
+| Nimellinen | 2015–24 | -0.290 | -1.698 | -0.238 | -2.226 |
+| Nimellinen | 2008–24 | -2.042 | -2.283 | -0.066 | -4.391 |
+Nimellisen osajaksojen pienet erot katselmoinnin lukuihin kirjataan, ei peitetä. Katselmoijan väite sisäisen komponentin hallinnasta molemmissa nimellisissä osajaksoissa ei toteudu: 2008–15 rakenne suurempi. Reaalinen hajotelma synteettinen, ei virallinen additiivinen ketjuvolyymi. V2 uusintalaskenta arkistoiduista johdetuista riveistä, ei riippumaton raakadatareplikaatio.
+C 2008/2015/2018/2024 NVA 32549/22872/26039/23645; F 2018/2024 kanta 5861/7461, NVA 11669/8739; J 2008/2024 kanta 11157/13868, NVA 5976/12272. Reaaliset M€, 2024 ennakollinen. Työtunnit ja omaisuuslajikohtaiset nettoinvestoinnit edelleen avoimia tässä tarkastuksessa.

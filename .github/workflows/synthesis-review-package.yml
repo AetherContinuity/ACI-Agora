@@ -1,0 +1,26 @@
+name: Agora synthesis review package
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/synthesis-review-package.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p review/research
+          cp RESEARCH_SYNTHESIS_2026-12-12.md RESEARCH_SYNTHESIS_v0.2.md RESEARCH_SYNTHESIS_v0.3.md DATA_REGISTER.md DECISIONS.md RESEARCH_LOG.md HANDOVER.md README.md MANUAL.md review/
+          cp research/current-baseline-2026.md review/research/
+          printf '%s\n' 'Aloita RESEARCH_SYNTHESIS_v0.3.md. Aiemmat versiot ja nykytilanne ovat tausta-aineistoa. Ei täydellinen raakadata-arkisto. Pyydetään kriittistä katselmointia, vaihtoehtoisia selityksiä ja lähdekritiikkiä.' > review/SAATE.txt
+          git rev-parse HEAD > review/REPO_COMMIT.txt
+          cd review
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > ../SHA256SUMS
+          mv ../SHA256SUMS .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ACI-Agora-synteesit-v0.3
+          path: review/

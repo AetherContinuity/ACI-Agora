@@ -6376,3 +6376,6 @@ Synteesi lisätty nykytilanteen tutkimustiedostoon. VM 2026:34 tiivistelmä ja T
 
 ## 12.12.2026 — tunnistetusta tarpeesta rahoitetuksi palveluksi
 Geno-viite: Kuopion omistus ja K-PÄÄTÖS v0.4. Ulkopuolisen maksajan skenaario erotettu toteutuneesta sopimuksesta. Ostaja, rahoittaja, päätösvalta ja riskinkanto erotettu. H6 avoin.
+
+## 12.12.2026 — Kiuruvesi institutionaalisena vertailuna
+V0.1 §18–20: järjestämisvastuu tunnettu, 2025 kouluverkkopäätös havaittu aiemmassa aineistossa. Rahoitus ja toteuma avoimia. Ei vältettävän viiveen laskentaa eikä C-luokitusta.

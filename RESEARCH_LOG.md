@@ -6373,3 +6373,6 @@ VM:n suhdannearvio ja SRV/YIT Q3 vahvistavat datakeskuskysynnän kasvun ja yrity
 
 ## 12.12.2026 — nykytilanteen välikatselmus
 Synteesi lisätty nykytilanteen tutkimustiedostoon. VM 2026:34 tiivistelmä ja TEM 2026:34 otteet tarkistettu; ennusteet erotettu toteumista. H6 ja vaihtoehtoinen mekanismi avoimia.
+
+## 12.12.2026 — tunnistetusta tarpeesta rahoitetuksi palveluksi
+Geno-viite: Kuopion omistus ja K-PÄÄTÖS v0.4. Ulkopuolisen maksajan skenaario erotettu toteutuneesta sopimuksesta. Ostaja, rahoittaja, päätösvalta ja riskinkanto erotettu. H6 avoin.

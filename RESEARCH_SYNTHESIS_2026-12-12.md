@@ -58,3 +58,31 @@ A = tarpeellisen toimintakyvyn ylläpito; B = uudistaminen, jonka hyöty testata
 ### Jonohypoteesi (tunnus avoin)
 Pakottavat ylläpito- ja sopimusmenot voivat saada etusijan. Inertian kustannukset voivat jäädä tunnistamatta. Uudistaminen voi lykkääntyä, jolloin tuleva tulonmuodostus ja toimintakyky heikkenevät ja ylläpitotarve kasvaa. Ei oletusta, että näin aina tapahtuu tai että vain teollisuus kasvattaa jaettavaa.
 Testaa jokainen nuoli erikseen: 1) menojen sitovuus ja priorisointi, 2) C:n todellinen vaihtoehtoiskustannus, 3) B:n toteutuneet lykkäykset ja niiden syyt, 4) lykkäyksen vaikutus nettotuloon tai toimintakykyyn, 5) vaikutus myöhempiin ylläpitotarpeisiin. Vertailu realistiseen vaihtoehtoon, viiveet, turvallisuus ja muut ei-rahalliset hyödyt erillään. Vastanäyttö: onnistunut uudistaminen kasvavien ylläpitomenojen rinnalla, ylläpidon tuottavuushyödyt, kannattamattoman B:n karsiminen, C:n purkaminen ilman palveluhaittaa. Ei uusia moduuleja, ei yhdistelmäindeksiä. H5-tunnusta ei lukita ennen koko hypoteesirekisterin tarkistusta. V0.1:n täydennys, ei vielä validoitu v0.2.
+
+## 11. Jonohypoteesin ensimmäinen koe — pääoman kuluminen ja nettoinvestointi
+StatFin 15ac, ajo 48936691734, RESEARCH_LOG.md. Käyvin hinnoin M€, S1. CFC ei ole toteutunut ylläpitomeno eikä A; nettoinvestointi ei ole B; C ei tunnistettavissa. Suhde kuvaa kirjanpidollista uusiutumismarginaalia, ei priorisointia.
+
+| Vuosi | Bruttoinvestointi | Kuluminen | Nettoinvestointi | Kuluminen/brutto % |
+|---|---:|---:|---:|---:|
+| 2006 | 39358 | 30430 | 8928 | 77.3 |
+| 2007 | 45263 | 32464 | 12799 | 71.7 |
+| 2008 | 47583 | 34829 | 12754 | 73.2 |
+| 2009 | 41720 | 35494 | 6226 | 85.1 |
+| 2010 | 42937 | 35307 | 7630 | 82.2 |
+| 2011 | 45280 | 36569 | 8711 | 80.8 |
+| 2012 | 46718 | 38285 | 8433 | 81.9 |
+| 2013 | 45444 | 39064 | 6380 | 86.0 |
+| 2014 | 44705 | 39403 | 5302 | 88.1 |
+| 2015 | 45023 | 39798 | 5225 | 88.4 |
+| 2016 | 49728 | 40360 | 9368 | 81.2 |
+| 2017 | 53231 | 41475 | 11756 | 77.9 |
+| 2018 | 57033 | 43156 | 13877 | 75.7 |
+| 2019 | 58248 | 45323 | 12925 | 77.8 |
+| 2020 | 58284 | 46528 | 11756 | 79.8 |
+| 2021 | 60750 | 48235 | 12515 | 79.4 |
+| 2022 | 65640 | 52133 | 13507 | 79.4 |
+| 2023 | 63879 | 55624 | 8255 | 87.1 |
+| 2024 | 60816 | 56766 | 4050 | 93.3 |
+| 2025 | 61739 | 57326 | 4413 | 92.9 |
+
+2008–25 suhde 73,2→92,9 %. 2015 jo 88,4 %, 2019 77,8 %, 2022 79,4 %: kehitys ei monotoninen. 2022–25 nettoinvestointien laskusta 83,6 % liittyy asuinrakennuksiin (aiempi 15af-koe); vastanäyttö yksinkertaiselle pakollisten menojen syrjäytysselitykselle. Reaalinen 15a9 vertailu 2008/2025 brutto/kuluminen 1,348/1,060 tukee suunnan havaintoa. T1–T5 edelleen avoimia; havainto osoittaa marginaalin kaventumisen, ei jonomekanismia. Ei uutta aineistohakua.

@@ -1,0 +1,66 @@
+name: Kela municipal benefits 2025
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/kela-municipal-benefits.yml'
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: |
+          mkdir -p output
+          python - <<'PY'
+          import urllib.request,json,csv,hashlib,pathlib,collections,decimal,datetime
+          p=pathlib.Path('output')
+          api='https://avoindata.suomi.fi/data/api/3/action/package_show?id=4eea07aa-dd32-4a33-82fe-b8f1ef5c6efb'
+          def fetch(url):
+              return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'ACI-Agora research'}),timeout=120)
+          with fetch(api) as f: raw=f.read()
+          (p/'package.json').write_bytes(raw)
+          resources=json.loads(raw)['result']['resources']
+          r=next(x for x in resources if x['id']=='32fe5c7b-af70-4451-bd83-dbc6ffc65589')
+          h=hashlib.sha256()
+          size=0
+          with fetch(r['url']) as f, open('data.csv','wb') as out:
+              while chunk:=f.read(1024*1024):
+                  size+=len(chunk)
+                  assert size<1000000000
+                  h.update(chunk);out.write(chunk)
+          (p/'manifest.json').write_text(json.dumps(dict(url=r['url'],sha256=h.hexdigest(),bytes=size,retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat()),indent=2))
+          codes={'297','749','140','925','263','402'}
+          dims=['ikaryhma','sukupuoli','etuus','kertymaluokka']
+          values=collections.defaultdict(set)
+          rows={}
+          D=decimal.Decimal
+          with open('data.csv',encoding='utf-8-sig',newline='') as f:
+              for row in csv.DictReader(f):
+                  if row['vuosi']!='2025' or row['aikatyyppi']!='Kuukausi': continue
+                  for k in dims: values[k].add(row[k])
+                  if not all(row[k]=='Yhteensä' for k in dims): continue
+                  code=row['kunta_nro'].zfill(3)
+                  key=(code,int(row['kuukausi_nro']))
+                  assert key not in rows,key
+                  rows[key]=row
+          (p/'dimensions.json').write_text(json.dumps({k:sorted(v) for k,v in values.items()},ensure_ascii=False,indent=2))
+          assert rows,'No total rows'
+          selected=[r for (c,m),r in sorted(rows.items()) if c in codes]
+          with (p/'six-municipalities.csv').open('w',newline='',encoding='utf-8') as f:
+              w=csv.DictWriter(f,fieldnames=list(selected[0]));w.writeheader();w.writerows(selected)
+          totals={}
+          for c in sorted(codes):
+              assert {m for code,m in rows if code==c}==set(range(1,13)),c
+              totals[c]=str(sum(D(r['maksettu_kuntaosuus_eur']) for (code,m),r in rows.items() if code==c))
+          national=sum(D(r['maksettu_kuntaosuus_eur']) for r in rows.values())
+          result=dict(totals=totals,all_rows_sum=str(national),reference='781133238',difference=str(national-D('781133238')),all_rows=len(rows))
+          (p/'results.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kela-municipal-benefits-2025
+          path: output/

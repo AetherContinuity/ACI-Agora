@@ -6346,3 +6346,6 @@ Prior conversation research recovered from 2025-05-07 (Finnish Corporate Transac
 
 ## 12.12.2026 – nykytilanteen rahoitusasema
 [Nykytilanteen lähtökuva](research/current-baseline-2026.md), commit 2465482fc45f91f56581b09c3c43e62584f932a3. Arkistopoiminta 2025: S1 B9 +3374 M€, S13 −10745 M€, maksutase CA+KA +3379 M€. Ero 5 M€. Sektorien ja pääomatilin jäännökset sekä nimellinen tuloketju avoimia. Ei uutta ulkoista hakua eikä kausaalipäätelmää.
+
+## 12.12.2026 — sidotut velvoitteet
+Nykytilanteen lähtökuvaan lisätty v0.1 §8–9 puolustusmenojen toteumat ja resurssitarve erillisinä. F35-ristiriita säilyy avoimena. Velka-arkiston rajaus tarkistettava ennen käyttöä. Ei uutta ulkoista hakua.

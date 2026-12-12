@@ -95,3 +95,30 @@ Tutkimuslokin 15af-yhteenveto, ajo 48742040083: nettoinvestointi M€ 2022/2025 
 
 ## 13. Koe 2a — ennakkokirjaus
 StatFin 15ad/15af, 2008–2024, reaalinen nettokanta ja nettoarvonlisä, A–S. Lasketaan prosenttimuutokset ja nettoarvonlisä/kanta. Erityinen seulontaehto kanta kasvaa ja nettoarvonlisä laskee. Ei C:n todiste; huomioitava palvelut, varautuminen, kysyntä, kapasiteetin käyttö ja mittaus. Aiemmin tunnetun aineiston jatkoanalyysi, ei sokkotesti.
+
+### Koe 2a — tulos
+Aiemman kattavuusajon 48860362121 job 150249307922 COMPARE-rivit, 2015 viitehintaiset volyymit. Muutos 2008–24 %.
+
+| Toimiala | Kanta | Nettoarvonlisä | Seulontaehto |
+|---|---:|---:|---|
+| A | -5.8 | 36.2 | ei |
+| B | 80.2 | -3.7 | kyllä |
+| C | -19.9 | -27.4 | ei |
+| D | 65.9 | 33.9 | ei |
+| E | 26.2 | -33.4 | kyllä |
+| F | 53.3 | -24.1 | kyllä |
+| G | 0.2 | -11.9 | kyllä |
+| H | 4.3 | -32.9 | kyllä |
+| I | 19.4 | -19.0 | kyllä |
+| J | 24.3 | 105.4 | ei |
+| K | -5.5 | 9.0 | ei |
+| L | 31.0 | 10.0 | ei |
+| M | 11.3 | 27.2 | ei |
+| N | 63.2 | 21.3 | ei |
+| O | 9.5 | -17.6 | kyllä |
+| P | 27.4 | 21.3 | ei |
+| Q | 43.8 | 9.7 | ei |
+| R | 16.9 | 11.3 | ei |
+| S | -1.0 | -4.2 | ei |
+
+Seulontaehto täyttyy 7/19 toimialalla: B, E, F, G, H, I, O. Ei C:n määrää eikä syytä. Pienet muutokset kuten G:n kanta herkkiä revisioille. Nettoarvonlisä sisältää työn tulon, ei pääoman tuotto. Ei uutta lähdehakua. Vuosi 2025 puuttuu. T1–T5 avoimia.

@@ -129,3 +129,6 @@ Tutki olemassa olevista repoista toteutuneen datakeskusrakentamisen ja muun rake
 
 ## 12.12.2026 — datakeskusrakentamisen vastakoe
 SM-023 §08 poimittu nykytilanteen lähtökuvaan. Googlen 2027–28 arvio ei toteuma. Seuraava: toteutuneet hankkeet ja urakoitsijasiirtymät, olemassa oleva aineisto ensin. Ei uusia mittareita.
+
+## 12.12.2026 — Q3-vastakoe
+Nykytilanne täydennetty VM/SRV/YIT alkuperäislähdeotteilla. Kysyntärakenteen muutos tuettu, H6:n resurssisiirtymä avoin. Seuraava: yhteenveto nykytilanteen näytöstä, ei laajaa yritysinventaariota.

@@ -135,3 +135,6 @@ Nykytilanne täydennetty VM/SRV/YIT alkuperäislähdeotteilla. Kysyntärakenteen
 
 ## 12.12.2026 — nykytilanteen välikatselmus valmis
 research/current-baseline-2026.md sisältää synteesin. Seuraava: miten tunnistettu uudistamistarve muuttuu rahoitetuksi päätökseksi ja toteutukseksi; olemassa olevat tapaukset ensin. Väestö ja energia vielä katselmoimatta. Ei laajaa yritysinventaariota eikä uutta mallia.
+
+## 12.12.2026 — institutionaalinen mekanismi
+Kuopio rajattuna Geno-viitetapauksena tallennettu nykytilanteen lähtökuvaan. Seuraava: vertaa tunnistetun tarpeen rahoitus- ja päätösketjua olemassa olevaan Agora/OGAS3-tapaukseen. Ei uutta Kuopio-mallia. Päätösstatus ja alkuperäislähteet avoimia.

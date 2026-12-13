@@ -391,3 +391,61 @@ Lähdeyhteydet: [SM-023 §10a–10b](https://aethercontinuity.org/papers/sm-023-
 **Kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?**
 
 Pieni avaus, ei uutta tutkimusvaihetta, aineistonkeruuta, laskentaa tai validoitua mittaristoa. Aiemmat tutkimustulokset säilyvät.
+
+## 22. Beyond GDP, Suomen tilastointi ja Agoran menetelmällinen rajaus
+
+2026-12-13. Keskustelun jatkomuistio, ei riippumaton vertaisarvio.
+
+Stiglitzin, Fitoussin ja Durandin Beyond GDP (2018) tarjoaa vertailukohdan Agoran perintökokeelle: hyvinvoinnin kestävyys, tulonjako, piilevä pääoma, käyttämätön työvoima, yhteiskunnallinen luottamus sekä rinnakkaisten indikaattorien käyttö. Raportin pohjalta käyty kuvitteellinen katselmointi ei ole kirjoittajien lausunto eikä osoitus heidän hyväksynnästään. Agoran mahdollinen lisäarvo on konkreettinen poistumis- ja elinkaarikoe, jossa varallisuuden säilyminen erotetaan sen käytettävyydestä ja uudistamiskyvystä. Uutuusarvo on selvittämättä.
+
+### 22.1 Ei yhdistelmäindeksiä
+
+Säilytetään alkuperäiset suureet, yksiköt, rajaukset ja epävarmuudet. Varantoja ja virtoja ei summata keskenään. Painotuksia ei piiloteta yhteispistemäärään. Ristiriitainen kehitys on tutkimuskohde, ei tilastollinen häiriö, joka pitäisi tasoittaa. BKT on tuotannon mittari, ei sellaisenaan nettovarallisuuden, hyvinvoinnin tai toimintakykyperinnön mittari.
+
+### 22.2 Suomen tietopohja ja havaintokyky
+
+| Olemassa oleva tilastoperhe | Täydentävä tutkimuskysymys |
+|---|---|
+| Kansantalouden tilinpito: BKT, arvonlisä, kansantulo | Tuotannon ja kotimaahan jäävän tulon suhde |
+| Pääomakanta, investoinnit ja poistot | Käyttökelpoisuus, korvattavuus ja uusimiskyky |
+| Maksutase ja yritysten omistustiedot | Tulovirrat, päätösvalta ja käyttöoikeudet |
+| Kotitalouksien tulot ja varallisuus | Hyödyn jakautuminen ja taloudellinen turvallisuus |
+| Työvoima- ja koulutustilastot | Osaamisen käyttö, vanheneminen ja siirtyminen |
+| Aluetilinpito ja kuntatalous | Alueiden työnjako ja vastuiden jakautuminen |
+| Ympäristötilinpito | Luonnonvarojen ja ympäristövelvoitteiden perintö |
+
+Taulukko on alustava käsitteellinen kartoitus, ei ajantasaisesti varmennettu Suomen tilastojen kattavuusinventaario. Ei oleteta, että täydentävät kysymykset olisivat kokonaan nykyisten tilastojen ulottumattomissa.
+
+Neljä toisistaan erotettavaa havaintokyvyn ongelmaa: tiedon puuttuminen, tietojen erillisyys, valikoiva käyttö ja havaintoviive. Tilastojen virheettömyys ei yksin takaa niiden tarkoituksenmukaista käyttöä. Ministeriöiden ja kuntien todellista mittarivalintaa ei ole tässä tutkittu. Mahdollista vastanäyttöä olisi, että päätöksenteossa käytetään jo kattavasti rinnakkaisia suureita ja havaittuihin ristiriitoihin reagoidaan ajoissa.
+
+Lähdepolut: [Beyond GDP](https://doi.org/10.1787/9789264307292-en), [Tilastokeskus](https://stat.fi/), SM-023 §10a–10b. Ei uusia lähdevarmennuksia tässä muistion päivityksessä.
+
+## 23. Neljän markan maa ja kirjallinen sukulaisuus
+
+[Neljän markan maa 2.0](https://aethercontinuity.org/fiction/neljan-markan-maa.html) toimii tutkimuskysymysten kirjallisena rinnakkaistarkasteluna. Keskustelussa tunnistettiin yhteydet investointien nettohyötyyn, virastokieleen, valvomohuoneen toimintakykyyn, mittarien valikoivaan käyttöön ja laskelman jäämiseen päätöksenteon ulkopuolelle. Nämä ovat keskustelun tulkintoja; teoksen tekstiä ei tässä päivityksessä uudelleen tarkistettu.
+
+Kurt Vonnegut on mahdollinen kirjallinen sukulainen, ei väite suorasta vaikutteesta tai tekijän tarkoituksesta. Player Piano (1952) tarjoaa rinnastuksen teknisesti toimivan tuotantojärjestelmän ja ihmisten taloudellisen osallisuuden väliseen jännitteeseen. Teurastamo 5 (1969) tarjoaa kirjallisen rinnastuksen epälineaariseen aikaan ja menneiden päätösten läsnäoloon; Agoran perintökoe puolestaan tarkastelee päätösten seurauksia eri ajankohtina. Äiti Yö (1961) tarjoaa rinnastuksen institutionaalisen itsekuvan ja toiminnan seurauksiin. Teoksia ei ole tässä luettu uudelleen eikä rinnastuksia esitetä kirjallisuustieteellisenä tutkimustuloksena.
+
+Kirjallisuus ei ole empiiristä näyttöä eikä sen vaikutusta päätöksentekoon oleteta. Se voi säilyttää aikalaishavaintoja ja auttaa muotoilemaan tutkimuskysymyksiä. Demokraattisen päätöksenteon korjausmahdollisuus ja korjauksen oikea-aikaisuus ovat eri asioita; tästä ei johdeta hallintojärjestelmien paremmuusjärjestystä.
+
+## 24. Viides perintö: ymmärrys ja institutionaalinen muisti
+
+Täydennetään §21:n neljää ulottuvuutta viidennellä: ymmärrys. Säilytetään alkuperäinen nelijako historiallisena kirjauksena.
+
+| Perinnön ulottuvuus | Kysymys |
+|---|---|
+| Varallisuus | Mitä jää omistettavaksi? |
+| Oikeudet | Mitä jää käytettäväksi ja päätettäväksi? |
+| Kyvykkyys | Mitä osataan ylläpitää ja uudistaa? |
+| Velvoitteet | Mitä jää maksettavaksi ja korjattavaksi? |
+| Ymmärrys | Säilyvätkö päätösten perusteet, vaihtoehdot, epävarmuudet ja vastaväitteet ymmärrettävinä? |
+
+Ymmärrys ei ole uusi tilinpidon pääomalaji eikä riippumaton yhteenlaskettava suure. Se liittyy osaamiseen ja institutionaaliseen muistiin, mutta erotetaan analyyttisesti: järjestelmää voidaan osata käyttää tuntematta sen alkuperäisiä suunnitteluperusteita. Asiakirjojen säilyminen ei yksin takaa ymmärryksen siirtymistä.
+
+Perintökokeen täydentävä kysymys: kykeneekö seuraava sukupolvi selvittämään, miksi järjestelmä rakennettiin sellaiseksi kuin se on, mitkä oletukset olivat voimassa ja millaisia vaihtoehtoja hylättiin? Käytännön tarkastelukohteita voivat olla päätöshistoria, laskelmien toistettavuus, tekninen dokumentaatio ja osaamisen siirto. Ei vielä pisteytystä eikä mittaristoa.
+
+Mahdollinen ACI-yhteys: institutionaalisen muistin heikkeneminen voi vaikeuttaa vanhentuneiden oletusten tunnistamista ja korjaamista. Tämä on testattava hypoteesi, ei osoitettu syy-yhteys. Myös vanhojen oletusten tarkoituksenmukainen hylkääminen voi vahvistaa toimintakykyä.
+
+**Järjestelmä toimii suunnitellusti. Avoimeksi jää, oliko suunnitelma järkevä.**
+
+Ei uutta tutkimusvaihetta, laskenta-ajoja tai muutoksia aiempiin tutkimustuloksiin.

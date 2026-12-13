@@ -449,3 +449,31 @@ Mahdollinen ACI-yhteys: institutionaalisen muistin heikkeneminen voi vaikeuttaa 
 **Järjestelmä toimii suunnitellusti. Avoimeksi jää, oliko suunnitelma järkevä.**
 
 Ei uutta tutkimusvaihetta, laskenta-ajoja tai muutoksia aiempiin tutkimustuloksiin.
+
+## 25. Paluu lähtökohtaan — Toistaako historia itseään?
+
+2026-12-13. Alkuperäinen tutkimuksellinen motivaatio ankkuroidaan [9.12.2026 julkaistuun esseeseen](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html) ja sen tutkimukselliseen rinnakkaisjulkaisuun WP-021. Esseen HTML-lähde tarkistettiin AetherContinuity/aethercontinuity.github.io-repon main-haarasta, papers/toistaako-historia-itseaan.html. WP-021:tä ei tässä yhteydessä luettu uudelleen.
+
+Esseen alkuperäinen kysymys koskee työn, pääoman ja hyvinvoinnin muuttuvaa suhdetta. Pääomakannan tuottavuus on yksi mahdollinen havainto tästä muutoksesta, ei ennalta määrätty selitys.
+
+| Alkuperäinen lähtökohta | Muistiossa kehittynyt tarkastelu |
+|---|---|
+| Itä-Suomen ja Saksin/Thüringenin erilainen kehitys | Alueellinen työnjako, muuttoliike, tuotannolliset kyvykkyydet |
+| Weimarin sopeutuksen ja kysynnän palautekytkentä | Korjaustoimien ajoitus ja institutionaalinen korjauskyky |
+| BKT, NKT, nettokansantulo ja mediaanitulo | Rinnakkaiset alkuperäiset suureet; Beyond GDP; Irlanti |
+| Ostovoima ja tulonjako | Hyödyn jakautuminen ja kotitalouksien sopeutumiskyky |
+| Tekoäly, automaatio ja työllisyys | Inhimillisen pääoman käyttö ja uudistuminen; Player Piano kirjallisena analogiana |
+| Kansainvälinen alihankinta | Kotimainen arvonlisä, osaaminen, tulovirrat ja päätösvalta |
+| Datakeskukset ja energiaintensiivinen kasvu | Ketju vs. ekosysteemi; sijainti, käyttö ja hallinta |
+| Velka ja kasvava nettopääomakanta | Varallisuus, oikeudet, kyvykkyys, velvoitteet ja ymmärrys |
+| Muutoksen tunnistaminen ajoissa | Havaintokyky, reagointiviive ja institutionaalinen muisti |
+
+Esseen ilmoittamat havainnot (ei tässä uudelleen laskettu): vuoden 2025 reaalinen NKT asukasta kohden noin 5 % alle vuoden 2008 tason; reaalitulojen muutos 2021–2024 alimman tulokymmenyksen mediaanissa −7,8 %, koko väestön mediaanissa −2,5 % ja ylimmän tulokymmenyksen mediaanissa −4,1 %; julkinen velka suhteessa BKT:hen 34,7 % vuonna 2008 ja 88,4 % vuonna 2025; reaalinen nettopääomakanta kasvanut. Essee myös toteaa mediaanitulon kasvaneen vuodesta 2000 tuotantoa enemmän. Tätä vastahavaintoa ei saa kadottaa. Mediaanitulon viimeinen havainto on 2024, ei 2025. Alkuperäiset tilastosarjat ja niiden määritelmät on tarkistettava ennen empiiristä käyttöä.
+
+Historiallinen vertailu ei ole ennuste eikä rinnastus poliittisten järjestelmien samanlaisuudesta. Työttömyyteen vaikuttavat myös väestö ja työvoiman määrä. Tekoäly voi sekä korvata että luoda tehtäviä; kansainvälisen alihankinnan vaikutus riippuu työn ja yritysten järjestelyistä, ei työntekijän kansallisuudesta. Investoinnit, tuottavuus ja uudet työpaikat voivat katkaista kielteisen kysyntäkierteen.
+
+Alkuperäiseen tutkimusotteeseen palautetaan näkyvästi käyttäjän keskustelussa korostamat periaatteet: ei yhdistelmäindeksejä; BKT, liikevaihto ja väestönkasvu eivät yksin osoita menestystä; tarkastellaan nettotuloja, kulumista, tulonjakoa, kotimaista arvonlisää, julkisen talouden nettovaikutusta, ylläpitovastuuta ja jo kertyneen osaamisen käyttöä. Nämä ovat keskustelun sisällöllisiä tiivistyksiä, eivät sanatarkkoja sitaatteja.
+
+Yhdistävä tutkimuskysymys: miten työn, pääoman, tulovirtojen ja yhteiskunnallisten velvoitteiden muuttuva suhde vaikuttaa hyvinvoinnin tuottamisen edellytyksiin, ja kykenevätkö instituutiot havaitsemaan ja korjaamaan mahdolliset ristiriidat ajoissa?
+
+Perintökoe ja havaintokyvyn tarkastelu ovat tämän kysymyksen täydentäviä välineitä, eivät sen korvaajia. Ei uutta tutkimusvaihetta, yhdistelmäindeksiä, laskentaa tai väitettä osoitetusta syy-yhteydestä.

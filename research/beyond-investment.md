@@ -2,6 +2,41 @@
 
 LUONNOS · 13.12.2026 · Ei julkaisuvalmis
 
+## 01 — Toistaako historia itseään?
+
+Kysymys ei ole siitä, toistaako historia itseään sellaisenaan. Kysymys on siitä, toistuvatko samat rakenteet eri nimillä ja jääkö seuraavalle sukupolvelle samanlainen perintö eri muodossa.
+
+### Neljä aikatasoa: T₀ → T₃
+
+- **T₀ — päätös.** Laskelmat, lupaukset, hinta-arviot, sopimukset ja takaukset.
+- **T₁ — toteutus.** Rakentaminen, hankinta, myynti ja sopimusten toimeenpano. Kustannukset ja mahdolliset varhaiset hyödyt alkavat näkyä.
+- **T₂ — käyttö.** Saavutettavuus, turvallisuus, kapasiteetti, tulovirrat, ylläpito ja toteutuneet hyödyt tai niiden puute.
+- **T₃ — perintö.** Omaisuus, velat, oikeudet, velvoitteet ja ymmärrys. Seuraava sukupolvi tekee omat päätöksensä aikaisempien päätösten asettamissa rajoissa.
+
+Mitä T₀:ssa päätettiin, mitä T₁:ssä maksettiin, mitä T₂:ssa saatiin ja mitä T₃:ssa jää? Aikatasot ovat analyyttisiä, voivat limittyä eivätkä ole kaikissa tapauksissa samanpituisia.
+
+### Neljä perintöä — ja viides
+
+1. **Raha:** velat, saatavat, korkomenot ja ehdolliset vastuut. Luku 06.
+2. **Omaisuus:** tiet, radat, rakennukset, verkot, maa, osakkeet ja rahastot sekä käyttö- ja päätösoikeudet. Kuka omistaa, saa tulovirran ja vastaa ylläpidosta? Luvut 02–05 ja 09.
+3. **Ihmiset:** hyötyjen ja kustannusten jakauma, osaaminen, turvallisuus ja toimintakyky. Veronmaksajat, käyttäjät, työntekijät, eläkeläiset ja seuraavat sukupolvet. Luvut 05, 07 ja 08.
+4. **Maa:** luonto, vesi, metsät, luonnon monimuotoisuus ja ekologinen toimintakyky. Luku 10.
+5. **Ymmärrys:** päätösten perustelut, toteutuneet seuraukset, dokumentaatio ja kyky oppia. Luvut 11–12 ja kaikki tapaustutkimukset.
+
+Velka on suhteellisen helposti mitattava osa perintöä. Vaikeammin mitattavia ulottuvuuksia ei siksi pidä jättää tarkastelun ulkopuolelle. Ulottuvuudet limittyvät eikä niitä summata indeksiksi tai yhteiseksi euromääräiseksi taseeksi.
+
+### Miksi historia tuntuu toistavan itseään?
+
+SM-015 (Political Feedback Loop) tarjoaa mekanismihypoteesin: omista lähtökohdistaan perustellut päätökset voivat yhdessä tuottaa seurauksia, joita yksittäiset toimijat eivät tavoitelleet. Kunta voi myydä, sijoittaja optimoida, valtio taata ja yritys suojata hintansa. Tutkittava mahdollisuus on hyötyjen, päätösvallan ja velvoitteiden eriytyminen. Mekanismin toteutumista ei oleteta ennalta.
+
+### Mitä julkaisu ei väitä
+
+Julkaisu ei lähde siitä, että päätökset olivat vääriä tai Suomi epäonnistunut. F-35 voi tuottaa turvallisuutta, Länsirata saavutettavuutta, datakeskukset vientituloja ja sähköistyminen vähentää tuontienergian tarvetta. Hyödyt käsitellään yhtä vakavasti kuin kustannukset. Tapausten yhteisvaikutusta tarkastellaan ilman päällekkäisten erien summaamista ja mahdollisuuksien mukaan suhteessa vaihtoehtoiseen kehitykseen.
+
+**Mitä seuraavalle sukupolvelle jää, kun näiden päätösten yhteisvaikutusta tarkastellaan?**
+
+Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiallisten esimerkkien tarkennus ja alkuperäislähteiden uudelleenlukeminen jäävät avoimiksi. Tämä luku perustuu keskustelussa laadittuun luonnokseen.
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.

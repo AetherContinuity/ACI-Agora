@@ -504,3 +504,21 @@ Erityisesti suositukset 5, 8, 9 ja 12 kytkeytyvät alkuperäiseen esseeseen (§2
 Raportin liite A, s. 136, mainitsee Suomen vuonna 2009 käynnistetyn Findikaattorin: tuolloin yli sata yhteiskunnallisen kehityksen indikaattoria, joista 23 hyvinvointi-indikaattoria kahdeksassa ulottuvuudessa. Tämä on vuoden 2018 raportin historiallinen kuvaus, ei vahvistus palvelun nykytilasta. Suomen nykyinen toteutuma suhteessa kaikkiin 12 suositukseen jää erilliseksi avoimeksi selvityskysymykseksi.
 
 Ei uusia laskelmia, mittaristoa, Suomen toteutuman pisteytystä eikä uutta tutkimusvaihetta. Suositukset säilytetään lähdeperusteisena vertailukohtana, eivät Agoran hypoteesien vahvistuksena.
+
+## 27. Suomen toteutuma: Findikaattori ja tilastollisen infrastruktuurin jatkuvuus
+
+2026-12-13. Ensimmäinen tapaus suhteessa §26:n suosituksiin 1, 2 ja 12. OECD:n vuoden 2018 raportti kuvasi Findikaattoria suomalaisena rinnakkaisten indikaattorien palveluna. Tilastokeskuksen Tieto&trendit-kirjoitus [Suuret tietovarannot, suuret odotukset (2023)](https://stat.fi/tietotrendit/blogit/2023/suuret-tietovarannot-suuret-odotukset) vahvistaa palvelun tuolloisen lakkauttamisen toistaiseksi ja kirjoittajan arvion suuresta käyttäjäkunnasta sekä modernisoidun seuraajan tarpeesta. Käyttäjämäärää ei ole varmennettu käyttötilastoista. Keskustelussa mainittuja teknistä vanhenemista ja saavutettavuuspuutteita koskevaa alkuperäistä keskeyttämisilmoitusta ei tässä haussa saatu varmennettua.
+
+Vastanäyttö ja rajaus: Tilastokeskuksen [nykyinen tilastoportaali](https://stat.fi/fi/tilastot) tarjoaa indikaattoreita, teemasivuja ja Suomi lukuina -koosteen; [StatFin](https://stat.fi/fi/palvelut/tilastodatapalvelut/tilastotietokannat/statfin) tarjoaa laajan päivittyvän tietopohjan. Ei ole osoitettu, että kaikki entiset Findikaattorin tiedot säilyivät, että vastaava seuraaja puuttuu kokonaan tai että päätöksenteon tiedonkäyttö heikkeni.
+
+| Suositus | Havainto | Avoin kysymys |
+|---|---|---|
+| 1 | Aiempi rinnakkaisten indikaattorien palvelu keskeytettiin | Nykyisten koosteiden kattavuus ja käytettävyys verrattuna entiseen |
+| 2 | Palvelun jatkuvuus katkesi | Ylläpidon resurssit, tekniset syyt ja vaihtoehdot; ei osoitusta resurssipulasta tai riippumattomuuden heikkenemisestä |
+| 12 | Julkisen tiedon esittämisen kanava muuttui | Vaikutus tiedon käyttöön kansalaisten ja päätöksentekijöiden keskuudessa |
+
+Agoran hypoteesi: tietovarannon säilyminen ei yksin takaa havaintokyvyn säilymistä. Tiedon löytämisen, yhdistämisen ja tulkitsemisen kustannukset voivat muuttua. Testattavia asioita ovat indikaattorien kattavuus, aikasarjojen jatkuvuus, löydettävyys, käyttäjämäärät ja todellinen käyttö. Kirjallinen rinnastus Neljän markan maan liitteeseen 7 on metafora, ei näyttö tarkoituksellisesta tiedon piilottamisesta.
+
+Tilastollinen infrastruktuurikin tarvitsee kunnossapitoa. Perintökokeen (§21, §24) kannalta tietoaineisto, sen käyttöliittymä, ylläpitokyky ja ymmärrys ovat eri asioita.
+
+Ei pisteytystä, uutta kojelautaa tai tutkimusvaihetta. Muiden suositusten Suomen toteutuma jää avoimeksi.

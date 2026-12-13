@@ -1,0 +1,186 @@
+# Agora — Havaintokyky, taloudellinen työnjako ja yhteiskunnan jatkuvuus
+
+Päiväys: 2026-12-13
+Tila: keskustelumuistio, eksploratiivinen; ei validoitu tutkimustulos eikä uusi tutkimusvaihe.
+Provenienssi: Marko Ruotsalaisen ja ChatGPT:n keskustelu sekä keskusteluun tuodut toisen tekoälyn kommentit. Tekoälyjen keskinäinen yhtenevyys ei ole riippumatonta tutkimusnäyttöä. Muistio on synteesi, ei sanatarkka transkriptio. Aiemman vaiheen arkistoa tai synteesiä ei korvata.
+
+## 1. Lähtökohta ja tutkimuskysymyksen muutos
+
+Agora tarkasteli Suomen reaalisen pääomakannan ja tuotannon erkaantumista. Aiemmassa työssä raportoitiin vuosille 2008–2025 pääomakannan kasvua 21,8 % ja BKT:n kasvua 4,6 % sekä nettotuotoksen suhteellisen tuottavuuden heikkenemistä. Nämä ovat aiemman keskustelun raportoimia lukuja, eivät tässä muistiossa uudelleen laskettuja tuloksia. Kansalliset aggregaatit eivät tunnista kausaalista mekanismia. H6 jäi operationalisoimatta, aineiston pysyvyydessä oli puutteita ja toimialojen heterogeenisyys sekä ulkomaiset investoinnit vaativat vastanäyttöä.
+
+Ensimmäisen vaiheen päättäminen ei tarkoita kaikkien tutkimuskysymysten ratkaisemista. Keskustelun tarkoitus oli kevyt rinnakkainen ajattelu ilman uutta alustaa, raskasta laskentaa tai loputonta katselmointia. Sataman rajattu fysikaalinen malli tarjosi vertailukohdan: taseet, rajat ja kokeen päättymisehdot ovat siellä selkeämpiä kuin avoimessa kansantaloudellisessa tutkimuksessa.
+
+Uusi kysymys: **alueiden välinen taloudellinen työnjako ja sen muuttuminen**. Pääoman tuottavuuden heikkeneminen voi olla muutoksen oire eikä sen syy. Tämä on hypoteesi.
+
+## 2. Historiallinen ja kansainvälinen tausta
+
+Keskustelun alkuperäinen yhteys: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), 9.12.2026, sekä WP-021:n saksalainen vertailu. Itä-Saksan ja Itä-Suomen rakennemuutokset, Weimarin kysyntä- ja sopeutusmekanismit sekä kotitalouksien tulokehitys muodostivat taustan. Historiallinen rinnastus ei ole ennuste eikä väite poliittisten järjestelmien samanlaisuudesta. BKT:n rinnalle tarvitaan nettotuotosta, kansantuloa, tulonjakoa ja ostovoimaa.
+
+Ruhrin hiili- ja terästeollisuuden pitkä rakennemuutos osoittaa tarkastelun kohteen: työpaikkojen korvautuminen palveluilla ei automaattisesti tarkoita palkkasumman, osaamisen tai kuntatalouden palautumista. Keskustelussa hahmoteltiin hiilikriisin alku 1957–58, 1960-luvun reagointi ja yliopisto- sekä rakenneohjelmat 1960-luvun jälkipuoliskolla. Palautumisen ajankohtaa ei määritelty. Eteläisen ja pohjoisen Ruhrin kehitys voi erota. Tarkat historialliset luvut ja kuntatalousvaikutukset vaativat lähdevarmennuksen.
+
+Uusi energian hintashokki, Kiinan kilpailu ja teräksen ylikapasiteetti voivat kohdata alueen ennen edellisen muutoksen päättymistä. Rheinmetallin kasvu ja autoteollisuuden tilojen mahdollinen puolustusteollinen käyttö herättivät kysymyksen asiakkaan vaihtumisesta yksityisestä kysynnästä julkiseen. Tämä ei osoita, että menetetty tuotanto tai työpaikat korvautuvat, eikä että puolustustuotanto olisi yksinomaan julkista kotimaista kysyntää. Neuss ja Düsseldorf eivät ole sama asia kuin Ruhrin ydinalue. Puolustuksen turvallisuushyöty ja fiskaalinen vaikutus on erotettava.
+
+Detroit havainnollisti paikkasidonnaisten velvoitteiden ja liikkuvan pääoman eroa; institutionaaliset erot estävät suoran rinnastuksen Suomeen. Historialliset vertailut 1870–1914, 1920–30-lukuihin ja sodanjälkeiseen aikaan ovat mekanismien etsintää, eivät deterministinen sykli.
+
+## 3. Pääoman liikkuvuus ja yhteiskunnan paikkasidonnaisuus
+
+Finanssipääoma voi liikkua sekunneissa tai kuukausissa, investointipäätökset kuukausissa tai vuosissa, tuotantokapasiteetti vuosissa, osaaminen vuosissa tai vuosikymmenissä, infrastruktuuri vuosikymmenissä ja väestörakenne sukupolvissa. Nämä ovat havainnollistavia aikaskaaloja, eivät empiirisiä estimaatteja.
+
+Yritys voi vaihtaa sijaintia, tuotetta tai asiakasta. Kunta ei voi yhtä nopeasti siirtää vesihuoltoa, katuja, kouluja, rakennuskantaa tai palveluvelvoitteita. Tästä voi syntyä epäsymmetria, jossa tulovirta muuttuu ennen velvoitteita. Toistuvat shokit voivat lyhentää palautumisikkunaa.
+
+Erota liikkuvuus, paikkasidonnaisuus, muunneltavuus ja itsenäinen uudistamiskyky. Omistus, fyysinen sijainti, käyttö ja kyky uudistaa eivät ole sama asia.
+
+## 4. Uusikaupunki ja Oulu: kaksi erilaista tuotannollista rakennetta
+
+Markon omakohtainen havainto Mercedes-Benzin pienen automallin linjan käynnistämisestä robottikoulutuksen yhteydessä: osaamista tuli Daimlerin ja sen alihankintaverkoston kautta; ohjelmointia tehtiin etänä Intiasta. Paikallinen osaaminen painottui tuotannon ylläpitoon, häiriöiden ratkaisuun ja pienimuotoiseen kehittämiseen. Havainto koskee koettua tilannetta, ei koko Valmet Automotiven nykyistä osaamista.
+
+Neljä kyvykkyystasoa:
+1. Käyttää tuotantoa.
+2. Ylläpitää ja palauttaa tuotanto.
+3. Kehittää prosessia.
+4. Uudistaa tuote ja tuotantoprosessi itsenäisesti.
+
+Tehdas voi olla joustava tuotantoalusta, jonka uusi asiakas tuo mukanaan oman tuote- ja teknologiaverkostonsa. Fyysinen pääoma voi säilyä vaikka tilaus, ohjelmistot, suunnitteluoikeudet tai asiakassuhde poistuvat. Puolustustuotantoon siirtyminen on kiinnostava mahdollisuus, ei osoitus täysimääräisestä korvautumisesta.
+
+Oulussa Nokia/Microsoft-rakennemuutos jätti alueelle tuotekehitysosaamista ja verkostoja. Innovaatioallianssi 2009, Bridge-ohjelma ja myöhemmät yritykset mainittiin keskustelussa. Ennakoivan havaintokyvyn osuus Oulun palautumisessa on testattava, ei todistettu. Oulu ei ole vain ICT: Laanilan teolliset lämpö-, höyry-, energia- ja materiaalivirrat, tuuli- ja vesivoima sekä Perämeren logistiikka muodostavat laajemman kokonaisuuden. WP-020:n yhteys on tarkistettava alkuperäisestä dokumentista ennen tarkkaa viittausta. Väestön ja työpaikkojen kasvu ei yksin osoita fiskaalista palautumista.
+
+## 5. Alueiden erilaiset tehtävät
+
+| Alue | Laadullinen painopiste | Tarkasteltava riippuvuus |
+|---|---|---|
+| Ylä-Savo | Koneenrakennus, omat tuotteet, vienti; Ponsse, Normet, Genelec, Olvi esimerkkeinä | Ulkoinen kysyntä, osaaminen, investoinnit |
+| Kuopio | Koulutus, terveydenhuolto, hallinto, palvelut, lääke- ja muu vientiteollisuus | Julkinen rahoitus, osaamisverkostot, markkinakysyntä |
+| Siilinjärvi | Fosfaatti ja kemianteollisuus | Luonnonvara, kotimainen maatalous, jalostusketjut |
+| Varkaus | Prosessi- ja energiateollisuus | Energia, vientimarkkinat |
+| Oulu | Teknologia, tutkimus, teollisuus, energia | Teknologiaverkostot, teollinen uudistuminen |
+| Uusikaupunki | Sopimusvalmistus ja vientituotanto | Asiakkaat, teknologia, tilauskanta |
+
+Luonnehdinnat eivät ole kattavia toimialaprofiileja eivätkä alueiden paremmuusjärjestys. Kuopio ja Iisalmi/Ylä-Savo ovat erilaisia taloudellisia organismeja. Julkisten toimintojen keskittäminen voi kasvattaa keskuskaupungin paikallisia tunnuslukuja ilman vastaavaa kansallista lisäystä, mutta tutkimus, koulutus ja terveydenhuolto voivat myös luoda uutta kaupallista toimintaa ja ylläpitää muiden alueiden kyvykkyyttä. Molemmat mekanismit on huomioitava.
+
+## 6. Kuopion strategia, valtiontalous ja riskit
+
+Keskustelussa asetettiin Kuopion väestö-, työpaikka- ja tasapainotavoitteet vastakkain valtion kasvavien velanhoitomenojen ja julkisen rahoituksen epävarmuuden kanssa. Kuopion strategian toteutuminen riippuu muun muassa veropohjasta, valtionosuuksista, palvelutarpeesta, investoinneista ja hyvinvointialueen rahoituksesta. Kunnan ja hyvinvointialueen talous on erotettava. Keskustelussa esitettyjä budjetti- ja ennustelukuja ei tässä varmennettu; niitä ei käytetä laskentatuloksina.
+
+Ylä-Savon riskit painottuvat toisin: vientikysyntä, teollisuuden kilpailukyky ja investointien jatkuminen. Väestön väheneminen voi esiintyä samanaikaisesti tuotannollisen vahvistumisen kanssa. Kasvava väestö voi puolestaan lisätä palvelutarvetta veropohjaa nopeammin. Kumpikaan ei ole osoitettu aluekohtaiseksi nettovaikutukseksi.
+
+Kuopion Energian mahdollinen omistusmuutos liittyy kertaluonteisen myyntitulon, tulevien tulovirtojen, päätösvallan ja toimintavaihtoehtojen erottamiseen. Omistuksen muuttuminen ei automaattisesti tarkoita fyysisen tuotannon poistumista. Satama tarjoaa erillisen teknisen tarkastelun.
+
+## 7. Vienti, arvonlisä ja Siilinjärven fosfaatti
+
+Keskustelussa raportoitiin seuraavat vuoden 2024 luvut (M€, alkuperäisiä taulukoita ei tässä uudelleen varmennettu):
+
+| Seutukunta | Liikevaihto | Vienti | Vienti/liikevaihto |
+|---|---:|---:|---:|
+| Kuopio | 8676 | 1009 | 11,6 % |
+| Ylä-Savo | 2823 | 567 | 20,1 % |
+| Varkaus | 2238 | 697 | 31,1 % |
+| Sisä-Savo | 992 | 208 | 21,0 % |
+
+Keskustelussa raportoitu Kuopion vuoden 2025 vientikasvu noin 15 % sekä lääke- ja terveysteknologian kasvu haastavat yksipuolisen julkisrahoitteisen Kuopion hypoteesin. Vuoden 2025 tarkka kokonaismäärä ja toimialojen rajaukset on varmennettava. Lähde-ehdokas: [Kuopion seudun yritysten liiketoiminta 2025](https://www.kuopio.fi/app/uploads/2026/04/tilastotiedote-07_2025-kuopion-seudun-yritysten-liiketoiminta-2025.pdf). Linkin toimivuutta ei tässä tarkistettu. Liikevaihto ei ole arvonlisä; toimialat voivat olla päällekkäisiä; seutukunta ei ole kaupunki.
+
+Yara oli erityisen opettavainen korjaus: avustaja oletti Siilinjärven merkittäväksi suoraksi vientitoimijaksi, mutta yrityskohtaista vientimäärää ei varmennettu. Käyttäjä korosti kotimaisen fosfaattivarannon ja Uudenkaupungin vientilannoitetuotannon eroa. Siilinjärvi on EU:n ainoa toiminnassa oleva fosfaattikaivos; esiintymän eurooppalaista suuruusjärjestystä ja tarkkoja materiaalivirtoja ei tässä varmennettu. Siilinjärven tuotannon kotimainen käyttö, mahdollinen välillinen vienti ja Uudenkaupungin vienti on erotettava. Ei oleteta, että kaikki Uudenkaupungin fosfaatti tulee Siilinjärveltä.
+
+Arvo voi syntyä yhdessä paikassa, jalostua toisessa, näkyä vientinä kolmannessa ja tuloutua omistajalle muualla. Luonnonvaran paikallinen merkitys voi olla suuri ilman vastaavaa suoraa vientituloa. Tuonnin korvaaminen, ruokaturva ja ympäristövastuut ovat erillisiä näkökulmia. Norjalainen omistus ei itsessään kerro Suomeen jäävän arvon määrää.
+
+## 8. Taakanjako ja vastavuoroisuus
+
+Kysymys ei ole vain kuka elättää kenet, vaan kuka tarvitsee ketä. Alueiden panosta tarkastellaan viidestä suunnasta:
+- Fiskaalinen: verot, julkiset menot, tulonsiirrot, velvoitteet.
+- Ulkoinen: vienti, tuonti, kansainväliset ensi- ja muut tulot.
+- Tuotannollinen: arvonlisä ja kotimaiset välituoteketjut.
+- Uudistuminen: osaaminen, tutkimus, uuden toiminnan synty.
+- Jatkuvuus: huoltovarmuus, infrastruktuuri, luonnonvarat, palautuvuus.
+
+Nämä eivät ole viisi yhteenlaskettavaa tilinpitoerää. Alueellista täydellistä vaihtotasetta tai julkisen talouden nettotasetta ei saatu. Julkisrahoitteisen toiminnan verot ovat todellisia; rahoituksen alkuperä on huomioitava ilman kaksinkertaista laskentaa. Julkiset palvelut voivat mahdollistaa tulevaa vientiä. Havainnollistava esimerkki 1000 M€ viennistä, 650 M€ tuonnista ja 150 M€ ulkomaisista tuloista jättää aritmeettisesti 200 M€; se ei ole minkään alueen todellinen tase eikä täydellinen vaihtotaselaskelma.
+
+Oikeudenmukaisuuden kriteerit voivat olla maksukyky, tarve, hyöty, tuotannollisen kyvyn säilyminen ja vastavuoroisuus yli ajan. Empiirinen kuvaus ei yksin ratkaise normatiivista kysymystä.
+
+## 9. Mittareiden taakse: havaintokyvyn ongelma
+
+**Mittari voi toimia oikein ja silti johtaa harhaan.** Tulkinta voi olettaa mittarin ja tavoitteen välisen yhteyden pysyneen muuttumattomana.
+
+| Oikein mitattu kehitys | Mahdollinen samanaikainen kehitys |
+|---|---|
+| BKT kasvaa | Kotitalouksien ostovoima heikkenee |
+| Pääomakanta kasvaa | Itsenäinen tuotantokyky heikkenee |
+| Liikevaihto kasvaa | Kotimainen arvonlisä vähenee |
+| Vienti kasvaa | Ulkomaille maksettavat pääomatulot kasvavat |
+| Väestö kasvaa | Julkinen kantokyky heikkenee |
+| Investoinnit kasvavat | Teknologiariippuvuus kasvaa |
+| Käyttöaste paranee | Kannattavuus heikkenee |
+| Julkiset menot pienenevät | Korjausvelka kasvaa |
+
+Rivit ovat mahdollisia yhdistelmiä, eivät väitteitä toteutuneesta kehityksestä. BKT mittaa tuotantoa, ei suoraan hyvinvointia; pääomakanta ei mittaa itsenäistä kyvykkyyttä. Vienti ei aikaisemminkaan automaattisesti tarkoittanut kotimaahan jäävää tuloa. Kansantalouden tilinpito, maksutase ja panos–tuotostilastot tuntevat osan näistä erotteluista. Ei ole näyttöä, että tilastokeruu olisi historiallisesti suunniteltu yksinomaan kasvun ihannointiin. Ongelma voi olla keruun rajauksissa, alueellisessa tarkkuudessa, luokituksissa, tiedon saatavuudessa tai olemassa olevan tiedon valikoivassa käytössä.
+
+Goodhartin laki kuvaa mittarin muuttumista tavoitteeksi. Tässä tarkastellaan myös sitä edeltävää vaihetta: mitä tiedonkeruun suunnittelu tekee näkyväksi ja mitä se jättää näkymättömäksi.
+
+Havaintoketju:
+todellinen ympäristö → tiedonkeruun rajaus → havaittavat suureet → tilastot → tulkinta → strategia → resurssien kohdentaminen → muuttunut ympäristö → uusi havainto samoilla tai muuttuneilla luokituksilla.
+
+Mahdollinen takaisinkytkentä: järjestelmä vahvistaa käsitystään menestyksestä vaikka toimintakyky heikkenee. Tämä on testattava mekanismi, ei väite tahallisesta harhaanjohtamisesta.
+
+## 10. Tutkimushalli ja Agora itse
+
+Markon omakohtainen kertomus: viisi henkilöä kartoitti koestuslaitteistojen käyttöastetta kannattavuuden selvittämiseksi. Marko ehdotti laskutuksen ja rahamäärän tarkastelua; kapasiteettipula olisi erillinen kysymys. Käyttöaste voi olla 100 % ja toiminta tappiollista. Myös laskutus yksin on riittämätön ilman kustannuksia ja tarkastelujaksoa. Opetus: mittauksen täsmällisyys ei takaa yhteyttä tavoitteeseen.
+
+Agora saattoi kohdata saman ongelman. Aineiston määrä kasvoi, mutta mekanismin ymmärrys ei välttämättä parantunut. Tätä ei ole osoitettu systemaattisesti. Älä lisää aineistoa automaattisesti samoilla luokituksilla; kysy ensin, mitä ne jättävät havaitsematta.
+
+Tiedonhaku: tavoitteena oli Ylä-Savon, Kuopion ja Oulun seutukuntien vertailu kansalliseen perustasoon vuosina 2000, 2008, 2015, 2022 ja 2025. Harkittiin StatFinin alueellista arvonlisää, työpaikkoja, palkkoja, väestöä, toimialajakaumia ja sijaintiosamäärää (alueen toimialan osuus / kansallinen osuus). Nimelliset ja reaaliset suureet on erotettava. Yhtenäistä aineistoa ei saatu tähän keskusteluun. Suuri CSV ei siirtynyt käyttäjän mukaan session tai repon kautta. Aiemmat proxy- ja arkistoresurssit tunnistettiin, mutta niiden olemassaolo ei osoita onnistunutta uutta aineistohakua.
+
+Tekninen jälki: ACI-Geno/tieto/PROXYOPAS.md, proxyt.json ja TN-025:n proxyrekisteri; Agora scripts/replay.py, scripts/structure.py, regional-structure.yml ja research/archive-inventory-v0.4.md. Aiemmassa tarkastelussa tunnistettiin kuuden kunnan 2009–2024 työmarkkinarakenteen aineisto ja arkisto, ei nyt tarvittavaa täydellistä seutukuntatasetta. Arkistoa ei tässä purettu. Uutta ajoa ei tehty. Julkaistuihin aluekatsauksiin siirtyminen oli käytännöllinen rajaus, ei tilastollinen ratkaisu.
+
+## 11. ACI: havainto ennen reagointia
+
+Reagointiviiveen rinnalle tarvitaan havaintoviive. Ehdotettu käsitteellinen aikajana:
+- t0: toimintaympäristön relevantti muutos alkaa.
+- t1: muutos havaitaan.
+- t2: merkitys tulkitaan ja päätös muodostuu.
+- t3: toimiva vaste toteutuu.
+- erillinen raja: hetki, jolloin relevantti toimintavaihtoehto sulkeutuu.
+
+Tämä on muistion työmerkintä, ei aiempien ACI-määritelmien virallinen korvaus. Havaintoviive t1−t0, tulkinta- ja päätösviive t2−t1, toteutusviive t3−t2. Jos havaintoa ei synny, päätöksentekijän reaktiokello ei käynnisty, vaikka fyysinen aika kuluu. Oulun ennakoiva verkosto on mahdollinen tapaus, ei todistettu syy.
+
+**Hyvin informoitu ei ole sama kuin hyvin perillä.**
+
+## 12. Poistumiskoe: järjestelmämerkitys
+
+Ennen uuden mittarin rakentamista kysytään, mitä tapahtuisi muulle yhteiskunnalle, jos toiminto poistuisi tai sen hallinta muuttuisi.
+
+| Kohde | Tavallinen mittari | Vastakysymys |
+|---|---|---|
+| Siilinjärven fosfaatti | Liikevaihto | Miten maatalous ja jalostus korvaisivat panoksen? |
+| Ylä-Savon teollisuus | Vienti | Mitä tuote- ja prosessiosaamista menetettäisiin? |
+| Kuopion yliopisto ja KYS | Työpaikat | Mitä kyvykkyyksiä muu Suomi menettäisi? |
+| Laanila | Investoinnit | Mitkä energia- ja materiaaliketjut muuttuisivat? |
+| Kuopion Energia | Omistuksen arvo | Mitä päätösvaltaa tai vaihtoehtoja muuttuisi? |
+| Datakeskus | Investoinnin koko | Mitä paikallista kyvykkyyttä jäisi asiakkaan poistuessa? |
+
+Tarkasteltavat ominaisuudet: korvattavuus, korvausaika, riippuvuudet, osaamisen palautettavuus, kustannukset, vaihtoehtoiset toimitusketjut ja vaikutusten jakautuminen. Poistuminen, omistajanvaihdos ja tilapäinen häiriö ovat eri skenaarioita. Huomioi sopeutuminen, vapautuvat resurssit, korvaavat toimijat ja vaihtoehtoiskustannus. Ei oleteta, että kaikki nykyinen toiminta olisi korvaamatonta.
+
+Insinööritieteellinen komponentin poistokoe on analogia. Kansantalous ei ole suljettu kone: hinnat, toimijat ja käyttäytyminen muuttuvat. Menetelmä ei ole validoitu eikä tässä laskettu. Sataman fysikaaliset taseet tarjoavat ajattelutavan, eivät suoraan siirrettävää talousmallia.
+
+## 13. Vastanäyttö ja avoimet kysymykset
+
+- Voivatko nykyiset tilastot jo vastata kysymyksiin yhdistämällä olemassa olevia aineistoja? Jos voivat, kyse on käytöstä eikä keruun puutteesta.
+- Onko mittarin ja tavoitteen yhteys todella muuttunut ajassa, vai oliko yhteys aina heikko?
+- Onko Kuopion markkinaperusteinen arvonlisä ja vienti vahvistunut julkisen toiminnan rinnalla?
+- Kuinka paljon Ylä-Savon vienti sisältää tuontipanoksia ja ulkomaisia tulovirtoja?
+- Mikä osa Siilinjärven tuotannosta korvaa tuontia ja mikä osallistuu vientiketjuun?
+- Miten julkinen koulutus, tutkimus ja terveys vaikuttavat muiden alueiden tuotantokykyyn?
+- Oliko Oulun ennakointi syy uudistumiseen vai yksi samanaikainen tekijä?
+- Voiko pääomakannan ja tuotoksen erkaantumisen selittää toimialarakenteella, poistoilla, hintamittauksella, suhdanteella tai investointien viiveellä ilman ehdotettua mekanismia?
+- Miten erotetaan alueen paikallinen hyöty, kansallinen nettohyöty ja pitkän aikavälin jatkuvuus?
+
+Ei alueiden nettotaseita, kausaalista todistusta, uusia mittariarvoja tai uutta tutkimusohjelmaa. Tarkat keskustelussa esitetyt historialliset, budjetti- ja yritysluvut ovat lähde-ehdokkaita, eivät tämän muistion varmennettuja tuloksia.
+
+## 14. Päivän johtopäätökset ja säilytettävä merkintä
+
+Mittaaminen ei ole sama asia kuin havaitseminen.
+Taloudellinen koko ei ole sama asia kuin järjestelmämerkitys.
+Taloudellinen kasvu ei ole sama asia kuin toimintakyvyn kasvu.
+
+Missä arvo syntyy? Minne hyöty kertyy? Minne jää vastuu jatkuvuudesta? Kuka tarvitsee ketä?
+
+2026-12-13 | Havaintokyky | Mittari voi toimia oikein ja johtaa harhaan; Goodhartin lisäksi tiedonkeruun rajaus ja tulkinnan muuttumaton oletus | Tutkimushalli: käyttöaste vs. laskutus ja kustannukset | ACI: havainto → tulkinta → reagointi | Hypoteesi, ei validoitu.
+
+Jatkon periaate: ensin kysymys ja mekanismi, sitten tarpeellinen aineisto; ei automaattista aineiston, mittariston tai katselmointikierrosten kasvattamista. Tämä muistio säilyttää keskustelun eikä avaa suljettua Agora-vaihetta uudelleen.

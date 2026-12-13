@@ -250,3 +250,56 @@ Testi: jos A:n tuotanto poistuu, miten B, C ja D sopeutuvat? Jos C:n päätökse
 2026-12-13 | Kenen menestys ja päätösvalta | Kauppakomppaniat / teknologiaekosysteemit / kotimainen alueellinen työnjako | Rajattu rakenteellinen analogia, ei siirtomaavallan samastus | Kaksisuuntainen poistumiskoe ja palvelun lakkaaminen infrastruktuurin jäädessä | Hypoteesi, ei validoitu.
 
 Jatkomerkintä ei muuta aiempia tutkimustuloksia eikä avaa uutta tutkimusvaihetta. Ei uusia empiirisiä laskelmia.
+
+
+## 19. Norja vastatapauksena: luonnonvarat, omistus ja institutionaalinen toimintakyky
+
+Jatkomerkintä 2026-12-13. Käyttäjä nosti Norjan esimerkiksi erilaisesta tavasta järjestää pääoman, luonnonvarojen ja yhteiskunnan välinen suhde. Norja on kiinnostava vastatapaus hypoteesille, jonka mukaan tuotannon sijainti, tulovirrat ja päätösvalta erkaantuvat väistämättä. Institutionaalisilla järjestelyillä voidaan vaikuttaa niiden jakautumiseen. Tämä ei ole näyttö Norjan mallin yleisestä paremmuudesta.
+
+### 19.1 Vesivoima ja pitkä aikajänne
+
+Norjan 1900-luvun alun toimilupapolitiikkaan kuului määräaikaisten yksityisten käyttöoikeuksien palautuminen valtiolle (hjemfall). Vuoden 1909 lainsäädäntö ja vuoden 2008 julkista omistusta vahvistava uudistus ovat keskustelussa tunnistettuja historiallisia kiintopisteitä. Suurten vesivoimavarojen uusissa omistusluvista julkisen omistuksen ja äänivallan vähintään kahden kolmasosan vaatimus on tarkistettava lain soveltamisalan ja poikkeusten osalta.
+
+Keskustelussa NVE:n vuoden 2024 lopun omistustiedoiksi raportoitiin vesivoiman keskimääräisestä vuosituotannosta kunnallinen 42 %, valtion 41 %, muu julkinen 5 %, ulkomainen 8 % ja norjalainen yksityinen 4 %. Julkinen yhteensä 88 %. Tuulivoimassa raportoitiin julkinen 42 % ja ulkomainen 52 %, aurinkovoimassa vastaavasti 65 % ja 15 %. Lukuja ei tässä tallennusvaiheessa varmennettu alkuperäistaulukosta; niitä käsitellään lähde-ehdokkaina, ei uutena empiirisenä tuloksena. Omistusosuudet eivät ole sama asia kuin asennettu teho, toteutunut vuosituotanto tai tosiasiallinen operatiivinen hallinta.
+
+### 19.2 Tuotantoalueiden pysyvät hyödyt
+
+Vesivoimakuntien järjestelyihin kuuluvat soveltuvin osin kiinteistövero, luonnonvaravero, toimilupamaksut, toimilupasähkö (konsesjonskraft) ja omistajatulot. Näillä voidaan kytkeä tuotantoalueen hyöty pitkäaikaiseen tuotantoon eikä pelkästään rakennusvaiheen investointiin. Keskustelussa mainittiin noin 8,8 TWh vuodessa kunnille ja maakunnille sekä vuoden 2025 viranomaisen määrittämä toimilupasähkön hinta 0,1289 NOK/kWh. Tarkat määrät, hinnan soveltamisala, kuntien käyttöoikeudet ja nettotuotot on varmennettava. Kyse ei ole kaikkien norjalaisten kuntien tai kuluttajien yleisestä sähkön hinnasta.
+
+### 19.3 Öljy ja kaasu: omistus, verotus ja varallisuuden säilyttäminen
+
+Norjan järjestelyissä yhdistyvät valtion 67 prosentin omistus Equinorissa, suorat osuudet öljy- ja kaasutoiminnassa (SDFI, Petoron hallinnoima), öljytoiminnan 78 prosentin yhdistetty marginaaliverokanta sekä valtion eläkerahasto ulkomaat (GPFG). Valtion suora osallistuminen sisältää myös kustannuksia ja riskejä. Rahasto muuntaa uusiutumattoman luonnonvaran hyödyntämisestä kertyviä julkisia nettotuloja hajautetuksi rahoitusvarallisuudeksi; finanssipoliittinen sääntö ohjaa varojen käyttöä. Rahasto ei itsessään takaa kotimaista teollista osaamista tai alueellista tasapuolisuutta. Omistus, verotus, teknologinen kyvykkyys ja sukupolvien välinen varallisuuden siirto ovat eri mekanismeja.
+
+Kalatalous mainittiin mahdollisena kolmantena vertailukohteena. Sen kiintiöitä, omistussääntöjä, vesiviljelyn luonnonvaraverotusta ja alueellisia vaikutuksia ei tässä selvitetty.
+
+### 19.4 Agora: institutionaalinen vastamekanismi
+
+| Kysymys | Pelkkä investointimittari | Institutionaalinen tarkastelu |
+|---|---|---|
+| Pääoma | Paljonko investoidaan? | Mitä pysyvää varallisuutta ja kyvykkyyttä kertyy? |
+| Omistus | Saadaanko investoija? | Kenelle päätösoikeudet jäävät? |
+| Tulovirta | Paljonko tuotetaan? | Kenelle pitkäaikainen nettotuotto kertyy? |
+| Alue | Paljonko työpaikkoja syntyy? | Mitä hyötyjä ja velvoitteita tuotantoalueelle jää? |
+| Aika | Milloin seuraava investointi toteutuu? | Mitä vaihtoehtoja seuraavalle sukupolvelle jää? |
+
+Norjan vesivoima ja tuulivoima muodostavat kiinnostavan maan sisäisen vertailun: erilaiset omistusrakenteet ja sääntely voivat vaikuttaa hyötyjen jakautumiseen. Pelkät omistusosuudet eivät osoita kausaalista vaikutusta. Luonnonvarojen laatu, hankkeiden ikä, kannattavuus, teknologia, rahoitustarve ja paikalliset olosuhteet voivat selittää eroja.
+
+Kuopion Energian omistuskysymyksessä analogia koskee kertaluonteisen myyntitulon, pitkäaikaisten nettotulojen, investointiriskien, päätösoikeuksien ja vaihtoehtojen vertailua. Julkinen omistus ei automaattisesti takaa tehokkuutta tai toimintakykyä; yksityinen omistus ei automaattisesti poista niitä. Sopimukset, sääntely, hallinto ja tekninen osaaminen ratkaisevat osaltaan. Norjan luonnonvararenttejä ei voi suoraan rinnastaa suomalaisen kaukolämpöyhtiön tulokseen.
+
+Norjan poikkeukselliset öljy-, kaasu- ja vesivoimavarat, väestö, historia ja instituutiot rajoittavat mallin siirrettävyyttä. Mahdollinen vastanäyttö: julkinen omistus voi keskittää päätöksiä tuotantoalueen ulkopuolelle, altistaa julkisen talouden riskeille tai hidastaa investointeja; ulkomainen pääoma voi puolestaan tuoda osaamista, riskinkantoa ja markkinoita. Nämä vaikutukset on arvioitava erikseen.
+
+### 19.5 Lähdepolut myöhempää varmennusta varten
+
+- NVE: https://www.nve.no/ — sähköntuotannon omistus, toimilupasähkö ja toimilupamaksut.
+- Norwegian Offshore Directorate / Norwegian Petroleum: https://www.norskpetroleum.no/en/ — öljyverotus, valtion tulot ja SDFI.
+- Petoro: https://www.petoro.no/ — suoran valtion omistuksen hallinta.
+- Norges Bank Investment Management: https://www.nbim.no/ — GPFG:n rakenne ja sijoitukset.
+- Lovdata: https://lovdata.no/ — vesivoiman omistus- ja toimilupalainsäädäntö.
+
+Nämä ovat virallisten lähteiden hakupolkuja, eivät tässä tallennusvaiheessa tarkistettuja täsmäviitteitä.
+
+2026-12-13 | Norja vastatapauksena | Luonnonvarojen hyödyntäminen ja ulkopuolinen pääoma voidaan yhdistää julkiseen omistukseen, pitkäaikaisiin tulovirtoihin ja paikallisiin hyötyihin | TESTI: miten instituutiot muuttavat poistumiskustannuksia, päätösvaltaa ja sukupolvien toimintamahdollisuuksia? | Käsitteellinen vertailu, ei validoitu vaikutusarvio.
+
+**Norjan esimerkki laajentaa Agoran kysymystä: kuka hallitsee paitsi taloudellisia virtoja myös niiden syntymisen edellytyksiä?**
+
+Ei uutta tutkimusvaihetta, laskenta-ajoa tai muutosta aikaisempiin lukuihin.

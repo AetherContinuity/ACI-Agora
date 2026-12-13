@@ -303,3 +303,62 @@ Nämä ovat virallisten lähteiden hakupolkuja, eivät tässä tallennusvaiheess
 **Norjan esimerkki laajentaa Agoran kysymystä: kuka hallitsee paitsi taloudellisia virtoja myös niiden syntymisen edellytyksiä?**
 
 Ei uutta tutkimusvaihetta, laskenta-ajoa tai muutosta aikaisempiin lukuihin.
+
+
+## 20. Ketju ei ole ekosysteemi — pääoman sijainti, käytettävyys ja hallinta
+
+Jatkomerkintä 2026-12-13. Käyttäjän havainto: "Tuulivoima tuottaa, siirtoverkko siirtää, datakeskus syö. Mitä jää toimintaympäristön osaksi?"
+
+### 20.1 Toimiva tuotantoketju ei vielä osoita ekosysteemin syntymistä
+
+```mermaid
+flowchart TD
+ W[Tuulivoima] --> G[Siirtoverkko]
+ G --> D[Datakeskus]
+ W -.-> E[Suomalainen toimintaympäristö]
+ G -.-> E
+ D -.-> E
+ E --> Q[Verot, palkat, osaaminen, infrastruktuuri, käyttöoikeudet ja päätösvalta?]
+```
+
+Periaatekuva, ei sähkön fyysisen alkuperän tai yksittäisen hankkeen kuvaus. Sähköverkossa tuotanto ja kulutus kytkeytyvät yhteiseen järjestelmään.
+
+Ketju kuljettaa hyödykkeitä ja palveluja toimijoiden välillä. Ekosysteemi voi lisäksi synnyttää uusia toimijoita, osaamista, tuotteita, asiakkuuksia ja itsenäisiä toimintamahdollisuuksia. Ketju voi kehittyä ekosysteemiksi, mutta tämä ei ole automaattinen seuraus investoinneista. Oulun ja Uudenkaupungin aiemmat keskusteluesimerkit havainnollistavat eroa, eivät todista mekanismia.
+
+| Voimavara | Mahdollinen paikallinen hyöty | Ratkaiseva kysymys |
+|---|---|---|
+| Tuulivoima | Kiinteistöverot, maanvuokrat, työ | Kenelle nettotuotto jää? |
+| Siirtoverkko | Vahvistunut infrastruktuuri | Kenen tarpeisiin kapasiteetti rakennetaan ja kuka maksaa? |
+| Datakeskus | Työpaikat, verot, hukkalämpö | Kuka saa käyttää laskentakapasiteettia? |
+| Teknologia | Ylläpito-osaaminen | Syntyykö itsenäistä kehittämiskykyä? |
+| Sähkösopimukset | Ennustettava kysyntä | Kuka kantaa hinta-, kapasiteetti- ja järjestelmäriskit? |
+
+### 20.2 Kolme suhdetta pääomaan
+
+1. Toimintaympäristössä sijaitseva pääoma.
+2. Toimintaympäristön käytettävissä oleva pääoma.
+3. Toimintaympäristön itsensä hallitsema pääoma.
+
+Kyse on saman pääoman kolmesta suhteesta toimintaympäristöön, ei kolmesta yhteenlaskettavasta tilinpidon pääomalajista. Sijainti, käyttöoikeus ja päätösoikeus voivat erota toisistaan. Toimintaympäristö on rajattava tapauskohtaisesti: kunta, alue, kansantalous tai toimijaverkosto. Hallinta voi olla jaettua, ehdollista ja monitasoista. Kotimainen omistus ei yksin takaa operatiivista kyvykkyyttä; ulkomainen omistus ei yksin estä sen syntymistä.
+
+Datakeskuksen rakennus ja palvelimet voivat sijaita Suomessa. Hukkalämmön hyödyntäminen edellyttää teknistä toteutusta, kysyntää ja sopimuksia. Laskentakapasiteetin käytettävyys riippuu palvelujen saatavuudesta, hinnoista, käyttöehdoista ja teknisistä edellytyksistä. Päätösvalta kapasiteetin kohdentamisesta, uusimisesta ja toiminnan jatkamisesta voi sijaita eri toimijalla. Sähkö on energiavirta, ei itsessään tässä tarkoitettu pääomakanta.
+
+Kansantalouden tilinpito kuvaa tuotantoa, investointeja, omaisuutta ja tulovirtoja määritelmiensä mukaisesti. Se ei yksin kuvaa kaikkia käyttöoikeuksia, teknisiä riippuvuuksia tai päätösvallan jakautumista. Omistus-, yritys-, sopimus- ja maksutasetiedot voivat täydentää kuvaa. Ei väitetä, ettei nettotuottoja tai omistusta voisi havaita millään olemassa olevalla tilastolla.
+
+### 20.3 Norjan periaate ja pysyvät oikeudet
+
+Luvun 19 toimilupasähkö toimii analogiana tuotantopaikan pitkäaikaiselle oikeudelle hyötyyn. Siellä kirjatut 8,8 TWh/v ja 0,1289 NOK/kWh (2025) ovat edelleen tarkistettavia lähde-ehdokkaita. Ei oleteta oikeuksien olevan ikuisia tai kaikissa tapauksissa samanlaisia.
+
+Mahdollinen suomalainen järjestely: datakeskuksen sijoittumisalueen tutkimukselle, koulutukselle ja teollisuudelle sopimusperusteinen oikeus osaan laskentakapasiteetista. Oikeuden arvo riippuisi kapasiteetin laadusta, hinnasta, käyttöajasta, palvelutasosta, ohjelmistoista, osaamisesta, tietoturvasta, uusimisesta ja oikeuden säilymisestä omistajan vaihtuessa. Toteuttamiskelpoisuus, EU-oikeus, kilpailuneutraliteetti, kustannukset ja vaihtoehtoiset hankintatavat ovat selvittämättä. Kyse on tutkimuskysymyksestä, ei valmiista politiikkasuosituksesta. Paikallinen kyvykkyys voi kasvaa myös ilman tällaista erityisoikeutta.
+
+### 20.4 Hypoteesi ja havaittavuus
+
+**Suomesta voi tulla erittäin merkittävä digitaalisen talouden tuotantopaikka ilman, että Suomesta tulee vastaavassa määrin digitaalisen talouden itsenäinen toimija.**
+
+Ei arvio jo toteutuneesta kehityksestä. Mahdollinen testaus: paikallinen arvonlisä ja nettotulovirrat, uusien yritysten ja tuotteiden synty, paikallinen kehittämisosaaminen, tosiasiallinen laskentapalvelujen saatavuus, päätösoikeudet ja kaksisuuntainen poistumiskoe (§16). Vastanäyttöä olisivat esimerkiksi investointien seurauksena syntyvät itsenäiset kotimaiset palvelut, laajeneva osaaminen, kilpailukykyinen laskennan saatavuus ja kasvavat vaihtoehdot. Ei uusia mittareita, aineistoja tai laskenta-ajoja tässä vaiheessa.
+
+2026-12-13 | Kolme suhdetta pääomaan | Sijainti / käytettävyys / hallinta | Ketju vs. ekosysteemi | Norjan toimilupaoikeus analogiana | Kysymys: oikeus osaan laskennasta tutkimukselle ja teollisuudelle? | Hypoteesi: Suomi tuotantopaikkana ilman vastaavaa itsenäistä toimijuutta.
+
+Täydentävät kysymykset: Missä arvo syntyy? Minne hyöty kertyy? Minne jää vastuu? Kuka päättää? Kenen menestystä mitataan? Kuka voi poistua? Onko pääoma toimintaympäristössä sijaitsevaa, sen käytettävissä vai sen hallinnassa?
+
+Aiemmat luvut ja tutkimustulokset säilyvät. Ei avata uutta tutkimusvaihetta.

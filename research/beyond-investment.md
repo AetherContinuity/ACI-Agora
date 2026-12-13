@@ -42,6 +42,16 @@ Avoimeksi jää yhtenäinen vuosien 2008–2025 tilinpidon sarja maksetuista ja 
 
 Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä. Seuraava tarkastelu: sektorien nettovarallisuus. Korkomenosarjan puuttuva osa ei pysäytä käsikirjoituksen etenemistä.
 
+### 06.2 — Nettorahoitusvarallisuus ja sen sektorijakauma
+
+Tilastokeskuksen 31.3.2026 julkaisema rahoitustilinpito, 2025Q4: julkisyhteisöjen nettorahoitusvarat +172,6 mrd. euroa, valtionhallinto −101,7, paikallishallinto −10,3. Sosiaaliturvarahastojen laskennallinen jäännös +284,6 mrd. euroa. Kuntasektori −0,2 ja hyvinvointialuehallinto −10,0 mrd. euroa (pyöristykset). Lähde: https://stat.fi/fi/julkaisu/cmfpc89h1basj07vyduxkfjrm
+
+Kotitalouksien uudempi vuositilasto 30.9.2026: vuoden 2025 rahoitusvarat 436,9, velat 212,5 ja nettorahoitusvarat 224,4 mrd. euroa; viimeksi mainitut kasvoivat vuodessa 35,9 mrd. euroa. Lähde: https://stat.fi/fi/julkaisu/cmfpd4c8l0bab08vx4x0qfli3
+
+Nämä luvut tarkistettiin suoraan Tilastokeskuksen julkaisuista. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
+
+Varallisuuden olemassaolo ei tarkoita, että se olisi velvoitteista vastaavan toimijan käytettävissä. Omaisuuden myynti ei itsessään osoita nettovarallisuuden laskua: vastikkeen arvo ja käyttö sekä tulevat tulovirrat ratkaisevat. Avoinna reaalivarat, kokonaisnettovarallisuus, ulkomainen nettovarallisuusasema ja vertailukelpoinen 2008–2025 aikasarja.
+
 ### Neljä avointa täydennystä
 1. Valtion ja kuntien korkomenot 2008–2025.
 2. Sektorien nettovarallisuus.
@@ -49,6 +59,6 @@ Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä. S
 4. Kotitalouksien välttämättömät menot.
 
 ### Lähdevarmennus
-Kaikki edellä esitetyt tilastoluvut ovat tässä luonnoksessa keskustelusta siirrettyjä alustavia lukuja, eivät tämän tallennuksen yhteydessä riippumattomasti varmennettuja. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
+Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut on tarkistettu erikseen. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
 
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

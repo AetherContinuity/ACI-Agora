@@ -362,3 +362,32 @@ Ei arvio jo toteutuneesta kehityksestä. Mahdollinen testaus: paikallinen arvonl
 Täydentävät kysymykset: Missä arvo syntyy? Minne hyöty kertyy? Minne jää vastuu? Kuka päättää? Kenen menestystä mitataan? Kuka voi poistua? Onko pääoma toimintaympäristössä sijaitsevaa, sen käytettävissä vai sen hallinnassa?
 
 Aiemmat luvut ja tutkimustulokset säilyvät. Ei avata uutta tutkimusvaihetta.
+
+## 21. Sukupolvien välinen toimintakykyperintö — käsitteellinen avaus
+
+2026-12-13. SM-023:n §10a–10b (Irlanti ja Norja) täydentävät Agoran kysymystä taloudellisen toiminnan jättämästä perinnöstä. Irlanti havainnollistaa tuotannon ja tulohyödyn erkaantumista; Norja tarjoaa institutionaalisia esimerkkejä pitkäaikaisista oikeuksista ja luonnonvaratulojen muuntamisesta rahoitusvarallisuudeksi. OECD:n Beyond GDP (2018) käsittelee myös kriiseissä menetettävää piilevää pääomaa. Näistä johdettu toimintakykyperintö on Agoran alustava käsite, ei lähteiden valmis mittari.
+
+**Hypoteesi:** tilastoitu varallisuus voi kasvaa samalla, kun seuraavalle sukupolvelle siirtyvä itsenäinen toimintakyky heikkenee.
+
+| Ulottuvuus | Kysymys |
+|---|---|
+| Varallisuus | Mitä jää omistettavaksi: fyysinen, rahoitus- ja luonnonvarallisuus? |
+| Oikeudet | Mitä jää käytettäväksi ja päätettäväksi, myös omistajan vaihtuessa? |
+| Kyvykkyys | Mitä osataan ylläpitää, korvata, valmistaa ja uudistaa? Siirtyykö osaaminen? |
+| Velvoitteet | Mitä jää maksettavaksi, ylläpidettäväksi, korjattavaksi tai purettavaksi? |
+
+Ulottuvuudet eivät ole yhteenlaskettavia pääomalajeja. Riippumattomuus ei tarkoita omavaraisuutta: luotettavat kumppanuudet ja korvattavat ulkoiset palvelut voivat vahvistaa toimintakykyä.
+
+### 21.1 Perintökoe
+
+Täydennetään §16:n kaksisuuntaista poistumiskoetta ajallisella ulottuvuudella. Tarkastellaan investointia kolmessa tilanteessa: toiminnan jatkuessa, alkuperäisen investoijan poistuessa ja tuotantovälineiden käyttöiän päättyessä. Mitä jää alueelle ja kansantalouteen kussakin tilanteessa? Kuka kantaa kustannukset, kuka hallitsee käyttöä ja kuka kykenee uudistamaan toiminnan?
+
+Ensimmäiset mahdolliset vertailukohteet ovat tuulivoima, sähköverkko ja datakeskus (§20). Ei oleteta, että investoijan poistuminen ja käyttöiän päättyminen tapahtuvat samanaikaisesti. Vertailu edellyttää myös vaihtoehtoa, jossa investointia ei toteuteta, sekä hyötyjen ja kustannusten tarkastelua koko elinkaaren ajalta.
+
+Mahdollista vastanäyttöä: investoinnit lisäävät pysyvää osaamista, nettovarallisuutta, käyttöoikeuksia ja vaihtoehtoja enemmän kuin ne lisäävät velvoitteita. Hypoteesia ei ole testattu.
+
+Lähdeyhteydet: [SM-023 §10a–10b](https://aethercontinuity.org/papers/sm-023-energiaintensiivinen-kasvu-julkinen-talous.html); [Stiglitz, Fitoussi & Durand (2018), Beyond GDP](https://doi.org/10.1787/9789264307292-en); tämän muistion §16, §19–20. Norjan aiemmin kirjatut lähde-ehdokkaat ovat edelleen täsmävarmennusta vailla.
+
+**Kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?**
+
+Pieni avaus, ei uutta tutkimusvaihetta, aineistonkeruuta, laskentaa tai validoitua mittaristoa. Aiemmat tutkimustulokset säilyvät.

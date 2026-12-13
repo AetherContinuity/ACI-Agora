@@ -22,6 +22,26 @@ Käytettävissä oleva tulo ei ole sama asia kuin tosiasiallinen liikkumavara. J
 
 **Tutkimuskysymys:** Suomi on kasvattanut pääomakantaansa. Onko se samalla kasvattanut kykyään kantaa pääomakannan synnyttämät velvoitteet?
 
+### 06.1 — Korkomenot: aikaisempien päätösten vuosittainen rahoituskustannus
+
+Käyttäjän toimittama alustava budjettimomentin 90 sarja (lähdeviite: https://budjetti.vm.fi/; alkuperäisiä momenttiasiakirjoja ei tässä tallennuksessa tarkistettu):
+
+| Vuosi | Korot, euroa | Tiedon luonne |
+|---|---:|---|
+| 2022 | 822 703 968 | Tilinpäätös |
+| 2023 | 2 305 887 172 | Tilinpäätös |
+| 2024 | 3 183 095 594 | Tilinpäätös |
+| 2025 | 2 987 610 311 | Tilinpäätös |
+| 2026 | 3 522 632 000 | Talousarvio 3 223 632 000 + ilmoitettu III lisätalousarvion lisäys 299 000 000; ei toteuma eikä varmennettu lopullinen määräraha |
+
+Vuosien 2022–2025 vuosittaisen korkomenon erotus on 2 164 906 343 euroa (+263,1 %). Vuonna 2025 korkomenot laskivat edellisvuodesta noin 195 miljoonaa euroa. Vuoden 2025 ilmoitettuihin budjettituloihin ilman nettolainanottoa (76,9 mrd. euroa) suhteutettuna korkomenot ovat noin 3,9 %. Tämä ei ole suhde verotuloihin. Vuoden 2026 vastaavaa suhdetta ei esitetä yhtenäisenä toteumatietona.
+
+Käyttäjän ilmoittamat julkisyhteisöjen tilinpidon korkomenot 2024 (4,55 mrd. euroa) ja 2025 (4,6 mrd. euroa) ovat eri rajauksen alustavia vertailulukuja. Niitä ei yhdistetä budjettisarjaan. Ilmoitettu valtion takaus- ja takuukanta 2010 (23 mrd.) ja 2025 (73 mrd.) on ehdollisten vastuiden erillinen tarkastelukohde, ei toteutunut meno. Länsiradan suunniteltua takausta ei oleteta sisältyväksi vuoden 2025 kantaan.
+
+Avoimeksi jää yhtenäinen vuosien 2008–2025 tilinpidon sarja maksetuista ja saaduista koroista, verotuloista ja kokonaistuloista valtiolle ja kunnille. StatFin 15ac/15ah ovat ehdokastaulukoita; muuttujat ja sektorikattavuus tarkistettava. Sosiaaliturvamaksut erotetaan varsinaisista verotuloista. Vuoden 2023 sote-uudistus muuttaa kuntien tehtäviä ja tulopohjaa; hyvinvointialueiden erottaminen ei yksin poista vertailukatkosta.
+
+Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä. Seuraava tarkastelu: sektorien nettovarallisuus. Korkomenosarjan puuttuva osa ei pysäytä käsikirjoituksen etenemistä.
+
 ### Neljä avointa täydennystä
 1. Valtion ja kuntien korkomenot 2008–2025.
 2. Sektorien nettovarallisuus.

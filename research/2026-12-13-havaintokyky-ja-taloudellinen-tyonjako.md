@@ -184,3 +184,69 @@ Missä arvo syntyy? Minne hyöty kertyy? Minne jää vastuu jatkuvuudesta? Kuka 
 2026-12-13 | Havaintokyky | Mittari voi toimia oikein ja johtaa harhaan; Goodhartin lisäksi tiedonkeruun rajaus ja tulkinnan muuttumaton oletus | Tutkimushalli: käyttöaste vs. laskutus ja kustannukset | ACI: havainto → tulkinta → reagointi | Hypoteesi, ei validoitu.
 
 Jatkon periaate: ensin kysymys ja mekanismi, sitten tarpeellinen aineisto; ei automaattista aineiston, mittariston tai katselmointikierrosten kasvattamista. Tämä muistio säilyttää keskustelun eikä avaa suljettua Agora-vaihetta uudelleen.
+
+
+## 15. Kenen menestys? Kauppakomppaniat ja nykyiset infrastruktuuriekosysteemit
+
+Jatkomerkintä 2026-12-13. Käyttäjä nosti esiin Itä- ja Länsi-Intian kauppakomppanioiden kaupallisen menestyksen ja rinnasti sen nykyisiin teknologiayhtiöihin, Microsoftiin ja datakeskuksiin.
+
+Brittiläinen Itä-Intian kauppakomppania (1600) ja hollantilainen VOC (1602) yhdistivät pääomia, logistiikkaa ja kansainvälisiä verkostoja. Länsi-Intian kauppakomppaniat toimivat Atlantin kauppajärjestelmässä. Monopolioikeudet, siirtomaavalta, pakkotyö ja orjakauppa kuuluivat historialliseen rakenteeseen. Omistajien kaupallinen menestys ei ollut sama kuin toiminta-alueiden väestön hyvinvointi. Historiallisia tuloksia ei tässä mitata.
+
+| Ulottuvuus | Historiallinen kauppakomppania | Nykyinen teknologiayhtiö |
+|---|---|---|
+| Infrastruktuuri | Satamat, laivat, kauppa-asemat | Datakeskukset, pilvi, verkot |
+| Hallittava resurssi | Kauppavirrat ja raaka-aineet | Data, ohjelmistot, laskenta |
+| Markkina-asema | Erioikeudet ja monopolit | Verkostovaikutukset, ekosysteemit, sopimukset |
+| Riippuvuus | Kauppareitit ja toimitusketjut | Formaatit, rajapinnat, identiteetit, lisenssit |
+| Tulovirrat | Kauppamarginaalit | Tilaukset, lisenssit, palvelumaksut |
+| Paikallinen panos | Työ, luonnonvarat, infrastruktuuri | Energia, maa, työ, infrastruktuuri |
+
+**Rinnastuksen raja:** historiallisilla kauppakomppanioilla oli sotilaallista, alueellista ja hallinnollista valtaa, jota nykyisillä teknologiayhtiöillä ei ole vastaavassa muodossa. Kyse on rajatusta taloudellisten riippuvuuksien analogiasta, ei moraalisesta tai oikeudellisesta samastamisesta. Yritysten, alueiden ja kansantalouden menestys voi kulkea samaan suuntaan tai erkaantua.
+
+Microsoft/Windows havainnollistaa tuotteen muuttumista osaksi toimintaympäristöä: asiakirjat, osaaminen, työprosessit, tunnistautuminen ja sovellukset voivat muodostaa yhteensopivuus- ja vaihtokustannuksia. Windows ja Microsoftin pilvi- sekä toimistosovellukset ovat eri tuotteita; riippuvuudet on tutkittava erikseen. Asiakirjat eivät automaattisesti muutu käyttökelvottomiksi toimittajan vaihtuessa: avoimet standardit, vaihtoehtoiset sovellukset, vientitoiminnot ja sopimukset voivat vähentää riippuvuutta. Uudenkaupungin analogia koskee fyysisen tai paikallisen omaisuuden ja itsenäisen käyttö- ja uudistamiskyvyn eroa.
+
+Datakeskuksen investointi voi kasvattaa pääomakantaa ja tuottaa paikallista hyötyä samalla, kun kapasiteetin kohdentaminen ja asiakassuhteet ovat ulkopuolisessa hallinnassa. Investoinnin määrä ei yksin osoita kotimaista arvonlisää tai päätösvaltaa. Miljardin euron datakeskus ja miljardin euron tuotekehitysinvestointi ovat havainnollistava vertaus, eivät todellisia laskelmia eivätkä välttämättä samanlaisia tilinpidon eriä. Satamavertaus koskee infrastruktuurin sijainnin ja reittien hallinnan eroa.
+
+Tutkimuskysymys: missä vaiheessa hyödyllinen palveluntarjoaja muuttuu sellaisen infrastruktuurin hallitsijaksi, josta käyttäjän toimintakyky on riippuvainen? Menestysmittarit voivat parantua riippuvuuden syventyessä. Tämä on mahdollinen mekanismi, ei osoitettu kehityskulku.
+
+## 16. Kaksisuuntainen poistumiskoe ja päätösvallan sijainti
+
+Kolme kuvitteellista skenaariota, ei yksittäisen datakeskuksen arvio:
+
+A. Datakeskus poistuu Suomesta: menetettävät työpaikat, verot, sähkön kysyntä, hukkalämpö, paikalliset palvelut ja mahdolliset kotimaiset laskentapalvelut; jäljelle jäävien rakennusten ja sähköliittymien vaihtoehtoinen käyttö.
+
+B. Suomi poistuu yhtiön toimintaympäristöstä: yhtiön menetetty tuotantopaikka, kapasiteetti, sopimukset ja sijoitettu pääoma; vaihtoehtoisten sijaintien saatavuus, kustannukset ja korvausaika.
+
+C. Palvelu lakkaa mutta fyysinen infrastruktuuri jää: voidaanko laitteita käyttää laillisesti ja teknisesti ilman alkuperäistä toimittajaa? Tarkastellaan omistusta, lisenssejä, avaimia, ohjelmistoja, dokumentaatiota, osaamista, ylläpitoa ja asiakassuhteita. Fyysinen sijainti ei itsessään anna käyttöoikeutta.
+
+Vertaa molemmille osapuolille korvausaikaa, vaihtokustannusta, vaihtoehtojen määrää, sopimusvelvoitteita, uponneita kustannuksia ja menetettyä toimintakykyä. Huomioi myös toimittajan paikalliset riippuvuudet ja käyttäjän vaihtoehdot. Epäsymmetria ei ole oletettu tulos. Taloudellinen valta voi liittyä vaihtoehtojen hallintaan eikä vain omaisuuden määrään.
+
+## 17. Suomen sisäinen alueellinen työnjako ja päätösvallan keskittyminen
+
+Käyttäjän jatkohavainto: myös Suomen alueet voivat keskenään muodostaa kauppakomppaniavertauksen kaltaisen kuvion. Kansainvälinen omistus ei ole mekanismin välttämätön ehto.
+
+Kuvitteellisessa kotimaisessa verkostossa A tuottaa energiaa ja raaka-aineita, B jalostaa, C hallitsee myyntiä, rahoitusta ja investointipäätöksiä, D järjestää keskitettyjä julkisia palveluja. Arvonlisä, palkat, voitot, verot ja ympäristö- sekä infrastruktuurivelvoitteet voivat jakautua eri tavoin. Alueet voivat hyötyä toisistaan, mutta kyky vaikuttaa tulevaisuuteen ja irtautua suhteesta voi erota. Alueet eivät ole yhtenäisiä toimijoita: yritykset, kunnat, valtio, hyvinvointialueet, kotitaloudet ja omistajat on erotettava.
+
+Mahdollisia tutkittavia tapauksia:
+- Siilinjärvi ja Uusikaupunki: raaka-aine, jalostus, kotimainen käyttö ja vienti; todelliset materiaalivirrat tarkistettava.
+- Ylä-Savo ja Kuopio: teollinen tuotanto, koulutus, terveydenhuolto, hallinto ja työvoimavirrat; molemminpuoliset hyödyt ja riippuvuudet.
+- Energiantuotantoalue ja kulutuskeskus: tuotanto, verkkoinvestoinnit, paikalliset vaikutukset, omistustulot ja päätösvalta.
+- Pääkonttori ja tuotantopaikka: investointi- ja lopettamispäätökset, voittojen jakautuminen, paikallinen osaaminen ja jäljelle jäävät velvoitteet.
+
+Hypoteettinen mekanismi: päätösvallan keskittyminen → vaihtoehtojen epätasainen jakautuminen → tulovirtojen tai tuotannon uudelleenkohdentaminen → paikkasidonnaisten velvoitteiden hitaampi sopeutuminen. Paikallinen tilastollinen kasvu voi esiintyä samanaikaisesti itsenäisen päätösvallan vähenemisen kanssa. Keskittäminen voi myös tuottaa mittakaavaetuja, parempia palveluja, riskien tasausta ja uusia mahdollisuuksia. Näitä vastamekanismeja ei saa sivuuttaa.
+
+Kotimainen alueellinen työnjako ei itsessään ole kolonialismia. Suomen yhteinen oikeusjärjestys, demokraattinen päätöksenteko, kuntien itsehallinto, tulonsiirrot ja kansalaisten oikeudet erottavat asetelman historiallisesta siirtomaavallasta. Ei väitetä minkään nimetyn alueen riistävän toista. Vertaillaan taloudellista rakennetta, ei anneta historiallista moraalista leimaa.
+
+Testi: jos A:n tuotanto poistuu, miten B, C ja D sopeutuvat? Jos C:n päätöksenteko tai rahoitus poistuu, miten A ja B sopeutuvat? Kuka voi korvata kenet, millä hinnalla ja missä ajassa? Kuka kantaa jäljelle jäävät velvoitteet? Pelkkä alueellinen vienti tai fiskaalinen nettovirta ei vastaa tähän.
+
+## 18. Täydennetty kysymyssarja
+
+1. Missä arvo syntyy?
+2. Minne hyöty kertyy?
+3. Minne jää vastuu jatkuvuudesta?
+4. Kenen menestystä mittari mittaa?
+5. Kummalla osapuolella on mahdollisuus poistua?
+
+2026-12-13 | Kenen menestys ja päätösvalta | Kauppakomppaniat / teknologiaekosysteemit / kotimainen alueellinen työnjako | Rajattu rakenteellinen analogia, ei siirtomaavallan samastus | Kaksisuuntainen poistumiskoe ja palvelun lakkaaminen infrastruktuurin jäädessä | Hypoteesi, ei validoitu.
+
+Jatkomerkintä ei muuta aiempia tutkimustuloksia eikä avaa uutta tutkimusvaihetta. Ei uusia empiirisiä laskelmia.

@@ -477,3 +477,30 @@ Alkuperäiseen tutkimusotteeseen palautetaan näkyvästi käyttäjän keskustelu
 Yhdistävä tutkimuskysymys: miten työn, pääoman, tulovirtojen ja yhteiskunnallisten velvoitteiden muuttuva suhde vaikuttaa hyvinvoinnin tuottamisen edellytyksiin, ja kykenevätkö instituutiot havaitsemaan ja korjaamaan mahdolliset ristiriidat ajoissa?
 
 Perintökoe ja havaintokyvyn tarkastelu ovat tämän kysymyksen täydentäviä välineitä, eivät sen korvaajia. Ei uutta tutkimusvaihetta, yhdistelmäindeksiä, laskentaa tai väitettä osoitetusta syy-yhteydestä.
+
+## 26. Stiglitzin, Fitoussin ja Durandin todelliset suositukset
+
+2026-12-13. Lähde: Stiglitz, J. E., Fitoussi, J.-P. & Durand, M. (2018), Beyond GDP: Measuring What Counts for Economic and Social Performance, OECD Publishing, [DOI](https://doi.org/10.1787/9789264307292-en), luku 5, Box 5.1, painetut sivut 117–118. Alkuperäisen PDF:n luku tarkistettu. Kyseessä ovat HLEG:n puheenjohtajien suositukset, eivät Agoran vertaisarvio tai koko asiantuntijaryhmän yksimielinen lausunto.
+
+| Nro | Suosituksen suomenkielinen tiivistelmä | Agoran oma sovellus |
+|---|---|---|
+| 1 | Rinnakkaiset aineellisen elintason, elämänlaadun, eriarvoisuuden, kestävyyden ja suhdannevaihtelun mittarit yhden yleismittarin sijaan | Säilytä erilliset suureet; ei yhdistelmäindeksiä |
+| 2 | Tilastoviranomaisten resurssit ja riippumattomuus, uusien aineistojen hyödyntäminen ja köyhempien maiden tilastokyvyn vahvistaminen | Havaintokyvyn institutionaalinen perusta |
+| 3 | Tulo- ja varallisuuserojen vertailukelpoisuus, veroaineistot ylimpien tulojen havaitsemiseen sekä tulojen, kulutuksen ja varallisuuden yhteisjakauma | Hyödyn kohdentuminen |
+| 4 | Väestöryhmittäinen erittely ja kotitalouksien sisäisen eriarvoisuuden mittaaminen | Keskiarvojen rajat |
+| 5 | Eriarvoisuustietojen integrointi kansantalouden tilinpitoon ja mikro- ja makrotason lähentäminen | Tuotannon ja kotitalouksien hyötyjen yhteys |
+| 6 | Mahdollisuuksien tasa-arvo, sukupolvien välisten rekisteritietojen yhdistäminen ja vanhempien olosuhteiden selvittäminen | Sukupolvien välinen perintö; ei sama asia kuin Agoran perintökoe |
+| 7 | Säännölliset, standardoidut koetun hyvinvoinnin arviointi- ja kokemustiedot edustavista otoksista | Eletyn todellisuuden ja tilastojen suhde |
+| 8 | Politiikkatoimien vaikutukset taloudelliseen epävarmuuteen, häiriökokemuksiin, puskureihin ja sosiaalivakuutuksen riittävyyteen | Kotitalouksien sopeutumiskyky |
+| 9 | Institutionaalisten sektorien kattavat varallisuus- ja velkataseet, omaisuusarvoihin sisältyvät taloudelliset rentit, inhimillinen ja ympäristöpääoma sekä järjestelmien haavoittuvuus ja resilienssi | Perintökokeen varallisuus, velvoitteet ja kyvykkyys |
+| 10 | Luottamuksen ja sosiaalisten normien mittaaminen kyselyin ja edustavilla kokeellisilla menetelmillä | Institutionaalinen toimintakyky |
+| 11 | Tutkijoiden ja analyytikkojen tasapuolinen pääsy tilasto- ja rekisteriaineistoihin luottamuksellisuus säilyttäen | Avoimuus, toistettavuus ja vaihtoehtoiset tulkinnat |
+| 12 | Hyvinvointimittarien käyttö koko politiikkaprosessissa priorisoinnista vaihtoehtojen kustannus-hyötyarviointiin, budjetointiin, toteutukseen ja arviointiin | Havaintojen muuttuminen toiminnaksi |
+
+Luvun 5 yleinen rajaus: Beyond GDP ei ole kasvunvastainen ohjelma. Talous on väline nykyisten ja tulevien ihmisten hyvinvoinnille; kirjoittajat painottavat oikeudenmukaista ja kestävää kasvua. Heidän dashboard-suosituksensa ei edellytä yhtä yhdistelmäindeksiä. Agoran nimenomainen yhdistelmäindeksien välttäminen on oma menetelmävalinta.
+
+Erityisesti suositukset 5, 8, 9 ja 12 kytkeytyvät alkuperäiseen esseeseen (§25): tulonjaon ja tuotannon eriytyminen, sopeutuksen vaikutus kotitalouksiin, kasvavan pääomakannan ja velvoitteiden suhde sekä havaintojen oikea-aikainen hyödyntäminen. Suositukset 3, 4, 6, 7 ja 10 muistuttavat, ettei Agora saa kaventua pelkäksi teknisen tuotantokyvyn tutkimukseksi. Suositukset 2 ja 11 koskevat tutkimuksen ja tilastoinnin institutionaalisia edellytyksiä.
+
+Raportin liite A, s. 136, mainitsee Suomen vuonna 2009 käynnistetyn Findikaattorin: tuolloin yli sata yhteiskunnallisen kehityksen indikaattoria, joista 23 hyvinvointi-indikaattoria kahdeksassa ulottuvuudessa. Tämä on vuoden 2018 raportin historiallinen kuvaus, ei vahvistus palvelun nykytilasta. Suomen nykyinen toteutuma suhteessa kaikkiin 12 suositukseen jää erilliseksi avoimeksi selvityskysymykseksi.
+
+Ei uusia laskelmia, mittaristoa, Suomen toteutuman pisteytystä eikä uutta tutkimusvaihetta. Suositukset säilytetään lähdeperusteisena vertailukohtana, eivät Agoran hypoteesien vahvistuksena.

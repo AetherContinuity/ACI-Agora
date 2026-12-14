@@ -353,4 +353,22 @@ Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän 
 
 Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytkentä §12: luonnon perintö ja seuraavan sukupolven toimintamahdollisuudet. Ei uusia tutkimushaaroja tässä vaiheessa.
 
+## 11 — Institutionaalinen palautesilmukka
+
+LUONNOS · 14.12.2026
+
+Lukujen 02–10 yhteinen tutkimushypoteesi: yksittäisen toimijan tavoitteen saavuttaminen ei takaa yhteiskunnan kokonaisvaltaisen toimintakyvyn paranemista. Eri toimijoiden tavoitteet voivat olla perusteltuja mutta keskenään jännitteisiä. Tämä ei osoita päätöksentekijöiden motiiveja eikä yksittäisen hankkeen epäonnistumista.
+
+Tarkastellaan neljää mahdollista katkosta: havaintovaje (muutos ei näy mittareissa), arviointivaje (yhteisvaikutus jää tunnistamatta), korjausvaje (korjaava päätös viivästyy), aikajännevaje (vaikutus ei ehdi ennen päätösikkunan sulkeutumista). Nämä ovat tutkimushypoteeseja, eivät validoituja kausaalisia tuloksia.
+
+T₀: tavoitteet, lähtötila, vaihtoehdot ja ennakkoarvio. T₁: toteutus ja sitoumukset. T₂: toteutuneet vaikutukset verrattuna vaihtoehtoon, mukaan lukien vaikutusten jakautuminen. T₃: jäljellä oleva toimintakyky, velvoitteet, oikeudet ja korjausmahdollisuudet. Palautesilmukka palauttaa havainnot uusiin päätöksiin myös ennen T₃:a. Aiheuttamisperiaate säilyy yhteisenä.
+
+Käytännön seuranta: päätökselle nimetään tavoite, vertailukohta, vaikutusten mittarit, vastuullinen arvioija, tarkistusajankohta ja korjaamisen ehdot. Tarkastellaan myös sopimusten, velan, infrastruktuurin ja ekologisten muutosten palautuvuutta. Ei uutta yhdistelmäindeksiä. Mittarit eivät korvaa harkintaa.
+
+Vastanäyttö: toimivat jälkiarvioinnit, muuttuneet investointipäätökset, vaiheistus, riippumaton valvonta ja ajoissa toteutettu korjaus voivat osoittaa palautesilmukan toimivuutta. Viive ei yksin osoita institutionaalista epäonnistumista; harkinta voi vähentää virheitä. Arvioinnissa verrataan viivästymisen haittaa ja ennenaikaisen päätöksen riskiä.
+
+Tutkimusyhteydet: SM-015, Agora ja Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018). Aiemman keskustelun käsitteellinen synteesi, ei näiden lähteiden uusi tekstikohtainen varmennus. Ks. research/2026-12-13-synteesi-kun-kasvu-ei-enaa-riita.md ja research/2026-12-13-havaintokyky-ja-taloudellinen-tyonjako.md. Lähdevarmennus ennen julkaisua.
+
+Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

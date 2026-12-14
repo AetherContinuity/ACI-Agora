@@ -70,6 +70,41 @@ OGAS3:n aiempi Länsirata-tutkimus toimii jatkotarkastelun pohjana. Hyöty-kusta
 
 Kytkentä lukuihin 04, 06 ja 11: ehdolliset vastuut, vastineen kohdentuminen ja tulevan päätösvallan rajautuminen. Länsirata on keskeneräinen perintökoe, ei toteutuneiden pitkän aikavälin seurausten arviointi.
 
+## 03 — Fortum: omaisuus, pääomien kohdentaminen ja tulevat tulovirrat
+
+LUONNOS · 14.12.2026
+
+Kolme tapausta muodostavat ajallisen tarkastelun, eivät osoitettua kausaaliketjua: Carunan sähköverkkokauppa 2013–2014, Uniper ja Venäjän liiketoiminnan riskien toteutuminen sekä Loviisan ja Googlen pitkä PPA vuonna 2026. Carunan myyntitulojen suoraa kohdentumista Uniper-hankintaan ei oleteta.
+
+| Aikataso | Caruna | Uniper ja Venäjä | Loviisa ja Google |
+|---|---|---|---|
+| T₀ | Verkkokauppa | Kansainvälinen pääomien kohdentaminen | Käyttöiän jatkaminen ja pitkä sähkönmyyntisopimus |
+| T₁ | Omistuksen siirtyminen ja kauppahinta | Hankinnat, rahoitus ja riskien toteutuminen | Modernisoinnit ja tehonkorotukset |
+| T₂ | Verkkopalvelu, tariffit ja tulovirrat | Liiketoiminnan tuotot, tappiot ja irtautuminen | Tuotanto, sopimustulot ja hintasuojaus |
+| T₃ | Verkon käyttö, ylläpito ja omistusoikeudet | Jäljelle jäänyt varallisuus ja vastuut | Tuotantokyky, sopimusoikeudet ja uusimisvastuut |
+
+### Caruna, Uniper ja Venäjä
+
+Verkon myynti ei itsessään osoita kansallisen nettovarallisuuden vähenemistä. Kauppahinta, vastikkeen myöhempi käyttö, menetetyt tulevat tulovirrat, sääntely ja verkon investoinnit on erotettava. Uniperin hankinta ja irtautuminen sekä Fortumin Venäjän liiketoiminnan menetykset käsitellään erillisinä tapahtumina. Tarkastellaan konsernin ja valtion omistajan taloudellista vastinetta, riskinkantoa ja kotimaisen toimintakyvyn muutosta. Tapahtumien rahamäärät ja lähdeasiakirjat tarkistetaan ennen julkaisua.
+
+### Loviisan elinkaari ja PPA
+
+Keskustelussa kootun alustavan aikajanan mukaan käyttöiän jatkamista valmisteltiin ennen Google-sopimusta, käyttölupaa haettiin 2022 ja lupa vuoteen 2050 myönnettiin 2023. Syyskuun 2026 PPA:n yhteydessä ilmoitettiin noin miljardin euron investointiohjelmasta, josta noin 700 milj. euron investointipäätökset olivat vielä tekemättä, sekä aiemman 38 MW:n tehonkorotuksen lisäksi 10 MW:n lisäkorotuksesta. Keskustelussa ilmoitettu sopimuskausi on 22 vuotta ja osuus vuodesta 2030 vuoteen 2049 noin puolet laitoksen kapasiteetista. Nämä tiedot on tarkistettava Fortumin alkuperäisestä 9.9.2026 tiedotteesta ja muista asiakirjoista; tässä tallennuksessa niitä ei varmennettu uudelleen.
+
+PPA voi vahvistaa olemassa olevan tuotannon säilymisen taloudellisia edellytyksiä. Tämä on tärkeä vastahypoteesi sille, että datakeskukset vain hyödyntäisivät aiemmin rakennettua infrastruktuuria. Ilman PPA:ta tapahtuvaa sulkemista ei ole osoitettu. Ehdollinen 10 MW:n lisäteho vastaa 90 prosentin käyttöasteella noin 0,079 TWh vuodessa; se ei mittaa säilytetyn tuotannon arvoa.
+
+### Hintavakaus, tuotanto ja alkuperä
+
+Fortumin laajempi pohjoismainen suojaussalkku on erotettava Suomen laitoskohtaisista PPA-sopimuksista. Keskustelussa Q3/2026 katsaukseen liitetyt suojausasteet (80 % loppuvuodelle 2026, 70 % vuodelle 2027, 45 % vuodelle 2028) ovat tarkistettavia alustavia tietoja. Finanssisuojaus ei tarkoita fyysisen sähkön poistamista markkinoilta.
+
+Neljä erillistä tarkastelua: fyysinen energiatase, tulovirrat ja hintariskit, todelliset päästöt ja alkuperätakuiden kohdentuminen sekä toimitusvarmuus ja kysyntäjousto. PPA voi muuttaa osapuolten hintariskiä, mutta volatiliteetin siirtymistä muille kuluttajille ei ole osoitettu. Mahdollinen uuden kulutuksen vaikutus markkinahintaan on erotettava sopimuksen vaikutuksesta. Ydinvoima on vähähiilistä, ei uusiutuvaa. Alkuperätakuiden kohdentuminen voi muuttaa jäännösjakaumaa muuttamatta fyysistä tuotantoa. Sopimuksen hinta-, jousto-, tase- ja alkuperäehdot eivät ole käytettävissä.
+
+### Perintö
+
+Kuka omistaa, kuka hyötyy, kuka päättää ja kuka vastaa? Tarkastellaan rahaa, omaisuutta ja oikeuksia, ihmisten toimintakykyä, luontoa sekä päätöksistä saatavaa ymmärrystä. Julkinen omistus ei yksin takaa kansallista hyötyä eikä ulkomainen omistus sulje sitä pois. Kytkennät lukuihin 04, 06, 09 ja 11.
+
+Luvun aineisto rajataan näihin tapauksiin. Ei uusia selvityshaaroja tässä vaiheessa. Lähdevarmennus ja rahamäärien täsmennys ennen julkaisua.
+
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
 
 LUONNOS · 14.12.2026

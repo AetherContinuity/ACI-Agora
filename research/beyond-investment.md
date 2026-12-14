@@ -371,4 +371,32 @@ Tutkimusyhteydet: SM-015, Agora ja Beyond GDP (Stiglitz, Fitoussi ja Durand, 201
 
 Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 
-Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.
+## 12 — Kansakunnan perintö
+
+LUONNOS · 14.12.2026
+
+Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle. Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.
+
+Investointien määrä kertoo rakentamisesta, ei yksin jäljelle jäävästä toimintakyvystä. Viisi perintöä: raha (varallisuus, velat ja liikkumavara); omaisuus (tuotantokyky, infrastruktuuri, käyttöoikeudet ja ylläpitovastuut); ihmiset (osaaminen, terveys ja luottamus); maa (luonnonvarat ja ekologinen tila); ymmärrys (havainto-, oppimis- ja korjauskyky). Ei yhdistelmäindeksiä eikä oletusta keskinäisestä korvattavuudesta. Kansainvälinen yhteistyö ja keskinäiset riippuvuudet voivat vahvistaa toimintakykyä; suvereniteetti ei tarkoita autarkiaa.
+
+### Perintötesti
+
+T₀–T₃ ja yhteinen aiheuttamisperiaate sovelletaan kaikkiin tapauksiin. Mitä olisi tapahtunut ilman hanketta? Mitä uutta syntyy, mitä aikaistetaan, mitä ylläpidetään ja mitä vaikutuksia siirtyy muille? Missä arvo syntyy, minne hyöty kertyy, minne vastuu jää, kenen menestystä mittari mittaa ja kummalla osapuolella on mahdollisuus poistua?
+
+Länsiradan saavutettavuus, energiasopimusten ja omistuksen tuottamat oikeudet, datakeskusten palvelut, F-35:n turvallisuushyöty, julkisen talouden liikkumavara, veropohja, liikenteen sähköistyminen, verkon kapasiteetti ja luonnon tila arvioidaan suhteessa vaihtoehtoihin. Hyötyjen ja haittojen olemassaoloa tai suuruutta ei päätellä pelkästä investointisummasta. Tapaukset eivät muodosta laskettua kansantaloudellista nettotasetta.
+
+### Ymmärrys ja korjauskyky
+
+SM-015 v0.2 §4 kuvaa ajallista hajaantumista, toimivaltarajojen ylittämistä ja erikseen perusteltavien päätösten yhteisvaikutusta. §6 sisältää falsifiointiehtoja. Beyond Investment käyttää tätä mekanismihypoteesina, ei todistettuna yleislakina. PPA:n riskinsiirto, omistuksen vaikutukset ja päätösikkunan ajoitus vaativat erillistä näyttöä. Lähde: https://aethercontinuity.org/papers/sm-015-political-feedback-loop.html (avattu 14.12.2026).
+
+Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018, https://doi.org/10.1787/9789264307292-en) on mittaamisen ja hyvinvoinnin käsitteellinen tausta. Viiden perinnön kehikko on tämän käsikirjoituksen oma synteesi, ei OECD:n luokittelu. Koko OECD-teosta ei luettu uudelleen tällä tallennuskierroksella.
+
+Tutkimuksen raja: vuosien 2008–2025 havaintoja, nykyisiä päätöksiä ja tulevia skenaarioita ei sekoiteta. Luonnos ei osoita Suomen kokonaisperinnön heikentyneen eikä yksittäisten hankkeiden epäonnistuneen. Vastanäyttö ja vaihtoehtoiset kehityskulut säilytetään. Alkuperäislähteiden ja lukujen tarkistus ennen julkaisua on kesken.
+
+Investointien määrä kertoo, kuinka paljon yhteiskunta rakentaa. Kansakunnan perintö kertoo, mitä rakentamisen jälkeen jää jäljelle. Institutionaalinen ymmärrys ratkaisee osaltaan sen, kykeneekö seuraava sukupolvi vielä muuttamaan suuntaa.
+
+Kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?
+
+Kaikki 12 lukua luonnosteltu. Lähdevarmennus ja toimituksellinen katselmointi kesken.
+
+ tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

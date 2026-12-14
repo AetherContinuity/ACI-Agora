@@ -1,6 +1,6 @@
 # Ankkurikysymys: miksi NKT ei kasvanut, vaikka pääomakanta kasvoi?
 
-14.12.2026. Laskenta: `scripts/nkt_anchor.py` → `data/derived/nkt-anchor.json`. Lähteet: StatFin 15a9/15ad/15af, S1, vuoden 2015 viitehintaiset volyymit (`research-archive/2026-12-11/real-capital/`, `research-archive/2026-12-11/industry-capital/`, `data/runs/48742040083/`). Ei uutta aineistohakua.
+14.12.2026. Laskenta: `scripts/nkt_anchor.py` → `data/derived/nkt-anchor.json`. Lähteet: StatFin 15a9/15ad/15af, S1, vuoden 2015 viitehintaiset volyymit (`research-archive/2026-12-11/real-capital/`, `research-archive/2026-12-11/industry-capital/`, `research-archive/2026-12-14/capital-composition/`, `data/runs/48742040083/`). Sektori- ja omaisuuslajiaineisto haettu 14.12.2026 PxWeb-proxyn kautta. Ei uutta aineistohakua.
 
 ## Lähtöluvut 2008–2025
 
@@ -38,13 +38,30 @@ Nettopääomakanta +21,8 %, BKT +4,2 %, NKT +0,6 %, kiinteän pääoman kulumine
 | Ilman kiinteistöalaa (L) | 40,1 | 47,6 | 42,7 | 44,9 | 41,8 |
 | Ilman L:ää ja C26:ta | 40,8 | 48,2 | 44,1 | 45,7 | 42,2 |
 
+**8. Mihin pääoma kertyi.** Reaalinen nettopääomakanta kasvoi vuosina 2008–2024 noin 135 mrd. euroa. Toimialoittain kasvu jakautui näin (osuudet kasvusta):
+
+| Kohde | Muutos, mrd. € | Osuus |
+|---|---:|---:|
+| Asunnot (vuokra- ja omistusasunnot) | +77,0 | 57 % |
+| Muu kiinteistöala (toimitilat, kauppakeskukset, muut liikerakennukset) | +24,9 | 18 % |
+| Energia (D35) | +14,4 | 11 % |
+| Terveys- ja sosiaalipalvelut (Q) | +7,0 | 5 % |
+| Julkinen hallinto (O) | +6,1 | 5 % |
+| Koulutus (P) | +5,7 | 4 % |
+| Tietojenkäsittelypalvelut, mukaan lukien datakeskukset (J62–63) | +2,7 | 2 % |
+| Vähittäiskauppa (G47) | +0,9 | 1 % |
+
+Sektoreittain kotitalouksien osuus oli 51 %, yritysten 29 % ja paikallishallinnon 19 % (2008–2025). Paikallishallinnon reaaliset investoinnit nousivat 3,7 mrd. eurosta (2008) 6,4 mrd. euroon (2020) ennen kuin sote-uudistus siirsi sosiaali- ja terveyspalvelut hyvinvointialueille vuonna 2023. Kauppakeskukset näkyvät muun kiinteistöalan kannassa, koska ne ovat yleensä kiinteistöyhtiöiden omistamia. Vähittäiskaupan oma kanta ei juuri kasvanut. Datakeskusten ja siirtoverkon suurin kasvu osuu vuoden 2024 jälkeen, eikä se vielä näy tässä aineistossa.
+
+Asuntojen hintojen nousu ei sellaisenaan kasvata reaalista pääomakantaa. Volyymisarjat on deflatoitu, ja maan arvo ei kuulu kiinteään pääomaan. Hintojen vaikutus kulkee rakentamisen määrän kautta: asuntopääoma kasvoi noin 28 %, kun väestö kasvoi samana aikana selvästi vähemmän. Asuntojen nettoinvestoinnit kääntyivät negatiivisiksi vuoteen 2025 mennessä.
+
 ## Vastaus ankkurikysymykseen
 
 NKT ei kasvanut, koska pääomaa kertyi tuotantoa nopeammin ja kuluminen kasvoi kannan mukana. Kolme neljäsosaa kannan kasvusta vuosina 2008–2024 meni kiinteistöalalle, jonka tuotos kasvaa hitaasti suhteessa pääomaan. Kiinteistöalan ulkopuolella tuotannon ja pääoman suhde palasi vuoden 2008 huipusta lähelle vuoden 2000 tasoa. Elektroniikkateollisuuden romahdus pienensi tuotantoa vuosina 2008–2015, mutta koska sen pääomakin supistui, se selittää vain pienen osan pääoman tuottavuuden laskusta. Kulumisvauhti ei muuttunut, eikä pääoma siirtynyt lyhytikäisiin eriin. Vuosien 2019–2025 jakso on erillinen havainto: pääomakanta kasvoi 6,1 %, NKT pieneni.
 
 ## Mikä jää selittämättä
 
-- Miksi kiinteistöalan pääoma kasvoi niin paljon: asuntojen määrä, koko ja laatu vai rakennuskustannukset. Hinta- ja volyymierottelu vaatii lisäaineistoa.
+- Kasvoiko asuntopääoma asuntojen määrän, koon vai laadun vuoksi. Erottelu vaatii asuntokanta-aineistoa (asuntojen lukumäärä ja pinta-ala).
 - Mikä selittää kiinteistöalan ulkopuolisen laskun vuoden 2008 huipusta, kun elektroniikka ei sitä selitä.
 - Oliko vuosien 1995–2008 korkea taso kestävä vai poikkeama.
 - Miksi t&k-pääoma pieneni.

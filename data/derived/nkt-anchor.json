@@ -838,5 +838,89 @@
       "2019": 56.3,
       "2024": 56.1
     }
+  },
+  "composition": {
+    "note": "industry and sector views are different cuts of the same stock; do not add them together",
+    "industry_2008_2024": {
+      "total_change": 135054,
+      "L68201_L68202 dwellings (rental and owner-occupied)": {
+        "change": 76977,
+        "share_pct": 57.0
+      },
+      "L681_L68209_L683 other real estate": {
+        "change": 24886,
+        "share_pct": 18.4
+      },
+      "D35 energy": {
+        "change": 14372,
+        "share_pct": 10.6
+      },
+      "J62_J63 IT services incl. data centres": {
+        "change": 2719,
+        "share_pct": 2.0
+      },
+      "G47 retail": {
+        "change": 853,
+        "share_pct": 0.6
+      },
+      "O public administration": {
+        "change": 6136,
+        "share_pct": 4.5
+      },
+      "P education": {
+        "change": 5671,
+        "share_pct": 4.2
+      },
+      "Q health and social": {
+        "change": 6998,
+        "share_pct": 5.2
+      }
+    },
+    "sector_2008_2025": {
+      "total_change": 138438,
+      "S11 non-financial corporations": {
+        "change": 40768,
+        "share_pct": 29.4
+      },
+      "S13 general government": {
+        "change": 28648,
+        "share_pct": 20.7
+      },
+      "S1311 central government": {
+        "change": 3560,
+        "share_pct": 2.6
+      },
+      "S1313 local government": {
+        "change": 26889,
+        "share_pct": 19.4
+      },
+      "S14 households": {
+        "change": 70725,
+        "share_pct": 51.1
+      }
+    },
+    "local_government_real_investment": {
+      "2005": 3419,
+      "2006": 3457,
+      "2007": 3508,
+      "2008": 3679,
+      "2009": 3755,
+      "2010": 3959,
+      "2011": 4183,
+      "2012": 4264,
+      "2013": 4440,
+      "2014": 4624,
+      "2015": 4673,
+      "2016": 4834,
+      "2017": 5028,
+      "2018": 5582,
+      "2019": 5933,
+      "2020": 6392,
+      "2021": 5746,
+      "2022": 5438,
+      "2023": 5358,
+      "2024": 5651,
+      "2025": 5560
+    }
   }
 }

@@ -10,11 +10,13 @@ Standard library only.
 import csv
 import json
 import pathlib
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOTALS = ROOT / "research-archive/2026-12-11/real-capital/results.json"
 ASSETS = ROOT / "data/runs/48742040083/national-capital-structure/capital-structure.csv"
 INDUSTRY = ROOT / "research-archive/2026-12-11/industry-capital/results.json"
+COMPOSITION = ROOT / "research-archive/2026-12-14/capital-composition"
 OUT = ROOT / "data/derived/nkt-anchor.json"
 SECTIONS = list("ABCDEFGHIJKLMNOPQRS")
 REAL = "ntp-vv_hinta_2015"
@@ -64,6 +66,48 @@ def industry_analysis():
         "periods": periods,
         "ratio_pct_by_variant": {k: {str(y): ratio(y, v) for y in years} for k, v in variants.items()},
         "L_share_of_stock_pct": {str(y): round(stock("L", y) / stock("SSS", y) * 100, 1) for y in years},
+    }
+
+
+def _cube(name):
+    sys.path.insert(0, str(ROOT))
+    from agora.jsonstat import rows
+    cube = {}
+    for r in rows(json.loads((COMPOSITION / f"{name}-data.json").read_text())):
+        c = r["coordinates"]
+        cube[(c["sektoriluokitus_7_20230101"], c["toimiala_79_20180101"], c["varojenluokitus_5_20180101"],
+              c["taloustoimi_1_20180101"], int(c["timeperiod_y"]), c["contentscode"])] = r["value"]
+    return cube
+
+
+def composition_analysis():
+    """Where the net stock grew 2008-2024 (industries) and 2008-2025 (sectors); 15af fetched 2026-12-14."""
+    ind, sec = _cube("industry"), _cube("sector")
+
+    def growth(cube, s, i, a, p, q):
+        v0, v1 = cube.get((s, i, a, "NKANTA", p, REAL)), cube.get((s, i, a, "NKANTA", q, REAL))
+        return None if v0 is None or v1 is None else v1 - v0
+
+    d_ind = growth(ind, "S1", "SSS", "N0", 2008, 2024)
+    d_sec = growth(sec, "S1", "SSS", "N0", 2008, 2025)
+    industries = {
+        "L68201_L68202 dwellings (rental and owner-occupied)": ("L68201_L68202", "N0"),
+        "L681_L68209_L683 other real estate": ("L681_L68209_L683", "N0"),
+        "D35 energy": ("D35", "N0"), "J62_J63 IT services incl. data centres": ("J62_J63", "N0"),
+        "G47 retail": ("G47", "N0"), "O public administration": ("O", "N0"), "P education": ("P", "N0"),
+        "Q health and social": ("Q", "N0"),
+    }
+    sectors = {"S11 non-financial corporations": "S11", "S13 general government": "S13",
+               "S1311 central government": "S1311", "S1313 local government": "S1313", "S14 households": "S14"}
+    return {
+        "note": "industry and sector views are different cuts of the same stock; do not add them together",
+        "industry_2008_2024": {"total_change": d_ind, **{k: {"change": growth(ind, "S1", i, a, 2008, 2024),
+                                                             "share_pct": round(growth(ind, "S1", i, a, 2008, 2024) / d_ind * 100, 1)}
+                                                         for k, (i, a) in industries.items()}},
+        "sector_2008_2025": {"total_change": d_sec, **{k: {"change": growth(sec, s, "SSS", "N0", 2008, 2025),
+                                                           "share_pct": round(growth(sec, s, "SSS", "N0", 2008, 2025) / d_sec * 100, 1)}
+                                                       for k, s in sectors.items()}},
+        "local_government_real_investment": {str(y): sec[("S1313", "SSS", "N0", "P51K", y, REAL)] for y in range(2005, 2026)},
     }
 
 
@@ -132,6 +176,7 @@ def main():
                                             / (a("N0", y1, "NKANTA") - a("N0", y0, "NKANTA")) * 100, 1),
                                         "note": "difference of non-additive volumes; approximate"}
     out["industry"] = industry_analysis()
+    out["composition"] = composition_analysis()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     print(json.dumps({k: out[k] for k in ("growth_2008_2025_pct", "gdp_increment_absorbed_by_cfc_pct",

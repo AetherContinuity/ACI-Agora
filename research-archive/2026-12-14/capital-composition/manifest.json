@@ -1,0 +1,8 @@
+{
+  "15af-metadata.json": "28956808699f351af935e7e1dba2c5e74f419623d2cb9f5bc1bca1a826579e5f",
+  "industry-data.json": "27cd5677e6c2d0f5d0cf5e089291528bec282bf7d39bdc7bd3df0499704106f7",
+  "industry-query.json": "c93b4e58323214b76088b0e2e2d786ea8674a12640cf5239d39fcfc748bb928e",
+  "sector-data.json": "6eedadf63ca96ce4653d741cff27f72ce0e00b53ea84bebd52694e70a672ebb1",
+  "sector-query.json": "da682fc3245194d6458819cab1678d436345dd02e362a66198230a3b2bb42ec2",
+  "_source": "StatFin 15af via aci-pxweb-proxy, fetched 2026-12-14"
+}

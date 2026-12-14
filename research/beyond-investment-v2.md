@@ -555,6 +555,14 @@ Kriteerin ulkopuolelle jääminen ei osoita, ettei metsällä olisi ekologista a
 
 Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän ekologista historiaa ei.
 
+### Osat mitataan, summaa ei
+
+Ympäristövaikutusten arviointi tehdään hanke kerrallaan. Jokainen tuulipuisto, voimajohto ja aurinkovoimala selvitetään yksityiskohtaisesti, mutta niiden yhteisvaikutusta ei arvioi kukaan. Suomen ympäristökeskuksen tutkijoiden mukaan tuuli- ja aurinkovoimahankkeita arvioidaan pääosin yksittäistapauksina. Kokonaisuutta ei valvo yksikään toimija, ja hankekohtainen raportointi on paisunut raskaaksi, vaikka ymmärrys yhteisvaikutuksista on jäänyt puutteelliseksi.[^96] Syken poronhoitoa koskevassa hankkeessa todettiin, ettei YVA-menettelyssä tehtävä yhteisvaikutusten arviointi riitä, koska aluetason kokonaiskuva ja -hallinta puuttuvat.[^97] Luonnonvarakeskus totesi saman merellä: Selkämeren lukuisten hankkeiden kumulatiivisia vaikutuksia ei yksittäisten hankkeiden arvioinneissa ole mahdollista ottaa riittävästi huomioon.[^98]
+
+Tämä on sama rakenne kuin luvun 09 johtokaduilla. Jokainen osa on mitattu, mutta luonto kohtaa summan. Menettely on muodollisesti kunnossa, ja juuri siksi summa jää näkymättömiin.
+
+Vastanäyttö on, että alueellinen ohjaus on olemassa. Maakuntakaava on väline kasautuvien vaikutusten hallintaan, ja tutkijat ehdottavat sen roolin säilyttämistä ja kaavojen ekologisten vaatimusten tiukentamista.[^96]
+
 ### Perintö, josta tulee velvoite
 
 Luonnon heikkeneminen ei ole pelkästään ekologinen kysymys. Kun maankäyttösektori on päästölähde eikä nielu, Suomi jää jälkeen EU:n maankäyttösektoria koskevista velvoitteista. Valtioneuvoston ilmastovuosikertomuksen mukaan Suomi on jäämässä kauas kauden 2021–2025 velvoitteista, eikä vuoden 2030 tavoitettakaan saavuteta ilman merkittäviä lisätoimia.[^92] Vaje on katettava joko muiden sektorien lisävähennyksillä tai ostamalla jousto-oikeuksia muilta jäsenmailta. Kummassakin tapauksessa ekologinen perintö muuttuu rahalliseksi velvoitteeksi, jonka maksaa tuleva valtiontalous.
@@ -579,6 +587,9 @@ Avoimeksi jää, millä mittarilla luonnon perintö saataisiin samaan päätöks
 [^93]: Suomen ympäristökeskus, Luontodirektiivin laaja-alaisten metsäluontotyyppien tilan ja suotuisan viitealan arviointi 2025, SYKEn raportteja 45/2025 (EU:n ennallistamisasetus).
 [^94]: Verkkouutiset 2026: Laskelma uusiksi – metsät ovatkin hiilinielu (Luonnonvarakeskuksen uudet laskelmat).
 [^95]: Luomus, Helsingin yliopisto: Suomen luonto jatkaa uhanalaistumistaan.
+[^96]: Puustinen, T., Heinilä, A., Hytönen, J. ym. 2026. Ekologinen energiasiirtymä: Suosituksia kestävämpään tuuli- ja aurinkovoiman suunnitteluun. Wisdom Letters 2026(3), https://doi.org/10.17011/wl/16; Jyväskylän yliopiston tiedote 29.6.2026. Kirjoittajien näkemyksiä, ei Syken virallinen kanta.
+[^97]: Oinonen, K. (Syke): Uusi työkalu samanaikaisten tuulivoimahankkeiden poronhoitoon kohdistuvien vaikutusten arviointiin, MONIARVIO-hanke (Luke & Syke).
+[^98]: Luonnonvarakeskus, lausunto SYKE/2025/1479, 5.9.2025 (Mimer-merituulivoimapuisto, Ruotsin talousvyöhyke).
 
 ---
 

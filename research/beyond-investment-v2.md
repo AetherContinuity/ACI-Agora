@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -42,9 +42,72 @@ Siitä tämä teos kertoo.
 
 ---
 
-## 02–05
+## 02. Länsirata: kuka omistaa, kuka maksaa?
 
-*Kirjoitetaan luvun 06 mallilla: Länsirata, Fortum, datakeskukset, F-35.*
+Rautatien rakentaminen päättyy aikanaan. Sen taloudellinen elämä ei pääty siihen. Länsiradan tapauksessa kiinnostavinta ei ole radan hinta vaan se, miten hinta, omistus ja riski on jaettu sopimuksilla jo ennen kuin ensimmäistäkään kiskoa on laskettu.
+
+Tämän luvun havainto on, että **Länsiradan sopimusrakenne erottaa omistuksen rahoituksesta**. Rata siirtyy valmistuttuaan valtiolle maksutta. Kunnat maksavat kolmanneksen hankeyhtiön lainan rahoituskuluista ja osuuden kustannusnoususta, mutta eivät omista rataa. Osakas, joka irtautuu, ei saa maksamaansa takaisin.
+
+### Yhtiö, joka rakentaa ja luovuttaa
+
+Länsirata Oy perustettiin vuonna 2020 nimellä Turun Tunnin Juna Oy suunnittelemaan Espoon–Salon oikorata ja Salon–Turun kaksoisraide. Suurin omistaja on valtio 51 prosentin osuudella. Turku ja Espoo omistavat kumpikin 13,25 prosenttia, Lohja ja Vihti kumpikin 5,23 prosenttia, ja loput omistavat Salo, Helsinki ja Kirkkonummi.[^19] Helsinki ilmoitti jättävänsä yhtiön, kun hanke siirtyy rakentamaan, ja Kirkkonummen valtuusto hylkäsi rakentamisvaiheen osakassopimuksen joulukuussa 2025.[^20]
+
+Ensimmäisen rakentamisvaiheen kustannusarvio on noin 1,3 miljardia euroa. Valtio ja kunnat pääomittavat yhtiötä kumpikin 385 miljoonalla eurolla, ja loput, enintään 520 miljoonaa euroa, katetaan yhtiön lainalla. Valtion takaus lainalle edellyttää eduskunnan erillistä valtuutta.[^21]
+
+Ratkaiseva ehto koskee omaisuutta. Yhtiön rakentama rata siirretään valtiolle viimeistään rakentamisvaiheen päättyessä, tai yhtiö muutetaan valtion kokonaan omistamaksi.[^22] Valmiit osuudet siirtyvät valtion rataverkkoon käyttöluvan saatuaan, ilman korvausta. Kuntien laskelmissa luovutuksen arvioidaan tapahtuvan viimeistään vuonna 2034.[^23]
+
+### Kuka maksaa mitäkin
+
+Lainan kulut jaetaan eri tavalla kuin omistus. Valtio vastaa lainan lyhennyksistä kokonaan ja rahoituskuluista kahdella kolmasosalla. Kunnat maksavat kolmanneksen rahoituskuluista.[^23] Kunnat vastaavat lisäksi 31,76 prosentin osuudesta normaalista kustannusnoususta oman 385 miljoonan euron osuutensa päälle.[^24] Turku joutuu ottamaan osuutensa kattamiseksi noin 130 miljoonaa euroa velkaa.[^25]
+
+Kunnat siis maksavat korkoa omaisuudesta, jota ne eivät koskaan omista. Tämä ei tee järjestelystä huonoa. Kunnat eivät tavoittele rataa vaan sen vaikutuksia: matka-aikoja, saavutettavuutta, asemanseutujen maankäyttöä ja veropohjaa. Ne ostavat oikeuden vaikuttaa siihen, että rata rakennetaan ja minne asemat tulevat.
+
+Järjestely on kuitenkin perintökysymys. Kunnan budjetissa radan hinta näkyy menona ja velkana. Kunnan taseeseen ei jää radasta mitään, mitä voisi myydä, panttata tai käyttää seuraavan päätöksen pohjana. Jos odotetut hyödyt jäävät pienemmiksi, kunta ei voi irtautua ja saada rahojaan takaisin: osakassopimuksen mukaan yhtiö ei ole velvollinen palauttamaan osakkaalle jo maksettua rahoitusta.[^25]
+
+### Laina on julkista velkaa
+
+Yhtiömuoto ei siirrä lainaa julkisen talouden ulkopuolelle. Tilastokeskus on luokitellut Länsirata Oy:n valtionhallintoon, samoin kuin Lentorata Oy:n (entinen Suomi-rata) ja Itärata Oy:n. Luokitus on väliaikainen: yhtiöt kuuluvat julkisyhteisöihin, kunnes niiden hanke voidaan arvioida sektoriluokituksen kannalta tai omistus muuttuu.[^30] Rahoitetaanpa 520 miljoonan euron osuus valtion lainalla yhtiölle tai yhtiön omalla valtion takaamalla lainalla, se näkyy julkisyhteisöjen velassa, jota EU:n alijäämä- ja velkasäännöt koskevat. Hankeyhtiö jakaa kustannukset valtion ja kuntien kesken, mutta ei piilota niitä.
+
+### Aikataulu siirtyy, sitoumus pysyy
+
+Rakentaminen voisi alkaa ensimmäisillä osuuksilla aikaisintaan vuoden 2027 loppupuolella.[^26] Kuntien osakassopimuspäätöksistä tehtiin kaksitoista valitusta hallinto-oikeuksiin, ja sopimus on tarkoitus allekirjoittaa vasta, kun valitukset on käsitelty.[^27] Liikenne- ja viestintäministeri on arvioinut, että rakentaminen viivästyy seuraavalle hallituskaudelle.[^28]
+
+Tämä on päätösikkunan ongelma. Hanke on päätetty, mutta ei aloitettu. Seuraava hallitus perii sitoumuksen, jonka ehdot on sovittu ennen sen valintaa, ja kunnat sitoutuvat maksuosuuksiin, joiden lopullinen suuruus riippuu korkotasosta ja kustannusnoususta, joita kukaan ei voi nyt tietää.
+
+### Mitä seuraava sukupolvi perii
+
+Valmistuttuaan rata on valtion omaisuutta ja Väyläviraston ylläpitovastuulla. Väylävirasto arvioi valtion rataverkon korjausvelaksi jo nyt noin 1,6 miljardia euroa.[^14] Uusi rata kasvattaa ylläpidettävää verkkoa; sen ylläpitomenot eivät kuulu rakentamisvaiheen 1,3 miljardiin euroon eivätkä kuntien sitoumuksiin.
+
+Länsirata on luvun 06 havainnon toinen puoli. Luvussa 06 pääoma kertyi rakennuksiin, joiden ylläpito sitoo tulevia menoja. Länsiradassa sama tapahtuu sopimusteitse: pääoma kertyy valtiolle, osa rahoituskuluista jää kunnille ja ylläpito jää valtion talousarvioon. Maksajia on useita, omistaja yksi.
+
+### Vastanäyttö
+
+Hankeyhtiömallilla on perusteensa. Se kokoaa valtion ja kuntien rahoituksen yhteen hankkeeseen ja sitoo kunnat, jotka hyötyvät radasta eniten, myös maksamaan siitä. Ilman kuntien osuutta valtio maksaisi kaiken.
+
+Valtiontalouden tarkastusvirasto kuitenkin totesi vuonna 2023, että hankeyhtiömallin käyttöä ratayhteyksien suunnittelussa on harkittava tarkkaan ja valinta perusteltava läpinäkyvästi. Tarkastuksen mukaan myös yhtiöille koko suunnitteluvaiheeksi luvattu rahoitus voi muuttua tai peruuntua.[^29] Mallin vahvuus, sitoutuminen, on samalla sen heikkous: kun sopimukset on tehty, niiden muuttaminen on kalliimpaa kuin niiden tekeminen.
+
+Avoimeksi jää, millä ehdoilla kunnat ja valtio voisivat arvioida hyötyjä jälkikäteen, kun rata on valmis ja omistus on jo siirtynyt.
+
+### Viitteet
+
+[^19]: Länsirata Oy, Länsirata-hankkeen ensimmäinen rakentamisvaihe, aineisto 5.11.2025 (Vihdin kunnanvaltuusto 1.12.2025 § 127, liite 30); Länsirata Oy:n osakassopimuksen liitteet 2026. Omistusosuudet ennen Helsingin ja Kirkkonummen osakkeiden hankintaa.
+[^20]: Valtioneuvosto, tiedote 3.2.2026; Kirkkonummen kunnanvaltuusto 8.12.2025.
+[^21]: Valtioneuvosto, Talouspoliittinen ministerivaliokunta linjasi valtion sitoutumisesta Länsiradan kustannuksiin, 3.2.2026. https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-valtion-sitoutumisesta-lansiradan-kustannuksiin
+[^22]: Liikenne- ja viestintäministeriö, tiedote 13.6.2024 (esisopimuksen ehdot).
+[^23]: Vihdin kunta, Länsirata – tausta-aineisto, 6.11.2025. Laina enintään 520 milj. €; valtio vastaa lyhennyksistä 100 % ja rahoituskuluista 67 %, kunnat rahoituskuluista 33 %; laskentaoletus 6 kk Euribor + 0,5 %; luovutus viimeistään 1.6.2034.
+[^24]: Osakassopimus koskien Länsirata Oy:tä, liite 1 (rahoitussitoumus), Espoon kaupungin päätösaineisto 2026.
+[^25]: Yle, Länsiradan osakassopimus julki – Turku joutuu ottamaan 130 miljoonaa euroa velkaa, marraskuu 2025.
+[^26]: Valtioneuvosto, Länsirata-hankkeen neuvottelut päätökseen, tiedote 31.10.2025.
+[^27]: Yle, Länsiradan osakassopimuksesta 12 valitusta, 2026.
+[^28]: Kaleva/STT, Ministeri Ranne STT:lle: Länsiradan rakentaminen viivästyy ensi hallituskauteen, 2026.
+[^30]: Tilastokeskus, Julkisyhteisöt-sektoriin kuuluvat yhteisöt, päivitetty 17.3.2026, välilehti S.1311 Valtionhallinto (kansantalouden tilinpito 2025). Arkistoitu: research-archive/2026-12-14/s13-units/.
+[^29]: Valtiontalouden tarkastusvirasto (2023). Hankeyhtiöt raideinvestointien suunnittelussa. Tarkastuskertomus 17/2023.
+
+---
+
+## 03–05
+
+*Kirjoitetaan luvun 06 mallilla: Fortum, datakeskukset, F-35.*
 
 ---
 

@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02, 03 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -105,9 +105,67 @@ Avoimeksi jää, millä ehdoilla kunnat ja valtio voisivat arvioida hyötyjä j�
 
 ---
 
-## 03–05
+## 03. Fortum: verkko jää, omistaja vaihtuu
 
-*Kirjoitetaan luvun 06 mallilla: Fortum, datakeskukset, F-35.*
+Länsiradassa omaisuus rakennetaan ja luovutetaan. Fortumin tapauksessa jo rakennettu omaisuus vaihtaa omistajaa, ja myyjä saa rahaa, jonka se voi käyttää uudelleen. Yrityksen näkökulmasta tämä on tavallista pääoman kohdentamista. Kansakunnan näkökulmasta on kysyttävä, mitä Suomeen jää, kun sähköverkko myydään, rahat sijoitetaan muualle ja ydinvoimalan tuotanto myydään vuosikymmeniksi eteenpäin.
+
+Tämän luvun havainto on, että **sähköverkko pysyy Suomessa, mutta sen tulovirta ja arvonnousu kulkevat omistajien mukana**. Fortum myi suomalaisen jakeluverkkonsa vuonna 2014. Sen jälkeen verkko on vaihtanut omistajaa kahdesti, ja sen arvo on noin kaksinkertaistunut. Fortumin seuraavat suuret sijoitukset ulkomaille päättyivät miljardien tappioihin.
+
+### Verkko, joka vaihtoi omistajaa kolmesti
+
+Joulukuussa 2013 Fortum myi Suomen sähkönjakeluliiketoimintansa 2,55 miljardilla eurolla Suomi Power Networks -konsortiolle, jossa olivat mukana kansainväliset infrastruktuurisijoittajat sekä suomalaiset eläkeyhtiöt.[^31] Kaupassa siirtyi noin 640 000 asiakasta ja 79 000 kilometriä verkkoa. Fortum kirjasi kaupasta noin 1,8–1,9 miljardin euron myyntivoiton.[^32] Yhtiö sai uuden nimen, Caruna.
+
+Vuonna 2021 kanadalainen eläkerahasto Ontario Teachers' ja yhdysvaltalainen pääomasijoittaja KKR ostivat 80 prosenttia Carunasta. Keva myi osuutensa ruotsalaiselle AMF:lle, ja suomalaisista omistajista jäi Elo 7,5 prosentin osuudella.[^33] Heinäkuussa 2026 espanjalainen Iberdrola sopi ostavansa KKR:n ja Ontario Teachersin 80 prosentin osuuden noin kahdella miljardilla eurolla. Kauppa arvottaa Carunan velkoineen noin viiteen miljardiin euroon.[^34]
+
+Verkko ei liikkunut kertaakaan. Sähkö kulkee samoja johtoja pitkin kuin ennenkin, ja sähköverkkotoimintaa valvoo Energiavirasto omistajasta riippumatta. Liikkui oikeus verkon tulovirtaan ja arvonnousuun.
+
+### Mitä Suomeen jää
+
+Siirtohinnat ovat säänneltyjä, mutta niiden tuotto kuuluu omistajille. Carunan tapauksessa osa tuotosta siirtyi pitkään omistajille korkoina konsernin sisäisistä lainoista, joiden korkokulut yhtiö sai vähentää Suomen verotuksessa niin sanotun tasevapautuksen nojalla.[^35] Vuonna 2023 voimaan tullut lakimuutos rajoitti järjestelyä, ja Carunan Suomeen maksamat yhteisöverot kaksinkertaistuivat 13 miljoonasta 26 miljoonaan euroon vuodesta 2022 vuoteen 2023.[^36]
+
+Toisaalta verkkoon on investoitu. Caruna kertoo investoineensa vuosina 2014–2020 lähes 1,5 miljardia euroa verkon uusimiseen ja vahvistamiseen.[^35] Arvonnousu kahdesta ja puolesta miljardista viiteen ei siis ole puhdasta myyntivoittoa. Siihen sisältyy myös omistajien rahoittama ja asiakkaiden siirtomaksuilla maksama verkko.
+
+### Mihin rahat menivät
+
+Fortumin myyntitulojen suoraa kytköstä myöhempiin hankintoihin ei voi osoittaa. Ajallisesti seuraavat suuret pääomasijoitukset olivat kuitenkin Saksan Uniper ja Fortumin Venäjän liiketoiminta.
+
+Fortum sijoitti Uniperin osakkeisiin noin 7,2 miljardia euroa vuosina 2018–2020. Kun Venäjä katkaisi kaasutoimitukset vuonna 2022, Uniper ajautui konkurssin partaalle, ja Fortum myi osuutensa Saksan valtiolle 0,5 miljardilla eurolla. Fortumin kokonaistappio Uniper-sijoituksesta oli ennen veroja hieman alle kuusi miljardia euroa.[^37] Huhtikuussa 2023 Venäjän viranomaiset ottivat presidentin asetuksella haltuunsa Fortumin Venäjän omaisuuden. Fortum kirjasi koko 1,7 miljardin euron kirjanpitoarvon alas ja arvioi Venäjän-toimintojensa nettokassatappioksi noin kaksi miljardia euroa.[^38]
+
+Suomen valtio omistaa Fortumista enemmistön. Tappiot pienensivät valtion enemmistöomistaman yhtiön arvoa. Ne eivät olleet valtion budjettimenoja, mutta ne olivat kansallisen omaisuuden menetyksiä.
+
+### Loviisa: sama omistaja, uusi ostaja
+
+Loviisan ydinvoimala on toisenlainen tapaus. Valtioneuvosto myönsi helmikuussa 2023 laitokselle käyttöluvan vuoden 2050 loppuun.[^39] Syyskuussa 2026 Fortum ja Google ilmoittivat 22 vuoden sähkönostosopimuksesta. Sopimus alkaa pienemmällä kapasiteetilla vuonna 2028 ja kattaa vuosina 2030–2049 noin puolet laitoksen kapasiteetista. Samalla Fortum kertoi noin miljardin euron investointiohjelmasta, josta noin 700 miljoonan euron investointipäätökset ovat vielä tekemättä, sekä 10 megawatin lisätehonkorotuksesta.[^40]
+
+Tässä omistus pysyy Suomessa, mutta puolet tuotannosta on myyty kahdeksi vuosikymmeneksi eteenpäin. Fortumin mukaan sopimus tuo tulovarmuutta käyttöiän pidennysinvestoinneille. Sähkö tuotetaan ja syötetään Suomen verkkoon kuten ennenkin. Sopimuksen hinta- ja alkuperäehdot eivät ole julkisia, mutta tavanomaisessa sähkönostosopimuksessa ostaja saa hintavakauden ja tuotannon alkuperän hyödyt. Seuraavat kaksi vuosikymmentä ne kuuluvat noin puolesta Loviisan tuotannosta yhdelle ostajalle.
+
+### Vastanäyttö
+
+Kolme asiaa puhuu sitä vastaan, että myynnit olisivat heikentäneet kansakunnan perintöä.
+
+Ensinnäkin verkko on säännelty monopoli. Energiavirasto valvoo siirtohintoja ja toimitusvarmuutta omistajasta riippumatta, ja suomalaiset eläkeyhtiöt ovat olleet omistajina koko ajan. Toiseksi myyntihinta oli korkea. Jos Fortum olisi pitänyt verkon, sen tuotto olisi ollut omaisuuden arvoon nähden maltillinen. Kolmanneksi Uniperin ja Venäjän tappiot laukaisi sota. Kriitikoiden mukaan riski oli kuitenkin ennakoitavissa jo sijoituksia tehtäessä.[^41]
+
+Avoimeksi jää, olisiko verkon pitäminen Fortumilla vuonna 2013 tuottanut valtiolle enemmän kuin myynti ja sitä seuranneet sijoitukset yhteensä.
+
+### Viitteet
+
+[^31]: Fortum, pörssitiedote 12.12.2013: Fortum sells its electricity distribution business in Finland to Suomi Power Networks.
+[^32]: Fortum, tiedote 2014: Fortum completes divestment of its Finnish electricity distribution business.
+[^33]: Ontario Teachers' Pension Plan, tiedote 1.3.2021; Elo, tiedote 2021. Omistus kaupan jälkeen: KKR 40 %, Ontario Teachers' 40 %, AMF 12,5 %, Elo 7,5 %.
+[^34]: Iberdrola, tiedote 21.7.2026, uutisoinut mm. Power Technology 22.7.2026 ja MTV Uutiset. Kauppa odotetaan saatavan päätökseen vuoden 2026 lopussa tai vuoden 2027 alussa viranomaishyväksyntöjen jälkeen.
+[^35]: Finnwatch, raportit Carunan rahoitusjärjestelyistä; Carunan vastine (uutisoinut Kaleva).
+[^36]: Kansan Uutiset (ku.fi), 2025, Finnwatchin selvityksen pohjalta.
+[^37]: Fortum, tiedote 6.10.2022 (restated comparison figures) ja tilinpäätöstiedote 2022.
+[^38]: Fortum, sisäpiiritieto 11.5.2023: Fortum to fully write down its Russian assets.
+[^39]: Työ- ja elinkeinoministeriö, tiedote 16.2.2023: Fortumille lupa käyttää Loviisan voimalaitosyksiköitä vuoden 2050 loppuun.
+[^41]: IEEFA (2023). Finnish taxpayers pay the price for Fortum’s Uniper debacle.
+[^40]: Fortum, sisäpiiritieto 9.9.2026: Fortum ja Google ovat allekirjoittaneet ydinvoimaa koskevan sähkönostosopimuksen. https://www.fortum.com/fi/media/2026/09/sisapiiritieto-fortum-ja-google-vauhdittavat-kestavaa-kasvua-suomessa-yhtiot-ovat-allekirjoittaneet-ydinvoimaa-koskevan-sahkonostosopimuksen-ppa
+
+---
+
+## 04–05
+
+*Kirjoitetaan luvun 06 mallilla: datakeskukset, F-35.*
 
 ---
 

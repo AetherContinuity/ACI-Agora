@@ -50,7 +50,7 @@ Siitä tämä teos kertoo.
 
 ## 06. Mihin pääoma kertyi?
 
-Suomi ei ole köyhtynyt. Kansantalouden reaalinen nettopääomakanta on kasvanut vuodesta 2008 noin 140 miljardia euroa. Kotitalouksien nettorahoitusvarat ovat kasvaneet, ja julkisyhteisöillä on yhteensä enemmän rahoitusvaroja kuin velkoja.[^3] Silti nettokansantuote on vuonna 2025 lähes samalla tasolla kuin vuonna 2008.
+Suomen pääoma ei ole kadonnut. Kansantalouden reaalinen nettopääomakanta on kasvanut vuodesta 2008 noin 140 miljardia euroa. Kotitalouksien nettorahoitusvarat ovat kasvaneet, ja julkisyhteisöillä on yhteensä enemmän rahoitusvaroja kuin velkoja.[^3] Silti nettokansantuote on vuonna 2025 lähes samalla tasolla kuin vuonna 2008.
 
 Tämän luvun havainto on, että **kolme neljäsosaa Suomen pääomakannan kasvusta vuosina 2008–2024 kertyi kiinteistöihin**: asuntoihin, toimitiloihin ja kauppakeskuksiin. Kiinteistöt tuottavat vähän suhteessa pääomaan, kuluvat koko ajan ja sitovat ylläpitoa vuosikymmeniksi. Siksi kasvanut pääoma ei näy kasvaneena tuotantona.
 
@@ -82,15 +82,15 @@ Kun koko kansantaloutta katsotaan yhtenä, tuotannon ja pääoman suhteen laskus
 
 ### Asuntoja, ei suurempia asuntoja
 
-Asuntopääoman kasvu ei johtunut siitä, että asunnot olisivat kasvaneet tai parantuneet. Ne pienenivät. Vuonna 2008 valmistuneen asunnon keskimääräinen kerrosala oli 132 neliötä, vuonna 2019 enää 82 neliötä. Kerrostaloasuntojen osuus valmistuneista nousi 38 prosentista 75 prosenttiin.[^8]
+Asuntopääoman kasvu ei johtunut siitä, että uudet asunnot olisivat olleet aiempaa suurempia. Ne pienenivät. Laadun kehityksestä tämä aineisto ei kerro. Vuonna 2008 valmistuneen asunnon keskimääräinen kerrosala oli 132 neliötä, vuonna 2019 enää 82 neliötä. Kerrostaloasuntojen osuus valmistuneista nousi 38 prosentista 75 prosenttiin.[^8]
 
 Rakentamisen ajoitus seurasi korkoja. Asuntoja aloitettiin vuonna 2008 noin 24 000. Vuosina 2016–2021, kun 12 kuukauden Euribor oli negatiivinen, aloituksia oli vuosittain 37 000–48 000. Kun korot nousivat vuonna 2022, aloitukset putosivat vuoteen 2023 mennessä alle 19 000:een.[^9] Asuntoyhteisöjen lainakanta kasvoi samana aikana 12,5 miljardista 28,3 miljardiin euroon.[^10]
 
-Rakentamisella oli myös todellinen kysyntäperuste. Asuntokuntien määrä kasvoi vuosina 2008–2025 noin 15 prosenttia, vaikka asuntoväestö kasvoi vain kuusi prosenttia.[^11] Kotitaloudet pienenivät, ja pienet kotitaloudet tarvitsevat pieniä asuntoja. Halpa luotto selittää, miksi rakennettiin juuri silloin. Kotitalouksien pieneneminen voi selittää, miksi rakennettiin juuri pieniä asuntoja. Tämä aineisto ei erota, kumpi painoi enemmän.
+Rakentamisella oli myös todellinen kysyntäperuste. Asuntokuntien määrä kasvoi vuosina 2008–2025 noin 15 prosenttia, vaikka asuntoväestö kasvoi vain kuusi prosenttia.[^11] Kotitaloudet pienenivät, ja pienet kotitaloudet tarvitsevat pieniä asuntoja. Ajallinen yhteys sopii siihen, että halpa luotto ajoitti rakentamisen, ja kotitalouksien pieneneminen siihen, että rakennettiin pieniä asuntoja. Kumpaakaan syy-yhteyttä tämä aineisto ei osoita, eikä se erota, kumpi painoi enemmän.
 
 ### Kunnat rakensivat ennen kuin tehtävät lähtivät
 
-Paikallishallinnon reaaliset investoinnit nousivat 3,7 miljardista eurosta vuonna 2008 6,4 miljardiin euroon vuonna 2020.[^12] Kunnat rakensivat kouluja, sairaaloita ja hoivarakennuksia. Vuonna 2023 sosiaali- ja terveyspalvelut siirtyivät hyvinvointialueille, ja osa juuri rakennetuista kiinteistöistä vaihtoi käyttäjää.
+Paikallishallinnon reaaliset investoinnit nousivat 3,7 miljardista eurosta vuonna 2008 6,4 miljardiin euroon vuonna 2020.[^12] Paikallishallinnon muiden kuin asuinrakennusten pääomakanta kasvoi samana aikana noin 14 miljardia euroa. Koulutuksen sekä terveys- ja sosiaalipalvelujen toimitilojen pääomakanta, omistajasta riippumatta, kasvoi vuosina 2008–2024 noin 11 miljardia euroa.[^18] Vuonna 2023 sosiaali- ja terveyspalvelut siirtyivät hyvinvointialueille, ja osa juuri rakennetuista kiinteistöistä vaihtoi käyttäjää.
 
 Päätös rakentaa tehtiin yhdellä hallinnon tasolla, käyttö ja ylläpito siirtyivät toiselle. Tämä on teoksen perintökysymys pienoiskoossa: päätöksen tekijä, hyödyn saaja ja ylläpidon vastuunkantaja eivät ole sama toimija.
 
@@ -100,7 +100,7 @@ Rakennus on hyvä perintö, jos sitä käytetään. Vuonna 2025 Suomessa oli noi
 
 Rakennukset myös vanhenevat. Väylävirasto arvioi valtion tie-, rata- ja vesiväyläomaisuuden korjausvelaksi 4,3 miljardia euroa vuonna 2025, ja arvio on kasvanut joka vuosi vuodesta 2022.[^14] Talonrakennuksen korjausvelasta on esitetty selvästi suurempia arvioita, mutta niiden laskentatapa ja rajaus ovat avoimia.
 
-Seuraava investointiaalto on jo alkanut. Datakeskukset ja sähkönsiirtoverkko eivät vielä näy vuoteen 2024 ulottuvassa aineistossa: energian osuus pääomakannan kasvusta oli 11 prosenttia ja tietojenkäsittelyn kaksi. Pelkästään Fingrid arvioi investoivansa kantaverkkoon 5,2 miljardia euroa vuoteen 2035 mennessä, ja verkon mitoitusperusteena on noin 10 gigawattia uutta teollista kulutusta.[^17] Kysymys on, toistaako uusi aalto rakennusaallon kaavan: paljon pääomaa, pitkä ylläpitovastuu ja tuotos, joka jää kotimaassa pieneksi suhteessa pääomaan.
+Seuraava investointiaalto on jo alkanut. Datakeskusten ja sähkönsiirtoverkon uusin investointiaalto näkyy vuoteen 2024 ulottuvassa aineistossa vasta osittain: energian osuus pääomakannan kasvusta oli 11 prosenttia ja tietojenkäsittelyn kaksi. Pelkästään Fingrid arvioi investoivansa kantaverkkoon 5,2 miljardia euroa vuoteen 2035 mennessä, ja verkon mitoitusperusteena on noin 10 gigawattia uutta teollista kulutusta.[^17] Kysymys on, toistaako uusi aalto rakennusaallon kaavan: paljon pääomaa, pitkä ylläpitovastuu ja tuotos, joka jää kotimaassa pieneksi suhteessa pääomaan.
 
 ### Vastanäyttö
 
@@ -130,6 +130,7 @@ Avoimeksi jää, kuinka suuri osa asuntorakentamisesta oli sijoittajien rahoitta
 [^14]: Junes, J. (2026). *Liikenneväylien korjausvelka 2026*. Väyläviraston julkaisuja 35/2026, taulukko 20. https://urn.fi/URN:ISBN:978-952-405-417-1
 [^15]: Tilastokeskus 15a9 ja 15af. BKT:n ja nettopääomakannan suhde 1975: 0,30; 2007: 0,355; 2008: 0,35; 2025: 0,30.
 [^17]: Fingrid, tiedotteet 28.10. ja 2.12.2025; kantaverkon kehittämissuunnitelma 2026–2035.
+[^18]: Tilastokeskus 15af. Sektori S1313, omaisuuslaji N1121, 2008–2025: +14,2 mrd. €. Toimialat P ja Q, N1121, 2008–2024: +4,8 ja +6,0 mrd. €. Sektori- ja toimialaluvut ovat eri rajauksia, eikä niitä lasketa yhteen. Rakennustyyppien tarkempi erittely sektoreittain puuttuu.
 [^16]: Tilastokeskus 15ad ja 15af, toimiala C26. Ilman elektroniikkateollisuutta nettoarvonlisäyksen ja pääomakannan suhde laski vuosina 2008–2015 3,6 prosenttiyksikköä, kaikkien toimialojen kanssa 4,2.
 
 ---

@@ -11,7 +11,7 @@ Repo on arkisto, teos on ovi. Lukijan pitää ymmärtää jokaisen luvun väite 
 - **Kehys:** onko yhteiskunnan kyky havaita muutos ja kohdentaa voimavaroja uudelleen heikentynyt?
 - **Empiirinen ankkuri:** reaalinen nettopääomakanta kasvoi 21,8 %, BKT 4,2 % ja NKT 0,6 % vuosina 2008–2025. Mitä tapahtui?
 
-Teoksen on annettava ankkurikysymykseen ainakin osittainen vastaus. Avaus ei saa luvata enempää kuin teos lunastaa. Jos aihe paisuu, rajaus kirjataan backlogiin (`research/maintenance-backlog.md`), ei tekstiin.
+Teoksen on annettava ankkurikysymykseen ainakin osittainen vastaus. Avaus ei saa luvata enempää kuin teos lunastaa. Jos aihe paisuu, rajaus kirjataan tiedostoon [`research/open-questions.md`](open-questions.md), ei tekstiin. (`maintenance-backlog.md` on korjausvelka-aineisto, ei tehtävälista.)
 
 ## Lukujen rakenne
 

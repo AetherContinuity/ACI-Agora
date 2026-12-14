@@ -1,0 +1,139 @@
+# Beyond Investment
+## Kansakunnan perintö
+
+Aether Continuity Institute · Luonnos v2 · 14.12.2026
+
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+
+---
+
+## 1. Kun mittaaminen ei enää riittänyt
+
+Lähdimme tutkimaan Suomen taloutta. Päädyimme tutkimaan kykyämme ymmärtää sitä.
+
+Agora-tutkimuksessa kokosimme tilastoja, rakensimme laskentamalleja ja tarkastelimme työn, pääoman ja hyvinvoinnin välistä suhdetta. Lähtökohtana oli yksi havainto, joka ei suostunut selittymään. Vuosina 2008–2025 Suomen reaalinen nettopääomakanta kasvoi noin 22 prosenttia. Bruttokansantuote kasvoi noin neljä prosenttia ja nettokansantuote alle prosentin.[^1]
+
+Mitä oli tapahtunut?
+
+Aloimme etsiä selityksiä. Tutkimme toimialoja, omistusta, kansainvälisiä tulovirtoja, kotitalouksia ja kuntataloutta. Aineistoa kertyi. Syntyi uusia laskelmia, dokumentteja ja katselmointeja. Vähitellen tutkimuksen ylläpitäminen alkoi vaatia enemmän huomiota kuin tutkimuskysymys itse.
+
+Olimme rakentaneet varsin perusteellisen järjestelmän, jonka avulla kykenimme dokumentoimaan, miksi emme vielä ymmärtäneet asiaa.
+
+Tässä vaiheessa tutustuimme Joseph Stiglitzin, Jean-Paul Fitoussin ja Martine Durandin vuonna 2018 julkaisemaan teokseen *Beyond GDP*. He olivat kohdanneet saman ongelman paljon suuremmassa mittakaavassa: taloudellisen kehityksen tunnusluvut eivät aina kerro siitä kehityksestä, jonka vuoksi taloutta ylipäätään harjoitetaan. Heidän tunnetuin esimerkkinsä on Irlanti. Vuonna 2015 Irlannin bruttokansantuote kasvoi noin 26 prosenttia, mutta kotitalouksien käytettävissä oleva tulo asukasta kohden vain 2,7 prosenttia.[^2] Molemmat luvut kuvasivat samaa kansantaloutta.
+
+Irlannissa ero syntyi siitä, että monikansalliset yhtiöt siirsivät aineettomia oikeuksiaan maahan. Tuotanto kirjautui Irlantiin, tulo ei jäänyt sinne. Suomessa ero syntyi toisin. Kun lopulta purimme pääomakannan osiin, vastaus oli arkisempi kuin olimme olettaneet: pääomaa oli kertynyt tuotantoa nopeammin, ja suurin osa siitä oli kertynyt rakennuksiin. Rakennukset kuluvat, vaikka eivät tuota paljon, ja kuluminen kasvaa pääomakannan mukana. Nettokansantuote jäi paikalleen, koska kasvaneen pääoman kuluminen vei suurimman osan tuotannon kasvusta.
+
+Ilmiöt ovat samankaltaisia, syyt eivät. Molemmissa tapauksissa mittari oli oikea ja tilannekuva puutteellinen.
+
+Tämä on teoksen ensimmäinen havainto: **mittaaminen ei ole sama asia kuin havaitseminen**. Tilastot pääomakannasta, kulumisesta ja tuotannosta olivat koko ajan saatavilla. Niitä ei vain ollut koottu vastaamaan kysymykseen, mihin pääoma kertyi ja mitä se jättää jälkeensä.
+
+Kun kansakunta rakentaa rautatien, hankkii hävittäjiä, rakentaa asuntoja tai myy sähköverkon, päätöksistä jää jälki paljon pidemmäksi aikaa kuin niiden tekijät ovat tehtävissään. Rakennukset, sopimukset ja velat jatkavat elämäänsä. Myös tekemättä jätetyt päätökset jättävät jäljen.
+
+Investoinnin suuruus kertoo, kuinka paljon voimavaroja siihen käytetään. Se ei kerro, mitä investoinnin jälkeen jää jäljelle: mitä seuraava sukupolvi omistaa, mitä sen on ylläpidettävä ja mitä se voi vielä päättää itse.
+
+Tarkastelemme jokaista tapausta neljällä aikatasolla: päätös, toteutus, käyttö ja perintö. Kysymme, mitä päätöshetkellä luvattiin, mitä toteutus maksoi, mitä käyttö tuotti ja mitä jää seuraavalle sukupolvelle. Perintö jakautuu viiteen osaan: rahaan, omaisuuteen, ihmisiin, maahan ja ymmärrykseen. Niitä ei lasketa yhteen, eikä yhden perinnön kasvu korvaa toisen heikkenemistä.
+
+Siitä tämä teos kertoo.
+
+### Viitteet
+
+[^1]: Tilastokeskus, kansantalouden tilinpito, taulut 15a9 ja 15af, vuoden 2015 viitehintaiset volyymit. Nettopääomakanta 633,7 → 772,1 mrd. €, BKT 222,0 → 231,4 mrd. €, NKT 184,3 → 185,4 mrd. €. Vuodet 2024–2025 ennakollisia.
+[^2]: Stiglitz, J. E., Fitoussi, J.-P. ja Durand, M. (2018). *Beyond GDP: Measuring What Counts for Economic and Social Performance*. OECD Publishing, s. 21. https://doi.org/10.1787/9789264307292-en
+
+---
+
+## 02–05
+
+*Kirjoitetaan luvun 06 mallilla: Länsirata, Fortum, datakeskukset, F-35.*
+
+---
+
+## 06. Mihin pääoma kertyi?
+
+Suomi ei ole köyhtynyt. Kansantalouden reaalinen nettopääomakanta on kasvanut vuodesta 2008 noin 140 miljardia euroa. Kotitalouksien nettorahoitusvarat ovat kasvaneet, ja julkisyhteisöillä on yhteensä enemmän rahoitusvaroja kuin velkoja.[^3] Silti nettokansantuote on vuonna 2025 lähes samalla tasolla kuin vuonna 2008.
+
+Tämän luvun havainto on, että **kolme neljäsosaa Suomen pääomakannan kasvusta vuosina 2008–2024 kertyi kiinteistöihin**: asuntoihin, toimitiloihin ja kauppakeskuksiin. Kiinteistöt tuottavat vähän suhteessa pääomaan, kuluvat koko ajan ja sitovat ylläpitoa vuosikymmeniksi. Siksi kasvanut pääoma ei näy kasvaneena tuotantona.
+
+### Kuluminen kasvoi pääoman mukana
+
+Nettokansantuote on bruttokansantuote, josta on vähennetty kiinteän pääoman kuluminen. Vuosina 2008–2025 kuluminen kasvoi 7,9 miljardia euroa, eli 84 prosenttia bruttokansantuotteen 9,4 miljardin euron kasvusta.[^4]
+
+Kulumisen kasvulle on kaksi mahdollista syytä. Pääoma voi kulua aiempaa nopeammin, esimerkiksi jos investoinnit siirtyvät lyhytikäisiin eriin, kuten ohjelmistoihin ja laitteisiin. Tai pääomaa voi yksinkertaisesti olla enemmän. Aineisto tukee jälkimmäistä. Kulumisen suhde pääomakantaan oli noin kuusi prosenttia sekä vuonna 2008 että vuonna 2025. Pääoma ei siirtynyt lyhytikäisiin eriin vaan päinvastoin pitkäikäisiin rakennuksiin. Kulumisen kasvu johtui siitä, että pääomaa oli enemmän.[^5]
+
+Kysymys ei siis ole kulumisesta vaan siitä, miksi pääomaa kertyi tuotantoa nopeammin.
+
+### Kolme neljäsosaa kiinteistöihin
+
+| Kohde | Kasvu 2008–2024, mrd. € | Osuus |
+|---|---:|---:|
+| Asunnot | 77,0 | 57 % |
+| Toimitilat, kauppakeskukset ja muu kiinteistöala | 24,9 | 18 % |
+| Energia | 14,4 | 11 % |
+| Terveys- ja sosiaalipalvelut | 7,0 | 5 % |
+| Julkinen hallinto | 6,1 | 5 % |
+| Koulutus | 5,7 | 4 % |
+| Tietojenkäsittely ja datakeskukset | 2,7 | 2 % |
+| Vähittäiskauppa | 0,9 | 1 % |
+| **Koko kansantalous** | **135,1** | |
+
+Taulukon kaksi ylintä riviä selittävät kolme neljäsosaa koko kasvusta.[^6] Kiinteistöalan osuus Suomen koko pääomakannasta nousi 52 prosentista 56 prosenttiin. Kiinteistöalan nettoarvonlisäys kasvoi samaan aikaan noin kymmenen prosenttia, pääomakanta yli 30 prosenttia.
+
+Kun koko kansantaloutta katsotaan yhtenä, tuotannon ja pääoman suhteen laskusta vuosina 2008–2024 yli 90 prosenttia tuli pääomakannan kasvusta eikä tuotannon supistumisesta. Nettoarvonlisäys oli vuonna 2024 lähes sama kuin vuonna 2008. Pääomaa oli 135 miljardia euroa enemmän.[^7]
+
+### Asuntoja, ei suurempia asuntoja
+
+Asuntopääoman kasvu ei johtunut siitä, että asunnot olisivat kasvaneet tai parantuneet. Ne pienenivät. Vuonna 2008 valmistuneen asunnon keskimääräinen kerrosala oli 132 neliötä, vuonna 2019 enää 82 neliötä. Kerrostaloasuntojen osuus valmistuneista nousi 38 prosentista 75 prosenttiin.[^8]
+
+Rakentamisen ajoitus seurasi korkoja. Asuntoja aloitettiin vuonna 2008 noin 24 000. Vuosina 2016–2021, kun 12 kuukauden Euribor oli negatiivinen, aloituksia oli vuosittain 37 000–48 000. Kun korot nousivat vuonna 2022, aloitukset putosivat vuoteen 2023 mennessä alle 19 000:een.[^9] Asuntoyhteisöjen lainakanta kasvoi samana aikana 12,5 miljardista 28,3 miljardiin euroon.[^10]
+
+Rakentamisella oli myös todellinen kysyntäperuste. Asuntokuntien määrä kasvoi vuosina 2008–2025 noin 15 prosenttia, vaikka asuntoväestö kasvoi vain kuusi prosenttia.[^11] Kotitaloudet pienenivät, ja pienet kotitaloudet tarvitsevat pieniä asuntoja. Halpa luotto selittää, miksi rakennettiin juuri silloin. Kotitalouksien pieneneminen voi selittää, miksi rakennettiin juuri pieniä asuntoja. Tämä aineisto ei erota, kumpi painoi enemmän.
+
+### Kunnat rakensivat ennen kuin tehtävät lähtivät
+
+Paikallishallinnon reaaliset investoinnit nousivat 3,7 miljardista eurosta vuonna 2008 6,4 miljardiin euroon vuonna 2020.[^12] Kunnat rakensivat kouluja, sairaaloita ja hoivarakennuksia. Vuonna 2023 sosiaali- ja terveyspalvelut siirtyivät hyvinvointialueille, ja osa juuri rakennetuista kiinteistöistä vaihtoi käyttäjää.
+
+Päätös rakentaa tehtiin yhdellä hallinnon tasolla, käyttö ja ylläpito siirtyivät toiselle. Tämä on teoksen perintökysymys pienoiskoossa: päätöksen tekijä, hyödyn saaja ja ylläpidon vastuunkantaja eivät ole sama toimija.
+
+### Mitä rakennukset jättävät perinnöksi
+
+Rakennus on hyvä perintö, jos sitä käytetään. Vuonna 2025 Suomessa oli noin 394 000 asuntoa, joissa ei asunut kukaan vakituisesti. Niistä 242 000 on rakennettu vuosina 1940–1989.[^13] Osa on vapaa-ajan käytössä, osa myynnissä, osa tyhjillään. Uusia pieniä asuntoja rakennettiin kasvukeskuksiin samaan aikaan, kun vanhoja jäi muuttotappioalueille ilman asukkaita. Kansantalouden tilinpidossa molemmat ovat pääomaa. Perintönä ne ovat eri asioita.
+
+Rakennukset myös vanhenevat. Väylävirasto arvioi valtion tie-, rata- ja vesiväyläomaisuuden korjausvelaksi 4,3 miljardia euroa vuonna 2025, ja arvio on kasvanut joka vuosi vuodesta 2022.[^14] Talonrakennuksen korjausvelasta on esitetty selvästi suurempia arvioita, mutta niiden laskentatapa ja rajaus ovat avoimia.
+
+Seuraava investointiaalto on jo alkanut. Datakeskukset ja sähkönsiirtoverkko eivät vielä näy vuoteen 2024 ulottuvassa aineistossa: energian osuus pääomakannan kasvusta oli 11 prosenttia ja tietojenkäsittelyn kaksi. Pelkästään Fingrid arvioi investoivansa kantaverkkoon 5,2 miljardia euroa vuoteen 2035 mennessä, ja verkon mitoitusperusteena on noin 10 gigawattia uutta teollista kulutusta.[^17] Kysymys on, toistaako uusi aalto rakennusaallon kaavan: paljon pääomaa, pitkä ylläpitovastuu ja tuotos, joka jää kotimaassa pieneksi suhteessa pääomaan.
+
+### Vastanäyttö
+
+Kolme havaintoa puhuu tätä tulkintaa vastaan.
+
+Ensinnäkin vertailuvuosi on poikkeuksellinen. Tuotannon ja pääomakannan suhde oli vuosina 2007–2008 korkeimmillaan koko sarjassa vuodesta 1975, ja vuoden 2025 taso vastaa vuosia 1975–1990. Vuodesta 2010 laskettuna nettokansantuote on kasvanut noin kahdeksan prosenttia.[^15] Kiinteistöalan ulkopuolellakin suhde laski vuoden 2008 huipusta mutta on edelleen vuoden 2000 tasoa korkeampi. Osa havainnosta on paluuta pitkän aikavälin tasolle, ei pelkkää rakennuksiin kertymistä.
+
+Toiseksi asuntojen tuotos on asumista. Bruttokansantuote mittaa sen laskennallisena vuokrana, joka ei kerro, onko asunto oikeassa paikassa tai oikean kokoinen asukkailleen. Pinta-ala asukasta kohden kasvoi 38,6 neliöstä 41,6 neliöön.[^11] Tämä on *Beyond GDP*:n ydinhuomio: hyvinvointi voi kasvaa, vaikka tuotos suhteessa pääomaan laskee.
+
+Kolmanneksi elektroniikkateollisuuden romahdus, ilmeisin selitys Suomen tuotannon pudotukselle, ei kumoa havaintoa vaan tarkentaa sitä. Toimialan nettoarvonlisäys pieneni vuosina 2008–2015 yli viisi miljardia euroa, kolmannes koko talouden pudotuksesta. Koska sen pääomakin supistui, se selittää vain pienen osan pääoman tuottavuuden laskusta.[^16]
+
+Avoimeksi jää, kuinka suuri osa asuntorakentamisesta oli sijoittajien rahoittamaa ja kuinka suuri osa vastasi kotitalouksien omaa asumistarvetta.
+
+### Viitteet
+
+[^3]: Tilastokeskus, rahoitustilinpito 2025Q4 (31.3.2026) ja kotitalouksien rahoitusvarat ja velat 2025 (30.9.2026). Julkisyhteisöjen nettorahoitusvarat +172,6 mrd. €, josta valtionhallinto −101,7, paikallishallinto −10,3 ja sosiaaliturvarahastot +284,6 mrd. €. Ylijäämä on työeläkelaitoksissa, joiden varat on sidottu eläkevastuisiin. Kotitalouksien nettorahoitusvarat 224,4 mrd. €.
+[^4]: Tilastokeskus 15a9 ja 15af, vuoden 2015 viitehintaiset volyymit. Kuluminen 38,0 → 45,9 mrd. €. Viitehintaiset volyymit eivät ole täysin additiivisia; NKT:n ketjutusero on 0,4 mrd. €.
+[^5]: Kulumisasteen muutos 2008–2025 jaettuna omaisuuslajeittain: rakennevaikutus −0,37 ja omaisuuslajien sisäinen vaikutus +0,37 prosenttiyksikköä. Vuosina 1995–2008 rakennevaikutus oli +0,34 eli lyhytikäisten erien osuus kasvoi. Laskenta: ACI-Agora, `scripts/nkt_anchor.py`.
+[^6]: Tilastokeskus 15af, alatoimialat, vuoden 2015 hinnat. Asunnot = toimialat 68201–68202 (asuntojen vuokraus ja omistusasuminen); muu kiinteistöala = 681, 68209, 683. Vuoden 2025 alatoimialatietoja ei vielä ole.
+[^7]: Tilastokeskus 15ad ja 15af. Nettoarvonlisäyksen ja nettopääomakannan suhde laski 4,67 prosenttiyksikköä, josta 4,38 johtui pääomakannan kasvusta.
+[^8]: Tilastokeskus 156f, valmistuneet asuinrakennukset, kerrosala ja uudet asunnot.
+[^9]: Tilastokeskus 156f, aloitetut asunnot; Euroopan keskuspankki, 12 kuukauden Euribor, vuosikeskiarvot.
+[^10]: Tilastokeskus 11qp, lainat, sektori S112 (asuntoyhteisöt). Rajaus poikkeaa Suomen Pankin taloyhtiölainatilastosta.
+[^11]: Tilastokeskus 15fd, asuntokunnat 2,50 → 2,87 milj., asuntoväestö 5,22 → 5,52 milj.
+[^12]: Tilastokeskus 15af, sektori S1313, kiinteän pääoman bruttomuodostus vuoden 2015 hinnoin.
+[^13]: Tilastokeskus 15f6, asunnot käytössäolon mukaan 2025. Ei vakinaisesti asuttu sisältää tyhjät ja satunnaisessa käytössä olevat asunnot.
+[^14]: Junes, J. (2026). *Liikenneväylien korjausvelka 2026*. Väyläviraston julkaisuja 35/2026, taulukko 20. https://urn.fi/URN:ISBN:978-952-405-417-1
+[^15]: Tilastokeskus 15a9 ja 15af. BKT:n ja nettopääomakannan suhde 1975: 0,30; 2007: 0,355; 2008: 0,35; 2025: 0,30.
+[^17]: Fingrid, tiedotteet 28.10. ja 2.12.2025; kantaverkon kehittämissuunnitelma 2026–2035.
+[^16]: Tilastokeskus 15ad ja 15af, toimiala C26. Ilman elektroniikkateollisuutta nettoarvonlisäyksen ja pääomakannan suhde laski vuosina 2008–2015 3,6 prosenttiyksikköä, kaikkien toimialojen kanssa 4,2.
+
+---
+
+## 07–12
+
+*Kirjoitetaan luvun 06 mallilla.*

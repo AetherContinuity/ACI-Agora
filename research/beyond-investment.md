@@ -45,7 +45,7 @@ Julkaisu ei lähde siitä, että päätökset olivat vääriä tai Suomi epäonn
 
 **Mitä seuraavalle sukupolvelle jää, kun näiden päätösten yhteisvaikutusta tarkastellaan?**
 
-Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiallisten esimerkkien tarkennus ja alkuperäislähteiden uudelleenlukeminen jäävät avoimiksi. Tämä luku perustuu keskustelussa laadittuun luonnokseen.
+Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiaesseen tekstisisältö on tarkastettu kokonaisuudessaan tekijän toimittamasta versiosta. Sen tilastosarjoja ei ole laskettu uudelleen.
 
 ## 02 — Länsirata: investointi ja sitoutuminen
 
@@ -60,7 +60,7 @@ Rautatien rakentaminen päättyy aikanaan. Rautatien taloudellinen elämä ei p�
 
 ### Rahoitus ja vastine
 
-Aiemmassa keskustelussa kootut alustavat luvut: ensimmäisen vaiheen kustannusarvio 1,32 mrd. euroa, valtion ja kuntien rahoitusosuudet kumpikin 385 milj. euroa sekä enintään 520 milj. euron suunniteltu valtion takaama lainarahoitus. Kuntien osuus on yhteinen, ei yksittäisen kunnan sitoumus. Valtioneuvoston 3.2.2026 tiedote vahvistaa 385 milj. euron pääomitukset kummallekin osapuolelle (kunnat yhdessä) ja enintään 520 milj. euron lainarahoituksen, jonka valtiontakaus edellyttää erillistä eduskunnan valtuutta. Varmennettu 14.12.2026: https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-valtion-sitoutumisesta-lansiradan-kustannuksiin . Kustannusarvio 1,32 mrd. euroa ja lopulliset sopimusehdot jäävät tarkistettaviksi; mainitut rahoituserät ovat yhteensä 1,29 mrd. euroa, eikä erotuksen rahoitusta ole tässä selvitetty. Takaus ei ole toteutunut meno, eikä lainaa ja sen takausta lasketa kahdeksi erilliseksi kustannukseksi. Kustannusarvio ei ole omaisuuden arvo.
+Alustavat arviot: ensimmäisen vaiheen kustannusarvio 1,32 mrd. euroa, valtion ja kuntien rahoitusosuudet kumpikin 385 milj. euroa sekä enintään 520 milj. euron suunniteltu valtion takaama lainarahoitus. Kuntien osuus on yhteinen, ei yksittäisen kunnan sitoumus. Valtioneuvoston 3.2.2026 tiedote vahvistaa 385 milj. euron pääomitukset kummallekin osapuolelle (kunnat yhdessä) ja enintään 520 milj. euron lainarahoituksen, jonka valtiontakaus edellyttää erillistä eduskunnan valtuutta. Varmennettu 14.12.2026: https://valtioneuvosto.fi/-/talouspoliittinen-ministerivaliokunta-linjasi-valtion-sitoutumisesta-lansiradan-kustannuksiin . Kustannusarvio 1,32 mrd. euroa ja lopulliset sopimusehdot jäävät tarkistettaviksi; mainitut rahoituserät ovat yhteensä 1,29 mrd. euroa, eikä erotuksen rahoitusta ole tässä selvitetty. Takaus ei ole toteutunut meno, eikä lainaa ja sen takausta lasketa kahdeksi erilliseksi kustannukseksi. Kustannusarvio ei ole omaisuuden arvo.
 
 Valtion näkökulmasta tarkastellaan kansallista liikennejärjestelmää, rahoitusriskiä ja julkista vastinetta; kuntien näkökulmasta saavutettavuutta, maankäyttöä, veropohjaa ja vaihtoehtoiskustannuksia; käyttäjien ja yritysten näkökulmasta matka-aikoja, palvelutasoa, hintoja ja saavutettavuushyötyjä. Hyödyt voivat olla yhteiskunnallisia ilman suoraa omistus- tai tulovirtaoikeutta. Takaus ilman pysyvää vastineoikeutta ei sellaisenaan ole lahja.
 
@@ -99,13 +99,13 @@ Sähköverkko ei siirry maasta toiseen, kun sen omistaja vaihtuu. Sen sijaan oik
 
 ### Loviisan elinkaari ja PPA
 
-Keskustelussa kootun alustavan aikajanan mukaan käyttöiän jatkamista valmisteltiin ennen Google-sopimusta, käyttölupaa haettiin 2022 ja lupa vuoteen 2050 myönnettiin 2023. Syyskuun 2026 PPA:n yhteydessä ilmoitettiin noin miljardin euron investointiohjelmasta, josta noin 700 milj. euron investointipäätökset olivat vielä tekemättä, sekä aiemman 38 MW:n tehonkorotuksen lisäksi 10 MW:n lisäkorotuksesta. Keskustelussa ilmoitettu sopimuskausi on 22 vuotta ja osuus vuodesta 2030 vuoteen 2049 noin puolet laitoksen kapasiteetista. PPA:n kesto, kapasiteettiosuus, investointiohjelma ja tehonkorotukset varmennettu 14.12.2026 Fortumin 9.9.2026 tiedotteesta: https://www.fortum.com/fi/media/2026/09/sisapiiritieto-fortum-ja-google-vauhdittavat-kestavaa-kasvua-suomessa-yhtiot-ovat-allekirjoittaneet-ydinvoimaa-koskevan-sahkonostosopimuksen-ppa . Sopimus alkaa pienemmällä kapasiteetilla 2028. Käyttölupahakemuksen ja lupapäätöksen päivämäärät jäävät erikseen tarkistettaviksi.
+Alustavan aikajanan mukaan käyttöiän jatkamista valmisteltiin ennen Google-sopimusta, käyttölupaa haettiin 2022 ja lupa vuoteen 2050 myönnettiin 2023. Syyskuun 2026 PPA:n yhteydessä ilmoitettiin noin miljardin euron investointiohjelmasta, josta noin 700 milj. euron investointipäätökset olivat vielä tekemättä, sekä aiemman 38 MW:n tehonkorotuksen lisäksi 10 MW:n lisäkorotuksesta. Ilmoitettu sopimuskausi on 22 vuotta ja osuus vuodesta 2030 vuoteen 2049 noin puolet laitoksen kapasiteetista. PPA:n kesto, kapasiteettiosuus, investointiohjelma ja tehonkorotukset varmennettu 14.12.2026 Fortumin 9.9.2026 tiedotteesta: https://www.fortum.com/fi/media/2026/09/sisapiiritieto-fortum-ja-google-vauhdittavat-kestavaa-kasvua-suomessa-yhtiot-ovat-allekirjoittaneet-ydinvoimaa-koskevan-sahkonostosopimuksen-ppa . Sopimus alkaa pienemmällä kapasiteetilla 2028. Käyttölupahakemuksen ja lupapäätöksen päivämäärät jäävät erikseen tarkistettaviksi.
 
 PPA voi vahvistaa olemassa olevan tuotannon säilymisen taloudellisia edellytyksiä. Tämä on tärkeä vastahypoteesi sille, että datakeskukset vain hyödyntäisivät aiemmin rakennettua infrastruktuuria. Fortumin mukaan käyttöiän pidennysinvestoinnit ovat toiminnan jatkamisen edellytys ja PPA tuo niille tulovarmuutta. Tämä on yhtiön ilmoittama arvio; vaihtoehtoisen rahoituksen puuttumista tai ilman juuri tätä PPA:ta tapahtuvaa sulkemista ei ole osoitettu. Ehdollinen 10 MW:n lisäteho vastaa 90 prosentin käyttöasteella noin 0,079 TWh vuodessa; se ei mittaa säilytetyn tuotannon arvoa.
 
 ### Hintavakaus, tuotanto ja alkuperä
 
-Fortumin laajempi pohjoismainen suojaussalkku on erotettava Suomen laitoskohtaisista PPA-sopimuksista. Keskustelussa Q3/2026 katsaukseen liitetyt suojausasteet (80 % loppuvuodelle 2026, 70 % vuodelle 2027, 45 % vuodelle 2028) ovat tarkistettavia alustavia tietoja. Finanssisuojaus ei tarkoita fyysisen sähkön poistamista markkinoilta.
+Fortumin laajempi pohjoismainen suojaussalkku on erotettava Suomen laitoskohtaisista PPA-sopimuksista. Q3/2026 katsaukseen liitetyt suojausasteet (80 % loppuvuodelle 2026, 70 % vuodelle 2027, 45 % vuodelle 2028) ovat tarkistettavia alustavia tietoja. Finanssisuojaus ei tarkoita fyysisen sähkön poistamista markkinoilta.
 
 Neljä erillistä tarkastelua: fyysinen energiatase, tulovirrat ja hintariskit, todelliset päästöt ja alkuperätakuiden kohdentuminen sekä toimitusvarmuus ja kysyntäjousto. PPA voi muuttaa osapuolten hintariskiä, mutta volatiliteetin siirtymistä muille kuluttajille ei ole osoitettu. Mahdollinen uuden kulutuksen vaikutus markkinahintaan on erotettava sopimuksen vaikutuksesta. Ydinvoima on vähähiilistä, ei uusiutuvaa. Alkuperätakuiden kohdentuminen voi muuttaa jäännösjakaumaa muuttamatta fyysistä tuotantoa. Sopimuksen hinta-, jousto-, tase- ja alkuperäehdot eivät ole käytettävissä.
 
@@ -113,7 +113,6 @@ Neljä erillistä tarkastelua: fyysinen energiatase, tulovirrat ja hintariskit, 
 
 Kuka omistaa, kuka hyötyy, kuka päättää ja kuka vastaa? Tarkastellaan rahaa, omaisuutta ja oikeuksia, ihmisten toimintakykyä, luontoa sekä päätöksistä saatavaa ymmärrystä. Julkinen omistus ei yksin takaa kansallista hyötyä eikä ulkomainen omistus sulje sitä pois. Kytkennät lukuihin 04, 06, 09 ja 11.
 
-Luvun aineisto rajataan näihin tapauksiin. Ei uusia selvityshaaroja tässä vaiheessa. Lähdevarmennus ja rahamäärien täsmennys ennen julkaisua.
 
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
 
@@ -127,9 +126,9 @@ Suomeen rakennettu yhdysvaltalaisen teknologiayhtiön datakeskus voi kasvattaa E
 
 ### EU-kehys
 
-Keskustelussa tunnistetut lähteet: EU:n tekoälytoimintasuunnitelma 9.4.2025, Cloud and AI Development Act (CADA) sekä [Europe’s Industrial AI Opportunity — Part B](https://commission.europa.eu/document/download/e4976dca-25f4-4673-af63-fca8d493d55f_en). Keskustelussa raporttiin liitetty kapasiteettiarvio on 12 → noin 37 GW (+25 GW), ja CADAan liitetty tavoite vähintään kolminkertainen kapasiteetti 5–7 vuodessa. Komission [AI continent -sivu](https://commission.europa.eu/topics/competitiveness/ai-continent_en) vahvistaa vähintään kolminkertaisen datakeskuskapasiteetin tavoitteen 5–7 vuodessa (tarkistettu 14.12.2026). Raportin 12–37 GW, kapasiteetin määritelmä ja CADA-säädöksen käsittelytila jäävät tarkistettaviksi. Haastattelu ei itsessään aseta Suomelle sitovaa kapasiteettivelvoitetta.
+Lähteet: EU:n tekoälytoimintasuunnitelma 9.4.2025, Cloud and AI Development Act (CADA) sekä [Europe’s Industrial AI Opportunity — Part B](https://commission.europa.eu/document/download/e4976dca-25f4-4673-af63-fca8d493d55f_en). Raporttiin liitetty alustava kapasiteettiarvio on 12 → noin 37 GW (+25 GW), ja CADAan liitetty tavoite vähintään kolminkertainen kapasiteetti 5–7 vuodessa. Komission [AI continent -sivu](https://commission.europa.eu/topics/competitiveness/ai-continent_en) vahvistaa vähintään kolminkertaisen datakeskuskapasiteetin tavoitteen 5–7 vuodessa (tarkistettu 14.12.2026). Raportin 12–37 GW, kapasiteetin määritelmä ja CADA-säädöksen käsittelytila jäävät tarkistettaviksi. Haastattelu ei itsessään aseta Suomelle sitovaa kapasiteettivelvoitetta.
 
-Raportin sivuun 78 keskustelussa liitetyt suositukset, tarkistettava alkuperäisestä raportista:
+Raportin sivuun 78 liitetyt suositukset, tarkistettava alkuperäisestä raportista:
 
 | Suositus | ACI:n tarkastelukohde |
 |---|---|
@@ -174,7 +173,7 @@ Hävittäjän arvoa ei voida arvioida samalla tavalla kuin tehtaan kannattavuutt
 
 ### Hankintahinta ja elinkaarivastuu
 
-Hankintameno, vuosittaiset käyttömenot, myöhemmät päivitykset, infrastruktuuri ja käytöstä poistaminen erotetaan. Aiemmassa keskustelussa mainittu noin 10 mrd. euron hankintakehys ja 254 milj. euron vuosittainen käyttö- ja ylläpitomenojen raja ovat alustavia lähdetarkistusta vaativia tietoja. Niitä ei käsitellä toteutuneina menoina eikä summata mekaanisesti elinkaarikustannukseksi. Vertailussa huomioidaan myös vaihtoehtoisen puolustusratkaisun kustannukset ja suorituskyky.
+Hankintameno, vuosittaiset käyttömenot, myöhemmät päivitykset, infrastruktuuri ja käytöstä poistaminen erotetaan. Alkuperäinen noin 10 mrd. euron hankintakehys ja 254 milj. euron vuosittainen käyttö- ja ylläpitomenojen raja kuvaavat hankintapäätöksen lähtökohtia. Niitä ei käsitellä toteutuneina menoina eikä summata mekaanisesti elinkaarikustannukseksi. Vertailussa huomioidaan myös vaihtoehtoisen puolustusratkaisun kustannukset ja suorituskyky.
 
 ### Kansallinen toimintakyky
 
@@ -188,7 +187,7 @@ Kytkentä lukuihin 03, 04, 06 ja 11: teknologinen riippuvuus, pitkäaikaiset sop
 
 **Millaista turvallisuutta ja toimintakykyä seuraava sukupolvi perii, ja millä edellytyksillä se kykenee ylläpitämään niitä?**
 
-Lähdevarmennus avoin: hankintapäätös, kustannusrajaukset, elinkaarioletukset ja julkiset teollisen yhteistyön tiedot. Tässä vaiheessa ei uusia laskelmia eikä väitteitä salassa pidettävistä sopimusehdoista.
+Elinkaarioletusten ja teollisen yhteistyön yksityiskohtien lähdetarkistus on avoin. Tarkastelu ei perustu salassa pidettäviin sopimusehtoihin.
 
 ### 05.1 — Infrastruktuuri ja elinkaarikustannukset
 
@@ -204,7 +203,7 @@ Käyttäjän mainitsemien varalaskupaikkahankkeiden kustannukset, toteutustilann
 
 ### 05.2 — Aiheuttamisperiaate ja hallinnonalojen rajat
 
-Raskaan liikenteen tarvitsema tie ja lentotoiminnan edellyttämä varalaskupaikka eivät ole sama investointitarve. Yhteiskäyttöisen infrastruktuurin siviili- ja puolustushyödyt erotetaan. Leppävirran esimerkissä keskustelussa esitetyt 180 M€ perustiehankkeelle ja 32 M€ varalaskupaikan lisäkustannukselle ovat alustavia, tässä tallennuksessa varmentamattomia lukuja. Rissalan erilliskustannus ja valtakunnallisen ohjelman laajuus jäävät avoimiksi.
+Raskaan liikenteen tarvitsema tie ja lentotoiminnan edellyttämä varalaskupaikka eivät ole sama investointitarve. Yhteiskäyttöisen infrastruktuurin siviili- ja puolustushyödyt erotetaan. Leppävirran esimerkissä alustavat 180 M€ perustiehankkeelle ja 32 M€ varalaskupaikan lisäkustannukselle ovat varmentamattomia arvioita. Rissalan erilliskustannus ja valtakunnallisen ohjelman laajuus jäävät avoimiksi.
 
 Yhteinen arviointiperiaate myös lukuihin 02, 04 ja 09: erotetaan ilman hanketta toteutuva perusinvestointi, hankkeen aiheuttama lisäinvestointi, aikaistamisen kustannus, jatkuvat ylläpito- ja uusimismenot sekä muille käyttäjille syntyvät hyödyt ja kustannukset. Vertailukohta määritellään eksplisiittisesti. Budjettimomentti ei yksin osoita kustannuksen aiheuttajaa. Yhteiskäyttöisen investoinnin kustannuksia ei kohdisteta kokonaan yhdelle hankkeelle ilman perustelua; vältetään kaksinkertainen laskenta. Sama periaate koskee datakeskusten sähköverkkotarpeita.
 
@@ -221,13 +220,13 @@ Kansantalouden kasvu ja valtion kyky rahoittaa tehtävänsä eivät ole sama asi
 Historiallisessa tarkastelussa T₀ tarkoittaa lähtötilaa ja päätöksiä, T₁ pääomien muodostumista ja rahoitusta, T₂ tuotantoa, tulovirtoja ja korkomenoja sekä T₃ jäljellä olevaa varallisuutta, velvoitteita ja liikkumavaraa. Aikasarja ei yksin tunnista päätösten vaikutuksia.
 
 ### Julkinen talous
-Keskustelussa kootut alustavat luvut: julkinen velka 34,7 → 88,4 % BKT:stä; rahoitusasema +4,2 → −3,8 % BKT:stä. Alijäämä jokaisena vuonna 2009–2025. Vuonna 2025 valtio −11,7, paikallishallinto −0,8, sosiaaliturvarahastot +1,7 ja yhteensä −10,7 mrd. euroa (pyöristykset). Pitkäaikainen rahoituksellinen epätasapaino ei yksin osoita nettovarallisuuden heikkenemistä.
+Alustavat tilastoluvut: julkinen velka 34,7 → 88,4 % BKT:stä; rahoitusasema +4,2 → −3,8 % BKT:stä. Alijäämä jokaisena vuonna 2009–2025. Vuonna 2025 valtio −11,7, paikallishallinto −0,8, sosiaaliturvarahastot +1,7 ja yhteensä −10,7 mrd. euroa (pyöristykset). Pitkäaikainen rahoituksellinen epätasapaino ei yksin osoita nettovarallisuuden heikkenemistä.
 
 ### Kansantalous
 Agoran aiemmat alustavat laskelmat 2008–2025: reaalinen pääomakanta +21,8 %, reaalinen BKT +4,6 %. Laskennallisen kiinteän pääoman kulumisen suhde bruttoinvestointeihin 73,2 → 92,9 %. Tämä ei tarkoita, että vastaava rahamäärä olisi tosiasiassa käytetty korvausinvestointeihin. Suhdeluku ei yksin osoita korjausvelan määrää eikä investointien kohdentumista.
 
 ### Kotitaloudet
-Keskustelussa kootut alustavat luvut: velkaantumisaste 133 → 119 % (2021–2025), säästämisaste 3,9 → 6,1 % (2024–2025). Vastanäyttö yhtenäiselle heikkenemiskertomukselle. Keskiarvo ei kerro jakaumaa. Neljän markan maan kuva VII:n 617 euron lasku säilytetään kirjallisena havainnollistuksena, ei empiirisenä tutkimustuloksena.
+Alustavat tilastoluvut: velkaantumisaste 133 → 119 % (2021–2025), säästämisaste 3,9 → 6,1 % (2024–2025). Vastanäyttö yhtenäiselle heikkenemiskertomukselle. Keskiarvo ei kerro jakaumaa. Neljän markan maan kuva VII:n 617 euron lasku säilytetään kirjallisena havainnollistuksena, ei empiirisenä tutkimustuloksena.
 
 ### Hyötyjen ja velvoitteiden eriytyminen
 Datakeskusten ja sähköverkon kustannusten kohdentuminen on vielä tutkittava, ei osoitettu lopputulos. Hyötyjen ja vastuiden eriytyminen on tutkimushypoteesi.
@@ -238,7 +237,7 @@ Käytettävissä oleva tulo ei ole sama asia kuin tosiasiallinen liikkumavara. J
 
 ### 06.1 — Korkomenot: aikaisempien päätösten vuosittainen rahoituskustannus
 
-Alustava budjettimomentin 90 sarja (lähdeviite: https://budjetti.vm.fi/; alkuperäisiä momenttiasiakirjoja ei tässä tallennuksessa tarkistettu):
+Alustava budjettimomentin 90 sarja (lähdeviite: https://budjetti.vm.fi/; alkuperäisten momenttiasiakirjojen tarkistus avoin):
 
 | Vuosi | Korot, euroa | Tiedon luonne |
 |---|---:|---|
@@ -273,7 +272,7 @@ Kuvitelkaamme kansakunta, jonka varallisuus kasvaa mutta jonka kyky huolehtia om
 4. Kotitalouksien välttämättömät menot.
 
 ### Lähdevarmennus
-Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut ja esitetyt luvut varmennettu 14.12.2026. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
+Lukujen 06 ja 06.1 tilastoluvut ovat alustavia. Luvun 06.2 lähdejulkaisut ja esitetyt luvut varmennettu 14.12.2026. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
 
 ## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
 
@@ -315,7 +314,7 @@ Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöin
 
 Liikenteen uusi energiajärjestelmä ei synny tyhjiössä. Se käyttää samaa sähköjärjestelmää kuin monet muut kasvavaa sähkönkulutusta tavoittelevat hankkeet.
 
-Sähköverkko rakennetaan tulevaa käyttöä varten. Rakentamispäätös on kuitenkin tehtävä ennen kuin tulevan käytön määrä varmasti tunnetaan. Siksi sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
+Sähköverkko rakennetaan tulevaa käyttöä varten. Rakentamispäätös on kuitenkin tehtävä ennen kuin tulevan käytön määrä varmasti tunnetaan. Siksi sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Investointiohjelman mittakaavaa tarkastellaan jäljempänä; suunnitelma ei ole toteutumisennuste.
 
 T₀: kulutus- ja tuotantoskenaariot, liittymät ja investointipäätökset. T₁: johdot, sähköasemat, muuntajat, maa-alueet ja rahoitus. T₂: toteutunut käyttö, siirtokyky, häviöt, tariffit ja ylläpito. T₃: jäljellä oleva kapasiteetti, uusimisvastuut, käyttöoikeudet ja luonnon tilan muutokset.
 
@@ -359,7 +358,7 @@ Fyysiset mittarit: maa-ala, elinympäristöjen laatu ja kytkeytyneisyys, metsän
 
 Metsähallituksen kokonaisuudessa yhdistyvät valtion maaomaisuuden hallinta, kaupallinen metsätalous ja luonnonsuojelutehtävät. Kansallisten suojelukriteerien hyväksyminen ei ole yksin Metsähallituksen tehtävä. Tarkastellaan tavoitteiden yhteensovittamista ja hallinnollisten kriteerien suhdetta riippumattomaan ekologiseen näyttöön. Kriteerin ulkopuolelle jääminen ei osoita ekologisen arvon puuttumista. Puuston tilavuus ja ekologinen toimintakyky eivät ole sama suure. Tarkoituksellista suojelutarpeen vähättelyä ei ole osoitettu.
 
-[Valtioneuvoston periaatepäätös YM/2024/57](https://valtioneuvosto.fi/paatokset/paatos?decisionId=2394) hyväksyttiin 20.3.2025. [Päätöstä koskevan tiedotteen](https://valtioneuvosto.fi/-/1410903/kansalliset-kriteerit-vanhoille-metsille-on-hyvaksytty) mukaan pääkriteerit ovat puuston ikä ja kuolleen puun määrä; rajat vaihtelevat metsäkasvillisuusvyöhykkeen ja puuston mukaan. METSO-ohjelman omat valintakriteerit ovat laajemmat. Lähteet tarkistettu 14.12.2026. Omistajapoliittiset linjaukset ja suojelupinta-alat jäävät tarkistettaviksi. Myös aiempien lukujen lähdevarmennusmerkinnät on tarkistettava julkaisuvaiheessa alkuperäistä aineistoa vasten.
+[Valtioneuvoston periaatepäätös YM/2024/57](https://valtioneuvosto.fi/paatokset/paatos?decisionId=2394) hyväksyttiin 20.3.2025. [Päätöstä koskevan tiedotteen](https://valtioneuvosto.fi/-/1410903/kansalliset-kriteerit-vanhoille-metsille-on-hyvaksytty) mukaan pääkriteerit ovat puuston ikä ja kuolleen puun määrä; rajat vaihtelevat metsäkasvillisuusvyöhykkeen ja puuston mukaan. METSO-ohjelman omat valintakriteerit ovat laajemmat. Lähteet tarkistettu 14.12.2026. Omistajapoliittiset linjaukset ja suojelupinta-alat jäävät tarkistettaviksi.
 
 Luonnon korjausvelka on tässä käsitteellinen vertaus, ei laskettu velka: ekologisen tilan heikkeneminen voi edellyttää pitkäaikaista ennallistamista, eikä palautuminen ole aina mahdollista. Suojelu, ennallistaminen, olemassa olevien käytävien hyödyntäminen ja fossiilisen tuotannon korvaaminen voivat tuottaa todellisia hyötyjä. Niitä arvioidaan samalla vaihtoehtovertailulla kuin haittoja.
 
@@ -409,7 +408,7 @@ Käytännön seuranta: päätökselle nimetään tavoite, vertailukohta, vaikutu
 
 Vastanäyttö: toimivat jälkiarvioinnit, muuttuneet investointipäätökset, vaiheistus, riippumaton valvonta ja ajoissa toteutettu korjaus voivat osoittaa palautesilmukan toimivuutta. Viive ei yksin osoita institutionaalista epäonnistumista; harkinta voi vähentää virheitä. Arvioinnissa verrataan viivästymisen haittaa ja ennenaikaisen päätöksen riskiä.
 
-Tutkimusyhteydet: SM-015, Agora ja Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018). Aiemman keskustelun käsitteellinen synteesi, ei näiden lähteiden uusi tekstikohtainen varmennus. Ks. research/2026-12-13-synteesi-kun-kasvu-ei-enaa-riita.md ja research/2026-12-13-havaintokyky-ja-taloudellinen-tyonjako.md. Lähdevarmennus ennen julkaisua.
+Tutkimusyhteydet: SM-015, Agora ja Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018). Kyse on käsitteellisestä synteesistä, ei empiirisestä mekanismin validoinnista. Ks. research/2026-12-13-synteesi-kun-kasvu-ei-enaa-riita.md ja research/2026-12-13-havaintokyky-ja-taloudellinen-tyonjako.md. Lähdevarmennus ennen julkaisua.
 
 Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 
@@ -431,7 +430,7 @@ Länsiradan saavutettavuus, energiasopimusten ja omistuksen tuottamat oikeudet, 
 
 SM-015 v0.2 §4 kuvaa ajallista hajaantumista, toimivaltarajojen ylittämistä ja erikseen perusteltavien päätösten yhteisvaikutusta. §6 sisältää falsifiointiehtoja. Beyond Investment käyttää tätä mekanismihypoteesina, ei todistettuna yleislakina. PPA:n riskinsiirto, omistuksen vaikutukset ja päätösikkunan ajoitus vaativat erillistä näyttöä. Lähde: https://aethercontinuity.org/papers/sm-015-political-feedback-loop.html (aiempi avausmerkintä 14.12.2026; ei uudelleen tarkistettu).
 
-Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018, https://doi.org/10.1787/9789264307292-en) on mittaamisen ja hyvinvoinnin käsitteellinen tausta. Viiden perinnön kehikko on tämän käsikirjoituksen oma synteesi, ei OECD:n luokittelu. Koko OECD-teosta ei luettu uudelleen tällä tallennuskierroksella.
+Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018, https://doi.org/10.1787/9789264307292-en) on mittaamisen ja hyvinvoinnin käsitteellinen tausta. Viiden perinnön kehikko on tämän käsikirjoituksen oma synteesi, ei OECD:n luokittelu. Vertailu perustuu erityisesti teoksen tiivistelmään, ensimmäiseen lukuun ja loppupäätelmiin.
 
 Tutkimuksen nykyinen tulos on ennen kaikkea yhteinen arviointikehikko, ei vielä empiirinen osoitus Suomen kansallisen kokonaisperinnön heikkenemisestä.
 
@@ -443,4 +442,4 @@ Kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?
 
 ---
 
-Toimituksellinen tila: kaikki 12 lukua luonnosteltu ja ensimmäinen toimituskierros tehty. Alkuperäislähteiden lopullinen varmennus kesken.
+

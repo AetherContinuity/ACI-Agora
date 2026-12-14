@@ -424,7 +424,7 @@ Avoimeksi jää, kuka arvioi muutaman vuoden kuluttua, kasvoiko veropohja suhtee
 
 Kun auto vaihtaa käyttövoimaa, tie jää paikalleen. Sähköistyminen vähentää polttoaineiden tuontia ja päästöjä. Samalla se kaventaa tulopohjaa, josta valtio on vuosikymmeniä kerännyt merkittävän osan tuloistaan, ilman että tiestön ylläpitotarve pienenee.
 
-Tämän luvun havainto on, että **tieliikenteen verotulot pienenevät sähköistymisen myötä reaalisesti noin miljardilla eurolla tällä vuosikymmenellä, mutta suurin osa tulojen menetyksestä tulee henkilöautoista, kun taas tiestöä kuluttaa eniten raskas liikenne, joka sähköistyy hitaasti**.
+Tämän luvun havainto on, että **tieliikenteen verotulot pienenevät sähköistymisen myötä reaalisesti noin miljardilla eurolla tällä vuosikymmenellä, koska veropohja on sidottu polttoaineeseen, vaikka tiestöä käytetään polttoaineesta riippumatta**.
 
 ### Tulopohja, joka sulaa
 
@@ -444,7 +444,9 @@ Siirtymäkaudella ylläpidetään myös kahta energiajärjestelmää rinnakkain.
 
 Tien kuluminen riippuu ennen kaikkea akselipainoista, ja niitä kantaa raskas liikenne. Raskas liikenne sähköistyy hitaasti: vuoden 2025 marraskuun loppuun mennessä Suomessa oli ensirekisteröity 69 täyssähköistä kuorma-autoa 2 675:stä.[^78] Raskas liikenne maksaa siis edelleen dieselveroa, ja tulojen menetys tulee pääosin henkilöautoista, jotka kuluttavat tietä vähemmän.
 
-Kaksoisvastuu on siksi todellinen mutta toisenlainen kuin äkkiseltään näyttää. Ongelma ei ole se, että sähköautot kuluttaisivat tietä ilmaiseksi. Ongelma on se, että henkilöautoilun verot ovat rahoittaneet yleisiä menoja, ja niiden tilalle ei ole päätetty uutta tulopohjaa.
+Päällysteen kuluminen on kuitenkin vain osa tienpidosta. Talvikunnossapito, sillat, valaistus, liikenteen ohjaus ja koko verkon ylläpito maksavat saman verran riippumatta siitä, millä käyttövoimalla tiellä ajetaan. Ne ovat verkon kiinteitä kustannuksia, ja niistä hyötyy jokainen tienkäyttäjä.
+
+Tästä seuraa luvun ydin: **veropohja oli sidottu polttoaineeseen, mutta tien käyttö ei ole**. Niin kauan kuin lähes kaikki ajoivat polttoaineella, ero ei näkynyt, koska polttoaine toimi kohtuullisena käytön mittarina. Sähköistyminen tekee eron näkyväksi. Ongelma ei ole se, että sähköautot kuluttaisivat tietä ilmaiseksi, vaan se, että käytön mittari katoaa veropohjasta ennen kuin tilalle on päätetty uusi.
 
 ### Mitä seuraava sukupolvi perii
 

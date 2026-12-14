@@ -101,7 +101,7 @@ Lue DECISIONS.md:n 12.12.2026 merkintä (commit edcc5f29249dd9e453a186e0d1cb8de7
 DECISIONS.md:n H6-priorisointi, commit 096b0a87a4232192f486acfac9bd45cb48eac15d. Tarkista olemassa olevista tapauksista muutos, tunnistaminen, uudelleenkohdentamisen alku ja valmistuminen sekä vastanäyttö. Puuttuva ajankohta jää avoimeksi. Ei uusia hakuja tai moduuleja ennen katselmuksen valmistumista. H6 ei ole validoitu.
 
 ## 12.12.2026 — v0.2 katselmusluonnos
-[RESEARCH_SYNTHESIS_v0.2.md](RESEARCH_SYNTHESIS_v0.2.md) luotu commit ac7dd6008854e8e0af70e1fa5b4af47e49761c11, takaisinluettu. V0.1 säilytetty. Seuraava: katselmoi v0.2, tarkista 2008–15 ajoitus ja OGAS3:n olemassa oleva näyttö ennen uuden kokeen valintaa. Työtuntien alkuperäisarkiston pysyvä kopio ja riippumaton tarkistus avoimia. Ei uutta aineistohakua tai laskentaa.
+[RESEARCH_SYNTHESIS_v0.2.md](https://github.com/AetherContinuity/ACI-Agora/blob/ac7dd6008854e8e0af70e1fa5b4af47e49761c11/RESEARCH_SYNTHESIS_v0.2.md) luotu commit ac7dd6008854e8e0af70e1fa5b4af47e49761c11, takaisinluettu. V0.1 säilytetty. Seuraava: katselmoi v0.2, tarkista 2008–15 ajoitus ja OGAS3:n olemassa oleva näyttö ennen uuden kokeen valintaa. Työtuntien alkuperäisarkiston pysyvä kopio ja riippumaton tarkistus avoimia. Ei uutta aineistohakua tai laskentaa.
 
 ## 12.12.2026 — viimeisin käyttäjän rajaus
 Nykytilanne ensisijainen, historia vertailuaineisto. DECISIONS.md commit 3f01c9c92afe9b841d7813223ae59a50fd0ab568. V0.2 §6:n historiallinen jatkopolku väistyy tämän rajauksen tieltä. Seuraava: nykyisten voimavarojen, velvoitteiden, uudistumistarpeiden ja reagoinnin näyttökatselmus olemassa olevista aineistoista. Ei uutta historiallista lähdehakua. Tikka-katselmuksen tiivistelmä tallennettu päätöslokiin, ei sanatarkkaa kopiota.

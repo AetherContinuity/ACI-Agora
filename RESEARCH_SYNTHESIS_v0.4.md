@@ -32,7 +32,7 @@ V2 tarkoittaa arkistoidun aineiston tai johdetun tuloksen tarkastusta, ei tuoret
 | FDI | national-fdi/data.json | V2 uusintalaskenta |
 | Työtunnit | 48489461670 / 16374349995 | V2, pysyvä kopio data/runs/48489461670/ |
 | Rakennukset | municipal/building-concepts.json | V2 |
-Arkistopolut research-archive/ haarassa archive/agora-phase1-2026-12-12, lähtöcommit c7dc57996aecc85d6d45d5433678500a6f430225. Katselmointivastine ja inventaario research/-hakemistossa.
+Arkistopolut [research-archive/](research-archive/) mainissa (lähtöcommit c7dc57996aecc85d6d45d5433678500a6f430225); ajojen artefaktit [data/runs/](data/runs/README.md). Yksityiskohtaiset lähteet: [v0.1](RESEARCH_SYNTHESIS_2026-12-12.md). Aiemmat versiot v0.2–v0.3 Git-historiassa. Katselmointivastine ja inventaario research/-hakemistossa.
 
 ## 7. Avoimet ja päätös
 Ei ratkaistu: kuntien etuusvastuut (CKAN 403, ajo 48996845026), kompensaatio, nettomenot, tulohajotelman 10 residuaalia, 14ww:n 194 puuttuvaa solua, energia 2023–24, F35-lukuristiriita, infrastruktuurin fyysinen korjausvelka, panos-tuotos, henkilöstövuokraus, nykytilanteen verkkolähteiden alkuperäisvarmennus. Ei uusia hakuja tämän version vuoksi.

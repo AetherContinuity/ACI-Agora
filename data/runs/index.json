@@ -1,7 +1,9 @@
 {
   "48489461670": {
     "run_id": 48489461670,
-    "status": "not_found_in_repository"
+    "repository": "AetherContinuity/aethercontinuity.github.io",
+    "workflow": "NKT and income research fetch",
+    "status": "archived"
   },
   "48557270198": {
     "run_id": 48557270198,

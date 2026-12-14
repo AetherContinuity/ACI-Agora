@@ -1,0 +1,40 @@
+name: Persist cited run artifacts
+# Copies artifacts of every run cited in the repository's Markdown into
+# data/runs/ before they expire, and proposes the result as a pull request.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+  actions: read
+  pull-requests: write
+concurrency:
+  group: persist-runs
+  cancel-in-progress: false
+jobs:
+  persist:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: data-archive
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: python scripts/persist_runs.py
+      - name: Propose archive update
+        run: |
+          git add data/runs
+          if git diff --cached --quiet; then echo "Nothing new to archive"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git commit -q -m "Archive artifacts of cited runs ($(date -u +%F))"
+          git push -f origin "$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --head "$BRANCH" --title "Archive artifacts of cited runs" \
+              --body "Automated: copies artifacts of runs cited in Markdown into data/runs/ before they expire. See data/runs/README.md." \
+              || echo "PR not created (enable 'Allow GitHub Actions to create pull requests'); branch $BRANCH is pushed."
+          fi

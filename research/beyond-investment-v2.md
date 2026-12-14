@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–07; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -374,6 +374,52 @@ Avoimeksi jää, kuinka suuri osa asuntorakentamisesta oli sijoittajien rahoitta
 
 ---
 
-## 07–12
+## 07. Yhteisövero: veronalennus, joka tietää hintansa
+
+Luvut 02–06 ovat käsitelleet sitä, mitä rakennetaan ja mitä jää ylläpidettäväksi. Ylläpito maksetaan tulevilla tuloilla. Tämä luku kysyy, mitä tapahtuu tulopohjalle, kun sitä tietoisesti kavennetaan kasvun toivossa.
+
+Tämän luvun havainto on, että **yhteisöveron alennus päätettiin tietäen, ettei se rahoita itseään**. Hallituksen oman arvion mukaan alennus kattaa pitkällä aikavälillä itsestään noin kolmanneksen tai vähän alle puolet. Loput, noin 450–550 miljoonaa euroa vuodessa, jää pysyväksi aukoksi tulopohjaan samaan aikaan, kun julkista taloutta sopeutetaan EU:n alijäämämenettelyssä.
+
+### Mitä päätettiin
+
+Yhteisöverokanta laskee 20 prosentista 18 prosenttiin verovuodesta 2027 alkaen.[^64] Samalla elinkeinotoiminnan tappioiden vähennysaika pitenee kymmenestä vuodesta 25 vuoteen. Hallituksen esityksen mukaan verokannan alennus pienentää yhteisöveron tuottoa staattisesti arvioiden noin 841 miljoonaa euroa. Tappioiden vähennysajan pidentäminen pienentää tuottoa pitkällä aikavälillä noin sadalla miljoonalla eurolla vuodessa.[^65]
+
+Esitys arvioi alennuksen pitkän aikavälin itserahoitusasteeksi 34–46 prosenttia, kun huomioidaan investointien, voitonsiirtojen ja muiden kanavien vaikutukset.[^66] Kun staattisesta menetyksestä vähennetään itserahoittuva osuus, pysyväksi menetykseksi jää noin 450–550 miljoonaa euroa vuodessa ennen tappioiden vähennysajan vaikutusta.
+
+### Aritmetiikka ja kokemus
+
+Verokannan alennus kahdella prosenttiyksiköllä pienentää verotuottoa kymmenesosan, jos veropohja pysyy ennallaan. Entisen tuoton saavuttaminen edellyttäisi noin 11 prosenttia suurempaa veropohjaa. Tämä on aritmeettinen ehto, ei ennuste.
+
+Suomi on kokeillut tätä aiemmin. Vuonna 2014 yhteisöverokanta laskettiin 24,5 prosentista 20 prosenttiin. Valtion taloudellisen tutkimuskeskuksen tutkimuksen mukaan alennus ei lisännyt investointeja, mutta se vauhditti pienten yritysten toimintaa.[^67] Valtiovarainministeriö on itse todennut, etteivät empiiriset tutkimukset selkeästi tue arviota alennuksen investointivaikutuksista.[^68]
+
+### Kenelle alennus kohdistuu
+
+Yhteisövero kohdistuu voittoihin. Alennus hyödyttää eniten niitä yrityksiä, joiden verotettava voitto Suomessa on suuri, eli ensisijaisesti jo olemassa olevaa kannattavaa toimintaa, ei vielä tekemättömiä investointeja.
+
+Luvun 04 datakeskus havainnollistaa toista puolta. Googlen suomalaisen datakeskusyhtiön liikevoitto oli vuonna 2025 noin 30 miljoonaa euroa. Jos verotettava tulo olisi samaa suuruusluokkaa, 18 prosentin verokannalla yhteisöveroa kertyisi noin viisi miljoonaa euroa vuodessa. Investointi, jonka arvo on miljardeja, kerryttää Suomeen yhteisöveroa vain vähän, koska suomalaisen yhtiön voitto on pieni suhteessa investointiin. Verokannan alennus ei muuta tätä rakennetta. Se muuttaa vain sitä, kuinka paljon pienestä voitosta jää Suomeen.
+
+### Mitä seuraava sukupolvi perii
+
+Verokannan muutos on helppo tehdä ja vaikea perua. Jos alennus ei tuota odotettua kasvua, sen peruminen myöhemmin näyttää veronkorotukselta ja heikentää samaa ennustettavuutta, jota alennuksella tavoiteltiin. Tulopohja kapenee pysyvästi, ja tuleva hallitus perii sopeutustarpeen, jota alennus on kasvattanut. Akavan lausunnon mukaan seuraavan hallituskauden sopeutustarve on 8–11 miljardia euroa.[^69]
+
+### Vastanäyttö
+
+Alennukselle on vahvat perusteet. Hallituksen esityksen mukaan Suomen keskimääräinen efektiivinen yhteisöveroaste oli vuonna 2025 19,6 prosenttia, EU:n keskiarvo 19,0, ja alennus laskee Suomen asteen 17,8 prosenttiin.[^65] Myös naapurimaat kilpailevat: Tanska on sopinut laskevansa yhteisöverokantansa 22 prosentista 19 prosenttiin vuoteen 2029 mennessä.[^70] Verokannan alennus on läpinäkyvä ja hallinnollisesti kevyt verrattuna kohdennettuihin tukiin, ja Talouspolitiikan arviointineuvoston mukaan se voi olla perusteltu osana laajempaa verorakenteen muutosta.[^70] Dynaamiset vaikutukset voivat myös olla laskelmia suuremmat, koska kaikkia välillisiä veroja ei huomioida.
+
+Avoimeksi jää, kuka arvioi muutaman vuoden kuluttua, kasvoiko veropohja suhteessa siihen, mitä se olisi ollut ilman alennusta, ja mitä arvion perusteella tehdään.
+
+### Viitteet
+
+[^64]: Verohallinto: Yhteisöveroprosentti alenee ja elinkeinotoiminnan tappioiden vähentämisaika pitenee.
+[^65]: HE 151/2026 vp; valtiovarainvaliokunnan mietintö VaVM 22/2026 vp.
+[^66]: HE 151/2026 vp, VATT:n lausunnon 25.5.2026 mukaan (VATT/210/00.03.00/2026).
+[^67]: VATT (2022): Yhteisöveron lasku ei lisännyt investointeja – vauhditti pienten yritysten toimintaa.
+[^68]: Talousvaliokunnan lausunto TaVL 18/2025 vp.
+[^69]: Akava, lausunto 25.5.2026 luonnoksesta hallituksen esitykseksi (VN/23894/2025).
+[^70]: Veronmaksajain Keskusliitto, lausunnot 2026 hallituksen esityksestä ja sen luonnoksesta.
+
+---
+
+## 08–12
 
 *Kirjoitetaan luvun 06 mallilla.*

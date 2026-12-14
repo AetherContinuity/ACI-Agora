@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–10; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–11; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -593,6 +593,65 @@ Avoimeksi jää, millä mittarilla luonnon perintö saataisiin samaan päätöks
 
 ---
 
-## 11–12
+## 11. Palautesilmukka: havainto ilman seurausta
+
+Edelliset luvut ovat kysyneet, mitä päätöksistä jää jäljelle. Tämä luku kysyy, kuka huomaa, jos jälki on toinen kuin luvattiin, ja mitä huomaamisesta seuraa.
+
+Lähtöoletuksemme oli, että Suomesta puuttuu palautesilmukka. Oletus ei pitänyt. Suomessa on tarkastusvirasto, riippumaton finanssipolitiikan valvoja, tutkimuslaitokset ja väylähankkeiden jälkiarvioinnit. Ne havaitsevat, kirjaavat ja julkaisevat. Tämän luvun havainto on toinen: **havaintoja ei puutu, mutta niillä on harvoin ennalta sovittua seurausta**. Silmukka toimii siellä, missä havainto on etukäteen kytketty sääntöön. Muualla se päättyy raporttiin.
+
+### Väylät: mitattu joka vuosi
+
+Väylävirasto on laskenut valtion väyläomaisuuden korjausvelan vuosittain vuodesta 2015. Vuoden 2025 lopussa se oli 4,28 miljardia euroa, vuonna 2022 4,08 miljardia, ja vuoden 2026 ennuste on 4,57 miljardia.[^99] Mittari on olemassa, julkinen ja toistuva.
+
+Mittaus ei ole pysäyttänyt kasvua. Väyläviraston mukaan nykyisellä rahoitustasolla korjausvelka nousisi vuoteen 2037 mennessä noin kahdeksaan miljardiin euroon. Valtakunnallinen liikennejärjestelmäsuunnitelma Liikenne 12 lupaa perusväylänpitoon tasokorotuksen vuodesta 2030 alkaen, mutta senkin jälkeen korjausvelka jatkaisi kasvuaan 2030-luvulla.[^100] Havainto on olemassa. Sen seurauksena on suunnitelma, jonka rahoitus alkaa seuraavalla vaalikaudella.
+
+Valtiontalouden tarkastusvirasto tarkasti vuonna 2023 ratahankeyhtiöt, joista Länsirata Oy oli luvun 02 aihe. Se totesi, ettei hankeyhtiömallin tavoite, vaalikaudet ylittävä suunnittelun rahoitus, toteutunut kaikkien yhtiöiden osalta, ja että lainsäädäntö ei tunne hankeyhtiötä rataverkon suunnittelijana.[^101] Väylävirasto piti suosituksia kannatettavina.[^102] Tarkastus toimi niin kuin sen pitää. Se ei voi päättää, mitä havainnolle tehdään.
+
+### Verotus: tiedetty ennen päätöstä
+
+Luvun 07 yhteisöveron alennus on selvin esimerkki havainnosta, joka oli olemassa ennen päätöstä. Valtion taloudellinen tutkimuskeskus VATT oli arvioinut edellisen, vuoden 2014 alennuksen: investoinnit eivät lisääntyneet.[^67] Valtiovarainministeriö totesi itse, etteivät tutkimukset selkeästi tue arviota investointivaikutuksista.[^68] Alennus päätettiin silti. Se on poliittisesti oikeutettu valinta, ja perusteita esitettiin muitakin. Palautesilmukan kannalta olennaista on, ettei aiemmasta arviosta seurannut mitään, mikä olisi velvoittanut uuden päätöksen perustelemaan, miksi tulos olisi nyt toinen.
+
+### Julkinen talous: valvoja, jolla on kalenteri
+
+Talouspolitiikan arviointineuvosto on vuodesta 2026 toiminut lakisääteisenä riippumattomana finanssipolitiikan valvojana. Elokuussa 2026 se arvioi, että nykyiset sopeutustoimet eivät todennäköisesti riitä vuosina 2027–2028, ja suositti lisätoimista päättämistä jo syksyn budjettiriihessä.[^103] Valtiovarainministeriö kutsui arviota painavaksi puheenvuoroksi, johon hallitus suhtautuu vakavasti.[^104]
+
+Tämä silmukka on vahvempi kuin edelliset, koska sen takana on EU:n nettomenopolku ja liiallisen alijäämän menettely. Havainnolla on kalenteri ja ulkoinen seuraus. Silmukka koskee kuitenkin vain rahaa. Arviointineuvosto valvoo alijäämää ja velkaa, ei korjausvelkaa, luonnon tilaa tai sitä, mitä pääomakanta jättää ylläpidettäväksi.
+
+### Silmukka, joka toimi: eläkkeet
+
+Selvin suomalainen esimerkki toimivasta palautesilmukasta on työeläkejärjestelmä. Vuoden 2005 uudistus toi elinaikakertoimen, joka pienentää uutta eläkettä, jos elinajanodote pitenee. Vuoden 2017 uudistus nosti vanhuuseläkeikää asteittain ja sitoi vuonna 1965 ja myöhemmin syntyneiden alimman eläkeiän elinajanodotteeseen.[^105] Sidonta vaikuttaa eläkeikiin ensimmäisen kerran vuonna 2030.[^106] Eläketurvakeskuksen tutkimusten mukaan vuoden 2017 uudistus on lisännyt työllisyyttä merkittävästi.[^107]
+
+Ratkaisevaa ei ole uudistusten sisältö vaan rakenne. Signaali on määritelty etukäteen, ja vastaus seuraa siitä ilman uutta poliittista päätöstä. Kun suomalaiset elävät pidempään, eläkejärjestelmä sopeutuu, vaikka kukaan ei ota asiaa esityslistalle. Tämä on täsmälleen se ominaisuus, joka puuttuu väyliltä, rakennuksilta ja luonnolta.
+
+### Mitä toimiva silmukka vaatisi
+
+Eläkejärjestelmän malli ei siirry sellaisenaan tieverkkoon. Sen periaate kuitenkin siirtyy: päätökselle nimetään etukäteen tavoite, vertailukohta, mittari, vastuullinen arvioija, tarkistusajankohta ja ehto, jonka täyttyessä päätöstä korjataan. Useimmat tämän teoksen tapaukset täyttävät näistä kolme ensimmäistä. Harvassa on nimetty arvioija, vielä harvemmassa korjaamisen ehto.
+
+Jälkiarvioinnit näyttävät, miksi ehto on tarpeen. Kun Liikennevirasto arvioi jälkikäteen E18-moottoritien Muurlan ja Lohjanharjun välillä, liikennemäärä oli kasvanut ennustettua enemmän ja hyöty-kustannussuhteen arvioitiin nousevan 1,7:stä noin 1,9:ään. Valtatie 5:n Joroisten ja Varkauden välillä liikenne jäi pohjoisosassa ennusteesta, koska Varkauden väestö ja työpaikat vähenivät.[^108] Jälkiarviointi osaa siis kertoa, missä ennuste osui ja missä ei. Se ei kerro, mitä tiedolla tehdään seuraavan hankkeen kohdalla.
+
+### Vastanäyttö
+
+Väite, että havainnoilla ei ole seurausta, on liian vahva. Tarkastusviraston suositukset viedään eduskunnan tarkastusvaliokuntaan, ja virasto tekee niistä jälkiseurannan. Hallitus raportoi vuosikertomuksessaan toimista eduskunnan lausumien johdosta. Väyläverkon rahoitusta on korotettu korjausvelan perusteella, ja Liikenne 12 itse on vastaus havaittuun ongelmaan. Viive ei myöskään yksin osoita epäonnistumista: harkinta voi vähentää virheitä, ja liian nopea reaktio yksittäiseen havaintoon voi olla yhtä kallis kuin reagoimatta jättäminen. Eläkejärjestelmän automaatiokaan ei syntynyt itsestään, vaan työmarkkinajärjestöjen neuvottelutuloksena kriisitietoisuuden aikana.
+
+Avoimeksi jää, voiko korjaamisen ehdon kirjata etukäteen päätökseen, jonka seuraukset näkyvät vasta seuraavan sukupolven aikana.
+
+Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
+
+### Viitteet
+
+[^99]: Junes, J. 2026. Liikenneväylien korjausvelka 2026. Väyläviraston julkaisuja 35/2026, taulukko 20; ks. research/maintenance-backlog.md.
+[^100]: Väylävirasto, lausunto eduskunnalle VÄYLÄ/1777/Vv-00.00.05/2026, 6.3.2026.
+[^101]: Valtiontalouden tarkastusvirasto, tarkastuskertomus 17/2023: Hankeyhtiöt raideinvestointien suunnittelussa.
+[^102]: Valtiontalouden tarkastusvirasto, lausuntojen yhteenveto 17/2023.
+[^103]: Talouspolitiikan arviointineuvosto, tiedote 6.8.2026: EU:n finanssipoliittiset säännöt edellyttävät uusia julkisen talouden sopeutustoimia jo seuraavan hallituskauden alussa.
+[^104]: Valtiovarainministeriö, tiedote: Uskottava finanssipolitiikka perustuu ennakoitavuuteen ja pitkäjänteiseen sopeutustyöhön (2026).
+[^105]: Eläkeuudistus 2017 (Elo, tuotekortti); Lassila, J., Määttänen, N. & Valkonen, T. 2015. Työeläkeuudistus 2017: vaikutukset työuriin, tulonjakoon ja julkisen talouden kestävyyteen. VN TEAS 1/2015.
+[^106]: Eläkeiän indeksointi elinajanodotteeseen: Suomen eläkejärjestelmän automaattiset vakautusmekanismit, Jyväskylän yliopisto (JYX 123456789/87322).
+[^107]: Eläketurvakeskus 2024: koonti tutkimustuloksista, eläkeuudistus 2017; Nivalainen, S. & Ilmakunnas, I. 2023. Eläketurvakeskuksen tutkimuksia 02/2023.
+[^108]: Ristikartano, J., Lapp, T. & Reihe, H. 2014. Tiehankkeiden jälkiarviointi: E18 Muurla–Lohjanharju ja vt 5 Joroinen–Varkaus. Liikenneviraston suunnitelmia 4/2014.
+
+---
+
+## 12
 
 *Kirjoitetaan luvun 06 mallilla.*

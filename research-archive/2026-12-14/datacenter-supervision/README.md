@@ -18,3 +18,22 @@ Lähteet (tarkistettu 14.12.2026; liitteenä olevia lausuntoja ei avattu):
 
 ## Tulkintaraja
 Ei päätelmiä virheellisestä toiminnasta ennen oikeusasiamiehen ratkaisua tai poliisin selvityksiä.
+
+## Lisäys: LVV:n ympäristöosaston selvitys oikeusasiamiehelle (23.11.2026)
+Lähde: https://www.sttinfo.fi/files/69821631/72584634/582874/fi (liite 2). Saatekirje 11.12.2026, LVV-U/148370/2026, kantelu EOAK/9022/2026: https://www.sttinfo.fi/files/69821631/72584634/582873/fi. PDF:iä ei voitu tallentaa repoon (sttinfo.fi ei sallittu työtilan verkossa); poiminta tehty verkkolukutyökalulla, ajankohdat tarkistettava alkuperäisestä ennen julkaisua.
+
+Muhos (Leppiniemi/Pyhänsivu)
+- Metsänkäyttöilmoitukset 27.1., 18.3. ja 9.7.2026; Metsäkeskuksella ei velvollisuutta toimittaa LVV:lle (ei luonnonsuojelukohteita).
+- 31.3.2026 maisematyölupahakemus kunnalle.
+- 18.5.2026 LVV:n lausunto kunnalle: yli 200 ha, merkittävä toiminta (YVA-laki 25–26 §).
+- 3.6. ja 5.6.2026 puhelut Tuiken kanssa: puiden kaatoa jo tehty.
+- 24.8.2026 Oulun seudun ympäristötoimi ilmoittaa vesistövaikutuksista; 26.8. rakennustarkastaja: valmistelevat työt aloitettu rakennusvalvonnalle tehdyn ilmoituksen perusteella; 1.9. LVV pyytää kirjaamaan, että YVA-menettelyä olisi pitänyt soveltaa (ei kirjattu).
+- 28.9.2026 kunta: ei rakentamislupia eikä maisematyölupaa.
+- 6.10.2026 kehotus keskeyttää (YVA-laki 32 § 2 mom.).
+
+Kajaani (Otanmäki)
+- 23.–24.2.2026 kaupungin kysymys maa-aineksista; LVV: YVA ei estä maa-ainesluvan myöntämistä.
+- 3.3.2026 uutinen hakkuista; LVV piti tavanomaisena metsätaloutena.
+- 10.9.2026 LVV saa tiedon laajemmista valmistelevista töistä uutisista; 18.9. selvityspyynnöt; 6.10. kehotus keskeyttää.
+
+Muuta: SLL:n vireillepano 16.9.2026 YVA-lain 35 §:n soveltamiseksi; LVV:n mukaan 35 §:stä ei aiempaa soveltamiskäytäntöä. Pinta-alat (Tuike 25.9.2026): Muhos noin 330 ha (hankealue 571 ha), Kajaani vajaat 200 ha (hankealue 390 ha).

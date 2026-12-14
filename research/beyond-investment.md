@@ -184,6 +184,18 @@ Kytkentä lukuihin 03, 04, 06 ja 11: teknologinen riippuvuus, pitkäaikaiset sop
 
 Lähdevarmennus avoin: hankintapäätös, kustannusrajaukset, elinkaarioletukset ja julkiset teollisen yhteistyön tiedot. Tässä vaiheessa ei uusia laskelmia eikä väitteitä salassa pidettävistä sopimusehdoista.
 
+### 05.1 — Infrastruktuuri ja elinkaarikustannukset
+
+Valtioneuvoston 10.12.2021 hankintatiedotteen alkuperäinen 10 mrd. euron HX-kehys: hankintakokonaisuus noin 8 378 M€, josta lentokoneet 4 703 M€; rakentaminen ja muut projektikustannukset yhteensä 777 M€; myöhemmät hankinnat ja sopimusmuutokset 823,8 M€; valmistelu 21 M€. Hankintakokonaisuus sisältää ylläpitopalveluja vuoden 2030 loppuun. Rakentamisen 777 M€ ei ole puhdas infrastruktuuribudjetti. Lähde: https://valtioneuvosto.fi/-/1951206/lockheed-martin-f-35a-lightning-ii-on-suomen-seuraava-monitoimihavittaja
+
+Puolustusministeriön julkinen perustelumuistio 10.12.2021, s. 23: käyttö- ja ylläpitokustannusten vuosiraja 254 M€ (hankintatiedote), elinkaaren kehittämisen laskennallinen vertailutaso noin 50 M€/v. Vuoden 2030 jälkeisiin kustannuksiin liittyy epävarmuutta. Vuodesta 2031 menot rahoitetaan puolustusbudjetin toimintameno- ja materiaalihankintamomenteilta. Lähde: https://www.defmin.fi/files/5295/Liite_2_-_Hankintapaatoksen_julkinen_perustelumuistio.pdf
+
+Havainnollistava laskelma: 10 mrd. + 30 × (254 + 50) M€ = 19,12 mrd. euroa. Ei virallinen elinkaariennuste; vakioiset vuosimenot vuodesta 2031, ei inflaatiota, diskonttausta, rahoituskuluja eikä mahdollisia erillisiä infrastruktuurimenoja. Kustannusraja ja vertailutaso eivät ole toteumia.
+
+Puolustuskiinteistöjen kaikki investoinnit olivat 2025 356 M€ ja 2026 arvio 475 M€, aiempi vuositaso noin 60–70 M€. Nämä eivät ole F-35:n erilliskustannuksia. F-35-infrastruktuuri on suurin rakennuttamiskokonaisuus. Rissalan rakentamisen arvioitu työllisyysvaikutus 2 500 henkilötyövuotta ei sellaisenaan osoita pysyvää osaamista. Kotimaiset moottorien kokoonpano- ja huoltotilat puolestaan muodostavat konkreettisen osaamis- ja huoltokykyinvestoinnin. Lähteet: https://www.senaatti.fi/ajankohtaista/uutiset/rissalan-tukikohdan-uusi-materiaaliterminaali-on-harjakorkeudessa/ ; https://valtioneuvosto.fi/-/236553176/f-35-havittajan-moottorin-kokoonpano-ja-huoltotilojen-rakentaminen-nokian-linnavuoressa-etenee-suunnitellusti-1
+
+Käyttäjän mainitsemien varalaskupaikkahankkeiden kustannukset, toteutustilanne ja rahoitusyhteys F-35-ohjelmaan jäivät varmentamatta. Tutkimuksessa erotetaan hankintakehykseen sisältyvä infra, erikseen rahoitettu infra ja yleinen puolustusvalmiuden kehittäminen. Kiinteistöjen ylläpito, vuokrat ja uusiminen huomioidaan ilman investointimenojen kaksinkertaista laskentaa.
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.

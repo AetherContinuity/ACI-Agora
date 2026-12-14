@@ -11,7 +11,7 @@ Repo on arkisto, teos on ovi. Lukijan pitää ymmärtää jokaisen luvun väite 
 - **Kehys:** onko yhteiskunnan kyky havaita muutos ja kohdentaa voimavaroja uudelleen heikentynyt?
 - **Empiirinen ankkuri:** reaalinen nettopääomakanta kasvoi 21,8 %, BKT 4,2 % ja NKT 0,6 % vuosina 2008–2025. Mitä tapahtui?
 
-Teoksen on annettava ankkurikysymykseen ainakin osittainen vastaus. Avaus ei saa luvata enempää kuin teos lunastaa. Jos aihe paisuu, rajaus kirjataan backlogiin (`research/maintenance-backlog.md`), ei tekstiin.
+Teoksen on annettava ankkurikysymykseen ainakin osittainen vastaus. Avaus ei saa luvata enempää kuin teos lunastaa. Jos aihe paisuu, rajaus kirjataan tiedostoon [`research/open-questions.md`](open-questions.md), ei tekstiin. (`maintenance-backlog.md` on korjausvelka-aineisto, ei tehtävälista.)
 
 ## Lukujen rakenne
 
@@ -59,6 +59,16 @@ Säilytä nämä lauseet:
 - Luvun 12 avaus suvereniteetista.
 
 Luvun 12 avaus on teoksen teesi, joten kehitä sitä luvusta 04 alkaen. Teoksen empiirinen keskushavainto on rakennuksiin kertynyt pääoma, ja sen pitää näkyä jo luvussa 1. Avauksen kysymykseen "Mitä oli tapahtunut?" vastataan: pääomaa kertyi rakennuksiin, jotka tuottavat vähän mutta vaativat ylläpitoa pitkään. Luvut 07–10 kirjoitetaan tarkistuslistoista kertomukseksi.
+
+## Kirjallinen linja (luvut 1 ja 06 mallina)
+
+- Rauhallinen, tutkiva ja hieman itseironinen kertoja. Itseironiaa ei lisätä erikseen; se syntyy tutkimuksen ja todellisuuden kitkasta.
+- Konkreettinen suomalainen tapaus ennen käsitteellistä tarkastelua.
+- Numerot kertomuksen palveluksessa, eivät sen korvikkeena.
+- Vastanäyttö osana päättelyä, ei kirjoittajan suojavarusteena.
+- Luvun lopussa ajatus, joka jää mieleen. Malli: "Kansantalouden tilinpidossa molemmat ovat pääomaa. Perintönä ne ovat eri asioita."
+- Teos ei ole syytekirjelmä talouspolitiikkaa vastaan, vaan tutkimusmatka siihen, miksi järkeviltä vaikuttavat yksittäiset päätökset eivät välttämättä muodosta järkevää kokonaisuutta.
+- Teksti ei väitä enempää kuin aineisto kertoo: ajallinen yhteys ei ole syy-yhteys, koko ei ole laatu.
 
 ## Työjärjestys
 

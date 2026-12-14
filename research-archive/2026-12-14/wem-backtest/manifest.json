@@ -1,0 +1,6 @@
+{
+  "wem-backtest-windows.json": {
+    "source": "AetherContinuity/aethercontinuity.github.io tools/data/wem-backtest-windows.json @ 172eb70a53684635ab714d4133234c33e297810e (Fingrid Open Data CC BY 4.0 via aci-fingrid-proxy, generated 2026-10-18)",
+    "sha256": "6b33e9554d10b266ff0607c46fa8296e05b6b800e1706591799b123ff63369b9"
+  }
+}

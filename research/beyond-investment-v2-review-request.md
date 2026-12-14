@@ -1,4 +1,6 @@
-# Beyond Investment – Kansakunnan perintö: pyyntö asiantuntijakatselmointiin
+# Beyond Investment – Kansakunnan perintö: sisäinen tarkistuslista
+
+> Teos julkaistiin 14.12.2026 avoimena keskustelupuheenvuorona osoitteessa https://aethercontinuity.org/papers/beyond-investment.html. Palaute ACI-Agoran issueina. Alla oleva saate ja lista säilytetään sisäisenä tarkistuslistana; julkaistulla sivulla on lyhennetty versio kohdasta "Missä päättely on ohuinta".
 
 Käsikirjoitus: [`research/beyond-investment-v2.md`](beyond-investment-v2.md), noin 10 000 sanaa, 12 lukua lähdeviitteineen.
 Aineistot ja varmennukset: [`claim-audit-v0.4.md`](claim-audit-v0.4.md), `data/derived/`, `research-archive/`.
@@ -40,7 +42,7 @@ Kohdat, joissa päättely on ohuinta tai riippuu eniten valinnoistamme.
 
 ### Energia ja datakeskukset (luvut 03, 04, 09)
 10. **Tehon riittävyyslaskelma** on tehty valikoiduilla talviviikoilla (1 344 h), tuotanto pidettiin havaitulla tasolla, ja tuontikattona käytetään havaittua enimmäistä. Herkkyys 4 ja 5 GW:n katolla on esitetty. Onko esitys reilu?
-11. **LVV:n aikajana (luku 04)** on poimittu LVV:n oikeusasiamiehelle antamasta selvityksestä. Päivämäärät on tarkistettava alkuperäisestä PDF:stä ennen julkaisua. Oikeusasiamiehen ratkaisu on kesken.
+11. **LVV:n aikajana (luku 04)** on tarkistettu alkuperäisestä selvityksestä (LVV-U/148370/2026, tallennettu arkistoon). Oikeusasiamiehen ratkaisu on kesken.
 12. **Fortum (luku 03):** vastafaktuaali siitä, mitä verkon pitäminen olisi tuottanut, on laadullinen.
 
 ### Puolustus (luku 05)

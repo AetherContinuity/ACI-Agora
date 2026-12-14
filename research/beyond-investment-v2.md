@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–08; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–09; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -483,6 +483,58 @@ Avoimeksi jää, millä liikenteen verotus rahoitetaan 2030-luvulla ja kuka sen 
 
 ---
 
-## 09–12
+## 09. Sähköverkko: rakennetaan tänään huomisen kysyntää varten
+
+Luvut 04 ja 08 päätyivät samaan paikkaan: datakeskukset, sähköautot, lämpöpumput ja teollisuuden sähköistyminen tarvitsevat samaa verkkoa. Verkko rakennetaan ennen kuin tiedetään, kuinka paljon sitä käytetään, ja sen kustannukset jakautuvat kaikille sähkönkäyttäjille.
+
+Tämän luvun havainto on, että **vuositason energia ei ole sähköjärjestelmän pullonkaula, vaan talven huipputunnit ja niiden siirtokyky**. Verkkoa rakennetaan kymmenien gigawattien uuden kulutuksen mahdollistamiseksi, mutta tasainen datakeskuskuorma kasvattaa juuri niitä tunteja, joina järjestelmä on jo nyt tiukimmillaan.
+
+### Mitä rakennetaan
+
+Fingrid arvioi investoivansa kantaverkkoon vuosina 2025–2028 noin 2,0 miljardia euroa ja vuoteen 2035 mennessä yhteensä 5,2 miljardia euroa. Investointisuunnitelman arvioidaan mahdollistavan noin 10 gigawattia uutta teollista kulutusta. Fingrid korostaa, että toteutus riippuu asiakastarpeista.[^17] Edellinen kehittämissuunnitelma vuosille 2024–2033 sisälsi noin 6 100 kilometriä voimajohtohankkeita.[^85]
+
+Kantaverkko on vain osa. Alue- ja jakeluverkot, muuntoasemat ja asiakkaiden liittymät vahvistetaan erikseen, ja niiden kustannukset maksetaan jakeluverkkoyhtiöiden siirtomaksuissa.
+
+### Energia riittää, teho ei välttämättä
+
+Fingridin skenaarioissa Suomen sähkönkulutus kasvaa vuoteen 2030 mennessä 103–123 terawattituntiin, ja teollisen kulutuksen arvioidaan kasvavan alle 40 terawattitunnista 44–96 terawattituntiin vuoteen 2035.[^46] Uusi tuuli- ja aurinkovoima voi kattaa vuositason kasvun.
+
+Talvi on toinen asia. ACI:n laskelmassa kahdeksan viime talven pakkasviikkoa, yhteensä 1 344 tuntia, käytiin läpi tunti kerrallaan. Kulutushuippu oli 15,0 gigawattia tammikuussa 2024, kun Helsingissä oli −26 astetta, ja pienimmillään tuulivoimaa tuotettiin 6 megawattia. Nykyinen järjestelmä selvisi otosviikoista. Kun kulutukseen lisättiin tasainen datakeskuskuorma ja tuotanto pidettiin ennallaan, tarvittava tuonti ylitti suurimman havaitun nettotuonnin (3,4 GW) yhden gigawatin lisäkuormalla 8 prosenttina tunneista, kahden gigawatin kuormalla 44 prosenttina ja kolmen gigawatin kuormalla 74 prosenttina.[^60]
+
+Tulos ei ole ennuste. Uusi tuotanto, akut ja kysyntäjousto pienentävät vajetta, ja säädettävän yhteistuotannon poistuminen kasvattaa sitä. Se näyttää kuitenkin, missä raja kulkee. Datakeskus ei jousta pakkasyönä, eikä tuulivoima tuota tyynenä viikkona. Pohjoismainen apu ei ole itsestäänselvyys: Svenska kraftnätin mukaan Pohjoismaiden energiaylijäämä supistuu vuoden 2026 noin 53 terawattitunnista 29 terawattituntiin vuonna 2030.[^46]
+
+### Kuka maksaa
+
+Verkon rakentamisen maksaa lopulta sähkönkäyttäjä. Kantaverkon kustannukset kerätään kantaverkkomaksuina, jotka jakeluverkkoyhtiöt siirtävät asiakkaidensa laskuihin. Uusi suuri kuorma voi parantaa verkon käyttöastetta ja levittää kiinteitä kustannuksia laajemmalle. Jos odotettu kulutus jää toteutumatta, vajaakäytössä olevan verkon kustannukset jäävät kaikkien muiden maksettaviksi.
+
+Jousto ei ratkaise ongelmaa automaattisesti. ACI:n aiemmassa analyysissa todettiin, että hintaohjattu jousto siirtää kulutusta halvoille tunneille, jotka ovat usein juuri niitä tunteja, joina siirtoyhteydet ovat kuormitetuimmillaan. Se voi siksi lisätä verkon investointitarvetta eikä vähentää sitä.[^86] Sähkömarkkinalain muutos, jolla säädetään liittymien etusijamenettelystä, ratkaisee osaltaan, mitkä hankkeet liitetään ja millä joustoehdoilla.[^46]
+
+### Luonto siinä sivussa
+
+Jokainen uusi voimajohto vaatii johtoalueen. Yhden 400 kilovoltin voimajohdon johtoaukea on noin 42 metriä leveä, ja reunavyöhykkeineen johtoalue on noin 62 metriä.[^87] Edellisen kehittämissuunnitelman johdoista noin 30 prosenttia eli noin 1 830 kilometriä sijoittui kokonaan uudelle johtokadulle.[^85] Pelkkä johtoaukea vie siitä noin 77 neliökilometriä ja johtoalue kokonaisuudessaan noin 113 neliökilometriä. Laskelma ei sisällä nykyisten käytävien levennyksiä, sähköasemia eikä alue- ja jakeluverkkoja.
+
+Johtoaukea on pysyvä muutos. Toisin kuin hakkuuaukea, se ei kasva takaisin metsäksi, koska puusto pidetään matalana koko johdon käyttöiän ajan. Avoin käytävä voi hyödyttää joitakin avoimien elinympäristöjen lajeja, ja nykyisten johtokatujen käyttö vähentää uuden maan tarvetta. Metsän hiilivarasto ja yhtenäisten metsien kytkeytyneisyys kuitenkin heikkenevät, eikä maanomistajalle maksettu korvaus mittaa ekologista haittaa.
+
+Esimerkki näyttää, miten luvut kytkeytyvät. Kajaaniin suunnitellun XTX:n datakeskushankkeen liittämiseksi kantaverkkoon on arvioitu noin 30 kilometrin uutta 400 kilovoltin voimajohtoa.[^87] Datakeskuksen sijainti Suomessa tarkoittaa myös uutta johtokatua suomalaisessa metsässä.
+
+### Mitä seuraava sukupolvi perii
+
+Seuraava sukupolvi perii laajemman, vahvemman ja kalliimman verkon. Jos kulutus toteutuu, verkko palvelee vuosikymmeniä. Jos ei, siirtomaksuissa maksetaan kapasiteetista, jota ei käytetä. Molemmissa tapauksissa johtokadut pysyvät. Verkko on luvun 06 kaavan neljäs muoto: pitkäikäistä pääomaa, joka sitoo ylläpitoa ja maata ja jonka käyttöaste ratkeaa vasta vuosien päästä.
+
+### Vastanäyttö
+
+Verkon rakentaminen etupainotteisesti voi olla edullisempaa kuin jälkijunassa rakentaminen, ja se mahdollistaa tuuli- ja aurinkovoiman, joka laskee sähkön hintaa ja vähentää päästöjä. Suuri uusi kulutus laajentaa maksupohjaa. Akkujen ja kysyntäjouston nopea kasvu voi muuttaa talven tehotasetta enemmän kuin vuoden 2024 aineisto antaa ymmärtää. Google perustelee pohjoisia sijaintejaan juuri sillä, että ne käyttävät olemassa olevaa verkkoa ja vähentävät uusien johtojen tarvetta.[^43]
+
+Avoimeksi jää, kuka kantaa riskin, jos verkko rakennetaan kulutukselle, joka ei toteudu, ja kuka maksaa tehovajeen, jos kulutus toteutuu.
+
+### Viitteet
+
+[^85]: Fingrid, kantaverkon kehittämissuunnitelma 2024–2033, webinaariaineisto s. 27. Johdoista 40 % nykyiselle johtokadulle, 30 % nykyisen rinnalle ja 30 % uudelle johtokadulle. Uusimman suunnitelman käytäväjakaumaa ei ole tarkistettu.
+[^86]: ACI, SM-019: kaksi joustosuuretta (hintajousto ja siirtoehtoinen jousto), 2026.
+[^87]: Suksisuo–Vuottolahti 400 kV voimajohtohanke, YVA-ohjelma (Sitema Oy), ympäristöhallinto 2026.
+
+---
+
+## 10–12
 
 *Kirjoitetaan luvun 06 mallilla.*

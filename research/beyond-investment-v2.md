@@ -617,11 +617,17 @@ Talouspolitiikan arviointineuvosto on vuodesta 2026 toiminut lakisääteisenä r
 
 Tämä silmukka on vahvempi kuin edelliset, koska sen takana on EU:n nettomenopolku ja liiallisen alijäämän menettely. Havainnolla on kalenteri ja ulkoinen seuraus. Silmukka koskee kuitenkin vain rahaa. Arviointineuvosto valvoo alijäämää ja velkaa, ei korjausvelkaa, luonnon tilaa tai sitä, mitä pääomakanta jättää ylläpidettäväksi.
 
-### Silmukka, joka toimi: eläkkeet
+### Silmukka, joka toimi yhteen suuntaan: eläkkeet
 
-Selvin suomalainen esimerkki toimivasta palautesilmukasta on työeläkejärjestelmä. Vuoden 2005 uudistus toi elinaikakertoimen, joka pienentää uutta eläkettä, jos elinajanodote pitenee. Vuoden 2017 uudistus nosti vanhuuseläkeikää asteittain ja sitoi vuonna 1965 ja myöhemmin syntyneiden alimman eläkeiän elinajanodotteeseen.[^105] Sidonta vaikuttaa eläkeikiin ensimmäisen kerran vuonna 2030.[^106] Eläketurvakeskuksen tutkimusten mukaan vuoden 2017 uudistus on lisännyt työllisyyttä merkittävästi.[^107]
+Selvin suomalainen esimerkki toimivasta palautesilmukasta on työeläkejärjestelmä. Vuoden 2005 uudistus toi elinaikakertoimen, joka pienentää uutta eläkettä, jos elinajanodote pitenee. Vuoden 2017 uudistus nosti vanhuuseläkeikää asteittain ja sitoi vuonna 1965 ja myöhemmin syntyneiden alimman eläkeiän elinajanodotteeseen.[^105] Sidonta vaikuttaa eläkeikiin ensimmäisen kerran vuonna 2030.[^106]
 
-Ratkaisevaa ei ole uudistusten sisältö vaan rakenne. Signaali on määritelty etukäteen, ja vastaus seuraa siitä ilman uutta poliittista päätöstä. Kun suomalaiset elävät pidempään, eläkejärjestelmä sopeutuu, vaikka kukaan ei ota asiaa esityslistalle. Tämä on täsmälleen se ominaisuus, joka puuttuu väyliltä, rakennuksilta ja luonnolta.
+Rakenne on se, mikä tekee silmukasta toimivan. Signaali on määritelty etukäteen, ja vastaus seuraa ilman uutta poliittista päätöstä. Kun suomalaiset elävät pidempään, eläkejärjestelmä sopeutuu, vaikka kukaan ei ota asiaa esityslistalle.
+
+Lisävuodet ovat suurelta osin toteutuneet työnä. 60–64-vuotiaiden työllisyysaste nousi 39 prosentista vuonna 2009 noin 66 prosenttiin vuonna 2025, ja työllisiä oli 88 000 enemmän.[^109] Kaikki lisävuodet eivät kuitenkaan ole työtä. Saman ikäryhmän työttömyysaste nousi 4,8 prosentista 9,6 prosenttiin, ja työttömiä oli 17 000 enemmän. Osa noususta on luokittelua, sillä vuonna 2009 sama ryhmä oli osin työttömyyseläkkeellä tai työvoiman ulkopuolella. Eläketurvakeskuksen mukaan eläkeiän nousu on lisännyt työllisyyttä selvästi, mutta myös työttömyyttä, työkyvyttömyyttä ja työvoiman ulkopuolella oloa, ja eniten matalasti koulutetuilla ja yksityisellä sektorilla.[^107]
+
+Lisävuosien työ on tehty pääosin hoivassa, opetuksessa ja terveydenhuollossa. Vuosina 2010–2024 55–74-vuotiaita työllisiä tuli lisää noin 111 000. Terveys- ja sosiaalipalveluihin heistä tuli 37 000, koulutukseen 12 000 ja julkiseen hallintoon 5 000. Ikääntyvät hoitavat ikääntyviä, ja työ rahoitetaan pääosin verotuloilla. Pisimpään jatkavat ne, jotka voivat itse muokata työtään: johtajat, maanviljelijät ja metsätyöntekijät, joiden ammateissa 55 vuotta täyttäneiden osuus on suurin. 65–74-vuotiaista työllisistä lähes kaksi kolmasosaa tekee osa-aikatyötä.[^110]
+
+Silmukka on siis suljettu yhdeltä puolelta. Se reagoi elinajanodotteeseen, ei siihen, riittääkö työtä uuteen eläkeikään asti. Kun ei riitä, menot eivät katoa vaan siirtyvät työeläkkeistä työttömyysturvaan, työkyvyttömyyseläkkeisiin ja toimeentulotukeen, siis osin valtion budjettiin. Eläkejärjestelmän tase on kunnossa. Kokonaisuuden tasetta ei laadi kukaan.
 
 ### Mitä toimiva silmukka vaatisi
 
@@ -649,6 +655,8 @@ Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 [^106]: Eläkeiän indeksointi elinajanodotteeseen: Suomen eläkejärjestelmän automaattiset vakautusmekanismit, Jyväskylän yliopisto (JYX 123456789/87322).
 [^107]: Eläketurvakeskus 2024: koonti tutkimustuloksista, eläkeuudistus 2017; Nivalainen, S. & Ilmakunnas, I. 2023. Eläketurvakeskuksen tutkimuksia 02/2023.
 [^108]: Ristikartano, J., Lapp, T. & Reihe, H. 2014. Tiehankkeiden jälkiarviointi: E18 Muurla–Lohjanharju ja vt 5 Joroinen–Varkaus. Liikenneviraston suunnitelmia 4/2014.
+[^109]: Tilastokeskus, työvoimatutkimus, taulu 13aj (2009–2025); arkisto research-archive/2026-12-14/older-workers/.
+[^110]: Tilastokeskus, työssäkäynti, taulut 115m ja 115r (2010–2024), ja työvoimatutkimus, taulu 13aw (2025). Työssäkäyntitilasto luokittelee henkilön pääasiallisen toiminnan mukaan, joten eläkkeellä keikkatyötä tekevä näkyy siinä eläkeläisenä; yli 65-vuotiaiden ammattiluvut ovat alarajoja.
 
 ---
 

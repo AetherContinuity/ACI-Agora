@@ -183,7 +183,7 @@ Datakeskus tarvitsee kolmea asiaa, jotka Suomessa ovat yhteisiä tai julkisia: m
 
 Maa: Google osti vuonna 2024 Metsähallitukselta noin 1 400 hehtaaria maata Kajaanista ja Muhokselta.[^48] Valtion metsämaa muuttui yhtiön omaisuudeksi.
 
-Mitä maalle sen jälkeen tapahtui, näyttää, miten valvonta jakautuu. Syksyllä 2026 Lupa- ja valvontavirasto kehotti Googlen hankeyhtiötä keskeyttämään molempien hankealueiden valmistelutyöt ja määräsi ne keskeytettäviksi, kunnes ympäristövaikutusten arviointi on valmis. Viraston mukaan alueilla oli muun muassa poistettu puita, kuorittu pintamaita ja rakennettu työmaateitä. Muhoksen työmaasta virasto teki tutkintapyynnön poliisille. Valvonta jakautuu kolmelle: kunta valvoo rakentamista, Metsäkeskus metsälakia ja Lupa- ja valvontavirasto ympäristövaikutusten arviointia ja vesilakia. Oikeusasiamiehelle antamissaan lausunnoissa virasto katsoo toimineensa toimivaltansa rajoissa, mutta pitää ympäristölainsäädäntöä riittämättömänä datakeskusten energiatarpeen, hukkalämmön, melun ja alueidenkäytön osalta.[^117] Oikeusasiamiehen ratkaisu on kesken, eikä tässä väitetä kenenkään toimineen väärin. Havainto on toinen: jokainen kolmesta valvojasta voi olla toiminut oikein, ja kokonaisuus silti jäänyt valvomatta.
+Mitä maalle sen jälkeen tapahtui, näyttää, miten valvonta jakautuu. Syksyllä 2026 Lupa- ja valvontavirasto kehotti Googlen hankeyhtiötä keskeyttämään molempien hankealueiden valmistelutyöt ja määräsi ne keskeytettäviksi, kunnes ympäristövaikutusten arviointi on valmis. Viraston mukaan alueilla oli muun muassa poistettu puita, kuorittu pintamaita ja rakennettu työmaateitä. Viraston oikeusasiamiehelle antaman selvityksen mukaan tieto kulki osissa. Muhoksen hakkuista tehtiin metsänkäyttöilmoituksia Metsäkeskukselle tammi-, maalis- ja heinäkuussa, mutta niitä ei tarvinnut välittää eteenpäin, koska alueella ei ollut suojelukohteita. Lupa- ja valvontavirasto arvioi toukokuussa kunnalle antamassaan lausunnossa yli 200 hehtaarin maa- ja pohjatyöt merkittäviksi, ja kesäkuussa se kuuli, että puita oli jo kaadettu. Kunta ei ollut myöntänyt rakentamis- eikä maisematyölupaa. Kajaanin hakkuita virasto piti keväällä tavanomaisena metsätaloutena, ja laajemmista töistä se sai tiedon syyskuussa uutisista. Kaadettua ja esivalmisteltua aluetta oli Muhoksella noin 330 ja Kajaanissa vajaat 200 hehtaaria.[^119] Muhoksen työmaasta virasto teki tutkintapyynnön poliisille. Valvonta jakautuu kolmelle: kunta valvoo rakentamista, Metsäkeskus metsälakia ja Lupa- ja valvontavirasto ympäristövaikutusten arviointia ja vesilakia. Oikeusasiamiehelle antamissaan lausunnoissa virasto katsoo toimineensa toimivaltansa rajoissa, mutta pitää ympäristölainsäädäntöä riittämättömänä datakeskusten energiatarpeen, hukkalämmön, melun ja alueidenkäytön osalta.[^117] Oikeusasiamiehen ratkaisu on kesken, eikä tässä väitetä kenenkään toimineen väärin. Havainto on toinen: jokainen kolmesta valvojasta voi olla toiminut oikein, ja kokonaisuus silti jäänyt valvomatta.
 
 Verkko: Fingridin kantaverkkosuunnitelma mitoitetaan mahdollistamaan noin 10 gigawattia uutta teollista kulutusta, ja kantaverkon investoinnit ovat 5,2 miljardia euroa vuoteen 2035.[^17] Verkon kustannukset maksavat kaikki sähkönkäyttäjät siirtomaksuissaan. Google perustelee pohjoisia sijaintejaan sillä, että ne hyödyntävät olemassa olevaa verkkoa vähähiilisen tuotannon lähellä ja vähentävät uusien verkkoinvestointien tarvetta.[^43]
 
@@ -243,15 +243,15 @@ Molemmissa maissa elinkaarikustannus on noin 3,7–3,9 kertaa hankintakehys. Suh
 
 Yhdysvaltain valtiontalouden tarkastusvirasto GAO raportoi keväällä 2024, että F-35-ohjelman ylläpitokustannusarvio oli kasvanut viidessä vuodessa 1 100 miljardista 1 580 miljardiin dollariin, vaikka koneiden suunniteltua käyttöä oli samalla vähennetty.[^56] Kyse on eri kokoisesta ohjelmasta, mutta suunta on sama kuin koko luvussa: ylläpito kasvaa, vaikka käyttö ei kasva.
 
-### Palautesilmukka, joka toimi Norjassa
+### Palautesilmukka, joka havaitsi Norjassa
 
 Norjan valtiontalouden tarkastusvirasto Riksrevisjonen julkaisi joulukuussa 2023 tarkastuksen hävittäjähankinnasta. Se totesi, että henkilöstötarve oli aliarvioitu, infrastruktuurin budjetointi riittämätöntä ja välilliset kustannukset ja tulevat kiinteistöinvestoinnit puuttuivat elinkaariarviosta. Tarkastus totesi myös, ettei vuoden 2019 havaintoihin ollut reagoitu riittävästi.[^57]
 
-Tämä on esimerkki toimivasta palautesilmukasta: ulkopuolinen tarkastaja löysi puutteen, kirjasi sen julkisesti ja palasi asiaan. Se ei osoita, että Suomessa olisi sama ongelma. Se osoittaa, millaista tietoa tarvitaan, jotta ongelman voisi tunnistaa.
+Tämä on esimerkki toimivasta havaitsemisesta ja jälkiseurannasta: ulkopuolinen tarkastaja löysi puutteen, kirjasi sen julkisesti ja palasi asiaan. Korjaamisesta se ei vielä kerro. Tarkastus päinvastoin totesi, että aiempiin havaintoihin oli reagoitu riittämättömästi. Se ei myöskään osoita, että Suomessa olisi sama ongelma. Se osoittaa, millaista tietoa tarvitaan, jotta ongelman voisi tunnistaa.
 
 ### Havainnollistava laskelma
 
-Jos Suomen 10 miljardin euron kehykseen lisätään vuodesta 2031 alkaen 30 vuoden ajan 254 miljoonan euron vuosittainen käyttö- ja ylläpitoraja, kokonaisuus on noin 17,6 miljardia euroa nimellisesti. Puolustusministeriön perustelumuistiossa mainittu noin 50 miljoonan euron vuosittainen kehittämisen vertailutaso nostaisi summan noin 19 miljardiin euroon.[^58] Laskelmassa ei ole inflaatiota, diskonttausta, henkilöstökuluja, erikseen rahoitettua infrastruktuuria eikä käytöstä poistamista. Se ei ole elinkaariarvio. Se on alaraja sille, mitä julkisista luvuista voi päätellä.
+Jos Suomen 10 miljardin euron kehykseen lisätään vuodesta 2031 alkaen 30 vuoden ajan 254 miljoonan euron vuosittainen käyttö- ja ylläpitoraja, kokonaisuus on noin 17,6 miljardia euroa nimellisesti. Puolustusministeriön perustelumuistiossa mainittu noin 50 miljoonan euron vuosittainen kehittämisen vertailutaso nostaisi summan noin 19 miljardiin euroon.[^58] Laskelmassa ei ole inflaatiota, diskonttausta, henkilöstökuluja, erikseen rahoitettua infrastruktuuria eikä käytöstä poistamista. Se ei ole elinkaariarvio eikä alaraja. Vuosittainen käyttö- ja ylläpitoraja on katto, jota toteutuneet kulut eivät välttämättä saavuta, ja laskelmasta puuttuvat erät voivat nostaa kokonaisuutta. Laskelma havainnollistaa vain, minkä suuruusluokan julkiset luvut yhdessä antavat.
 
 ### Tiet, jotka ovat myös kiitoteitä
 
@@ -266,6 +266,21 @@ Tässä yhdistyy kaksi tarvetta. Valtatie 5 on Itä-Suomen pääväylä, ja sen 
 Seuraava sukupolvi perii kaluston, tukikohdat ja osaamisen. Suomi rakentaa Rissalaan uutta tukikohtainfrastruktuuria ja Nokian Linnavuoreen moottorien kokoonpano- ja huoltotilat. Jälkimmäinen on konkreettinen investointi kotimaiseen huoltokykyyn.[^59] Seuraava sukupolvi perii myös vuosittaisen ylläpitovastuun, joka kilpailee samasta puolustusbudjetista muiden suorituskykyjen kanssa, sekä riippuvuuden yhdysvaltalaisesta ohjelmistosta, varaosista ja päivityksistä.
 
 Tämä on luvun 06 kaava kolmannessa muodossa. Rakennukset kuluvat ja vaativat ylläpitoa, rata siirtyy valtiolle ylläpidettäväksi, ja hävittäjät vaativat käyttöä ja päivityksiä vuosikymmeniä. Hankintapäätös on näkyvä. Ylläpitovastuu ja osa infrastruktuurista on hajautettu tuleviin talousarvioihin ja muiden hallinnonalojen momenteille.
+
+### Perintötesti
+
+Teoksen kehikkoa voi koetella viemällä yhden tapauksen läpi kaikilla neljällä aikatasolla. Hävittäjähankinta sopii tähän, koska vertailuaineistoa on kolmesta maasta.
+
+| Aikataso | Mitä tiedetään | Mitä ei tiedetä julkisesti |
+|---|---|---|
+| Päätös (2021) | Kehys 10 mrd. €, 64 konetta, ylläpitoraja 254 M€/v vuodesta 2031 | Vaihtoehtojen elinkaarikustannukset samalla rajauksella |
+| Toteutus (2020-luku) | Rissalan ja Linnavuoren rakentaminen, Naton yhteisrahoitus infrastruktuurille, Paukarlahden varalaskupaikka 32 M€ | Varalaskupaikkojen ja muun infrastruktuurin kokonaissumma eri momenteilla |
+| Käyttö (2030–2060) | Ylläpitoraja vuosittain | Henkilöstö-, päivitys- ja tukeutumiskulut koko käyttöajalta; miten ne suhteutuvat rajaan |
+| Perintö (2060-luku) | Tukikohdat, kotimainen moottorihuolto, osaaminen | Käytöstä poistamisen kustannus; mitä infrastruktuurista jää käyttöön seuraavalle kalustolle |
+
+Viidellä perinnöllä tarkasteltuna kuva on epätasainen. **Rahan** perintö on tiedossa hankinnan osalta, mutta ei käytön. **Omaisuuden** perintö on tukikohtia, kiitoteiksi kelpaavia teitä ja huoltotiloja, jotka voivat palvella myös seuraavaa kalustoa. **Ihmisten** perintö on lentäjien ja huoltohenkilöstön osaamista, jonka ylläpito on osa käyttökustannusta. **Maan** perintö on tukikohtien ja varalaskupaikkojen maankäyttöä. **Ymmärryksen** perintö on heikoin: Suomesta ei ole julkista elinkaariarviota, jota voisi päivittää vuosittain Norjan tapaan, eikä nimettyä arvioijaa, joka palaisi asiaan.
+
+Aiheuttamisperiaatteen kysymyksiin vastaus on tämä. Arvo syntyy turvallisuutena, jota ei mitata euroissa. Hyöty kertyy koko yhteiskunnalle. Vastuu ylläpidosta jää tuleville puolustusbudjeteille ja osin muiden hallinnonalojen momenteille. Mahdollisuus poistua on rajallinen, koska ohjelmisto, varaosat ja päivitykset tulevat yhdeltä toimittajalta. Testi ei kerro, oliko hankinta oikea. Se kertoo, mitä pitäisi tietää, jotta perinnön voisi arvioida.
 
 ### Vastanäyttö
 
@@ -300,6 +315,8 @@ Tämän luvun havainto on, että **kolme neljäsosaa Suomen pääomakannan kasvu
 Nettokansantuote on bruttokansantuote, josta on vähennetty kiinteän pääoman kuluminen. Vuosina 2008–2025 kuluminen kasvoi 7,9 miljardia euroa, eli 84 prosenttia bruttokansantuotteen 9,4 miljardin euron kasvusta.[^4]
 
 Kulumisen kasvulle on kaksi mahdollista syytä. Pääoma voi kulua aiempaa nopeammin, esimerkiksi jos investoinnit siirtyvät lyhytikäisiin eriin, kuten ohjelmistoihin ja laitteisiin. Tai pääomaa voi yksinkertaisesti olla enemmän. Aineisto tukee jälkimmäistä. Kulumisen suhde pääomakantaan oli noin kuusi prosenttia sekä vuonna 2008 että vuonna 2025. Pääoma ei siirtynyt lyhytikäisiin eriin vaan päinvastoin pitkäikäisiin rakennuksiin. Kulumisen kasvu johtui siitä, että pääomaa oli enemmän.[^5]
+
+Yksi pääomalaji kulki toiseen suuntaan. Tutkimus- ja kehittämistoiminnan nettopääomakanta pieneni vuosina 2008–2025 11,5 prosenttia, 35,0 miljardista 31,0 miljardiin euroon vertailuvuoden hinnoin, ja sen osuus koko pääomakannasta laski 5,5 prosentista 4,0 prosenttiin.[^118] Samaan aikaan kun rakennuksiin kertyi pääomaa, osaamiseen kertynyt pääoma väheni. Tämä aineisto ei kerro, miksi.
 
 Kysymys ei siis ole kulumisesta vaan siitä, miksi pääomaa kertyi tuotantoa nopeammin.
 
@@ -501,7 +518,7 @@ Kantaverkko on vain osa. Alue- ja jakeluverkot, muuntoasemat ja asiakkaiden liit
 
 Fingridin skenaarioissa Suomen sähkönkulutus kasvaa vuoteen 2030 mennessä 103–123 terawattituntiin, ja teollisen kulutuksen arvioidaan kasvavan alle 40 terawattitunnista 44–96 terawattituntiin vuoteen 2035.[^46] Uusi tuuli- ja aurinkovoima voi kattaa vuositason kasvun.
 
-Talvi on toinen asia. ACI:n laskelmassa kahdeksan viime talven pakkasviikkoa, yhteensä 1 344 tuntia, käytiin läpi tunti kerrallaan. Kulutushuippu oli 15,0 gigawattia tammikuussa 2024, kun Helsingissä oli −26 astetta, ja pienimmillään tuulivoimaa tuotettiin 6 megawattia. Nykyinen järjestelmä selvisi otosviikoista. Kun kulutukseen lisättiin tasainen datakeskuskuorma ja tuotanto pidettiin ennallaan, tarvittava tuonti ylitti suurimman havaitun nettotuonnin (3,4 GW) yhden gigawatin lisäkuormalla 8 prosenttina tunneista, kahden gigawatin kuormalla 44 prosenttina ja kolmen gigawatin kuormalla 74 prosenttina.[^60]
+Talvi on toinen asia. ACI:n laskelmassa kahdeksan viime talven pakkasviikkoa, yhteensä 1 344 tuntia, käytiin läpi tunti kerrallaan. Kulutushuippu oli 15,0 gigawattia tammikuussa 2024, kun Helsingissä oli −26 astetta, ja pienimmillään tuulivoimaa tuotettiin 6 megawattia. Nykyinen järjestelmä selvisi otosviikoista. Kun kulutukseen lisättiin tasainen datakeskuskuorma ja tuotanto pidettiin ennallaan, tarvittava tuonti ylitti suurimman havaitun nettotuonnin (3,4 GW) yhden gigawatin lisäkuormalla 8 prosenttina tunneista, kahden gigawatin kuormalla 44 prosenttina ja kolmen gigawatin kuormalla 74 prosenttina.[^60] Suurin havaittu nettotuonti ei ole sähköjärjestelmän tekninen tuontiraja. Se kertoo, mitä otosviikoilla toteutui, ei sitä, mitä siirtoyhteydet ja naapurimaiden ylijäämä olisivat sallineet. Herkkyystarkastelussa neljän gigawatin tuontikatolla kahden gigawatin lisäkuorma ylitti katon 19 prosenttina tunneista ja viiden gigawatin katolla yhtenä prosenttina.[^60]
 
 Tulos ei ole ennuste. Uusi tuotanto, akut ja kysyntäjousto pienentävät vajetta, ja säädettävän yhteistuotannon poistuminen kasvattaa sitä. Se näyttää kuitenkin, missä raja kulkee. Datakeskus ei jousta pakkasyönä, eikä tuulivoima tuota tyynenä viikkona. Pohjoismainen apu ei ole itsestäänselvyys: Svenska kraftnätin mukaan Pohjoismaiden energiaylijäämä supistuu vuoden 2026 noin 53 terawattitunnista 29 terawattituntiin vuonna 2030.[^46]
 
@@ -670,7 +687,7 @@ Tässä teoksessa suvereniteetti ei tarkoita omavaraisuutta eikä irtautumista. 
 
 ### Siirto korista toiseen
 
-Tapaukset kertovat saman asian eri muodoissa. Länsirata rakennetaan yhtiössä, mutta sen velka luetaan julkiseksi velaksi (luku 02). Fortumin sähköverkko vaihtoi omistajaa, ja hinnoitteluvalta lähti verkon mukana (luku 03). Datakeskus sijaitsee Suomessa, mutta päätökset sen käytöstä tehdään muualla (luku 04). Hävittäjähankinnan elinkaarikulut ja lentotukikohtien ylläpito siirtyvät tuleville budjeteille (luku 05). Kunnat rakensivat palvelurakennuksia, ja niiden ylläpito siirtyi osin hyvinvointialueille (luku 06). Polttoaineveron pohja sulaa, mutta tien kuluminen jää (luku 08). Maankäyttösektorin päästövaje muuttuu jousto-oikeuksien ostoksi (luku 10). Eläkeiän nosto siirtää osan eläkemenosta työttömyysturvaan (luku 11). Myös valvonta jakautuu koreihin: datakeskuksen hankealueella kunta, Metsäkeskus ja Lupa- ja valvontavirasto valvovat kukin omaa osaansa (luku 04).
+Tapaukset kertovat saman asian eri muodoissa. Länsirata rakennetaan yhtiössä, mutta sen velka luetaan julkiseksi velaksi (luku 02). Fortumin sähköverkko vaihtoi omistajaa, ja tulovirta ja arvonnousu lähtivät verkon mukana, vaikka hintoja valvoo edelleen Energiavirasto (luku 03). Datakeskus sijaitsee Suomessa, mutta päätökset sen käytöstä tehdään muualla (luku 04). Hävittäjähankinnan elinkaarikulut ja lentotukikohtien ylläpito siirtyvät tuleville budjeteille (luku 05). Kunnat rakensivat palvelurakennuksia, ja niiden ylläpito siirtyi osin hyvinvointialueille (luku 06). Polttoaineveron pohja sulaa, mutta tien kuluminen jää (luku 08). Maankäyttösektorin päästövaje muuttuu jousto-oikeuksien ostoksi (luku 10). Eläkeiän nosto siirtää osan eläkemenosta työttömyysturvaan (luku 11). Myös valvonta jakautuu koreihin: datakeskuksen hankealueella kunta, Metsäkeskus ja Lupa- ja valvontavirasto valvovat kukin omaa osaansa (luku 04).
 
 Jokainen kori on erikseen tasapainossa. Hankeyhtiöllä on rahoitussuunnitelma, eläkelaitoksella vakavaraisuus, hyvinvointialueella talousarvio. Kokonaisuuden tasetta ei laadi kukaan.
 
@@ -700,7 +717,7 @@ Teoksen oma lisä on kaksi asiaa. Ensimmäinen on aikataso: jokainen päätös t
 
 ### Miksi nämä tapaukset
 
-Tapaukset on valittu kolmella perusteella. Jokaisessa päätöksen seuraukset ulottuvat selvästi yli vaalikauden. Jokainen edustaa ainakin yhtä viidestä perinnöstä. Jokaisesta on julkista aineistoa, jonka lukija voi tarkistaa. Valinnassa on myös vinouma: tapaukset valittiin, koska niissä epäilimme jotakin jäävän näkemättä. Siksi mukana on tapauksia, joissa palautesilmukka toimi: Norjan tarkastusviraston hävittäjätarkastus (luku 05) ja eläkejärjestelmä (luku 11). Teos ei osoita, että Suomen kokonaisperintö olisi heikentynyt tai että yksittäiset hankkeet olisivat epäonnistuneet.
+Tapaukset on valittu kolmella perusteella. Jokaisessa päätöksen seuraukset ulottuvat selvästi yli vaalikauden. Jokainen edustaa ainakin yhtä viidestä perinnöstä. Jokaisesta on julkista aineistoa, jonka lukija voi tarkistaa. Valinnassa on myös vinouma: tapaukset valittiin, koska niissä epäilimme jotakin jäävän näkemättä. Siksi mukana on tapauksia, joissa palautesilmukka toimi ainakin osittain: Norjan tarkastusviraston hävittäjätarkastus, joka osoittaa toimivan havaitsemisen ja jälkiseurannan mutta ei vielä korjaamista (luku 05), ja eläkejärjestelmä, jossa korjaus seuraa automaattisesti mutta vain yhteen suuntaan (luku 11). Teos ei osoita, että Suomen kokonaisperintö olisi heikentynyt tai että yksittäiset hankkeet olisivat epäonnistuneet.
 
 ### Vastanäyttö
 
@@ -722,4 +739,6 @@ Avoimeksi jää kysymys, johon yksikään tilasto ei vastaa yksin: kasvatammeko 
 [^114]: Tilastokeskus, asuntokunnat ja asuntoväestö 2008–2025; data/derived/housing-credit.json, osio households.
 [^115]: Brynjolfsson, E., Chandar, B. ja Chen, R. (2025, päivitetty elokuu 2026). Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. Stanford Digital Economy Lab.
 [^116]: Duunitori, it-alan ja teollisuuden työmarkkinatilanne 2026.
+[^118]: Tilastokeskus, kiinteä pääomakanta, omaisuuslaji N1171 (tutkimus ja kehittäminen), nettokanta viitevuoden 2015 hinnoin; data/derived/nkt-anchor.json.
+[^119]: Lupa- ja valvontavirasto, ympäristöosaston selvitys oikeusasiamiehelle 23.11.2026 (liite tiedotteeseen 14.12.2026), Tuike Finland Oy:n Muhoksen Leppiniemen ja Kajaanin Otanmäen hankkeet. Ajankohdat poimittu selvityksestä; ks. research-archive/2026-12-14/datacenter-supervision/.
 [^117]: Lupa- ja valvontavirasto, tiedotteet 6.10.2026 ja 14.12.2026 (lausunnot oikeusasiamiehelle Tuike Finland Oy:n Muhoksen ja Kajaanin hankkeista); Yle 14.12.2026. Ks. research-archive/2026-12-14/datacenter-supervision/.

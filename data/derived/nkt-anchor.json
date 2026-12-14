@@ -1,0 +1,406 @@
+{
+  "source": {
+    "totals": "research-archive/2026-12-11/real-capital/results.json",
+    "assets": "data/runs/48742040083/national-capital-structure/capital-structure.csv",
+    "prices": "2015 reference-year volumes, million EUR; not additive across items except in 2015; 2024-2025 preliminary"
+  },
+  "growth_2008_2025_pct": {
+    "NKANTA": 21.85,
+    "B1GMH": 4.23,
+    "B1NMH": 0.59,
+    "P51CK": 20.78,
+    "P51K": -5.03
+  },
+  "gdp_increment_absorbed_by_cfc_pct": 84.2,
+  "chain_discrepancy_ndp": 405,
+  "ratios_by_year": {
+    "1975": {
+      "gdp_per_stock": 0.3029,
+      "cfc_per_stock_pct": 4.24,
+      "cfc_per_gdp_pct": 13.98
+    },
+    "1976": {
+      "gdp_per_stock": 0.2901,
+      "cfc_per_stock_pct": 4.34,
+      "cfc_per_gdp_pct": 14.94
+    },
+    "1977": {
+      "gdp_per_stock": 0.2798,
+      "cfc_per_stock_pct": 4.4,
+      "cfc_per_gdp_pct": 15.72
+    },
+    "1978": {
+      "gdp_per_stock": 0.2798,
+      "cfc_per_stock_pct": 4.41,
+      "cfc_per_gdp_pct": 15.77
+    },
+    "1979": {
+      "gdp_per_stock": 0.2907,
+      "cfc_per_stock_pct": 4.42,
+      "cfc_per_gdp_pct": 15.21
+    },
+    "1980": {
+      "gdp_per_stock": 0.2961,
+      "cfc_per_stock_pct": 4.46,
+      "cfc_per_gdp_pct": 15.06
+    },
+    "1981": {
+      "gdp_per_stock": 0.2896,
+      "cfc_per_stock_pct": 4.52,
+      "cfc_per_gdp_pct": 15.59
+    },
+    "1982": {
+      "gdp_per_stock": 0.2879,
+      "cfc_per_stock_pct": 4.55,
+      "cfc_per_gdp_pct": 15.8
+    },
+    "1983": {
+      "gdp_per_stock": 0.2864,
+      "cfc_per_stock_pct": 4.58,
+      "cfc_per_gdp_pct": 16.01
+    },
+    "1984": {
+      "gdp_per_stock": 0.2864,
+      "cfc_per_stock_pct": 4.63,
+      "cfc_per_gdp_pct": 16.18
+    },
+    "1985": {
+      "gdp_per_stock": 0.2871,
+      "cfc_per_stock_pct": 4.69,
+      "cfc_per_gdp_pct": 16.32
+    },
+    "1986": {
+      "gdp_per_stock": 0.2861,
+      "cfc_per_stock_pct": 4.75,
+      "cfc_per_gdp_pct": 16.59
+    },
+    "1987": {
+      "gdp_per_stock": 0.2871,
+      "cfc_per_stock_pct": 4.83,
+      "cfc_per_gdp_pct": 16.81
+    },
+    "1988": {
+      "gdp_per_stock": 0.2913,
+      "cfc_per_stock_pct": 4.9,
+      "cfc_per_gdp_pct": 16.82
+    },
+    "1989": {
+      "gdp_per_stock": 0.2938,
+      "cfc_per_stock_pct": 4.97,
+      "cfc_per_gdp_pct": 16.92
+    },
+    "1990": {
+      "gdp_per_stock": 0.2861,
+      "cfc_per_stock_pct": 5.07,
+      "cfc_per_gdp_pct": 17.72
+    },
+    "1991": {
+      "gdp_per_stock": 0.2648,
+      "cfc_per_stock_pct": 5.15,
+      "cfc_per_gdp_pct": 19.43
+    },
+    "1992": {
+      "gdp_per_stock": 0.2545,
+      "cfc_per_stock_pct": 5.17,
+      "cfc_per_gdp_pct": 20.33
+    },
+    "1993": {
+      "gdp_per_stock": 0.2531,
+      "cfc_per_stock_pct": 5.18,
+      "cfc_per_gdp_pct": 20.48
+    },
+    "1994": {
+      "gdp_per_stock": 0.2638,
+      "cfc_per_stock_pct": 5.18,
+      "cfc_per_gdp_pct": 19.65
+    },
+    "1995": {
+      "gdp_per_stock": 0.2738,
+      "cfc_per_stock_pct": 5.23,
+      "cfc_per_gdp_pct": 19.11
+    },
+    "1996": {
+      "gdp_per_stock": 0.2814,
+      "cfc_per_stock_pct": 5.31,
+      "cfc_per_gdp_pct": 18.88
+    },
+    "1997": {
+      "gdp_per_stock": 0.2952,
+      "cfc_per_stock_pct": 5.37,
+      "cfc_per_gdp_pct": 18.2
+    },
+    "1998": {
+      "gdp_per_stock": 0.3055,
+      "cfc_per_stock_pct": 5.46,
+      "cfc_per_gdp_pct": 17.86
+    },
+    "1999": {
+      "gdp_per_stock": 0.3128,
+      "cfc_per_stock_pct": 5.55,
+      "cfc_per_gdp_pct": 17.75
+    },
+    "2000": {
+      "gdp_per_stock": 0.3239,
+      "cfc_per_stock_pct": 5.65,
+      "cfc_per_gdp_pct": 17.45
+    },
+    "2001": {
+      "gdp_per_stock": 0.326,
+      "cfc_per_stock_pct": 5.74,
+      "cfc_per_gdp_pct": 17.6
+    },
+    "2002": {
+      "gdp_per_stock": 0.3263,
+      "cfc_per_stock_pct": 5.81,
+      "cfc_per_gdp_pct": 17.82
+    },
+    "2003": {
+      "gdp_per_stock": 0.3276,
+      "cfc_per_stock_pct": 5.87,
+      "cfc_per_gdp_pct": 17.92
+    },
+    "2004": {
+      "gdp_per_stock": 0.3348,
+      "cfc_per_stock_pct": 5.92,
+      "cfc_per_gdp_pct": 17.68
+    },
+    "2005": {
+      "gdp_per_stock": 0.338,
+      "cfc_per_stock_pct": 5.95,
+      "cfc_per_gdp_pct": 17.6
+    },
+    "2006": {
+      "gdp_per_stock": 0.3454,
+      "cfc_per_stock_pct": 5.96,
+      "cfc_per_gdp_pct": 17.27
+    },
+    "2007": {
+      "gdp_per_stock": 0.3553,
+      "cfc_per_stock_pct": 5.97,
+      "cfc_per_gdp_pct": 16.8
+    },
+    "2008": {
+      "gdp_per_stock": 0.3504,
+      "cfc_per_stock_pct": 6.0,
+      "cfc_per_gdp_pct": 17.11
+    },
+    "2009": {
+      "gdp_per_stock": 0.3187,
+      "cfc_per_stock_pct": 6.04,
+      "cfc_per_gdp_pct": 18.95
+    },
+    "2010": {
+      "gdp_per_stock": 0.3251,
+      "cfc_per_stock_pct": 6.01,
+      "cfc_per_gdp_pct": 18.48
+    },
+    "2011": {
+      "gdp_per_stock": 0.3282,
+      "cfc_per_stock_pct": 5.99,
+      "cfc_per_gdp_pct": 18.24
+    },
+    "2012": {
+      "gdp_per_stock": 0.319,
+      "cfc_per_stock_pct": 5.94,
+      "cfc_per_gdp_pct": 18.61
+    },
+    "2013": {
+      "gdp_per_stock": 0.3128,
+      "cfc_per_stock_pct": 5.9,
+      "cfc_per_gdp_pct": 18.87
+    },
+    "2014": {
+      "gdp_per_stock": 0.3089,
+      "cfc_per_stock_pct": 5.86,
+      "cfc_per_gdp_pct": 18.98
+    },
+    "2015": {
+      "gdp_per_stock": 0.3079,
+      "cfc_per_stock_pct": 5.83,
+      "cfc_per_gdp_pct": 18.93
+    },
+    "2016": {
+      "gdp_per_stock": 0.3116,
+      "cfc_per_stock_pct": 5.77,
+      "cfc_per_gdp_pct": 18.5
+    },
+    "2017": {
+      "gdp_per_stock": 0.3166,
+      "cfc_per_stock_pct": 5.73,
+      "cfc_per_gdp_pct": 18.09
+    },
+    "2018": {
+      "gdp_per_stock": 0.3146,
+      "cfc_per_stock_pct": 5.73,
+      "cfc_per_gdp_pct": 18.21
+    },
+    "2019": {
+      "gdp_per_stock": 0.314,
+      "cfc_per_stock_pct": 5.75,
+      "cfc_per_gdp_pct": 18.3
+    },
+    "2020": {
+      "gdp_per_stock": 0.3019,
+      "cfc_per_stock_pct": 5.75,
+      "cfc_per_gdp_pct": 19.05
+    },
+    "2021": {
+      "gdp_per_stock": 0.3055,
+      "cfc_per_stock_pct": 5.75,
+      "cfc_per_gdp_pct": 18.8
+    },
+    "2022": {
+      "gdp_per_stock": 0.3029,
+      "cfc_per_stock_pct": 5.76,
+      "cfc_per_gdp_pct": 19.03
+    },
+    "2023": {
+      "gdp_per_stock": 0.2967,
+      "cfc_per_stock_pct": 5.82,
+      "cfc_per_gdp_pct": 19.62
+    },
+    "2024": {
+      "gdp_per_stock": 0.2985,
+      "cfc_per_stock_pct": 5.89,
+      "cfc_per_gdp_pct": 19.74
+    },
+    "2025": {
+      "gdp_per_stock": 0.2997,
+      "cfc_per_stock_pct": 5.94,
+      "cfc_per_gdp_pct": 19.83
+    }
+  },
+  "base_year_sensitivity_growth_to_2025_pct": {
+    "2000": {
+      "NKANTA": 41.55,
+      "B1GMH": 30.96,
+      "B1NMH": 26.89,
+      "P51CK": 48.85
+    },
+    "2007": {
+      "NKANTA": 24.53,
+      "B1GMH": 5.04,
+      "B1NMH": 0.98,
+      "P51CK": 23.98
+    },
+    "2008": {
+      "NKANTA": 21.85,
+      "B1GMH": 4.23,
+      "B1NMH": 0.59,
+      "P51CK": 20.78
+    },
+    "2010": {
+      "NKANTA": 19.2,
+      "B1GMH": 9.9,
+      "B1NMH": 7.94,
+      "P51CK": 17.94
+    },
+    "2015": {
+      "NKANTA": 13.1,
+      "B1GMH": 10.09,
+      "B1NMH": 8.78,
+      "P51CK": 15.3
+    },
+    "2019": {
+      "NKANTA": 6.15,
+      "B1GMH": 1.3,
+      "B1NMH": -0.67,
+      "P51CK": 9.76
+    }
+  },
+  "depreciation_rate_decomposition": {
+    "2008-2025": {
+      "composition_pp": -0.368,
+      "within_asset_pp": 0.37,
+      "interaction_pp": -0.042,
+      "total_pp": -0.041
+    },
+    "1995-2008": {
+      "composition_pp": 0.342,
+      "within_asset_pp": 0.451,
+      "interaction_pp": 0.037,
+      "total_pp": 0.83
+    }
+  },
+  "by_asset_2008_2025": {
+    "N111": {
+      "stock_share_2008_pct": 42.5,
+      "stock_share_2025_pct": 44.2,
+      "stock_change": 72461.0,
+      "cfc_change": 2537.0,
+      "cfc_rate_2008_pct": 2.72,
+      "cfc_rate_2025_pct": 2.89
+    },
+    "N1121": {
+      "stock_share_2008_pct": 24.3,
+      "stock_share_2025_pct": 25.0,
+      "stock_change": 39214.0,
+      "cfc_change": 1680.0,
+      "cfc_rate_2008_pct": 4.16,
+      "cfc_rate_2025_pct": 4.19
+    },
+    "N1122": {
+      "stock_share_2008_pct": 12.6,
+      "stock_share_2025_pct": 12.6,
+      "stock_change": 17259.0,
+      "cfc_change": 246.0,
+      "cfc_rate_2008_pct": 4.38,
+      "cfc_rate_2025_pct": 3.86
+    },
+    "N1131": {
+      "stock_share_2008_pct": 2.6,
+      "stock_share_2025_pct": 2.1,
+      "stock_change": -342.0,
+      "cfc_change": 137.0,
+      "cfc_rate_2008_pct": 15.34,
+      "cfc_rate_2025_pct": 16.53
+    },
+    "N1132_N1139": {
+      "stock_share_2008_pct": 9.3,
+      "stock_share_2025_pct": 9.1,
+      "stock_change": 11096.0,
+      "cfc_change": 2312.0,
+      "cfc_rate_2008_pct": 11.5,
+      "cfc_rate_2025_pct": 12.98
+    },
+    "N114": {
+      "stock_share_2008_pct": 1.2,
+      "stock_share_2025_pct": 0.7,
+      "stock_change": -2049.0,
+      "cfc_change": -110.0,
+      "cfc_rate_2008_pct": 6.91,
+      "cfc_rate_2025_pct": 7.52
+    },
+    "N115": {
+      "stock_share_2008_pct": 0.0,
+      "stock_share_2025_pct": 0.0,
+      "stock_change": -113.0,
+      "cfc_change": -32.0,
+      "cfc_rate_2008_pct": 29.13,
+      "cfc_rate_2025_pct": 29.91
+    },
+    "N117": {
+      "stock_share_2008_pct": 6.6,
+      "stock_share_2025_pct": 5.5,
+      "stock_change": 87.0,
+      "cfc_change": 1169.0,
+      "cfc_rate_2008_pct": 25.07,
+      "cfc_rate_2025_pct": 27.8
+    },
+    "N1171": {
+      "stock_share_2008_pct": 5.5,
+      "stock_share_2025_pct": 4.0,
+      "stock_change": -4023.0,
+      "cfc_change": -634.0,
+      "cfc_rate_2008_pct": 21.46,
+      "cfc_rate_2025_pct": 22.2
+    }
+  },
+  "stock_excluding_dwellings": {
+    "2008": 364600.0,
+    "2025": 430577.0,
+    "growth_pct": 18.1,
+    "dwellings_share_of_stock_increase_pct": 52.3,
+    "note": "difference of non-additive volumes; approximate"
+  }
+}

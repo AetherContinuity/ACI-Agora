@@ -12,6 +12,19 @@ Arkisto [research-archive/](../research-archive/) (siirretty mainiin 14.12.2026 
 Ajonumerolla viitattujen ajojen pysyvät kopiot: [data/runs/](../data/runs/README.md); tila ajoittain [index.json](../data/runs/index.json).
 V2 ei tarkoita tuoretta alkuperäislähdehakua tai riippumatonta replikaatiota. SHA256-manifestien sisältöä ei tässä kierroksessa verrattu tiedostotavuihin. v0.4 ei vielä valmis.
 
+## Ankkurikysymys: pääomakanta, BKT ja NKT
+Lähde [research/nkt-anchor.md](nkt-anchor.md), laskenta `scripts/nkt_anchor.py` → [data/derived/nkt-anchor.json](../data/derived/nkt-anchor.json) arkistoiduista tiedostoista (research-archive/2026-12-11/real-capital, data/runs/48742040083). V2: uusintalaskenta arkistoiduista riveistä 14.12.2026.
+| Väite | Arvo |
+|---|---|
+| Kuluminen 2008–2025 | +20,8 % (37 991 → 45 887 M€); 84,2 % BKT:n kasvusta |
+| Kulumisaste (kuluminen/nettokanta) | 6,00 % → 5,94 % |
+| Kulumisasteen muutos 2008–2025 | rakenne −0,368, sisäinen +0,370, yhteis −0,042 pp |
+| Kulumisasteen muutos 1995–2008 | rakenne +0,342, sisäinen +0,451, yhteis +0,037 pp |
+| BKT/nettokanta | 2008 0,350 (sarjan huippu 2007: 0,355), 2025 0,300, 1975 0,303 |
+| Asuntojen osuus kannan kasvusta | 52,3 %; kanta ilman asuntoja +18,1 % (likimääräinen) |
+| T&k-pääoma N1171 | 35 025 → 31 002 M€ (−11,5 %) |
+| Ketjutusero NKT | 405 M€ |
+
 ## Toimialahajotelman uusintalaskenta
 Arkiston industry-capital/results.json 14076 riviä; A–S 19 toimialaa, pääomakantapainot, r=NVA/kanta. Rakenne=sum((w1-w0)*r0), sisäinen=sum(w0*(r1-r0)), yhteisvaikutus=sum((w1-w0)*(r1-r0)). Prosenttiyksikköä:
 | Hintaperusta | Jakso | Rakenne | Sisäinen | Yhteisvaikutus | Yhteensä |

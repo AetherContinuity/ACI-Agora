@@ -1,0 +1,9 @@
+{
+  "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ssij/12gu.px",
+  "cells": 104,
+  "sha256": {
+    "metadata.json": "1569f8a29f176bb61a36c29e34bd8761b749516543d03426f03afc44f1a5f22b",
+    "query.json": "755fdd1a4823750a5cfdacab8a7ed3fb4bea2bc334b90fc7f0169caa0af0d2d8",
+    "data.json": "5d0d3ac50be1c2f43346259068b3c335a0461ac0bda8ec06c224547810cc3cb0"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "source_runs": [
+    48588932659,
+    48591237846
+  ],
+  "files": 94,
+  "matches": [
+    {
+      "file": "municipal-accounts-complete/297-2024-KKTPA.json",
+      "count": 2,
+      "examples": [
+        "\"taksonomia\":\"jhs-2018-01/2023-04-02\",\"tarkastushavainnot\":[{\"havainto\":\"Muiden rakennusten uushankinta (383735) on muuttunut yli 300% edelliseen vuoteen verrattuna ja arvo on yli 100000. ",
+        "\"taksonomia\":\"jhs-2018-01/2023-04-02\",\"tarkastushavainnot\":[{\"havainto\":\"Muiden rakennusten uushankinta (362651) on muuttunut yli 300% edelliseen vuoteen verrattuna ja arvo on yli 100000. "
+      ]
+    },
+    {
+      "file": "municipal-accounts-complete/402-2021-KKOTR.json",
+      "count": 1,
+      "examples": [
+        "7:13.83\",\"hyväksymisvaihe\":\"Lopullinen\",\"kieli\":\"fi\",\"kommentti\":\"Tytäryhteisön kiinteistön alaskirjaus.\",\"osakokonaisuus\":\"kk-t01\",\"raportointikausi\":\"2021\",\"raportointikokonaisuus\":\"KKOTR"
+      ]
+    },
+    {
+      "file": "municipal-accounts-complete/402-2022-KKTPA.json",
+      "count": 3,
+      "examples": [
+        "23-01-25 12:37:30.123\",\"hyväksymisvaihe\":\"Lopullinen\",\"kieli\":\"fi\",\"kommentti\":\"Rakennustarkastukseen hankittu uusi ohjelma Paikkanen 78 413 € ja terveyshuollon hallintoon lisenssejä ja oh",
+        "ymisvaihe\":\"Lopullinen\",\"kieli\":\"fi\",\"kommentti\":\"Rakennettu tenniskentän huoltorakennus kustannus 213 717 € ja Haminamäen kota, kustannus 6 434 ?.\",\"osakokonaisuus\":\"k-t10\",\"raportointika",
+        "\"taksonomia\":\"jhs-2018-01/2021-05-09\",\"tarkastushavainnot\":[{\"havainto\":\"Muiden rakennusten uushankinta (380879) on muuttunut yli 300% edelliseen vuoteen verrattuna ja arvo on yli 100000. "
+      ]
+    },
+    {
+      "file": "municipal-accounts-complete/402-2025-KKTR.json",
+      "count": 1,
+      "examples": [
+        "eli\":\"fi\",\"kommentti\":\"Arvo OK. Lapinlahden kunta on myynyt tytäryhtiölleen sotekiinteistöt lainarahalla.\",\"osakokonaisuus\":\"k-t02\",\"raportointikausi\":\"2025\",\"raportointikokonaisuus\":\"KKTR\""
+      ]
+    },
+    {
+      "file": "municipal-accounts-complete/925-2022-KKTPA.json",
+      "count": 2,
+      "examples": [
+        ".62\",\"hyväksymisvaihe\":\"Lopullinen\",\"kieli\":\"fi\",\"kommentti\":\"Vuokrattavat liikehuoneistot sekä huoneistot lisääntyneet.\",\"osakokonaisuus\":\"k-t11\",\"raportointikausi\":\"2022\",\"raportointikoko",
+        "vaihe\":\"Lopullinen\",\"kieli\":\"fi\",\"kommentti\":\"Vuokrattavat liikehuoneistot sekä huoneistot lisääntyneet.\",\"osakokonaisuus\":\"k-t11\",\"raportointikausi\":\"2022\",\"raportointikokonaisuus\":\"KKTPA\""
+      ]
+    },
+    {
+      "file": "municipal-accounts-complete/925-2024-KKTPA.json",
+      "count": 1,
+      "examples": [
+        "\",\"taksonomia\":\"jhs-2018-01/2023-04-02\",\"tarkastushavainnot\":[{\"havainto\":\"Asuinrakennusten uushankinta (380627) on muuttunut yli 300% edelliseen vuoteen verrattuna ja arvo on yli 100000. "
+      ]
+    },
+    {
+      "file": "municipal-mapped/accounts.csv",
+      "count": 32,
+      "examples": [
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi",
+        "luku\"\": \"\"Rakennukset\"\", \"\"tunnusluku_sv\"\": \"\"Byggnader\"\", \"\"tunnusluku_en\"\": \"\"Buildings\"\", \"\"tehtava\"\": \"\"Päättyneen tilikauden lopussa\"\", \"\"tehtava_sv\"\": \"\"Vid föregående räkenskapsperi"
+      ]
+    }
+  ]
+}

@@ -329,4 +329,28 @@ Lähteet:
 - https://www.fingrid.fi/ajankohtaista/tiedotteet/2025/kantaverkon-kehittamissuunnitelma-paivitetty-kantaverkon-vahvistaminen-luo-kasvun-edellytyksia-koko-maahan/
 - https://www.fingrid.fi/globalassets/dokumentit/fi/kantaverkko/kantaverkon-kehittaminen/kantaverkon-kehittamissuunnitelma-2024---2033_webinaari.pdf (s. 27)
 
+## 10 — Luonto vihreän siirtymän taseessa
+
+LUONNOS · 14.12.2026
+
+Luonnon perintöä arvioidaan lukujen 02–09 yhteisvaikutuksena, ei uutena erillisenä laskentahankkeena. Ilmastohyöty, luonnon monimuotoisuus ja luonnonvarojen käyttö ovat erillisiä arviointikohteita. Vähäpäästöinen tuotanto voi samalla aiheuttaa paikallisia ekologisia haittoja; vaihtoehtoisen kehityskulun päästöt ja luontohaitat on huomioitava.
+
+T₀: luonnon lähtötila ja vaihtoehtoinen kehitys. T₁: rakentaminen, raivaus, materiaalit ja vesitalous. T₂: käytön päästöt, luonnonvarojen kulutus, elinympäristöjen muutokset ja kunnossapito. T₃: jäljellä oleva ekologinen toimintakyky, palautumisaika, ennallistamisvastuu ja mahdollisesti peruuttamattomat menetykset.
+
+Aiheuttamisperiaate: erotetaan joka tapauksessa tapahtuva luonnonmuutos, hankkeen aiheuttama lisä, aikaistettu muutos, jatkuva kuormitus ja muille syntyvät hyödyt ja haitat. Peruutetun hankkeen jo toteutuneet luontovaikutukset eivät automaattisesti poistu. Palautuvuus arvioidaan kohdekohtaisesti, eikä kaikkia muutoksia oleteta peruuttamattomiksi.
+
+Fyysiset mittarit: maa-ala, elinympäristöjen laatu ja kytkeytyneisyys, metsän ikärakenne ja lahopuu, vesitalous ja veden laatu, hiilivarastot ja päästöt, mineraalien ja materiaalien käyttö. Ei yhteistä euromääräistä luontotasetta eikä eri vaikutusten mekaanista yhteenlaskua. Fingridin §09.2 aikaisemman suunnitelman johtokatujakauma havainnollistaa mittakaavaa, mutta ei osoita uusimman ohjelman maa-alavaikutuksia.
+
+### 10.1 — Metsä, hallinnolliset kriteerit ja havaintokyky
+
+Metsähallituksen kokonaisuudessa yhdistyvät valtion maaomaisuuden hallinta, kaupallinen metsätalous ja luonnonsuojelutehtävät. Kansallisten suojelukriteerien hyväksyminen ei ole yksin Metsähallituksen tehtävä. Tarkastellaan tavoitteiden yhteensovittamista ja hallinnollisten kriteerien suhdetta riippumattomaan ekologiseen näyttöön. Kriteerin ulkopuolelle jääminen ei osoita ekologisen arvon puuttumista. Puuston tilavuus ja ekologinen toimintakyky eivät ole sama suure. Tarkoituksellista suojelutarpeen vähättelyä ei ole osoitettu.
+
+Aiemmassa keskustelussa esitetyt vuosien 2024–2026 omistajapoliittiset linjaukset, vanhojen metsien kriteerit ja suojelupinta-alat jätetään alkuperäislähteiden varmennukseen. Tässä tallennuksessa niitä ei tarkistettu. Myös aiempien lukujen lähdevarmennusmerkinnät on tarkistettava julkaisuvaiheessa alkuperäistä aineistoa vasten.
+
+Luonnon korjausvelka on tässä käsitteellinen vertaus, ei laskettu velka: ekologisen tilan heikkeneminen voi edellyttää pitkäaikaista ennallistamista, eikä palautuminen ole aina mahdollista. Suojelu, ennallistaminen, olemassa olevien käytävien hyödyntäminen ja fossiilisen tuotannon korvaaminen voivat tuottaa todellisia hyötyjä. Niitä arvioidaan samalla vaihtoehtovertailulla kuin haittoja.
+
+Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän ekologista historiaa ei.
+
+Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytkentä §12: luonnon perintö ja seuraavan sukupolven toimintamahdollisuudet. Ei uusia tutkimushaaroja tässä vaiheessa.
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

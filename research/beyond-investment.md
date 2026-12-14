@@ -299,4 +299,22 @@ Kytkentä §09: kuka aiheuttaa verkkoinvestoinnin, kuka maksaa liittymisestä ja
 
 Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöinen verkko voivat vähentää lisäinvestointitarvetta. Verotulon menetys ei ole sama kuin kansantaloudellinen tappio. Tuontisäästö ei ole suoraan valtion verotulo. Lähdevarmennus avoin: liikenteen verotulot, tienpidon menot, latauskuormien aikasarjat ja verkon kapasiteettitiedot. Ei määrällistä riittävyysväitettä ilman niitä.
 
+## 09 — Sähkönsiirto: kustannukset, kapasiteetti ja luonnonvarat
+
+LUONNOS · 14.12.2026
+
+Sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
+
+T₀: kulutus- ja tuotantoskenaariot, liittymät ja investointipäätökset. T₁: johdot, sähköasemat, muuntajat, maa-alueet ja rahoitus. T₂: toteutunut käyttö, siirtokyky, häviöt, tariffit ja ylläpito. T₃: jäljellä oleva kapasiteetti, uusimisvastuut, käyttöoikeudet ja luonnon tilan muutokset.
+
+Aiheuttamisperiaate: erotetaan normaali uusiminen, hankkeiden aiheuttama lisäkapasiteetti, aikaistamisen kustannus, jatkuvat menot sekä muille käyttäjille syntyvät hyödyt ja kustannukset. Liittymismaksut, verkkotariffit, mahdollinen julkinen rahoitus ja maanomistajakorvaukset erotetaan. Maksaja, kustannuksen aiheuttaja ja hyödynsaaja eivät välttämättä ole sama toimija. Suuri uusi kuorma voi myös laajentaa maksupohjaa ja parantaa verkon käyttöastetta. Vajaakäyttö- ja viivästymisriskin tosiasiallinen jakautuminen riippuu sopimuksista ja sääntelystä; kotitalouksille siirtyvää kustannusta ei oleteta.
+
+### 09.1 — Luonnonvarat ja kumulatiivinen vaikutus
+
+Voimajohdot, sähköasemat ja niiden rakentaminen voivat muuttaa elinympäristöjä, pirstoa metsiä, vähentää hiilivarastoja ja vaikuttaa linnustoon, maisemaan ja vesitalouteen. Vaikutukset ovat kohdekohtaisia. Olemassa olevien johtokäytävien käyttö voi vähentää uuden maa-alan tarvetta, ja avoimet käytävät voivat hyödyttää tiettyjä lajeja. Tarkastellaan myös materiaalien käyttöä, kunnossapitoa ja ennallistamisen mahdollisuuksia.
+
+Arvioidaan koko tuotanto–siirto–kulutusketjun kumulatiivisia vaikutuksia ilman saman maa-alan tai päästöjen kaksinkertaista laskentaa. Fyysiset mittarit: uusi ja levennetty johtokäytävä, muuttunut maa-ala, elinympäristöjen kytkeytyneisyys, hiilivarastojen muutos ja materiaalitarve. Ilmastohyöty ei yksin osoita luonnon monimuotoisuuden paranemista. Maanomistajakorvaus ei itsessään mittaa ekologista haittaa.
+
+Kytkentä §08: samanaikainen tehontarve ja alueelliset pullonkaulat. Kytkentä §10: luonnon perintö, yhteisvaikutukset ja palautuvuus. Kytkentä §06: rahoitusvastuut ja pitkäaikainen liikkumavara. Avoinna ohjelman ajantasainen laajuus, kustannusten kohdentuminen, toteutuneet kuormat ja hankekohtaiset ympäristöarviot. Ei uutta laskentahaaraa.
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

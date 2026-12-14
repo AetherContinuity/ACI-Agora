@@ -80,6 +80,8 @@ Kytkentä lukuihin 04, 06 ja 11: ehdolliset vastuut, vastineen kohdentuminen ja 
 
 ## 03 — Fortum: omaisuus, pääomien kohdentaminen ja tulevat tulovirrat
 
+Rautatie havainnollistaa uuden omaisuuden rakentamista ja siihen sitoutumista. Fortumin tapauksessa kysymys on myös siitä, mitä tapahtuu, kun jo rakennettu omaisuus vaihtaa omistajaa ja pääoma saa uuden käyttötarkoituksen.
+
 Yrityksen näkökulmasta omaisuuden myyminen voi olla yhtä perusteltu ratkaisu kuin uuden omaisuuden hankkiminen. Kansakunnan näkökulmasta on lisäksi kysyttävä, mitä pääomalle, tulovirroille ja toimintakyvylle tapahtuu päätösten jälkeen. Fortumin historia tarjoaa tähän kolme erilaista näkökulmaa.
 
 Kolme tapausta muodostavat ajallisen tarkastelun, eivät osoitettua kausaaliketjua: Carunan sähköverkkokauppa 2013–2014, Uniper ja Venäjän liiketoiminnan riskien toteutuminen sekä Loviisan ja Googlen pitkä PPA vuonna 2026. Carunan myyntitulojen suoraa kohdentumista Uniper-hankintaan ei oleteta.
@@ -114,6 +116,8 @@ Kuka omistaa, kuka hyötyy, kuka päättää ja kuka vastaa? Tarkastellaan rahaa
 Luvun aineisto rajataan näihin tapauksiin. Ei uusia selvityshaaroja tässä vaiheessa. Lähdevarmennus ja rahamäärien täsmennys ennen julkaisua.
 
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
+
+Energiantuotannon omistus ja pitkäaikaiset sähkösopimukset johtavat seuraavaan kysymykseen: millaista uutta tuotannollista toimintakykyä energian käyttäminen Suomessa synnyttää?
 
 Henna Virkkusen Tivi-haastattelu, Kauppalehdessä 13.12.2026 julkaistu tarkastelun lähtökohtana oleva artikkeli, yhdistää kolme tavoitetta: Euroopan datakeskuskapasiteetin kolminkertaistamisen, Suomen puhtaan energian hyödyntämisen ja eurooppalaisen teknologisen suvereniteetin vahvistamisen. Nämä kolme tavoitetta eivät automaattisesti toteudu samalla investoinnilla.
 
@@ -156,6 +160,8 @@ Tarkastelussa huomioidaan myös vientitulot, verot, työpaikat, hukkalämpö, ve
 SM-015:n mekanismihypoteesin ajankohtainen sovellus: EU:n, yrityksen ja Suomen omista lähtökohdista perustellut ratkaisut voivat yhdessä eriyttää infrastruktuurin sijainnin, määräysvallan, tulovirrat ja ylläpitovastuut. Tämä on testattava hypoteesi, ei osoitettu seuraus. Fortumin ja Länsiradan rinnastukset koskevat oikeuksien ja vastuiden kohdentumista, eivät hankkeiden taloudellista samanlaisuutta.
 
 ## 05 — F-35: turvallisuus, toimintakyky ja pitkäaikainen sitoutuminen
+
+Datakeskusten kohdalla tarkastelimme teknologista määräysvaltaa. Puolustushankinnassa kysymys käyttöoikeuksista, osaamisesta ja pitkäaikaisista riippuvuuksista saa toisenlaisen merkityksen: tavoiteltu vastine on turvallisuus.
 
 Hävittäjän arvoa ei voida arvioida samalla tavalla kuin tehtaan kannattavuutta. Puolustusinvestoinnin ensisijainen vastine on turvallisuus, ei kaupallinen tuotto. Tarkastelun kohteena ovat saavutettava kansallinen suorituskyky ja sen ylläpitämisen pitkäaikaiset edellytykset.
 
@@ -205,6 +211,8 @@ Yhteinen arviointiperiaate myös lukuihin 02, 04 ja 09: erotetaan ilman hanketta
 Hankkeen budjetti ja hankkeen synnyttämä yhteiskunnallinen resurssitarve ovat eri asioita.
 
 ## Osa II — Millä ylläpidämme rakentamaamme?
+
+Ensimmäisen osan hankkeet ovat erilaisia, eikä niiden hyötyjä voida arvioida yhdellä mittarilla. Niillä on kuitenkin yhteinen ajallinen piirre: päätösten jälkeen tarvitaan voimavaroja omaisuuden, palvelujen ja suorituskyvyn ylläpitämiseen. Seuraavaksi tarkastelemme näiden voimavarojen muodostumista ja jakautumista.
 
 ## 06 — Liikkumavara 2008–2025
 
@@ -269,6 +277,8 @@ Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja
 
 ## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
 
+Julkisen talouden liikkumavara riippuu menojen lisäksi siitä, millaiseksi tuleva tulopohja muodostuu. Yhteisöverotus on yksi väline, jolla tätä tulopohjaa pyritään vahvistamaan.
+
 Verokannan muuttaminen on suhteellisen yksinkertainen päätös. Sen seuraukset eivät ole yhtä yksinkertaisia. Verokanta, verotettava tulos ja verotuotto ovat eri suureita. Investointien houkutteleminen ja julkisen talouden rahoituspohjan vahvistaminen eivät automaattisesti toteudu samalla veromuutoksella. Ennustettavuudella on itsenäinen arvo pitkäikäisille investoinneille; toistuvien suunnanmuutosten vaikutus on arvioitava erikseen, eikä pysyvyys tarkoita muuttumattomuutta kaikissa oloissa.
 
 Havainnollistava 20 → 18 prosentin muutos: samalla veropohjalla verotuotto pienenee 10 %. Entisen tuoton saavuttaminen edellyttää 20/18 − 1 = 11,11 % suurempaa veropohjaa. Tämä on aritmeettinen ehto, ei käyttäytymisennuste. Varsinainen takaisinmaksukoe vertaa toteumaa veropohjaan, joka olisi muodostunut ilman muutosta. Verokannan muutoksen oikeudellinen tila ja virallinen vaikutusarvio tarkistetaan ennen julkaisua.
@@ -282,6 +292,8 @@ Vastanäyttö: veronalennus voi vahvistaa investointeja, tuottavuutta ja veropoh
 Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakykyä suhteessa siirtymäajan tulonmenetyksiin ja uusiin velvoitteisiin. Kytkennät lukuihin 04, 06 ja 11. 
 
 ## 08 — Liikenteen sähköistyminen ja infrastruktuurin kaksoisvastuu
+
+Veropohja voi muuttua myös ilman verokannan muuttamista. Liikenteen sähköistyminen havainnollistaa, kuinka teknologinen muutos voi vaikuttaa julkisiin tuloihin samalla, kun vanhat ylläpitotehtävät säilyvät.
 
 Kun auto vaihtaa käyttövoimaa, tie jää paikalleen. Liikenteen sähköistyminen voi vähentää fossiilisten polttoaineiden tuontia, päästöjä ja polttoaineveropohjaa. Tiestön kunnossapito- ja uusimistarve ei samalla automaattisesti vähene. Polttoaineverot eivät ole suoraan korvamerkittyjä tienpitoon. Tarkastellaan erikseen julkisen talouden kokonaisrahoitusta, liikenteen käyttäjäkustannuksia ja infrastruktuurin resurssitarvetta.
 
@@ -300,6 +312,8 @@ Kytkentä §09: kuka aiheuttaa verkkoinvestoinnin, kuka maksaa liittymisestä ja
 Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöinen verkko voivat vähentää lisäinvestointitarvetta. Verotulon menetys ei ole sama kuin kansantaloudellinen tappio. Tuontisäästö ei ole suoraan valtion verotulo. Lähdevarmennus avoin: liikenteen verotulot, tienpidon menot, latauskuormien aikasarjat ja verkon kapasiteettitiedot. Ei määrällistä riittävyysväitettä ilman niitä.
 
 ## 09 — Sähkönsiirto: kustannukset, kapasiteetti ja luonnonvarat
+
+Liikenteen uusi energiajärjestelmä ei synny tyhjiössä. Se käyttää samaa sähköjärjestelmää kuin monet muut kasvavaa sähkönkulutusta tavoittelevat hankkeet.
 
 Sähköverkko rakennetaan tulevaa käyttöä varten. Rakentamispäätös on kuitenkin tehtävä ennen kuin tulevan käytön määrä varmasti tunnetaan. Siksi sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
 
@@ -329,6 +343,8 @@ Lähteet:
 
 ## 10 — Luonto vihreän siirtymän taseessa
 
+Verkon kustannukset näkyvät investointilaskelmissa ja verkkopalvelujen hinnoissa. Sen rakentamisen fyysiset vaikutukset edellyttävät toisenlaisia mittareita.
+
 Luonnossa eri hankkeiden vaikutukset eivät noudata hallinnonalojen rajoja. Sama metsä voi olla osa liikennejärjestelmän, energiantuotannon ja sähkönsiirron suunnitelmia. Luonnon perintöä arvioidaan siksi lukujen 02–09 yhteisvaikutusten kautta. Ilmastohyöty, luonnon monimuotoisuus ja luonnonvarojen käyttö ovat erillisiä arviointikohteita. Vähäpäästöinen tuotanto voi samalla aiheuttaa paikallisia ekologisia haittoja; vaihtoehtoisen kehityskulun päästöt ja luontohaitat on huomioitava.
 
 T₀: luonnon lähtötila ja vaihtoehtoinen kehitys. T₁: rakentaminen, raivaus, materiaalit ja vesitalous. T₂: käytön päästöt, luonnonvarojen kulutus, elinympäristöjen muutokset ja kunnossapito. T₃: jäljellä oleva ekologinen toimintakyky, palautumisaika, ennallistamisvastuu ja mahdollisesti peruuttamattomat menetykset.
@@ -350,6 +366,8 @@ Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän 
 Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytkentä §12: luonnon perintö ja seuraavan sukupolven toimintamahdollisuudet. 
 
 ## Osa III — Ymmärrämmekö, mitä olemme tekemässä?
+
+Edeltävät luvut ovat tarkastelleet rakentamista, omistusta, turvallisuutta, rahoitusta ja luonnon tilaa. Niiden yhteinen kysymys ei ratkea laskemalla investointisummat yhteen. Tarvitaan ymmärrys siitä, miten erilaiset vaikutukset havaitaan ja miten havainto muuttaa myöhempiä päätöksiä.
 
 ## 11 — Institutionaalinen palautesilmukka
 

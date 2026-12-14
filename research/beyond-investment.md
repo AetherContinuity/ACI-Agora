@@ -153,6 +153,37 @@ Luvun 12 avaukseksi varataan:
 
 **Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.**
 
+## 05 — F-35: turvallisuus, toimintakyky ja pitkäaikainen sitoutuminen
+
+LUONNOS · 14.12.2026
+
+Puolustusinvestoinnin ensisijainen vastine on turvallisuus, ei kaupallinen tuotto. Tarkastelun kohteena ovat saavutettava kansallinen suorituskyky ja sen ylläpitämisen pitkäaikaiset edellytykset.
+
+| Aikataso | Tarkastelukohde |
+|---|---|
+| T₀ — päätös | Suorituskykyvaatimukset, hankintapäätös ja kustannusarvio |
+| T₁ — toteutus | Lentokoneet, infrastruktuuri, koulutus ja teollinen yhteistyö |
+| T₂ — käyttö | Puolustuskyky, ylläpito, varaosat, ohjelmistot ja päivitykset |
+| T₃ — perintö | Osaaminen, jäljellä oleva suorituskyky, uusimistarve ja taloudelliset velvoitteet |
+
+### Hankintahinta ja elinkaarivastuu
+
+Hankintameno, vuosittaiset käyttömenot, myöhemmät päivitykset, infrastruktuuri ja käytöstä poistaminen erotetaan. Aiemmassa keskustelussa mainittu noin 10 mrd. euron hankintakehys ja 254 milj. euron vuosittainen käyttö- ja ylläpitomenojen raja ovat alustavia lähdetarkistusta vaativia tietoja. Niitä ei käsitellä toteutuneina menoina eikä summata mekaanisesti elinkaarikustannukseksi. Vertailussa huomioidaan myös vaihtoehtoisen puolustusratkaisun kustannukset ja suorituskyky.
+
+### Kansallinen toimintakyky
+
+Omistus, käyttöoikeudet, ylläpitokyky ja teknologinen määräysvalta eivät ole sama asia. Tarkastellaan kotimaista huolto- ja teollista osaamista, kansainvälisen yhteistyön hyötyjä sekä toimitusketjujen ja ohjelmistojen riippuvuuksia julkisesti saatavilla olevien tietojen perusteella. Ulkomainen teknologia ei yksin osoita kansallisen toimintakyvyn heikkenemistä. Kansainvälinen yhteistyö voi vahvistaa turvallisuutta ja toimitusvarmuutta. Riippuvuuksien käytännön merkitystä ei oleteta ennalta.
+
+### Viisi perintöä
+
+Raha: hankinta, käyttö ja uusiminen. Omaisuus: kalusto, infrastruktuuri ja käyttöoikeudet. Ihmiset: turvallisuus, koulutus ja osaaminen. Maa: infrastruktuurin ja toiminnan ympäristövaikutukset. Ymmärrys: hankinnan tavoitteiden, kustannusten ja toteutuneen suorituskyvyn arviointi julkisen tiedon sallimissa rajoissa.
+
+Kytkentä lukuihin 03, 04, 06 ja 11: teknologinen riippuvuus, pitkäaikaiset sopimukset, julkisen talouden liikkumavara ja samanaikaisten investointien yhteisvaikutus. Turvallisuushyötyä ei pakoteta euromääräiseksi tuotoksi eikä hankinnan kustannuksia tulkita sellaisenaan yhteiskunnalliseksi tappioksi.
+
+**Millaista turvallisuutta ja toimintakykyä seuraava sukupolvi perii, ja millä edellytyksillä se kykenee ylläpitämään niitä?**
+
+Lähdevarmennus avoin: hankintapäätös, kustannusrajaukset, elinkaarioletukset ja julkiset teollisen yhteistyön tiedot. Tässä vaiheessa ei uusia laskelmia eikä väitteitä salassa pidettävistä sopimusehdoista.
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.

@@ -263,4 +263,20 @@ Varallisuuden olemassaolo ei tarkoita, että se olisi velvoitteista vastaavan to
 ### Lähdevarmennus
 Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut on tarkistettu erikseen. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
 
+## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
+
+LUONNOS · 14.12.2026
+
+Verokanta, verotettava tulos ja verotuotto ovat eri suureita. Investointien houkutteleminen ja julkisen talouden rahoituspohjan vahvistaminen eivät automaattisesti toteudu samalla veromuutoksella. Ennustettavuudella on itsenäinen arvo pitkäikäisille investoinneille; toistuvien suunnanmuutosten vaikutus on arvioitava erikseen, eikä pysyvyys tarkoita muuttumattomuutta kaikissa oloissa.
+
+Havainnollistava 20 → 18 prosentin muutos: samalla veropohjalla verotuotto pienenee 10 %. Entisen tuoton saavuttaminen edellyttää 20/18 − 1 = 11,11 % suurempaa veropohjaa. Tämä on aritmeettinen ehto, ei käyttäytymisennuste. Varsinainen takaisinmaksukoe vertaa toteumaa veropohjaan, joka olisi muodostunut ilman muutosta. Verokannan muutoksen oikeudellinen tila ja virallinen vaikutusarvio tarkistetaan ennen julkaisua.
+
+T₀: veropäätös, tavoitteet ja ennakoitu tulonmenetys. T₁: investointipäätökset ja rahoitus. T₂: toteutunut verotettava tulos, työllisyys, muut verotulot ja julkiset lisämenot. T₃: pysyvä tuotantokyky, veropohja, osaaminen ja jäljellä olevat velvoitteet.
+
+Investoinnin määrä ei ole verotettavan tuloksen määrä. Poistot, tappiot, rahoitusrakenne, kansainvälinen voittojen kohdentuminen ja verosäännöt vaikuttavat veropohjaan. Erotetaan todellinen uusi tuotanto ja verotettavan tuloksen kirjanpidollinen siirtyminen. Tarkastellaan myös olemassa oleville yrityksille kohdistuvaa veronalennusta, kuntien ja valtion tulonjakoa sekä kansainvälisten vähimmäisverosääntöjen vaikutusta soveltamisalallaan. Yhteisöveron muutos ei yksin ratkaise investointien sijaintia.
+
+Vastanäyttö: veronalennus voi vahvistaa investointeja, tuottavuutta ja veropohjaa; toisaalta vaikutus voi jäädä pieneksi tai viivästyä. Verotulojen kasvua ei automaattisesti lueta muutoksen ansioksi. Ei oleteta optimaalista verokantaa eikä tehdä politiikkasuositusta ilman vertailunäyttöä.
+
+Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakykyä suhteessa siirtymäajan tulonmenetyksiin ja uusiin velvoitteisiin. Kytkennät lukuihin 04, 06 ja 11. Ei uutta laskentahaaraa tässä vaiheessa.
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

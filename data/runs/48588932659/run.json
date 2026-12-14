@@ -1,0 +1,480 @@
+{
+  "run_id": 48588932659,
+  "workflow": "Complete municipal accounts",
+  "head_branch": "main",
+  "head_sha": "2c77c5e6a1d439d9ac1386eaaede01cfcd34da95",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:08:23Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48588932659",
+  "artifacts": [
+    {
+      "id": 16426137978,
+      "name": "municipal-accounts-complete",
+      "expired": false,
+      "zip_sha256": "456ac0323669fcb10ddb9f9702ab9ba52ddb63fd95e7a92eb5c0971e47a2fee7",
+      "files": [
+        {
+          "path": "140-2021-KKTR.json",
+          "bytes": 10952,
+          "sha256": "c8d953bc0e2f1287f07919f2bf84235c339add98bf7a3c0d6c1ca6c8b0c7d2a4"
+        },
+        {
+          "path": "140-2021-KKTPA.json",
+          "bytes": 645367,
+          "sha256": "163523af88de93118a571ec7a3e0d601cc0f4a8e92c98b73c630049a8406320f"
+        },
+        {
+          "path": "140-2022-KKOTR.json",
+          "bytes": 52968,
+          "sha256": "2ec331c4ac9aa6186ab87a9b3e316bf3768ef7a9df5c32bf915b81e398085a39"
+        },
+        {
+          "path": "140-2021-KKOTR.json",
+          "bytes": 55594,
+          "sha256": "cf1d779a88044e4b64f6f20a99dc372cd6db865351568ce7b7ad72c645598d56"
+        },
+        {
+          "path": "140-2022-KKTPA.json",
+          "bytes": 663702,
+          "sha256": "c6bc4c054aa4057c01557386d755d9699c871111807420e1655ec15db387e0bf"
+        },
+        {
+          "path": "140-2022-KKTR.json",
+          "bytes": 11197,
+          "sha256": "ac919f24126e6603380b4e7885e6c51ba00ded924d6361f7f0f8bc25a244d536"
+        },
+        {
+          "path": "140-2023-KKOTR.json",
+          "bytes": 50930,
+          "sha256": "cd18f42b67947c98e2d6a48ade8a6ae2e17b4cc5be41e02bc63630a1b5086934"
+        },
+        {
+          "path": "140-2023-KKTPA.json",
+          "bytes": 535616,
+          "sha256": "44ac37071b46286de31375691fe47f3858c06e676fe1ad9408fe060e16af996b"
+        },
+        {
+          "path": "140-2023-KKTR.json",
+          "bytes": 10644,
+          "sha256": "f65c42993ac0ced26d917d7816b5a17fd632a3dadd96bfa818c06a24fd5051a0"
+        },
+        {
+          "path": "140-2024-KKOTR.json",
+          "bytes": 52879,
+          "sha256": "33b7818ee914b60566eac57f771ae142c516c5d260bcd67756d98fe25c5a6331"
+        },
+        {
+          "path": "140-2024-KKTPA.json",
+          "bytes": 538078,
+          "sha256": "d359e4680f7fd96cfe7bc3607c08384dae900c2b61faea6c8994de6c29cd9a72"
+        },
+        {
+          "path": "140-2024-KKTR.json",
+          "bytes": 9635,
+          "sha256": "4ba83d07f4b437d88957d77fd0769671bec2e016292f07c99bcbdadaab59ec09"
+        },
+        {
+          "path": "140-2025-KKOTR.json",
+          "bytes": 50919,
+          "sha256": "233c0fa424f428b18d177c4a1d664b7599d6a6501effd32eaefd8aa00221e191"
+        },
+        {
+          "path": "140-2025-KKTPA.json",
+          "bytes": 535568,
+          "sha256": "8ec86e81cdc2ce73918b688e771db5a7d2d39971e045454a6f9f2611a2e03cc7"
+        },
+        {
+          "path": "140-2025-KKTR.json",
+          "bytes": 9553,
+          "sha256": "a5594dfab9e83f57accc0240820ed3cdd6bcc4ec74990baa33e5056a5e2af0e8"
+        },
+        {
+          "path": "263-2021-KKOTR.json",
+          "bytes": 55551,
+          "sha256": "e207f390351767cf770f07eef4cade673f9b0b0ac55d1ab2a8d2f336e17a28c4"
+        },
+        {
+          "path": "263-2021-KKTPA.json",
+          "bytes": 649716,
+          "sha256": "b8d6be61bdd6505395ad28e03aa0ec383456cf526f99bb5ce1cde22c4dfb9002"
+        },
+        {
+          "path": "263-2021-KKTR.json",
+          "bytes": 11606,
+          "sha256": "09c75cfd8624ad8a1b1a456c5a0b3f9c34e9d565e21af15ccd05b8433f991d71"
+        },
+        {
+          "path": "263-2022-KKOTR.json",
+          "bytes": 53879,
+          "sha256": "5920dcfaa07b5d071f3ad96d58449b1d0c2352209345b641c0efdc750a143ff7"
+        },
+        {
+          "path": "263-2022-KKTPA.json",
+          "bytes": 666058,
+          "sha256": "a2c6b20939795eeb7627c534b67f3031460e9cbbeadbb162cac2887db9dcbf75"
+        },
+        {
+          "path": "263-2022-KKTR.json",
+          "bytes": 11359,
+          "sha256": "58c09f6a706a7caef0efa4561c5aec443e3aec55627b360b01ff476e96d17e29"
+        },
+        {
+          "path": "263-2023-KKOTR.json",
+          "bytes": 50868,
+          "sha256": "8b3832c08fd0ff191eb76420365c7bf488c719d4c6e0bd01eefff5cdb0361c88"
+        },
+        {
+          "path": "263-2023-KKTPA.json",
+          "bytes": 533183,
+          "sha256": "182cf73da5969a56cf9bbc0f0c931862d24fe05abd25d2fb09fa698c067085de"
+        },
+        {
+          "path": "263-2023-KKTR.json",
+          "bytes": 10617,
+          "sha256": "c5e1d2969b68480c8456b793b03df14ee2acd0f86e2fa7f4ae30fc5b30d3040c"
+        },
+        {
+          "path": "263-2024-KKOTR.json",
+          "bytes": 51823,
+          "sha256": "70e99a72b099500184fdbcbc78892d52a4bce7796f4d048ea8e043c975cd27c1"
+        },
+        {
+          "path": "263-2024-KKTPA.json",
+          "bytes": 536644,
+          "sha256": "e388a9ed88934a1bba158d0b92bc30a7a6f170bee63e49461e55ee5631c7d979"
+        },
+        {
+          "path": "263-2024-KKTR.json",
+          "bytes": 9210,
+          "sha256": "34374dd91e7c14124f32e76ac8b48ba710efa33b821965817dc62cfea580e107"
+        },
+        {
+          "path": "263-2025-KKOTR.json",
+          "bytes": 50717,
+          "sha256": "45a48b5d4fb70a5e3811ea1772815d7775e5fb8831176ffda3b3d56d9546fde3"
+        },
+        {
+          "path": "263-2025-KKTPA.json",
+          "bytes": 535041,
+          "sha256": "f9235aab9fb9ed8d5ecfc51e2dd6cd8db925e4e0d119cfce88a545532fe2b7cd"
+        },
+        {
+          "path": "263-2025-KKTR.json",
+          "bytes": 9212,
+          "sha256": "3e551567e6155a97fa603ec6dcd8844ff0d98d2996fbaffc50c23d9d884074d4"
+        },
+        {
+          "path": "297-2021-KKOTR.json",
+          "bytes": 57372,
+          "sha256": "559ab6ec4d609bd1d2f602e3e362339445dac392ffd2ba61a5e82914878eef1e"
+        },
+        {
+          "path": "297-2021-KKTPA.json",
+          "bytes": 646526,
+          "sha256": "d4d889ad49af9b1c1f45f39e8065bd7a2e8d4f670d9ad5fbf3aa7b1114e0b53b"
+        },
+        {
+          "path": "297-2021-KKTR.json",
+          "bytes": 9662,
+          "sha256": "a0e5446acabc3b1916ef6f067a4cc9b5269d1899ba19388321f8ac579f4a7629"
+        },
+        {
+          "path": "297-2022-KKOTR.json",
+          "bytes": 55009,
+          "sha256": "82e74f54c2fa7775d5996f8ed85af3861bde938807b3706e0b281fe295e72286"
+        },
+        {
+          "path": "297-2022-KKTPA.json",
+          "bytes": 668478,
+          "sha256": "3f933dd6f19604a761fc421a75cbe26176a90df38df099d128ea641101ddcd69"
+        },
+        {
+          "path": "297-2022-KKTR.json",
+          "bytes": 9633,
+          "sha256": "c58e90d08a710d642a30761b0455f64129b3ed56f88e7aa754e62760125f909c"
+        },
+        {
+          "path": "297-2023-KKOTR.json",
+          "bytes": 50942,
+          "sha256": "7fa540df8a191756a60419052a1a01173f19ec826940d9a7eb214db6185a9778"
+        },
+        {
+          "path": "297-2023-KKTPA.json",
+          "bytes": 534995,
+          "sha256": "14d22f060d7b4f274281c9eb130eab6ac22780253fe8408cac00eafc97c14a92"
+        },
+        {
+          "path": "297-2023-KKTR.json",
+          "bytes": 9228,
+          "sha256": "ad17e8bbcd8c5804203329ca1a402e997dcc1f2b639aab9b87e53eb7dfd73494"
+        },
+        {
+          "path": "297-2024-KKOTR.json",
+          "bytes": 56079,
+          "sha256": "b793c53c4d486901a9771db7bd001eba98cd8077a9f75a5638c6573d0ed7be87"
+        },
+        {
+          "path": "297-2024-KKTPA.json",
+          "bytes": 541165,
+          "sha256": "74cfa8f6ea4dfb76422f926b308affbfcef7df52c052e2d6bc203abab908bc24"
+        },
+        {
+          "path": "297-2024-KKTR.json",
+          "bytes": 10439,
+          "sha256": "e20862132988278dd0bd3d0860a71d279cce9d493cfcb06b57275c77a574fc21"
+        },
+        {
+          "path": "297-2025-KKOTR.json",
+          "bytes": 51473,
+          "sha256": "b2f52623f29461bb242912f896b7c854a5332b512bed1f736b0a1db5d6679cf1"
+        },
+        {
+          "path": "297-2025-KKTPA.json",
+          "bytes": 536648,
+          "sha256": "70200ed631c03bf86a149b0d9545b12fd75db30971b80308552644d967cbd9d5"
+        },
+        {
+          "path": "297-2025-KKTR.json",
+          "bytes": 9223,
+          "sha256": "70915d8744c64c5e3265ea6abaec7761167cb7e615a276f86bfeb3af08cc4957"
+        },
+        {
+          "path": "402-2021-KKTPA.json",
+          "bytes": 642314,
+          "sha256": "4b180047cced736ed25a44c01671599c2ba72d751620fdec471afbf9a8418544"
+        },
+        {
+          "path": "402-2021-KKOTR.json",
+          "bytes": 56075,
+          "sha256": "65573839f84df66ba1389b9f061d8198d1035e7a5f49711271868f0509244b1e"
+        },
+        {
+          "path": "402-2021-KKTR.json",
+          "bytes": 11765,
+          "sha256": "2b797aab04461c94f8ef587aaf09cad480349c40621d4cc7c5535ebab37ffbc7"
+        },
+        {
+          "path": "402-2022-KKOTR.json",
+          "bytes": 53559,
+          "sha256": "3832d0f660956c4a8fc7f6a4c93e2c324caa6a270c15f3d515fa84192f73e946"
+        },
+        {
+          "path": "402-2022-KKTR.json",
+          "bytes": 10114,
+          "sha256": "e493c5ad164ce4490bd17bb9e8e557287f8ec38fa07fe89cdc5665f516ec498f"
+        },
+        {
+          "path": "402-2022-KKTPA.json",
+          "bytes": 662926,
+          "sha256": "aa3205bbf844193fe7ca3ba1143293a6ebbcc55d26c000ac4510d457ca36fd13"
+        },
+        {
+          "path": "402-2023-KKOTR.json",
+          "bytes": 50877,
+          "sha256": "e5aae822711b2d48052486fb3e5d040fd266109dc0f2dd339a967a35648f7505"
+        },
+        {
+          "path": "402-2023-KKTPA.json",
+          "bytes": 534152,
+          "sha256": "906ebeb61c72a46135dff9a4dd32155a68c32562020e8e005fd3a27fd5f82702"
+        },
+        {
+          "path": "402-2023-KKTR.json",
+          "bytes": 9202,
+          "sha256": "076053feaf8afb8548dcc8a39692eb115eb9bb1bf03a0315f3b930f2127e9dda"
+        },
+        {
+          "path": "402-2024-KKOTR.json",
+          "bytes": 53582,
+          "sha256": "26217bf90f4df7779bb220158f7899269efce97c00131a5c9aaebc98a73ed71a"
+        },
+        {
+          "path": "402-2024-KKTPA.json",
+          "bytes": 539176,
+          "sha256": "9921c58516a35df1b909cc2241614f1f4f955acbb34f325987bdb5f7e2dfbf9b"
+        },
+        {
+          "path": "402-2024-KKTR.json",
+          "bytes": 9647,
+          "sha256": "246b0ceabc20f7c9f280d8bc140a65e2b99e0bd3de48febc05bcae90114bc406"
+        },
+        {
+          "path": "402-2025-KKOTR.json",
+          "bytes": 52061,
+          "sha256": "1aed748025e0ef83fed1ac4cdaf4ac6451b8c3e700e7fd91a836114602fe9795"
+        },
+        {
+          "path": "402-2025-KKTPA.json",
+          "bytes": 534939,
+          "sha256": "e98048c740f7f899a65b9e266961029ef96905897d3c0b85a9f92bff125e0e9e"
+        },
+        {
+          "path": "402-2025-KKTR.json",
+          "bytes": 9572,
+          "sha256": "658b5781ddb177902ccf8b7ddb83595567c6d8a8e9ae69bab66305e6290e5ecb"
+        },
+        {
+          "path": "749-2021-KKOTR.json",
+          "bytes": 56808,
+          "sha256": "53ff91cfc442893260526811dd692b9a5e631f9f8594f35ea862d0be6ece347e"
+        },
+        {
+          "path": "749-2021-KKTPA.json",
+          "bytes": 646031,
+          "sha256": "03608c35fdbe3ed4d7a3f40f37625af972ac6670bbdf48abda5c0a21c789d1f5"
+        },
+        {
+          "path": "749-2021-KKTR.json",
+          "bytes": 11140,
+          "sha256": "bfd22f780ec4e5c966d8aea0059c6e749702d26ee1e153cc68f4aa9f10f8879f"
+        },
+        {
+          "path": "749-2022-KKOTR.json",
+          "bytes": 53547,
+          "sha256": "65efcf164aa7007dee69c9b7b3d8bed5ce991725389cd7b7ef1f4e964c685005"
+        },
+        {
+          "path": "749-2022-KKTPA.json",
+          "bytes": 667339,
+          "sha256": "6992c3b40adff78e45bfec465fd332826ac6ba29a2c9b93b23d0257891603e8e"
+        },
+        {
+          "path": "749-2022-KKTR.json",
+          "bytes": 9511,
+          "sha256": "2fa44b60d9433cc28bfc8fb2a9413861b31409de6ee2a1d95d3789dfda8c7ef3"
+        },
+        {
+          "path": "749-2023-KKOTR.json",
+          "bytes": 50921,
+          "sha256": "84e00520048f60bb87dc926e99136683a432c8e73bf6ef94f30960745341f512"
+        },
+        {
+          "path": "749-2023-KKTPA.json",
+          "bytes": 535010,
+          "sha256": "af540ced76dce777b89a28d79c885081549a13a56ccd18ed818dc8a123107d84"
+        },
+        {
+          "path": "749-2023-KKTR.json",
+          "bytes": 9229,
+          "sha256": "3af3f3ae3c4452cd8e470553baaa27bb99a8e8fbc2d482287e9a015a6ae90a6b"
+        },
+        {
+          "path": "749-2024-KKOTR.json",
+          "bytes": 52692,
+          "sha256": "f9b03f88c74c8ccd7c54614e1632d955d4f67870efcd418617d670047c70721d"
+        },
+        {
+          "path": "749-2024-KKTR.json",
+          "bytes": 9560,
+          "sha256": "263c3d230a920cd7fd5b2607315d84b4e7d296afd5881be3d6c963b3b32a0740"
+        },
+        {
+          "path": "749-2025-KKOTR.json",
+          "bytes": 51304,
+          "sha256": "e5cb905ce86b4ecf1d32fbf697e086bd4b94711c95e88479c07d429f90ca9c14"
+        },
+        {
+          "path": "749-2024-KKTPA.json",
+          "bytes": 537672,
+          "sha256": "8412be2621f9306ad6b1778eaba24c24d95382ff3803db487fddeeac7abbf0f3"
+        },
+        {
+          "path": "749-2025-KKTR.json",
+          "bytes": 9822,
+          "sha256": "ca8e980aab7e6f5930b957bf5f8a95a93942b4a7c14d72cd693cca2bc9178015"
+        },
+        {
+          "path": "925-2021-KKOTR.json",
+          "bytes": 55492,
+          "sha256": "2fadbf595c26adb1accf3fb0f8254ad77eb0b2475e713c8ac8b89ebb73155288"
+        },
+        {
+          "path": "749-2025-KKTPA.json",
+          "bytes": 535354,
+          "sha256": "96ef4ab893daf01b2160cdc5ba117d2ee32aa8e2982fb44b18fd7a4def7052b4"
+        },
+        {
+          "path": "925-2021-KKTPA.json",
+          "bytes": 644676,
+          "sha256": "a687e207e15e7a53e9fc544e6b8f4f772ba6411f7381774e521c7f09aac66c32"
+        },
+        {
+          "path": "925-2021-KKTR.json",
+          "bytes": 12381,
+          "sha256": "d064113de2da8f8fe5b384d7d9edc3f2972fa3808796447855189fe16cbaf0fc"
+        },
+        {
+          "path": "925-2022-KKOTR.json",
+          "bytes": 51934,
+          "sha256": "5a0ecf5b51d49ab49dc18aaf7aa8bbf89eade63c466c6853aea03fe8c9a31dc6"
+        },
+        {
+          "path": "925-2022-KKTPA.json",
+          "bytes": 661730,
+          "sha256": "309d5fcffec93fe34e444ba2a19745926bdf48e7b2a7d47bc28759bdf208f414"
+        },
+        {
+          "path": "925-2022-KKTR.json",
+          "bytes": 10570,
+          "sha256": "856189cc451bb01780b59e436bd56cd41abc275f17e0518b65f9d587020d7529"
+        },
+        {
+          "path": "925-2023-KKOTR.json",
+          "bytes": 50839,
+          "sha256": "11cecce69139e4c19461d7e2568daf053154d7c03b5aa5438349451abfc48787"
+        },
+        {
+          "path": "925-2023-KKTPA.json",
+          "bytes": 532827,
+          "sha256": "070c773d3b68c34a995448b334bb90b32537b4d07f9f11e1d436a4d8f1bc4ba0"
+        },
+        {
+          "path": "925-2023-KKTR.json",
+          "bytes": 10613,
+          "sha256": "8a3fdadb156ee9b46fa9ecd8c4f03660808aec612cd1221184f163923fb300db"
+        },
+        {
+          "path": "925-2024-KKOTR.json",
+          "bytes": 51751,
+          "sha256": "1eeb41a61e583750136dcff7deed4b56d9f52921379714dd5f2683ec6b91d723"
+        },
+        {
+          "path": "925-2024-KKTPA.json",
+          "bytes": 537411,
+          "sha256": "013db7646c726ff277160f7d607feb271d73cafb2faac55fb3bfce2d0ecb56fa"
+        },
+        {
+          "path": "925-2024-KKTR.json",
+          "bytes": 9200,
+          "sha256": "f1bc2c4d5e6d2649d47c58cd990f30d48c3316684454e27cbb80140dd6c80b08"
+        },
+        {
+          "path": "925-2025-KKOTR.json",
+          "bytes": 50816,
+          "sha256": "7ed480de7de7960a62ef82a2eccd6460d4aade7a0f7283b23e4566f61984d492"
+        },
+        {
+          "path": "925-2025-KKTPA.json",
+          "bytes": 534773,
+          "sha256": "11eb37896c36cf4fd730d08de112c28d84731ecc263ee9f05738c96247d1bb67"
+        },
+        {
+          "path": "925-2025-KKTR.json",
+          "bytes": 9207,
+          "sha256": "8dfa139e18691112dbf513df9c8fefd14b896f7053df031db9da6af1a2cfcaf9"
+        },
+        {
+          "path": "errors.json",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 52508,
+          "sha256": "08ea0c0b5cd82ff60929db3e0067454dea552f0ddc717f4dc739166b69afc68d"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

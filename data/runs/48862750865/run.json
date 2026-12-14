@@ -1,0 +1,25 @@
+{
+  "run_id": 48862750865,
+  "workflow": "Capital structural decomposition",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "39f56f867e6d136bea59e95578eafdc157845271",
+  "conclusion": "success",
+  "created_at": "2026-12-11T19:52:14Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48862750865",
+  "artifacts": [
+    {
+      "id": 16563940892,
+      "name": "capital-decomposition",
+      "expired": false,
+      "zip_sha256": "e352210dee6b9279ed3ed09b03066b0ad6ccf7d42a878a7e36783caf42c6527b",
+      "files": [
+        {
+          "path": "decomposition.json",
+          "bytes": 10790,
+          "sha256": "90014d67e9c7aedbd9714ce7d67d231033e151814d3cfaffb1f549099e5fd726"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

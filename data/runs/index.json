@@ -1,0 +1,286 @@
+{
+  "48489461670": {
+    "run_id": 48489461670,
+    "status": "not_found_in_repository"
+  },
+  "48557270198": {
+    "run_id": 48557270198,
+    "workflow": "Household data",
+    "status": "archived"
+  },
+  "48581381721": {
+    "run_id": 48581381721,
+    "workflow": "Municipal finance taxonomy",
+    "status": "archived"
+  },
+  "48581548236": {
+    "run_id": 48581548236,
+    "workflow": "Municipal finance dimensions",
+    "status": "archived"
+  },
+  "48582030151": {
+    "run_id": 48582030151,
+    "workflow": "Validate research archive",
+    "status": "archived"
+  },
+  "48582030173": {
+    "run_id": 48582030173,
+    "workflow": "Agora accounting tests",
+    "status": "no_artifacts"
+  },
+  "48582030175": {
+    "run_id": 48582030175,
+    "workflow": "Municipal historical replay",
+    "status": "archived"
+  },
+  "48582030181": {
+    "run_id": 48582030181,
+    "workflow": "Municipal accounts catalogue",
+    "status": "archived"
+  },
+  "48584274966": {
+    "run_id": 48584274966,
+    "workflow": "Municipal accounts 2021–2025",
+    "status": "archived"
+  },
+  "48585262074": {
+    "run_id": 48585262074,
+    "workflow": "Municipal accounts audit",
+    "status": "archived"
+  },
+  "48588932659": {
+    "run_id": 48588932659,
+    "workflow": "Complete municipal accounts",
+    "status": "archived"
+  },
+  "48591237846": {
+    "run_id": 48591237846,
+    "workflow": "Municipal taxonomy mapping",
+    "status": "archived"
+  },
+  "48591395872": {
+    "run_id": 48591395872,
+    "workflow": "Municipal financial indicators",
+    "status": "archived"
+  },
+  "48596388818": {
+    "run_id": 48596388818,
+    "workflow": "Municipal cash flow comparison",
+    "status": "archived"
+  },
+  "48597018328": {
+    "run_id": 48597018328,
+    "workflow": "Municipal finance and population",
+    "status": "archived"
+  },
+  "48599377095": {
+    "run_id": 48599377095,
+    "workflow": "Household observed indicators",
+    "status": "archived"
+  },
+  "48601418088": {
+    "run_id": 48601418088,
+    "workflow": "Regional structure and household join",
+    "status": "archived"
+  },
+  "48617998964": {
+    "run_id": 48617998964,
+    "workflow": "Historical regional comparison",
+    "status": "archived"
+  },
+  "48641146833": {
+    "run_id": 48641146833,
+    "workflow": "P1 income source audit",
+    "status": "archived"
+  },
+  "48643807378": {
+    "run_id": 48643807378,
+    "workflow": "P1 income decomposition",
+    "status": "archived"
+  },
+  "48647181081": {
+    "run_id": 48647181081,
+    "workflow": "P1 age and commuting context",
+    "status": "archived"
+  },
+  "48648932375": {
+    "run_id": 48648932375,
+    "workflow": "P1 municipal comparison",
+    "status": "archived"
+  },
+  "48722109595": {
+    "run_id": 48722109595,
+    "workflow": "A5 fiscal structure",
+    "status": "archived"
+  },
+  "48737999094": {
+    "run_id": 48737999094,
+    "workflow": "National accounts data",
+    "status": "archived"
+  },
+  "48738390716": {
+    "run_id": 48738390716,
+    "workflow": "Complete national accounts",
+    "status": "archived"
+  },
+  "48740285468": {
+    "run_id": 48740285468,
+    "workflow": "National income replay",
+    "status": "archived"
+  },
+  "48742040083": {
+    "run_id": 48742040083,
+    "workflow": "National capital structure",
+    "status": "archived"
+  },
+  "48820289456": {
+    "run_id": 48820289456,
+    "workflow": "Agora accounting tests",
+    "status": "no_artifacts"
+  },
+  "48820289618": {
+    "run_id": 48820289618,
+    "workflow": "Municipal historical replay",
+    "status": "archived"
+  },
+  "48820289665": {
+    "run_id": 48820289665,
+    "workflow": "Validate research archive",
+    "status": "archived"
+  },
+  "48820289885": {
+    "run_id": 48820289885,
+    "workflow": "Input-output metadata probe",
+    "status": "archived"
+  },
+  "48844536808": {
+    "run_id": 48844536808,
+    "workflow": "National FDI totals",
+    "status": "archived"
+  },
+  "48857832954": {
+    "run_id": 48857832954,
+    "workflow": "Real capital replay",
+    "status": "archived"
+  },
+  "48859799561": {
+    "run_id": 48859799561,
+    "workflow": "Industry capital replay",
+    "status": "archived"
+  },
+  "48860362121": {
+    "run_id": 48860362121,
+    "workflow": "Industry coverage review",
+    "status": "no_artifacts"
+  },
+  "48862583556": {
+    "run_id": 48862583556,
+    "workflow": "Archive capital research",
+    "status": "no_artifacts"
+  },
+  "48862750865": {
+    "run_id": 48862750865,
+    "workflow": "Capital structural decomposition",
+    "status": "archived"
+  },
+  "48863289201": {
+    "run_id": 48863289201,
+    "workflow": "Real capital decomposition",
+    "status": "archived"
+  },
+  "48882781638": {
+    "run_id": 48882781638,
+    "workflow": "Energy trade replay",
+    "status": "archived"
+  },
+  "48882935886": {
+    "run_id": 48882935886,
+    "workflow": "Energy trade replay",
+    "status": "no_artifacts"
+  },
+  "48883580750": {
+    "run_id": 48883580750,
+    "workflow": "Energy trade replay",
+    "status": "archived"
+  },
+  "48887277935": {
+    "run_id": 48887277935,
+    "workflow": "Archive capital research",
+    "status": "no_artifacts"
+  },
+  "48888049278": {
+    "run_id": 48888049278,
+    "workflow": "Gross primary income replay",
+    "status": "archived"
+  },
+  "48888324561": {
+    "run_id": 48888324561,
+    "workflow": "Group debt replay",
+    "status": "archived"
+  },
+  "48889887297": {
+    "run_id": 48889887297,
+    "workflow": "External debt sector replay",
+    "status": "archived"
+  },
+  "48890676186": {
+    "run_id": 48890676186,
+    "workflow": "External balance sheet replay",
+    "status": "archived"
+  },
+  "48935602453": {
+    "run_id": 48935602453,
+    "workflow": "External position reconciliation",
+    "status": "archived"
+  },
+  "48935972116": {
+    "run_id": 48935972116,
+    "workflow": "Balance of payments crosscheck",
+    "status": "archived"
+  },
+  "48936691734": {
+    "run_id": 48936691734,
+    "workflow": "Domestic saving replay",
+    "status": "archived"
+  },
+  "48938246509": {
+    "run_id": 48938246509,
+    "workflow": "Household finance replay",
+    "status": "archived"
+  },
+  "48940936763": {
+    "run_id": 48940936763,
+    "workflow": "Fund allocation replay",
+    "status": "archived"
+  },
+  "48943309890": {
+    "run_id": 48943309890,
+    "workflow": "Corporate finance replay",
+    "status": "archived"
+  },
+  "48945200781": {
+    "run_id": 48945200781,
+    "workflow": "Intercompany finance replay",
+    "status": "archived"
+  },
+  "48951645928": {
+    "run_id": 48951645928,
+    "workflow": "Archive capital research",
+    "status": "no_artifacts"
+  },
+  "48951775433": {
+    "run_id": 48951775433,
+    "workflow": "Archive capital research",
+    "status": "no_artifacts"
+  },
+  "48954110226": {
+    "run_id": 48954110226,
+    "workflow": "Archive capital research",
+    "status": "no_artifacts"
+  },
+  "48996845026": {
+    "run_id": 48996845026,
+    "workflow": "Kela municipal benefits 2025",
+    "status": "no_artifacts"
+  }
+}

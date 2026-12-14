@@ -1,0 +1,45 @@
+{
+  "run_id": 48889887297,
+  "workflow": "External debt sector replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "c65b403b1f88f78124517b4a37330e858f4174e5",
+  "conclusion": "success",
+  "created_at": "2026-12-11T22:32:12Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48889887297",
+  "artifacts": [
+    {
+      "id": 16575778608,
+      "name": "sector-debt",
+      "expired": false,
+      "zip_sha256": "63d1a379c87345d16b909f3c0f5b856d109f9c16550f00fc9ce47a6970ef925d",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 138041,
+          "sha256": "960d440affd5bdd11b429bdbc186c3af0290b68647ee318d146f0f48c876582f"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 343,
+          "sha256": "830b1e7ccf39e1943435dbe4e1bff6ca6e422e4f833ccb3c858ffbdd64384ba5"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 3106,
+          "sha256": "a9bdaee7a9cfc23f9ed2e611e0d955dec66e6b00e68c718fd3a140d11bd80268"
+        },
+        {
+          "path": "query.json",
+          "bytes": 857,
+          "sha256": "ac41964402b171de2d23de75268c08c847d35c33e981a27b384fdb777c02b10d"
+        },
+        {
+          "path": "source.json",
+          "bytes": 9804,
+          "sha256": "68f164c09c8c2c449e732de5022c12776ef1d12de515668da9482b2d583c8dab"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

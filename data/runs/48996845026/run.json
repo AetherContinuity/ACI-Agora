@@ -1,0 +1,11 @@
+{
+  "run_id": 48996845026,
+  "workflow": "Kela municipal benefits 2025",
+  "head_branch": "main",
+  "head_sha": "5adb1ea7060774cc3cb82a6b39b0842a7f47a955",
+  "conclusion": "failure",
+  "created_at": "2026-12-12T16:19:54Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48996845026",
+  "artifacts": [],
+  "status": "no_artifacts"
+}

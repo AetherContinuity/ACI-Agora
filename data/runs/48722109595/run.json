@@ -1,0 +1,35 @@
+{
+  "run_id": 48722109595,
+  "workflow": "A5 fiscal structure",
+  "head_branch": "main",
+  "head_sha": "64504257a8b45eaf429fbcabb3bc6fc743640456",
+  "conclusion": "success",
+  "created_at": "2026-12-11T05:37:52Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48722109595",
+  "artifacts": [
+    {
+      "id": 16489924078,
+      "name": "a5-fiscal-structure",
+      "expired": false,
+      "zip_sha256": "6e7d75e11816d3e0706f29341065ccc32849e2d28d6dcb6da7d5f7e3fb02ab74",
+      "files": [
+        {
+          "path": "annual.csv",
+          "bytes": 3872,
+          "sha256": "7e9ea5083110acbba410f8ce23876387dfd553a963980377b640622585073b4e"
+        },
+        {
+          "path": "changes.csv",
+          "bytes": 1628,
+          "sha256": "d54cba6ee374b448e68789f6b4361e2f79c80b17bf70cb067afd032905708846"
+        },
+        {
+          "path": "definitions.json",
+          "bytes": 11614,
+          "sha256": "e46d393879690e6e54e43265b33a4c8d9cd536daddd7998454ce69eacc65de03"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

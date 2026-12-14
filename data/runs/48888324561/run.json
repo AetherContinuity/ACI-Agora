@@ -1,0 +1,45 @@
+{
+  "run_id": 48888324561,
+  "workflow": "Group debt replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "e68c9aa134cc877e135ad4687c2030bf488d1dd0",
+  "conclusion": "success",
+  "created_at": "2026-12-11T22:22:18Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48888324561",
+  "artifacts": [
+    {
+      "id": 16574893431,
+      "name": "group-debt",
+      "expired": false,
+      "zip_sha256": "fcd1e89600d42734171807d92fb97f59893343b985a5923ff91443cd44d9cc30",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 58217,
+          "sha256": "f4fb323e3fc25f803a66ed6a2fa0fbb1f0b9f080747c3c78649e69bea63d7dab"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 343,
+          "sha256": "fa5fd8af5e556b93dfd0ef43c4ca0a5969c4a61f787c4b1950400970f61bd87a"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 3106,
+          "sha256": "a9bdaee7a9cfc23f9ed2e611e0d955dec66e6b00e68c718fd3a140d11bd80268"
+        },
+        {
+          "path": "query.json",
+          "bytes": 834,
+          "sha256": "f216ccfcd476ab562f79c10720361376840cd4c4750a822e2925eb073762efa5"
+        },
+        {
+          "path": "source.json",
+          "bytes": 6772,
+          "sha256": "649a17127829d2f5af50aebce38ca0e409864ed61e6dbb8060353da3a4ea7f68"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

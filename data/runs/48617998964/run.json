@@ -1,0 +1,25 @@
+{
+  "run_id": 48617998964,
+  "workflow": "Historical regional comparison",
+  "head_branch": "main",
+  "head_sha": "3c864708aaea211c90e2533b8c0791be0b6247f7",
+  "conclusion": "success",
+  "created_at": "2026-12-10T18:35:33Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48617998964",
+  "artifacts": [
+    {
+      "id": 16440025330,
+      "name": "historical-comparison",
+      "expired": false,
+      "zip_sha256": "d4cf24be634b7e5a597e0ab76c55028d72957b5633821d0a90b018b8914902a8",
+      "files": [
+        {
+          "path": "historical-comparison.csv",
+          "bytes": 10226,
+          "sha256": "99774192e485bba2863daf821ea863ea9d531b70b6657c8cfb6c80f160a1edf8"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,55 @@
+{
+  "run_id": 48883580750,
+  "workflow": "Energy trade replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "67b8395db11c13fb1eb616ee89f80184737da65c",
+  "conclusion": "success",
+  "created_at": "2026-12-11T21:52:45Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48883580750",
+  "artifacts": [
+    {
+      "id": 16572268622,
+      "name": "energy-trade-replay",
+      "expired": false,
+      "zip_sha256": "50bf5d3a1e54d2d82b582a6b902f446d2a2d818712715ac12acdd3f4a05228c0",
+      "files": [
+        {
+          "path": "13gn-metadata.json",
+          "bytes": 5023,
+          "sha256": "8b275bd1ec085d9dcdcffcbac060f8925ff3b9384a0037acee45aeff7c6afc28"
+        },
+        {
+          "path": "13gn-query.json",
+          "bytes": 938,
+          "sha256": "059841de0e7b3e66081f2888da6a9cb3f85501138808bb356bfdadcbb7e26d58"
+        },
+        {
+          "path": "13gn.json",
+          "bytes": 9110,
+          "sha256": "a590cafecc60284c47c4382363a2ca7222adf1f7277744a559e2c33081d9be94"
+        },
+        {
+          "path": "13j9-metadata.json",
+          "bytes": 4899,
+          "sha256": "bc52263ecb7dc825e2a4e5e3056f386442958abf08a85b9c5aef73f775644dd7"
+        },
+        {
+          "path": "13j9-query.json",
+          "bytes": 935,
+          "sha256": "0cc54d3522db9bd0ed97e4e92d3411181619fd4674f2346a1f072e0131a0bc80"
+        },
+        {
+          "path": "13j9.json",
+          "bytes": 8226,
+          "sha256": "339d6247c8983da51656af14d7c99ef3f05056446063b6a240cc0eabd800cb07"
+        },
+        {
+          "path": "annual.json",
+          "bytes": 10923,
+          "sha256": "9b34c51a7f6c7115821244fda3493716d51cc9b3eade9800761242e3933b812d"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

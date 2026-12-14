@@ -1,0 +1,35 @@
+{
+  "run_id": 48582030181,
+  "workflow": "Municipal accounts catalogue",
+  "head_branch": "main",
+  "head_sha": "3b655fb53c9380e922cfabe7fa3534bf91ef3899",
+  "conclusion": "success",
+  "created_at": "2026-12-10T15:34:26Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48582030181",
+  "artifacts": [
+    {
+      "id": 16422846077,
+      "name": "municipal-collection",
+      "expired": false,
+      "zip_sha256": "031b58e8087e3d56da1c3914242b844c35ba553e5399f407274a02a05806573e",
+      "files": [
+        {
+          "path": "collection.json",
+          "bytes": 10610909,
+          "sha256": "a77c7c52126e6bc6d6617cc39b0117419786dc547a17a490bba95d5dc9841ca7"
+        },
+        {
+          "path": "collection.sha256",
+          "bytes": 65,
+          "sha256": "560c424317bc35de86e92b534fdce9876a3eb85abbbd30a2e056f470ed31c813"
+        },
+        {
+          "path": "headers.txt",
+          "bytes": 169,
+          "sha256": "359e7c756135c6a3fe6a579de15d21698159c81d205621a6d13a67b6761891a9"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

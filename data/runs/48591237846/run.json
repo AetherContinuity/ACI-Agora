@@ -1,0 +1,30 @@
+{
+  "run_id": 48591237846,
+  "workflow": "Municipal taxonomy mapping",
+  "head_branch": "main",
+  "head_sha": "a8ed47a7f80b17ca237e1563df16cdf0b724ac5b",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:19:17Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48591237846",
+  "artifacts": [
+    {
+      "id": 16425133195,
+      "name": "municipal-mapped",
+      "expired": false,
+      "zip_sha256": "d9cbba74359941035ca6511c7254ce8644db5649704c176186552769d385e1b4",
+      "files": [
+        {
+          "path": "accounts.csv",
+          "bytes": 6617087,
+          "sha256": "193b9964a4f558d35fef619b928275d9e0f93d285e108cd921c77133217dc91e"
+        },
+        {
+          "path": "summary.json",
+          "bytes": 150,
+          "sha256": "6f4fdb0c2ca086f14c46ede8c0c194b2cbdff9e2b957e02fe218f2673b7e4b56"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

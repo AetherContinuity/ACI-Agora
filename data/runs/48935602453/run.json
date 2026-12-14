@@ -1,0 +1,50 @@
+{
+  "run_id": 48935602453,
+  "workflow": "External position reconciliation",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "77afee85138f3f7758d53ee50b0c6fa16b3eae1f",
+  "conclusion": "success",
+  "created_at": "2026-12-12T05:19:47Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48935602453",
+  "artifacts": [
+    {
+      "id": 16599898292,
+      "name": "external-reconciliation",
+      "expired": false,
+      "zip_sha256": "253a1736cc2a675ab4f636cd048401dca17bd7e205fc858a579ce3e0ed523c46",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 5165567,
+          "sha256": "dc1d635189e74be2d392b306bb5c6e076d7e4fafa116b1a050bfa6689b7d77d1"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 436,
+          "sha256": "152de4e790d0ba16242c635d98f8f9961424ca1dd636edbe1369408de217f56c"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 4523,
+          "sha256": "0918c0ce3bc5ea917f4349d4c53e9ffb09988bb4d936ca8720168f22a76455b6"
+        },
+        {
+          "path": "query.json",
+          "bytes": 1416,
+          "sha256": "db02db55045a2b68be28e5d32721565ce08e2890584e5508aca99c1e075fbe6b"
+        },
+        {
+          "path": "reconciliation.json",
+          "bytes": 582419,
+          "sha256": "f1f4d0c5dbf7a0fe18b7b903d8a5fa428ca4e0fd85afbda702e019a9f5103cf6"
+        },
+        {
+          "path": "source.json",
+          "bytes": 381331,
+          "sha256": "73d7ced7b8e059da3182796073d04dece46bc2d0e56775189932eab6a7b1f0a0"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

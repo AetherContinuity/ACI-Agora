@@ -1,0 +1,25 @@
+{
+  "run_id": 48596388818,
+  "workflow": "Municipal cash flow comparison",
+  "head_branch": "main",
+  "head_sha": "a09ab34b8569b87bd92a12db74b90cf4b8334ba5",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:43:53Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48596388818",
+  "artifacts": [
+    {
+      "id": 16428652592,
+      "name": "municipal-cashflow-comparison",
+      "expired": false,
+      "zip_sha256": "401c5680e12a7d98679ac452c6ebb9665ef4c960aeca8340646dd38a1b65e721",
+      "files": [
+        {
+          "path": "cashflow.csv",
+          "bytes": 4837,
+          "sha256": "ac8000079ba1061fec3ab3111b41fb5c0bcfb160dde60a2ffad17eeda55dbfd7"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

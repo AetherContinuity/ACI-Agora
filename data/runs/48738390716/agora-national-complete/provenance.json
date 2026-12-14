@@ -1,0 +1,8 @@
+{
+  "retrieved_utc": "2026-12-11T07:40:02.133764+00:00",
+  "source": "StatFin/ntp via existing ACI proxy",
+  "errors": {
+    "15ac": "AssertionError()",
+    "15aj": "<HTTPError 403: 'Forbidden'>"
+  }
+}

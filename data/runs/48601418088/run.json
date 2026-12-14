@@ -1,0 +1,35 @@
+{
+  "run_id": 48601418088,
+  "workflow": "Regional structure and household join",
+  "head_branch": "main",
+  "head_sha": "01ce46d3a55400d188867c748907c211c684e7ea",
+  "conclusion": "success",
+  "created_at": "2026-12-10T17:12:05Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48601418088",
+  "artifacts": [
+    {
+      "id": 16430233198,
+      "name": "regional-observed",
+      "expired": false,
+      "zip_sha256": "fd67ae0641b9ee6e64148e3709b208ae1f628b930a113c4ccb05462e7d07aca4",
+      "files": [
+        {
+          "path": "employer-structure.csv",
+          "bytes": 23162,
+          "sha256": "81774b781fe188189a6743f8197344d72c2f19a72a06b8ad3c77bfda756a867e"
+        },
+        {
+          "path": "jobs-structure.csv",
+          "bytes": 176335,
+          "sha256": "c83ef45f197c9ea4c8cf8d49488340853e3fb39eccc94ac6b363b7d5e17db082"
+        },
+        {
+          "path": "observed.csv",
+          "bytes": 53464,
+          "sha256": "42cf66da59aefce584529579d93709d5b634f784ae481ef636dc783a864552c7"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

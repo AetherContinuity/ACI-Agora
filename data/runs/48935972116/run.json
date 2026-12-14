@@ -1,0 +1,70 @@
+{
+  "run_id": 48935972116,
+  "workflow": "Balance of payments crosscheck",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "9ee9bcd6b1c391d7139bfafcac2dcace1cdb6140",
+  "conclusion": "success",
+  "created_at": "2026-12-12T05:23:48Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48935972116",
+  "artifacts": [
+    {
+      "id": 16600071999,
+      "name": "bop-crosscheck",
+      "expired": false,
+      "zip_sha256": "bef6af2f57f22cafaba2166ae5a10a1841540b1eabb70b2f437a52fab3486061",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 5165567,
+          "sha256": "dc1d635189e74be2d392b306bb5c6e076d7e4fafa116b1a050bfa6689b7d77d1"
+        },
+        {
+          "path": "current-metadata.json",
+          "bytes": 3562,
+          "sha256": "9f575777c11b5f00aa5919a8d05f838bcd194e47fa5bcd72970833e8b614e203"
+        },
+        {
+          "path": "crosscheck.json",
+          "bytes": 1742,
+          "sha256": "35e01ff559426ad89357a53147a71595235cb0e6a1b08a3c58876e251c516463"
+        },
+        {
+          "path": "current-query.json",
+          "bytes": 1178,
+          "sha256": "a029d73c6c362d90ba8a84f1c92acb5f139a4613bbf41a5254cf3683f1dd3957"
+        },
+        {
+          "path": "current-source.json",
+          "bytes": 5637,
+          "sha256": "22428a805c35681a4ac7a7541d6b54c927c74fe5ba317bb376ba06a55bb4d891"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 892,
+          "sha256": "9f747fd87f2d9105225e5ce78ddd01e7111fd91c0cdf4bcda50341838f376f60"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 4523,
+          "sha256": "0918c0ce3bc5ea917f4349d4c53e9ffb09988bb4d936ca8720168f22a76455b6"
+        },
+        {
+          "path": "query.json",
+          "bytes": 1416,
+          "sha256": "db02db55045a2b68be28e5d32721565ce08e2890584e5508aca99c1e075fbe6b"
+        },
+        {
+          "path": "reconciliation.json",
+          "bytes": 582419,
+          "sha256": "f1f4d0c5dbf7a0fe18b7b903d8a5fa428ca4e0fd85afbda702e019a9f5103cf6"
+        },
+        {
+          "path": "source.json",
+          "bytes": 381331,
+          "sha256": "73d7ced7b8e059da3182796073d04dece46bc2d0e56775189932eab6a7b1f0a0"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

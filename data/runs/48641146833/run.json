@@ -1,0 +1,25 @@
+{
+  "run_id": 48641146833,
+  "workflow": "P1 income source audit",
+  "head_branch": "main",
+  "head_sha": "1eb86c4cee80452f79ce85b461d5b9e4fdfdff19",
+  "conclusion": "success",
+  "created_at": "2026-12-10T20:32:30Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48641146833",
+  "artifacts": [
+    {
+      "id": 16451609053,
+      "name": "p1-source-audit",
+      "expired": false,
+      "zip_sha256": "cfb07bf3c78a7d43d97a3f075521fafc5cbd1545c7b9d291f4543b20e8ed701f",
+      "files": [
+        {
+          "path": "balance-audit.csv",
+          "bytes": 10605,
+          "sha256": "f987c9237f63238f9293b0ff9a0121acaf2ebdf4a3ed9c4d6129856aa1d45047"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

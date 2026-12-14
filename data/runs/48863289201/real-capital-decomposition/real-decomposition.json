@@ -1,0 +1,38 @@
+[
+  {
+    "start": 2008,
+    "end": 2024,
+    "synthetic_start": 0.2484266856826425,
+    "synthetic_end": 0.20205057637506063,
+    "structure": -0.012368495444675897,
+    "within": -0.03130502446371026,
+    "interaction": -0.002702589399195707,
+    "official_start": 0.24908979864310166,
+    "official_end": 0.20236761826708555,
+    "official_change_gap": -0.00034607106843423385
+  },
+  {
+    "start": 2008,
+    "end": 2015,
+    "synthetic_start": 0.2484266856826425,
+    "synthetic_end": 0.20695933673170447,
+    "structure": -0.018424123369950314,
+    "within": -0.02385456806973777,
+    "interaction": 0.0008113424887500281,
+    "official_start": 0.24908979864310166,
+    "official_end": 0.20742954239175015,
+    "official_change_gap": -0.00019290730041346404
+  },
+  {
+    "start": 2015,
+    "end": 2024,
+    "synthetic_start": 0.20695933673170447,
+    "synthetic_end": 0.20205057637506063,
+    "structure": 0.005047203895131937,
+    "within": -0.007633454820031232,
+    "interaction": -0.0023225094317445125,
+    "official_start": 0.20742954239175015,
+    "official_end": 0.20236761826708555,
+    "official_change_gap": -0.0001531637680207698
+  }
+]

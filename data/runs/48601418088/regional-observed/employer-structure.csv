@@ -1,0 +1,577 @@
+area,year,code,label,jobs,total_jobs,balance_residual
+KU140,2009,1,Yksityinen sektori,5244,8992,0
+KU140,2009,2,Valtio,227,8992,0
+KU140,2009,3,Paikallishallinto,2334,8992,0
+KU140,2009,7,Valtioenemmistöinen Oy,169,8992,0
+KU140,2009,8,Yrittäjät,1018,8992,0
+KU140,2009,9,Tuntematon,0,8992,0
+KU140,2010,1,Yksityinen sektori,5544,9374,0
+KU140,2010,2,Valtio,221,9374,0
+KU140,2010,3,Paikallishallinto,2419,9374,0
+KU140,2010,7,Valtioenemmistöinen Oy,161,9374,0
+KU140,2010,8,Yrittäjät,1028,9374,0
+KU140,2010,9,Tuntematon,1,9374,0
+KU140,2011,1,Yksityinen sektori,5825,9610,0
+KU140,2011,2,Valtio,217,9610,0
+KU140,2011,3,Paikallishallinto,2363,9610,0
+KU140,2011,7,Valtioenemmistöinen Oy,163,9610,0
+KU140,2011,8,Yrittäjät,1042,9610,0
+KU140,2011,9,Tuntematon,0,9610,0
+KU140,2012,1,Yksityinen sektori,5602,9490,0
+KU140,2012,2,Valtio,241,9490,0
+KU140,2012,3,Paikallishallinto,2452,9490,0
+KU140,2012,7,Valtioenemmistöinen Oy,160,9490,0
+KU140,2012,8,Yrittäjät,1034,9490,0
+KU140,2012,9,Tuntematon,1,9490,0
+KU140,2013,1,Yksityinen sektori,5467,9258,0
+KU140,2013,2,Valtio,252,9258,0
+KU140,2013,3,Paikallishallinto,2340,9258,0
+KU140,2013,7,Valtioenemmistöinen Oy,148,9258,0
+KU140,2013,8,Yrittäjät,1051,9258,0
+KU140,2013,9,Tuntematon,0,9258,0
+KU140,2014,1,Yksityinen sektori,5341,9019,0
+KU140,2014,2,Valtio,255,9019,0
+KU140,2014,3,Paikallishallinto,2322,9019,0
+KU140,2014,7,Valtioenemmistöinen Oy,131,9019,0
+KU140,2014,8,Yrittäjät,968,9019,0
+KU140,2014,9,Tuntematon,2,9019,0
+KU140,2015,1,Yksityinen sektori,5251,8839,0
+KU140,2015,2,Valtio,256,8839,0
+KU140,2015,3,Paikallishallinto,2261,8839,0
+KU140,2015,7,Valtioenemmistöinen Oy,119,8839,0
+KU140,2015,8,Yrittäjät,948,8839,0
+KU140,2015,9,Tuntematon,4,8839,0
+KU140,2016,1,Yksityinen sektori,5364,8947,0
+KU140,2016,2,Valtio,255,8947,0
+KU140,2016,3,Paikallishallinto,2265,8947,0
+KU140,2016,7,Valtioenemmistöinen Oy,96,8947,0
+KU140,2016,8,Yrittäjät,961,8947,0
+KU140,2016,9,Tuntematon,6,8947,0
+KU140,2017,1,Yksityinen sektori,5663,9204,0
+KU140,2017,2,Valtio,224,9204,0
+KU140,2017,3,Paikallishallinto,2267,9204,0
+KU140,2017,7,Valtioenemmistöinen Oy,97,9204,0
+KU140,2017,8,Yrittäjät,943,9204,0
+KU140,2017,9,Tuntematon,10,9204,0
+KU140,2018,1,Yksityinen sektori,5670,9159,0
+KU140,2018,2,Valtio,218,9159,0
+KU140,2018,3,Paikallishallinto,2229,9159,0
+KU140,2018,7,Valtioenemmistöinen Oy,102,9159,0
+KU140,2018,8,Yrittäjät,931,9159,0
+KU140,2018,9,Tuntematon,9,9159,0
+KU140,2019,1,Yksityinen sektori,5610,9154,0
+KU140,2019,2,Valtio,211,9154,0
+KU140,2019,3,Paikallishallinto,2283,9154,0
+KU140,2019,7,Valtioenemmistöinen Oy,111,9154,0
+KU140,2019,8,Yrittäjät,926,9154,0
+KU140,2019,9,Tuntematon,13,9154,0
+KU140,2020,1,Yksityinen sektori,5182,8602,0
+KU140,2020,2,Valtio,217,8602,0
+KU140,2020,3,Paikallishallinto,2234,8602,0
+KU140,2020,7,Valtioenemmistöinen Oy,98,8602,0
+KU140,2020,8,Yrittäjät,865,8602,0
+KU140,2020,9,Tuntematon,6,8602,0
+KU140,2021,1,Yksityinen sektori,5704,9048,0
+KU140,2021,2,Valtio,203,9048,0
+KU140,2021,3,Paikallishallinto,2179,9048,0
+KU140,2021,7,Valtioenemmistöinen Oy,90,9048,0
+KU140,2021,8,Yrittäjät,868,9048,0
+KU140,2021,9,Tuntematon,4,9048,0
+KU140,2022,1,Yksityinen sektori,5597,8931,0
+KU140,2022,2,Valtio,198,8931,0
+KU140,2022,3,Paikallishallinto,2191,8931,0
+KU140,2022,7,Valtioenemmistöinen Oy,117,8931,0
+KU140,2022,8,Yrittäjät,824,8931,0
+KU140,2022,9,Tuntematon,4,8931,0
+KU140,2023,1,Yksityinen sektori,5394,8667,0
+KU140,2023,2,Valtio,207,8667,0
+KU140,2023,3,Paikallishallinto,2133,8667,0
+KU140,2023,7,Valtioenemmistöinen Oy,109,8667,0
+KU140,2023,8,Yrittäjät,812,8667,0
+KU140,2023,9,Tuntematon,12,8667,0
+KU140,2024,1,Yksityinen sektori,5154,8540,0
+KU140,2024,2,Valtio,206,8540,0
+KU140,2024,3,Paikallishallinto,2268,8540,0
+KU140,2024,7,Valtioenemmistöinen Oy,100,8540,0
+KU140,2024,8,Yrittäjät,803,8540,0
+KU140,2024,9,Tuntematon,9,8540,0
+KU263,2009,1,Yksityinen sektori,1176,2915,0
+KU263,2009,2,Valtio,14,2915,0
+KU263,2009,3,Paikallishallinto,834,2915,0
+KU263,2009,7,Valtioenemmistöinen Oy,42,2915,0
+KU263,2009,8,Yrittäjät,849,2915,0
+KU263,2009,9,Tuntematon,0,2915,0
+KU263,2010,1,Yksityinen sektori,1212,2929,0
+KU263,2010,2,Valtio,15,2929,0
+KU263,2010,3,Paikallishallinto,828,2929,0
+KU263,2010,7,Valtioenemmistöinen Oy,42,2929,0
+KU263,2010,8,Yrittäjät,831,2929,0
+KU263,2010,9,Tuntematon,1,2929,0
+KU263,2011,1,Yksityinen sektori,1135,2864,0
+KU263,2011,2,Valtio,14,2864,0
+KU263,2011,3,Paikallishallinto,856,2864,0
+KU263,2011,7,Valtioenemmistöinen Oy,31,2864,0
+KU263,2011,8,Yrittäjät,828,2864,0
+KU263,2011,9,Tuntematon,0,2864,0
+KU263,2012,1,Yksityinen sektori,1155,2862,0
+KU263,2012,2,Valtio,17,2862,0
+KU263,2012,3,Paikallishallinto,850,2862,0
+KU263,2012,7,Valtioenemmistöinen Oy,33,2862,0
+KU263,2012,8,Yrittäjät,807,2862,0
+KU263,2012,9,Tuntematon,0,2862,0
+KU263,2013,1,Yksityinen sektori,1109,2765,0
+KU263,2013,2,Valtio,17,2765,0
+KU263,2013,3,Paikallishallinto,819,2765,0
+KU263,2013,7,Valtioenemmistöinen Oy,29,2765,0
+KU263,2013,8,Yrittäjät,791,2765,0
+KU263,2013,9,Tuntematon,0,2765,0
+KU263,2014,1,Yksityinen sektori,1082,2724,0
+KU263,2014,2,Valtio,8,2724,0
+KU263,2014,3,Paikallishallinto,834,2724,0
+KU263,2014,7,Valtioenemmistöinen Oy,25,2724,0
+KU263,2014,8,Yrittäjät,773,2724,0
+KU263,2014,9,Tuntematon,2,2724,0
+KU263,2015,1,Yksityinen sektori,1071,2632,0
+KU263,2015,2,Valtio,9,2632,0
+KU263,2015,3,Paikallishallinto,781,2632,0
+KU263,2015,7,Valtioenemmistöinen Oy,25,2632,0
+KU263,2015,8,Yrittäjät,744,2632,0
+KU263,2015,9,Tuntematon,2,2632,0
+KU263,2016,1,Yksityinen sektori,1031,2559,0
+KU263,2016,2,Valtio,7,2559,0
+KU263,2016,3,Paikallishallinto,784,2559,0
+KU263,2016,7,Valtioenemmistöinen Oy,20,2559,0
+KU263,2016,8,Yrittäjät,716,2559,0
+KU263,2016,9,Tuntematon,1,2559,0
+KU263,2017,1,Yksityinen sektori,1097,2585,0
+KU263,2017,2,Valtio,7,2585,0
+KU263,2017,3,Paikallishallinto,766,2585,0
+KU263,2017,7,Valtioenemmistöinen Oy,19,2585,0
+KU263,2017,8,Yrittäjät,692,2585,0
+KU263,2017,9,Tuntematon,4,2585,0
+KU263,2018,1,Yksityinen sektori,1038,2479,0
+KU263,2018,2,Valtio,8,2479,0
+KU263,2018,3,Paikallishallinto,731,2479,0
+KU263,2018,7,Valtioenemmistöinen Oy,8,2479,0
+KU263,2018,8,Yrittäjät,692,2479,0
+KU263,2018,9,Tuntematon,2,2479,0
+KU263,2019,1,Yksityinen sektori,1006,2456,0
+KU263,2019,2,Valtio,7,2456,0
+KU263,2019,3,Paikallishallinto,771,2456,0
+KU263,2019,7,Valtioenemmistöinen Oy,4,2456,0
+KU263,2019,8,Yrittäjät,666,2456,0
+KU263,2019,9,Tuntematon,2,2456,0
+KU263,2020,1,Yksityinen sektori,909,2328,0
+KU263,2020,2,Valtio,9,2328,0
+KU263,2020,3,Paikallishallinto,757,2328,0
+KU263,2020,7,Valtioenemmistöinen Oy,3,2328,0
+KU263,2020,8,Yrittäjät,650,2328,0
+KU263,2020,9,Tuntematon,0,2328,0
+KU263,2021,1,Yksityinen sektori,984,2312,0
+KU263,2021,2,Valtio,8,2312,0
+KU263,2021,3,Paikallishallinto,683,2312,0
+KU263,2021,7,Valtioenemmistöinen Oy,4,2312,0
+KU263,2021,8,Yrittäjät,633,2312,0
+KU263,2021,9,Tuntematon,0,2312,0
+KU263,2022,1,Yksityinen sektori,962,2280,0
+KU263,2022,2,Valtio,6,2280,0
+KU263,2022,3,Paikallishallinto,684,2280,0
+KU263,2022,7,Valtioenemmistöinen Oy,3,2280,0
+KU263,2022,8,Yrittäjät,624,2280,0
+KU263,2022,9,Tuntematon,1,2280,0
+KU263,2023,1,Yksityinen sektori,930,2231,0
+KU263,2023,2,Valtio,4,2231,0
+KU263,2023,3,Paikallishallinto,688,2231,0
+KU263,2023,7,Valtioenemmistöinen Oy,1,2231,0
+KU263,2023,8,Yrittäjät,607,2231,0
+KU263,2023,9,Tuntematon,1,2231,0
+KU263,2024,1,Yksityinen sektori,958,2236,0
+KU263,2024,2,Valtio,0,2236,0
+KU263,2024,3,Paikallishallinto,682,2236,0
+KU263,2024,7,Valtioenemmistöinen Oy,3,2236,0
+KU263,2024,8,Yrittäjät,592,2236,0
+KU263,2024,9,Tuntematon,1,2236,0
+KU297,2009,1,Yksityinen sektori,25063,49761,0
+KU297,2009,2,Valtio,5200,49761,0
+KU297,2009,3,Paikallishallinto,13746,49761,0
+KU297,2009,7,Valtioenemmistöinen Oy,1322,49761,0
+KU297,2009,8,Yrittäjät,4421,49761,0
+KU297,2009,9,Tuntematon,9,49761,0
+KU297,2010,1,Yksityinen sektori,25732,50164,0
+KU297,2010,2,Valtio,4883,50164,0
+KU297,2010,3,Paikallishallinto,13810,50164,0
+KU297,2010,7,Valtioenemmistöinen Oy,1284,50164,0
+KU297,2010,8,Yrittäjät,4439,50164,0
+KU297,2010,9,Tuntematon,16,50164,0
+KU297,2011,1,Yksityinen sektori,26264,51253,0
+KU297,2011,2,Valtio,5001,51253,0
+KU297,2011,3,Paikallishallinto,14097,51253,0
+KU297,2011,7,Valtioenemmistöinen Oy,1212,51253,0
+KU297,2011,8,Yrittäjät,4667,51253,0
+KU297,2011,9,Tuntematon,12,51253,0
+KU297,2012,1,Yksityinen sektori,27189,52213,0
+KU297,2012,2,Valtio,4838,52213,0
+KU297,2012,3,Paikallishallinto,14228,52213,0
+KU297,2012,7,Valtioenemmistöinen Oy,1297,52213,0
+KU297,2012,8,Yrittäjät,4644,52213,0
+KU297,2012,9,Tuntematon,17,52213,0
+KU297,2013,1,Yksityinen sektori,26695,51596,0
+KU297,2013,2,Valtio,4757,51596,0
+KU297,2013,3,Paikallishallinto,14275,51596,0
+KU297,2013,7,Valtioenemmistöinen Oy,1219,51596,0
+KU297,2013,8,Yrittäjät,4632,51596,0
+KU297,2013,9,Tuntematon,18,51596,0
+KU297,2014,1,Yksityinen sektori,25878,50571,0
+KU297,2014,2,Valtio,4656,50571,0
+KU297,2014,3,Paikallishallinto,14436,50571,0
+KU297,2014,7,Valtioenemmistöinen Oy,1019,50571,0
+KU297,2014,8,Yrittäjät,4531,50571,0
+KU297,2014,9,Tuntematon,51,50571,0
+KU297,2015,1,Yksityinen sektori,25679,50347,0
+KU297,2015,2,Valtio,4589,50347,0
+KU297,2015,3,Paikallishallinto,14520,50347,0
+KU297,2015,7,Valtioenemmistöinen Oy,1021,50347,0
+KU297,2015,8,Yrittäjät,4481,50347,0
+KU297,2015,9,Tuntematon,57,50347,0
+KU297,2016,1,Yksityinen sektori,26416,50877,0
+KU297,2016,2,Valtio,4360,50877,0
+KU297,2016,3,Paikallishallinto,14640,50877,0
+KU297,2016,7,Valtioenemmistöinen Oy,876,50877,0
+KU297,2016,8,Yrittäjät,4527,50877,0
+KU297,2016,9,Tuntematon,58,50877,0
+KU297,2017,1,Yksityinen sektori,27371,51833,0
+KU297,2017,2,Valtio,4380,51833,0
+KU297,2017,3,Paikallishallinto,14867,51833,0
+KU297,2017,7,Valtioenemmistöinen Oy,840,51833,0
+KU297,2017,8,Yrittäjät,4315,51833,0
+KU297,2017,9,Tuntematon,60,51833,0
+KU297,2018,1,Yksityinen sektori,28143,52932,0
+KU297,2018,2,Valtio,4581,52932,0
+KU297,2018,3,Paikallishallinto,14966,52932,0
+KU297,2018,7,Valtioenemmistöinen Oy,756,52932,0
+KU297,2018,8,Yrittäjät,4437,52932,0
+KU297,2018,9,Tuntematon,49,52932,0
+KU297,2019,1,Yksityinen sektori,29626,53394,0
+KU297,2019,2,Valtio,4525,53394,0
+KU297,2019,3,Paikallishallinto,13873,53394,0
+KU297,2019,7,Valtioenemmistöinen Oy,757,53394,0
+KU297,2019,8,Yrittäjät,4509,53394,0
+KU297,2019,9,Tuntematon,104,53394,0
+KU297,2020,1,Yksityinen sektori,28689,52118,0
+KU297,2020,2,Valtio,4724,52118,0
+KU297,2020,3,Paikallishallinto,13543,52118,0
+KU297,2020,7,Valtioenemmistöinen Oy,629,52118,0
+KU297,2020,8,Yrittäjät,4473,52118,0
+KU297,2020,9,Tuntematon,60,52118,0
+KU297,2021,1,Yksityinen sektori,29509,54297,0
+KU297,2021,2,Valtio,4835,54297,0
+KU297,2021,3,Paikallishallinto,14687,54297,0
+KU297,2021,7,Valtioenemmistöinen Oy,619,54297,0
+KU297,2021,8,Yrittäjät,4582,54297,0
+KU297,2021,9,Tuntematon,65,54297,0
+KU297,2022,1,Yksityinen sektori,29840,55401,0
+KU297,2022,2,Valtio,4847,55401,0
+KU297,2022,3,Paikallishallinto,15345,55401,0
+KU297,2022,7,Valtioenemmistöinen Oy,681,55401,0
+KU297,2022,8,Yrittäjät,4602,55401,0
+KU297,2022,9,Tuntematon,86,55401,0
+KU297,2023,1,Yksityinen sektori,29242,55391,0
+KU297,2023,2,Valtio,5044,55391,0
+KU297,2023,3,Paikallishallinto,15754,55391,0
+KU297,2023,7,Valtioenemmistöinen Oy,712,55391,0
+KU297,2023,8,Yrittäjät,4535,55391,0
+KU297,2023,9,Tuntematon,104,55391,0
+KU297,2024,1,Yksityinen sektori,28990,55759,0
+KU297,2024,2,Valtio,5081,55759,0
+KU297,2024,3,Paikallishallinto,16261,55759,0
+KU297,2024,7,Valtioenemmistöinen Oy,714,55759,0
+KU297,2024,8,Yrittäjät,4636,55759,0
+KU297,2024,9,Tuntematon,77,55759,0
+KU402,2009,1,Yksityinen sektori,1516,3222,0
+KU402,2009,2,Valtio,15,3222,0
+KU402,2009,3,Paikallishallinto,894,3222,0
+KU402,2009,7,Valtioenemmistöinen Oy,27,3222,0
+KU402,2009,8,Yrittäjät,768,3222,0
+KU402,2009,9,Tuntematon,2,3222,0
+KU402,2010,1,Yksityinen sektori,1568,3266,0
+KU402,2010,2,Valtio,17,3266,0
+KU402,2010,3,Paikallishallinto,897,3266,0
+KU402,2010,7,Valtioenemmistöinen Oy,33,3266,0
+KU402,2010,8,Yrittäjät,750,3266,0
+KU402,2010,9,Tuntematon,1,3266,0
+KU402,2011,1,Yksityinen sektori,1612,3328,0
+KU402,2011,2,Valtio,16,3328,0
+KU402,2011,3,Paikallishallinto,892,3328,0
+KU402,2011,7,Valtioenemmistöinen Oy,28,3328,0
+KU402,2011,8,Yrittäjät,779,3328,0
+KU402,2011,9,Tuntematon,1,3328,0
+KU402,2012,1,Yksityinen sektori,1480,3158,0
+KU402,2012,2,Valtio,13,3158,0
+KU402,2012,3,Paikallishallinto,898,3158,0
+KU402,2012,7,Valtioenemmistöinen Oy,27,3158,0
+KU402,2012,8,Yrittäjät,740,3158,0
+KU402,2012,9,Tuntematon,0,3158,0
+KU402,2013,1,Yksityinen sektori,1489,3141,0
+KU402,2013,2,Valtio,8,3141,0
+KU402,2013,3,Paikallishallinto,888,3141,0
+KU402,2013,7,Valtioenemmistöinen Oy,23,3141,0
+KU402,2013,8,Yrittäjät,731,3141,0
+KU402,2013,9,Tuntematon,2,3141,0
+KU402,2014,1,Yksityinen sektori,1479,3124,0
+KU402,2014,2,Valtio,4,3124,0
+KU402,2014,3,Paikallishallinto,882,3124,0
+KU402,2014,7,Valtioenemmistöinen Oy,17,3124,0
+KU402,2014,8,Yrittäjät,738,3124,0
+KU402,2014,9,Tuntematon,4,3124,0
+KU402,2015,1,Yksityinen sektori,1432,3015,0
+KU402,2015,2,Valtio,6,3015,0
+KU402,2015,3,Paikallishallinto,867,3015,0
+KU402,2015,7,Valtioenemmistöinen Oy,19,3015,0
+KU402,2015,8,Yrittäjät,687,3015,0
+KU402,2015,9,Tuntematon,4,3015,0
+KU402,2016,1,Yksityinen sektori,1458,3049,0
+KU402,2016,2,Valtio,6,3049,0
+KU402,2016,3,Paikallishallinto,879,3049,0
+KU402,2016,7,Valtioenemmistöinen Oy,19,3049,0
+KU402,2016,8,Yrittäjät,683,3049,0
+KU402,2016,9,Tuntematon,4,3049,0
+KU402,2017,1,Yksityinen sektori,1501,3014,0
+KU402,2017,2,Valtio,6,3014,0
+KU402,2017,3,Paikallishallinto,850,3014,0
+KU402,2017,7,Valtioenemmistöinen Oy,13,3014,0
+KU402,2017,8,Yrittäjät,639,3014,0
+KU402,2017,9,Tuntematon,5,3014,0
+KU402,2018,1,Yksityinen sektori,1462,2975,0
+KU402,2018,2,Valtio,7,2975,0
+KU402,2018,3,Paikallishallinto,836,2975,0
+KU402,2018,7,Valtioenemmistöinen Oy,12,2975,0
+KU402,2018,8,Yrittäjät,654,2975,0
+KU402,2018,9,Tuntematon,4,2975,0
+KU402,2019,1,Yksityinen sektori,1346,2872,0
+KU402,2019,2,Valtio,8,2872,0
+KU402,2019,3,Paikallishallinto,874,2872,0
+KU402,2019,7,Valtioenemmistöinen Oy,3,2872,0
+KU402,2019,8,Yrittäjät,635,2872,0
+KU402,2019,9,Tuntematon,6,2872,0
+KU402,2020,1,Yksityinen sektori,1308,2846,0
+KU402,2020,2,Valtio,8,2846,0
+KU402,2020,3,Paikallishallinto,919,2846,0
+KU402,2020,7,Valtioenemmistöinen Oy,2,2846,0
+KU402,2020,8,Yrittäjät,607,2846,0
+KU402,2020,9,Tuntematon,2,2846,0
+KU402,2021,1,Yksityinen sektori,1332,2759,0
+KU402,2021,2,Valtio,7,2759,0
+KU402,2021,3,Paikallishallinto,841,2759,0
+KU402,2021,7,Valtioenemmistöinen Oy,2,2759,0
+KU402,2021,8,Yrittäjät,576,2759,0
+KU402,2021,9,Tuntematon,1,2759,0
+KU402,2022,1,Yksityinen sektori,1364,2763,0
+KU402,2022,2,Valtio,1,2763,0
+KU402,2022,3,Paikallishallinto,829,2763,0
+KU402,2022,7,Valtioenemmistöinen Oy,3,2763,0
+KU402,2022,8,Yrittäjät,561,2763,0
+KU402,2022,9,Tuntematon,5,2763,0
+KU402,2023,1,Yksityinen sektori,1288,2648,0
+KU402,2023,2,Valtio,2,2648,0
+KU402,2023,3,Paikallishallinto,799,2648,0
+KU402,2023,7,Valtioenemmistöinen Oy,3,2648,0
+KU402,2023,8,Yrittäjät,547,2648,0
+KU402,2023,9,Tuntematon,9,2648,0
+KU402,2024,1,Yksityinen sektori,1320,2671,0
+KU402,2024,2,Valtio,2,2671,0
+KU402,2024,3,Paikallishallinto,809,2671,0
+KU402,2024,7,Valtioenemmistöinen Oy,5,2671,0
+KU402,2024,8,Yrittäjät,532,2671,0
+KU402,2024,9,Tuntematon,3,2671,0
+KU749,2009,1,Yksityinen sektori,3200,6445,0
+KU749,2009,2,Valtio,572,6445,0
+KU749,2009,3,Paikallishallinto,1753,6445,0
+KU749,2009,7,Valtioenemmistöinen Oy,80,6445,0
+KU749,2009,8,Yrittäjät,835,6445,0
+KU749,2009,9,Tuntematon,5,6445,0
+KU749,2010,1,Yksityinen sektori,3320,6750,0
+KU749,2010,2,Valtio,532,6750,0
+KU749,2010,3,Paikallishallinto,1890,6750,0
+KU749,2010,7,Valtioenemmistöinen Oy,165,6750,0
+KU749,2010,8,Yrittäjät,836,6750,0
+KU749,2010,9,Tuntematon,7,6750,0
+KU749,2011,1,Yksityinen sektori,3422,6771,0
+KU749,2011,2,Valtio,397,6771,0
+KU749,2011,3,Paikallishallinto,1928,6771,0
+KU749,2011,7,Valtioenemmistöinen Oy,153,6771,0
+KU749,2011,8,Yrittäjät,870,6771,0
+KU749,2011,9,Tuntematon,1,6771,0
+KU749,2012,1,Yksityinen sektori,3558,7001,0
+KU749,2012,2,Valtio,504,7001,0
+KU749,2012,3,Paikallishallinto,1909,7001,0
+KU749,2012,7,Valtioenemmistöinen Oy,169,7001,0
+KU749,2012,8,Yrittäjät,858,7001,0
+KU749,2012,9,Tuntematon,3,7001,0
+KU749,2013,1,Yksityinen sektori,3579,6881,0
+KU749,2013,2,Valtio,467,6881,0
+KU749,2013,3,Paikallishallinto,1824,6881,0
+KU749,2013,7,Valtioenemmistöinen Oy,169,6881,0
+KU749,2013,8,Yrittäjät,840,6881,0
+KU749,2013,9,Tuntematon,2,6881,0
+KU749,2014,1,Yksityinen sektori,3725,7089,0
+KU749,2014,2,Valtio,543,7089,0
+KU749,2014,3,Paikallishallinto,1828,7089,0
+KU749,2014,7,Valtioenemmistöinen Oy,158,7089,0
+KU749,2014,8,Yrittäjät,832,7089,0
+KU749,2014,9,Tuntematon,3,7089,0
+KU749,2015,1,Yksityinen sektori,3779,7017,0
+KU749,2015,2,Valtio,522,7017,0
+KU749,2015,3,Paikallishallinto,1777,7017,0
+KU749,2015,7,Valtioenemmistöinen Oy,145,7017,0
+KU749,2015,8,Yrittäjät,790,7017,0
+KU749,2015,9,Tuntematon,4,7017,0
+KU749,2016,1,Yksityinen sektori,3814,7038,0
+KU749,2016,2,Valtio,519,7038,0
+KU749,2016,3,Paikallishallinto,1760,7038,0
+KU749,2016,7,Valtioenemmistöinen Oy,153,7038,0
+KU749,2016,8,Yrittäjät,785,7038,0
+KU749,2016,9,Tuntematon,7,7038,0
+KU749,2017,1,Yksityinen sektori,3891,7129,0
+KU749,2017,2,Valtio,515,7129,0
+KU749,2017,3,Paikallishallinto,1786,7129,0
+KU749,2017,7,Valtioenemmistöinen Oy,152,7129,0
+KU749,2017,8,Yrittäjät,778,7129,0
+KU749,2017,9,Tuntematon,7,7129,0
+KU749,2018,1,Yksityinen sektori,4081,7303,0
+KU749,2018,2,Valtio,500,7303,0
+KU749,2018,3,Paikallishallinto,1770,7303,0
+KU749,2018,7,Valtioenemmistöinen Oy,176,7303,0
+KU749,2018,8,Yrittäjät,774,7303,0
+KU749,2018,9,Tuntematon,2,7303,0
+KU749,2019,1,Yksityinen sektori,3806,7091,0
+KU749,2019,2,Valtio,516,7091,0
+KU749,2019,3,Paikallishallinto,1850,7091,0
+KU749,2019,7,Valtioenemmistöinen Oy,158,7091,0
+KU749,2019,8,Yrittäjät,758,7091,0
+KU749,2019,9,Tuntematon,3,7091,0
+KU749,2020,1,Yksityinen sektori,3715,6984,0
+KU749,2020,2,Valtio,541,6984,0
+KU749,2020,3,Paikallishallinto,1865,6984,0
+KU749,2020,7,Valtioenemmistöinen Oy,122,6984,0
+KU749,2020,8,Yrittäjät,737,6984,0
+KU749,2020,9,Tuntematon,4,6984,0
+KU749,2021,1,Yksityinen sektori,3836,7103,0
+KU749,2021,2,Valtio,587,7103,0
+KU749,2021,3,Paikallishallinto,1806,7103,0
+KU749,2021,7,Valtioenemmistöinen Oy,125,7103,0
+KU749,2021,8,Yrittäjät,748,7103,0
+KU749,2021,9,Tuntematon,1,7103,0
+KU749,2022,1,Yksityinen sektori,3844,7227,0
+KU749,2022,2,Valtio,632,7227,0
+KU749,2022,3,Paikallishallinto,1842,7227,0
+KU749,2022,7,Valtioenemmistöinen Oy,147,7227,0
+KU749,2022,8,Yrittäjät,760,7227,0
+KU749,2022,9,Tuntematon,2,7227,0
+KU749,2023,1,Yksityinen sektori,3733,7145,0
+KU749,2023,2,Valtio,632,7145,0
+KU749,2023,3,Paikallishallinto,1885,7145,0
+KU749,2023,7,Valtioenemmistöinen Oy,142,7145,0
+KU749,2023,8,Yrittäjät,744,7145,0
+KU749,2023,9,Tuntematon,9,7145,0
+KU749,2024,1,Yksityinen sektori,3769,7153,0
+KU749,2024,2,Valtio,625,7153,0
+KU749,2024,3,Paikallishallinto,1872,7153,0
+KU749,2024,7,Valtioenemmistöinen Oy,149,7153,0
+KU749,2024,8,Yrittäjät,734,7153,0
+KU749,2024,9,Tuntematon,4,7153,0
+KU925,2009,1,Yksityinen sektori,933,1739,0
+KU925,2009,2,Valtio,3,1739,0
+KU925,2009,3,Paikallishallinto,325,1739,0
+KU925,2009,7,Valtioenemmistöinen Oy,9,1739,0
+KU925,2009,8,Yrittäjät,468,1739,0
+KU925,2009,9,Tuntematon,1,1739,0
+KU925,2010,1,Yksityinen sektori,1021,1825,0
+KU925,2010,2,Valtio,0,1825,0
+KU925,2010,3,Paikallishallinto,327,1825,0
+KU925,2010,7,Valtioenemmistöinen Oy,9,1825,0
+KU925,2010,8,Yrittäjät,468,1825,0
+KU925,2010,9,Tuntematon,0,1825,0
+KU925,2011,1,Yksityinen sektori,1118,1905,0
+KU925,2011,2,Valtio,1,1905,0
+KU925,2011,3,Paikallishallinto,312,1905,0
+KU925,2011,7,Valtioenemmistöinen Oy,9,1905,0
+KU925,2011,8,Yrittäjät,465,1905,0
+KU925,2011,9,Tuntematon,0,1905,0
+KU925,2012,1,Yksityinen sektori,1018,1792,0
+KU925,2012,2,Valtio,1,1792,0
+KU925,2012,3,Paikallishallinto,313,1792,0
+KU925,2012,7,Valtioenemmistöinen Oy,10,1792,0
+KU925,2012,8,Yrittäjät,450,1792,0
+KU925,2012,9,Tuntematon,0,1792,0
+KU925,2013,1,Yksityinen sektori,1067,1824,0
+KU925,2013,2,Valtio,1,1824,0
+KU925,2013,3,Paikallishallinto,313,1824,0
+KU925,2013,7,Valtioenemmistöinen Oy,11,1824,0
+KU925,2013,8,Yrittäjät,432,1824,0
+KU925,2013,9,Tuntematon,0,1824,0
+KU925,2014,1,Yksityinen sektori,1125,1869,0
+KU925,2014,2,Valtio,0,1869,0
+KU925,2014,3,Paikallishallinto,323,1869,0
+KU925,2014,7,Valtioenemmistöinen Oy,0,1869,0
+KU925,2014,8,Yrittäjät,419,1869,0
+KU925,2014,9,Tuntematon,2,1869,0
+KU925,2015,1,Yksityinen sektori,1128,1847,0
+KU925,2015,2,Valtio,1,1847,0
+KU925,2015,3,Paikallishallinto,325,1847,0
+KU925,2015,7,Valtioenemmistöinen Oy,0,1847,0
+KU925,2015,8,Yrittäjät,391,1847,0
+KU925,2015,9,Tuntematon,2,1847,0
+KU925,2016,1,Yksityinen sektori,1244,1970,0
+KU925,2016,2,Valtio,4,1970,0
+KU925,2016,3,Paikallishallinto,328,1970,0
+KU925,2016,7,Valtioenemmistöinen Oy,0,1970,0
+KU925,2016,8,Yrittäjät,393,1970,0
+KU925,2016,9,Tuntematon,1,1970,0
+KU925,2017,1,Yksityinen sektori,1343,2052,0
+KU925,2017,2,Valtio,1,2052,0
+KU925,2017,3,Paikallishallinto,314,2052,0
+KU925,2017,7,Valtioenemmistöinen Oy,0,2052,0
+KU925,2017,8,Yrittäjät,392,2052,0
+KU925,2017,9,Tuntematon,2,2052,0
+KU925,2018,1,Yksityinen sektori,1363,2056,0
+KU925,2018,2,Valtio,0,2056,0
+KU925,2018,3,Paikallishallinto,313,2056,0
+KU925,2018,7,Valtioenemmistöinen Oy,0,2056,0
+KU925,2018,8,Yrittäjät,377,2056,0
+KU925,2018,9,Tuntematon,3,2056,0
+KU925,2019,1,Yksityinen sektori,1442,2158,0
+KU925,2019,2,Valtio,0,2158,0
+KU925,2019,3,Paikallishallinto,356,2158,0
+KU925,2019,7,Valtioenemmistöinen Oy,0,2158,0
+KU925,2019,8,Yrittäjät,357,2158,0
+KU925,2019,9,Tuntematon,3,2158,0
+KU925,2020,1,Yksityinen sektori,1144,1777,0
+KU925,2020,2,Valtio,0,1777,0
+KU925,2020,3,Paikallishallinto,299,1777,0
+KU925,2020,7,Valtioenemmistöinen Oy,0,1777,0
+KU925,2020,8,Yrittäjät,332,1777,0
+KU925,2020,9,Tuntematon,2,1777,0
+KU925,2021,1,Yksityinen sektori,1434,2023,0
+KU925,2021,2,Valtio,1,2023,0
+KU925,2021,3,Paikallishallinto,268,2023,0
+KU925,2021,7,Valtioenemmistöinen Oy,0,2023,0
+KU925,2021,8,Yrittäjät,319,2023,0
+KU925,2021,9,Tuntematon,1,2023,0
+KU925,2022,1,Yksityinen sektori,1453,2018,0
+KU925,2022,2,Valtio,1,2018,0
+KU925,2022,3,Paikallishallinto,258,2018,0
+KU925,2022,7,Valtioenemmistöinen Oy,0,2018,0
+KU925,2022,8,Yrittäjät,306,2018,0
+KU925,2022,9,Tuntematon,0,2018,0
+KU925,2023,1,Yksityinen sektori,1375,1936,0
+KU925,2023,2,Valtio,0,1936,0
+KU925,2023,3,Paikallishallinto,260,1936,0
+KU925,2023,7,Valtioenemmistöinen Oy,0,1936,0
+KU925,2023,8,Yrittäjät,298,1936,0
+KU925,2023,9,Tuntematon,3,1936,0
+KU925,2024,1,Yksityinen sektori,1238,1798,0
+KU925,2024,2,Valtio,0,1798,0
+KU925,2024,3,Paikallishallinto,270,1798,0
+KU925,2024,7,Valtioenemmistöinen Oy,0,1798,0
+KU925,2024,8,Yrittäjät,287,1798,0
+KU925,2024,9,Tuntematon,3,1798,0

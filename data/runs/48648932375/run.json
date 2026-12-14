@@ -1,0 +1,25 @@
+{
+  "run_id": 48648932375,
+  "workflow": "P1 municipal comparison",
+  "head_branch": "main",
+  "head_sha": "2cc411ffbc169839a6dd2720fd64dbadd634104b",
+  "conclusion": "success",
+  "created_at": "2026-12-10T21:13:40Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48648932375",
+  "artifacts": [
+    {
+      "id": 16455849204,
+      "name": "p1-municipal-comparison",
+      "expired": false,
+      "zip_sha256": "5d3d5f3b3bc372b9447b4295c3b68f83b22a93dc1085b55b729e05acb90d5662",
+      "files": [
+        {
+          "path": "comparison.csv",
+          "bytes": 6818,
+          "sha256": "db1303bdbea495bf92a0337be0c5fe8931201538a60abf80759403287469f3a7"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

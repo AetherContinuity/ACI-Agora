@@ -1,0 +1,55 @@
+{
+  "run_id": 48557270198,
+  "workflow": "Household data",
+  "head_branch": "main",
+  "head_sha": "0cd6d73623590d05282b21e9af20c39465d73c0e",
+  "conclusion": "success",
+  "created_at": "2026-12-10T13:31:41Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48557270198",
+  "artifacts": [
+    {
+      "id": 16411063087,
+      "name": "agora-household-data",
+      "expired": false,
+      "zip_sha256": "d420efd83a2d3a31a148c54e30424f11a634b39f818c7da0644320ae15082663",
+      "files": [
+        {
+          "path": "118w-query.json",
+          "bytes": 989,
+          "sha256": "3054a193da2930dd83130d055cc3caaedb43faaea422fed85c7ed0a98208885a"
+        },
+        {
+          "path": "14ww-metadata.json",
+          "bytes": 12125,
+          "sha256": "7eeebbd7bb6e72cdc8795a209edbcf628baa188b1040129290261a08a3dab7ad"
+        },
+        {
+          "path": "118w-metadata.json",
+          "bytes": 12198,
+          "sha256": "9c9cc72d0faa356eeff1c8b288b8647e0b362bbebc294a352e74a211c7597c6d"
+        },
+        {
+          "path": "118w.json",
+          "bytes": 35212,
+          "sha256": "98507ef4602c7b6c564b62b0f3785e22ff4e96fecff23ee64cfddd4708b78565"
+        },
+        {
+          "path": "14ww-query.json",
+          "bytes": 874,
+          "sha256": "f35922d411a8efc722fe3a3c9a3675796a5b8d01af8b7bcb45ebb1d73ebe3501"
+        },
+        {
+          "path": "sha256.json",
+          "bytes": 530,
+          "sha256": "e55f560267e4e9757db494ab3d623a7be75394504fa90bed0ebe90b398b36410"
+        },
+        {
+          "path": "14ww.json",
+          "bytes": 31251,
+          "sha256": "4802f5b9094df61aaf7f2e2bc209b1d0bab406af68b13dc443f9678998d92150"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": 48888049278,
+  "workflow": "Gross primary income replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "06b39b3d6e6874b711307cc736f1d39aa9e1a982",
+  "conclusion": "success",
+  "created_at": "2026-12-11T22:20:33Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48888049278",
+  "artifacts": [
+    {
+      "id": 16573724515,
+      "name": "gross-primary-income",
+      "expired": false,
+      "zip_sha256": "d12032c2a9aa086f5107186723ad0de466f7f44aa117038f4e743fe5867c2906",
+      "files": [
+        {
+          "path": "manifest.json",
+          "bytes": 343,
+          "sha256": "89b1d4aa018039c55dc182e05bca6f41b2d5ed4c13ae0503e1942143804f2e5c"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 3562,
+          "sha256": "9f575777c11b5f00aa5919a8d05f838bcd194e47fa5bcd72970833e8b614e203"
+        },
+        {
+          "path": "annual.json",
+          "bytes": 23978,
+          "sha256": "e1a14de65657e7f8025d180d8a7c590e3c8b2eea5c40104476204f61b463127b"
+        },
+        {
+          "path": "query.json",
+          "bytes": 1243,
+          "sha256": "0cb1bf91ef1ca64ad718d84d9fded78d8b4b1f691a462960b235cea9506caafc"
+        },
+        {
+          "path": "source.json",
+          "bytes": 16642,
+          "sha256": "e1d89c6f6ecc31cac610c4ce7ef693277fe4cb5ae126f7e1d9a77e4902fc4460"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

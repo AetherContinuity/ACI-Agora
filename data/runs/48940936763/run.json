@@ -1,0 +1,45 @@
+{
+  "run_id": 48940936763,
+  "workflow": "Fund allocation replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "80a727c6905421f0efee0585098465b6a1831092",
+  "conclusion": "success",
+  "created_at": "2026-12-12T06:19:42Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48940936763",
+  "artifacts": [
+    {
+      "id": 16602154045,
+      "name": "fund-allocation",
+      "expired": false,
+      "zip_sha256": "8c1720cf9c1a5845183ae9b987e0450bce131d3523e47cb7c7e1d4e7bc2c8c16",
+      "files": [
+        {
+          "path": "metadata.json",
+          "bytes": 6237,
+          "sha256": "3404cb0232b9d250eb1a3172bac26778e3ca21ed8b98513a2de9fda60dfa265c"
+        },
+        {
+          "path": "query.json",
+          "bytes": 818,
+          "sha256": "7eda28859efd706f7688c4ea4112383b1f29848b06bfb3ce2c66ce1a51d09821"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 341,
+          "sha256": "f3af64dd279e1f2286078f570edc9620fd48584ba85f3fed3a23880ca328ded7"
+        },
+        {
+          "path": "rows.json",
+          "bytes": 1937910,
+          "sha256": "c4f945582baa25969f50c22d20321910f3627dbfe1484b88a4671df65cfb305d"
+        },
+        {
+          "path": "source.json",
+          "bytes": 67362,
+          "sha256": "c296ea869cd9892d37e7e3a58cf29e66919f5b13e49a95b1a8f412faad5ec812"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

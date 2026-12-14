@@ -1,6 +1,6 @@
 # Ankkurikysymys: miksi NKT ei kasvanut, vaikka pääomakanta kasvoi?
 
-14.12.2026. Laskenta: `scripts/nkt_anchor.py` → `data/derived/nkt-anchor.json`. Lähteet: StatFin 15a9/15af, S1, vuoden 2015 viitehintaiset volyymit (`research-archive/2026-12-11/real-capital/`, `data/runs/48742040083/`). Ei uutta aineistohakua.
+14.12.2026. Laskenta: `scripts/nkt_anchor.py` → `data/derived/nkt-anchor.json`. Lähteet: StatFin 15a9/15ad/15af, S1, vuoden 2015 viitehintaiset volyymit (`research-archive/2026-12-11/real-capital/`, `research-archive/2026-12-11/industry-capital/`, `data/runs/48742040083/`). Ei uutta aineistohakua.
 
 ## Lähtöluvut 2008–2025
 
@@ -27,17 +27,29 @@ Nettopääomakanta +21,8 %, BKT +4,2 %, NKT +0,6 %, kiinteän pääoman kulumine
 
 **5. Pääoman tuottavuuden lasku ajoittui pääosin vuosille 2008–2015 ja tapahtui toimialojen sisällä.** Claim-auditin toimialahajotelman mukaan nettoarvonlisän ja pääomakannan suhde heikkeni reaalisesti 4,1 prosenttiyksikköä vuosina 2008–2015, josta toimialojen sisäinen muutos oli 2,4. Vuosina 2015–2024 suhde heikkeni 0,5 prosenttiyksikköä.
 
+**6. Elektroniikka selittää tuotannon pudotusta, ei pääoman tuottavuuden laskua.** Toimialan C26 nettoarvonlisäys pieneni vuosina 2008–2015 noin 5,3 mrd. euroa, mikä on 33 % koko talouden nettoarvonlisäyksen pudotuksesta. Koko teollisuuden (C) osuus oli 60 %. Elektroniikan pääomakanta kuitenkin pieneni samaan aikaan (−5,0 mrd. €). Ilman C26:ta nettoarvonlisäyksen ja pääomakannan suhde laskee vuosina 2008–2015 3,61 prosenttiyksikköä, kaikkien toimialojen kanssa 4,17. Elektroniikka selittää siis noin 0,6 prosenttiyksikköä. Koko jaksolla 2008–2024 osuus on vain 0,2 prosenttiyksikköä.
+
+**7. Pitkällä aikavälillä kyse on pääoman kertymisestä kiinteistöihin.** Vuosina 2008–2024 koko talouden reaalinen nettoarvonlisäys oli lähes ennallaan (−2,3 mrd. €), mutta pääomakanta kasvoi 135 mrd. euroa. Suhteen 4,67 prosenttiyksikön laskusta 4,38 tulee kannan kasvusta. Kiinteistöalan (L, sisältää asunnot) osuus kannan kasvusta oli 75 %, ja sen osuus koko pääomakannasta nousi 52 %:sta 56 %:iin. Ilman kiinteistöalaa suhde oli 40,1 % vuonna 2000, 47,6 % vuonna 2008 ja 41,8 % vuonna 2024. Kiinteistöalan ulkopuolellakin vuosi 2008 on huippu, ja vuoden 2024 taso on vuoden 2000 yläpuolella.
+
+| Nettoarvonlisäys / nettokanta, % | 2000 | 2008 | 2015 | 2019 | 2024 |
+|---|---:|---:|---:|---:|---:|
+| Kaikki toimialat | 23,2 | 24,9 | 20,7 | 21,4 | 20,2 |
+| Ilman elektroniikkaa (C26) | 23,2 | 24,6 | 21,0 | 21,4 | 20,1 |
+| Ilman kiinteistöalaa (L) | 40,1 | 47,6 | 42,7 | 44,9 | 41,8 |
+| Ilman L:ää ja C26:ta | 40,8 | 48,2 | 44,1 | 45,7 | 42,2 |
+
 ## Vastaus ankkurikysymykseen
 
-NKT ei kasvanut, koska tuotanto suhteessa pääomaan palasi vuosien 1995–2008 huipusta pitkän aikavälin tasolleen samaan aikaan, kun pääomaa kertyi edelleen. Suurin osa pudotuksesta tapahtui vuosina 2008–2015 toimialojen sisällä. Kulumisvauhti ei muuttunut, eikä pääoma siirtynyt lyhytikäisiin eriin. Vuosien 2019–2025 jakso on erillinen havainto: pääomakanta kasvoi 6,1 %, NKT pieneni.
+NKT ei kasvanut, koska pääomaa kertyi tuotantoa nopeammin ja kuluminen kasvoi kannan mukana. Kolme neljäsosaa kannan kasvusta vuosina 2008–2024 meni kiinteistöalalle, jonka tuotos kasvaa hitaasti suhteessa pääomaan. Kiinteistöalan ulkopuolella tuotannon ja pääoman suhde palasi vuoden 2008 huipusta lähelle vuoden 2000 tasoa. Elektroniikkateollisuuden romahdus pienensi tuotantoa vuosina 2008–2015, mutta koska sen pääomakin supistui, se selittää vain pienen osan pääoman tuottavuuden laskusta. Kulumisvauhti ei muuttunut, eikä pääoma siirtynyt lyhytikäisiin eriin. Vuosien 2019–2025 jakso on erillinen havainto: pääomakanta kasvoi 6,1 %, NKT pieneni.
 
 ## Mikä jää selittämättä
 
-- Miksi tuotanto toimialojen sisällä heikkeni pääomaan nähden 2008–2015. Elektroniikkateollisuuden romahdus on ilmeinen ehdokas, mutta sitä ei tässä ole erotettu.
+- Miksi kiinteistöalan pääoma kasvoi niin paljon: asuntojen määrä, koko ja laatu vai rakennuskustannukset. Hinta- ja volyymierottelu vaatii lisäaineistoa.
+- Mikä selittää kiinteistöalan ulkopuolisen laskun vuoden 2008 huipusta, kun elektroniikka ei sitä selitä.
 - Oliko vuosien 1995–2008 korkea taso kestävä vai poikkeama.
 - Miksi t&k-pääoma pieneni.
 - Vuosien 2019–2025 pysähtyminen.
 
 ## Rajaukset
 
-Viitehintaiset volyymit eivät ole additiivisia muina vuosina kuin 2015. Asuntojen poisto kannasta ja omaisuuslajien painot ovat siksi likimääräisiä. NKT:n ketjutusero on 405 M€: BKT:n kasvu miinus kulumisen kasvu on 1 485 M€, kun NKT:n kasvu on 1 080 M€. Vuodet 2024–2025 ovat ennakollisia. Kulumisaste lasketaan saman vuoden kannasta, joten se on likiarvo.
+Viitehintaiset volyymit eivät ole additiivisia muina vuosina kuin 2015. Asuntojen poisto kannasta ja omaisuuslajien painot ovat siksi likimääräisiä. NKT:n ketjutusero on 405 M€: BKT:n kasvu miinus kulumisen kasvu on 1 485 M€, kun NKT:n kasvu on 1 080 M€. Vuodet 2024–2025 ovat ennakollisia. Toimiala-aineisto päättyy vuoteen 2024. Toimialojen nettoarvonlisäys ei sisällä tuoteveroja, joten sen summa poikkeaa NKT:sta. Kulumisaste lasketaan saman vuoden kannasta, joten se on likiarvo.

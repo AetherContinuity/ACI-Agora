@@ -4,6 +4,7 @@ Reads only archived files and writes data/derived/nkt-anchor.json.
 Inputs:
   research-archive/2026-12-11/real-capital/results.json  (StatFin 15a9/15af, S1, 2015 reference prices)
   data/runs/48742040083/national-capital-structure/capital-structure.csv  (15af by asset type)
+  research-archive/2026-12-11/industry-capital/results.json  (15ad/15af by industry, 1975-2024)
 Standard library only.
 """
 import csv
@@ -13,7 +14,9 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOTALS = ROOT / "research-archive/2026-12-11/real-capital/results.json"
 ASSETS = ROOT / "data/runs/48742040083/national-capital-structure/capital-structure.csv"
+INDUSTRY = ROOT / "research-archive/2026-12-11/industry-capital/results.json"
 OUT = ROOT / "data/derived/nkt-anchor.json"
+SECTIONS = list("ABCDEFGHIJKLMNOPQRS")
 REAL = "ntp-vv_hinta_2015"
 # Non-overlapping asset types covering N0 (N116 has no data in 15af).
 LEAVES = ["N111", "N1121", "N1122", "N1131", "N1132_N1139", "N114", "N115", "N117"]
@@ -22,6 +25,46 @@ BASES = [2000, 2007, 2008, 2010, 2015, 2019]
 
 def pct(a, b):
     return round((b / a - 1) * 100, 2)
+
+
+def industry_analysis():
+    """Net value added per net stock (15ad B1NPH / 15af NKANTA), 2015 prices, 2024 latest."""
+    rows = json.loads(INDUSTRY.read_text())
+    r = {(x["industry"], int(x["year"])): x for x in rows if x["price"] == REAL}
+
+    def nva(i, y):
+        return r[(i, y)]["15ad_B1NPH"]
+
+    def stock(i, y):
+        return r[(i, y)]["15af_NKANTA"]
+
+    def ratio(y, excl=()):
+        n = nva("SSS", y) - sum(nva(i, y) for i in excl)
+        k = stock("SSS", y) - sum(stock(i, y) for i in excl)
+        return round(n / k * 100, 2)
+
+    periods = {}
+    for p, q in ((2008, 2015), (2015, 2024), (2008, 2024)):
+        d_n = nva("SSS", q) - nva("SSS", p)
+        d_k = stock("SSS", q) - stock("SSS", p)
+        periods[f"{p}-{q}"] = {
+            "ratio_change_pp": round(ratio(q) - ratio(p), 2),
+            "nva_part_pp": round(d_n / stock("SSS", q) * 100, 2),
+            "stock_part_pp": round(nva("SSS", p) * (1 / stock("SSS", q) - 1 / stock("SSS", p)) * 100, 2),
+            "d_nva": d_n, "d_stock": d_k,
+            "by_industry": {i: {"d_nva": nva(i, q) - nva(i, p), "d_stock": stock(i, q) - stock(i, p),
+                                "share_of_d_nva_pct": round((nva(i, q) - nva(i, p)) / d_n * 100, 1),
+                                "share_of_d_stock_pct": round((stock(i, q) - stock(i, p)) / d_k * 100, 1)}
+                            for i in SECTIONS + ["C26"]},
+        }
+    years = (2000, 2008, 2015, 2019, 2024)
+    variants = {"all": (), "excl_C26": ("C26",), "excl_L": ("L",), "excl_L_C26": ("L", "C26"), "excl_L_C": ("L", "C")}
+    return {
+        "note": "nva/net stock in percent; exclusions subtract non-additive volumes and are approximate",
+        "periods": periods,
+        "ratio_pct_by_variant": {k: {str(y): ratio(y, v) for y in years} for k, v in variants.items()},
+        "L_share_of_stock_pct": {str(y): round(stock("L", y) / stock("SSS", y) * 100, 1) for y in years},
+    }
 
 
 def main():
@@ -88,6 +131,7 @@ def main():
                                             (a("N111", y1, "NKANTA") - a("N111", y0, "NKANTA"))
                                             / (a("N0", y1, "NKANTA") - a("N0", y0, "NKANTA")) * 100, 1),
                                         "note": "difference of non-additive volumes; approximate"}
+    out["industry"] = industry_analysis()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     print(json.dumps({k: out[k] for k in ("growth_2008_2025_pct", "gdp_increment_absorbed_by_cfc_pct",

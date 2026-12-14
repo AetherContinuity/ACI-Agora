@@ -80,6 +80,8 @@ Kytkentä lukuihin 04, 06 ja 11: ehdolliset vastuut, vastineen kohdentuminen ja 
 
 ## 03 — Fortum: omaisuus, pääomien kohdentaminen ja tulevat tulovirrat
 
+Yrityksen näkökulmasta omaisuuden myyminen voi olla yhtä perusteltu ratkaisu kuin uuden omaisuuden hankkiminen. Kansakunnan näkökulmasta on lisäksi kysyttävä, mitä pääomalle, tulovirroille ja toimintakyvylle tapahtuu päätösten jälkeen. Fortumin historia tarjoaa tähän kolme erilaista näkökulmaa.
+
 Kolme tapausta muodostavat ajallisen tarkastelun, eivät osoitettua kausaaliketjua: Carunan sähköverkkokauppa 2013–2014, Uniper ja Venäjän liiketoiminnan riskien toteutuminen sekä Loviisan ja Googlen pitkä PPA vuonna 2026. Carunan myyntitulojen suoraa kohdentumista Uniper-hankintaan ei oleteta.
 
 | Aikataso | Caruna | Uniper ja Venäjä | Loviisa ja Google |
@@ -91,7 +93,7 @@ Kolme tapausta muodostavat ajallisen tarkastelun, eivät osoitettua kausaaliketj
 
 ### Caruna, Uniper ja Venäjä
 
-Verkon myynti ei itsessään osoita kansallisen nettovarallisuuden vähenemistä. Kauppahinta, vastikkeen myöhempi käyttö, menetetyt tulevat tulovirrat, sääntely ja verkon investoinnit on erotettava. Uniperin hankinta ja irtautuminen sekä Fortumin Venäjän liiketoiminnan menetykset käsitellään erillisinä tapahtumina. Tarkastellaan konsernin ja valtion omistajan taloudellista vastinetta, riskinkantoa ja kotimaisen toimintakyvyn muutosta. Tapahtumien rahamäärät ja lähdeasiakirjat tarkistetaan ennen julkaisua.
+Sähköverkko ei siirry maasta toiseen, kun sen omistaja vaihtuu. Sen sijaan oikeus tulovirtaan ja osa omaisuutta koskevasta päätösvallasta voivat siirtyä. Samalla myyjä saa vastikkeen, jonka myöhempi käyttö on osa tapahtuman taloudellista historiaa. Verkon myynti ei itsessään osoita kansallisen nettovarallisuuden vähenemistä. Kauppahinta, vastikkeen myöhempi käyttö, menetetyt tulevat tulovirrat, sääntely ja verkon investoinnit on erotettava. Uniperin hankinta ja irtautuminen sekä Fortumin Venäjän liiketoiminnan menetykset käsitellään erillisinä tapahtumina. Tarkastellaan konsernin ja valtion omistajan taloudellista vastinetta, riskinkantoa ja kotimaisen toimintakyvyn muutosta. Tapahtumien rahamäärät ja lähdeasiakirjat tarkistetaan ennen julkaisua.
 
 ### Loviisan elinkaari ja PPA
 
@@ -114,6 +116,8 @@ Luvun aineisto rajataan näihin tapauksiin. Ei uusia selvityshaaroja tässä vai
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
 
 Henna Virkkusen Tivi-haastattelu, Kauppalehdessä 13.12.2026 julkaistu tarkastelun lähtökohtana oleva artikkeli, yhdistää kolme tavoitetta: Euroopan datakeskuskapasiteetin kolminkertaistamisen, Suomen puhtaan energian hyödyntämisen ja eurooppalaisen teknologisen suvereniteetin vahvistamisen. Nämä kolme tavoitetta eivät automaattisesti toteudu samalla investoinnilla.
+
+Kartalla datakeskus sijaitsee Suomessa. Taloudellisessa ja teknologisessa mielessä sen sijainti on vasta ensimmäinen vastaus. On myös kysyttävä, kuka käyttää kapasiteettia, kuka kehittää palveluja ja kenelle toiminnasta syntyvät tulot kertyvät.
 
 Suomeen rakennettu yhdysvaltalaisen teknologiayhtiön datakeskus voi kasvattaa Euroopan alueella sijaitsevaa laskentakapasiteettia ilman, että eurooppalainen määräysvalta teknologiaan kasvaa vastaavassa suhteessa. Kapasiteetin maantieteellinen sijainti ja kapasiteetin hallinta ovat kaksi eri asiaa. Ulkomainen omistus ei kuitenkaan yksin osoita kotimaisen hyödyn tai määräysvallan puuttumista.
 
@@ -204,7 +208,7 @@ Hankkeen budjetti ja hankkeen synnyttämä yhteiskunnallinen resurssitarve ovat 
 
 ## 06 — Liikkumavara 2008–2025
 
-Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.
+Kansantalouden kasvu ja valtion kyky rahoittaa tehtävänsä eivät ole sama asia. Myöskään kotitalouden taloudellinen turvallisuus ei välttämättä parane samassa tahdissa kuin kansantalouden tuotanto. Siksi liikkumavaraa on tarkasteltava kolmesta eri suunnasta: kansantalouden, julkisen talouden ja kotitalouksien näkökulmasta. Ei yhdistelmäindeksiä.
 
 Historiallisessa tarkastelussa T₀ tarkoittaa lähtötilaa ja päätöksiä, T₁ pääomien muodostumista ja rahoitusta, T₂ tuotantoa, tulovirtoja ja korkomenoja sekä T₃ jäljellä olevaa varallisuutta, velvoitteita ja liikkumavaraa. Aikasarja ei yksin tunnista päätösten vaikutuksia.
 
@@ -242,7 +246,7 @@ Alustavat julkisyhteisöjen tilinpidon korkomenot 2024 (4,55 mrd. euroa) ja 2025
 
 Avoimeksi jää yhtenäinen vuosien 2008–2025 tilinpidon sarja maksetuista ja saaduista koroista, verotuloista ja kokonaistuloista valtiolle ja kunnille. StatFin 15ac/15ah ovat ehdokastaulukoita; muuttujat ja sektorikattavuus tarkistettava. Sosiaaliturvamaksut erotetaan varsinaisista verotuloista. Vuoden 2023 sote-uudistus muuttaa kuntien tehtäviä ja tulopohjaa; hyvinvointialueiden erottaminen ei yksin poista vertailukatkosta.
 
-Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä.  
+Korkolasku kertoo rahoituksen hinnan, mutta ei sitä, mitä rahoituksella saatiin aikaan. Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä.  
 
 ### 06.2 — Nettorahoitusvarallisuus ja sen sektorijakauma
 
@@ -375,6 +379,8 @@ Mittari voi olla oikea, vaikka sen perusteella muodostettu tilannekuva olisi puu
 
 Lukujen 02–10 yhteinen tutkimushypoteesi: yksittäisen toimijan tavoitteen saavuttaminen ei takaa yhteiskunnan kokonaisvaltaisen toimintakyvyn paranemista. Eri toimijoiden tavoitteet voivat olla perusteltuja mutta keskenään jännitteisiä. Tämä ei osoita päätöksentekijöiden motiiveja eikä yksittäisen hankkeen epäonnistumista.
 
+Tieto voi olla olemassa ilman, että se vaikuttaa päätökseen. Päätös voi puolestaan olla perusteltu, vaikka sen yhteisvaikutuksia muiden päätösten kanssa ei vielä tunneta. Ja oikein tunnistettu ongelmakin voi jäädä korjaamatta ajoissa. Näiden tilanteiden erottaminen on tärkeää, sillä niiden korjaaminen edellyttää erilaisia toimia.
+
 Tarkastellaan neljää mahdollista katkosta: havaintovaje (muutos ei näy mittareissa), arviointivaje (yhteisvaikutus jää tunnistamatta), korjausvaje (korjaava päätös viivästyy), aikajännevaje (vaikutus ei ehdi ennen päätösikkunan sulkeutumista). Nämä ovat tutkimushypoteeseja, eivät validoituja kausaalisia tuloksia.
 
 T₀: tavoitteet, lähtötila, vaihtoehdot ja ennakkoarvio. T₁: toteutus ja sitoumukset. T₂: toteutuneet vaikutukset verrattuna vaihtoehtoon, mukaan lukien vaikutusten jakautuminen. T₃: jäljellä oleva toimintakyky, velvoitteet, oikeudet ja korjausmahdollisuudet. Palautesilmukka palauttaa havainnot uusiin päätöksiin myös ennen T₃:a. Aiheuttamisperiaate säilyy yhteisenä.
@@ -390,6 +396,8 @@ Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 ## 12 — Kansakunnan perintö
 
 Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle. Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.
+
+Kun seuraava sukupolvi ottaa yhteiskunnan hoitaakseen, se ei saa pelkästään edeltäjiensä rakentamaa omaisuutta. Se saa myös sopimukset, ylläpitotehtävät ja mahdollisuuden käyttää kertynyttä osaamista. Sen vapaus tehdä uusia päätöksiä riippuu osittain siitä, mitä edeltäjät ovat tehneet ja jättäneet tekemättä.
 
 Investointien määrä kertoo rakentamisesta, ei yksin jäljelle jäävästä toimintakyvystä. Viisi perintöä: raha (varallisuus, velat ja liikkumavara); omaisuus (tuotantokyky, infrastruktuuri, käyttöoikeudet ja ylläpitovastuut); ihmiset (osaaminen, terveys ja luottamus); maa (luonnonvarat ja ekologinen tila); ymmärrys (havainto-, oppimis- ja korjauskyky). Ei yhdistelmäindeksiä eikä oletusta keskinäisestä korvattavuudesta. Kansainvälinen yhteistyö ja keskinäiset riippuvuudet voivat vahvistaa toimintakykyä; suvereniteetti ei tarkoita autarkiaa.
 

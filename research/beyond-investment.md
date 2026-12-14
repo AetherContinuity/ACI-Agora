@@ -279,4 +279,24 @@ Vastanäyttö: veronalennus voi vahvistaa investointeja, tuottavuutta ja veropoh
 
 Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakykyä suhteessa siirtymäajan tulonmenetyksiin ja uusiin velvoitteisiin. Kytkennät lukuihin 04, 06 ja 11. Ei uutta laskentahaaraa tässä vaiheessa.
 
+## 08 — Liikenteen sähköistyminen ja infrastruktuurin kaksoisvastuu
+
+LUONNOS · 14.12.2026
+
+Liikenteen sähköistyminen voi vähentää fossiilisten polttoaineiden tuontia, päästöjä ja polttoaineveropohjaa. Tiestön kunnossapito- ja uusimistarve ei samalla automaattisesti vähene. Polttoaineverot eivät ole suoraan korvamerkittyjä tienpitoon. Tarkastellaan erikseen julkisen talouden kokonaisrahoitusta, liikenteen käyttäjäkustannuksia ja infrastruktuurin resurssitarvetta.
+
+T₀: sähköistymisen tavoitteet ja veropohja. T₁: ajoneuvot, latausverkosto ja sähköverkon vahvistukset. T₂: liikennesuorite, energiankulutus, verotulot, tuontipolttoaineiden säästö ja ylläpito. T₃: tiestön, latausjärjestelmän ja sähköverkon jäljellä oleva käyttöarvo, uusimisvastuut ja rahoituspohja.
+
+Siirtymäkaudella ylläpidetään osittain rinnakkaisia energianjakelujärjestelmiä. Aiheuttamisperiaatteella erotetaan joka tapauksessa toteutettava tienpito ja verkkoinvestointi, sähköistymisen aiheuttama lisä, aikaistamisen kustannus, jatkuvat menot ja muille syntyvät hyödyt ja kustannukset. Ajoneuvojen massa, akselikuormat ja liikennesuorite vaikuttavat tien kulumiseen; käyttövoima yksin ei osoita kulumista.
+
+### 08.1 — Siirtokapasiteetti muun kulutuksen kasvaessa
+
+Liikenteen sähköistymistä ei arvioida erillään datakeskuksista, sähkökattiloista, lämmityksestä, teollisuudesta ja vedyn tuotannosta. Vuosienergia (TWh), samanaikainen teho (MW), alueellinen sijoittuminen, liittymäkapasiteetti ja jouston todellinen saatavuus erotetaan. Kantaverkon, alueverkon ja paikallisen jakeluverkon pullonkaulat eivät ole sama asia. Liittymäsopimus tai vuosittainen energiatase ei yksin osoita kapasiteetin riittävyyttä huipputunnilla.
+
+Kotilatauksen ajoitus voi pienentää huippuja; raskaan liikenteen lataus on sidoksissa aikatauluihin. Muiden kuormien jousto riippuu prosesseista, sopimuksista, varastoista ja säästä. Joustoa ei oleteta automaattisesti käytettävissä olevaksi. Tarkastellaan yhteisiä huipputunteja, alueellisia rajoitteita ja vaihtoehtoisia investointijärjestyksiä. Verkon vahvistaminen voi hyödyttää useita käyttäjiä; kustannuksia ei kohdisteta yhdelle ilman vertailukohtaa.
+
+Kytkentä §09: kuka aiheuttaa verkkoinvestoinnin, kuka maksaa liittymisestä ja jatkuvasta verkkopalvelusta, kuka hyötyy kapasiteetista ja kuka kantaa vajaakäytön riskin? Kytkentä WEM- ja Satama-tarkasteluihin: tehon ja energian riittävyys erikseen. Ei uutta laskentamallia tässä vaiheessa.
+
+Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöinen verkko voivat vähentää lisäinvestointitarvetta. Verotulon menetys ei ole sama kuin kansantaloudellinen tappio. Tuontisäästö ei ole suoraan valtion verotulo. Lähdevarmennus avoin: liikenteen verotulot, tienpidon menot, latauskuormien aikasarjat ja verkon kapasiteettitiedot. Ei määrällistä riittävyysväitettä ilman niitä.
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

@@ -1,0 +1,16 @@
+{
+  "11qp-data.json": "3d755395140584b4349fcf57895d14c3b6b3a33eb1f222ef7fdf82ecf1f20288",
+  "11qp-metadata.json": "3404cb0232b9d250eb1a3172bac26778e3ca21ed8b98513a2de9fda60dfa265c",
+  "11qp-query.json": "c978c51cb0e17c571bab1223a98a00a2ac9d2d8b9e9792b300a525ec3f2a69a5",
+  "156f-data.json": "aeb8eb96e6abc23f5841f8d4786a81b748b7ef09dc8b8d26258039a5c43ab1e2",
+  "156f-metadata.json": "f622587976deb8be649a51623f6453f10983a192e8ee91322f6c7c81490e67a8",
+  "156f-query.json": "fc0b207c3260c19f456de15e21b6fceb953b7eaa5db9c98c6b81e1e3f79a0e2d",
+  "15f6-data.json": "42fd235e221da970070be127d977ee9c43e06f59dd0b6579f01e476a8c1d711c",
+  "15f6-metadata.json": "0f24bfb1ddc9c56275e576b27fd3b2c266aa7d57cf0142df719092f7c06734b8",
+  "15f6-query.json": "9ba1db6645289bc6f1e1269233d064340554cea1d5d9ba346f1d85ac69d84963",
+  "15fd-data.json": "97e10408ad0e340fb76dc47567470f2489d8b42ae1f8b76af75af0864936a920",
+  "15fd-metadata.json": "4a96092854051f1645bc0ddcc83dd03c2f6dff0ab8fd5b3a4bc5ef5283ac6582",
+  "15fd-query.json": "b3b6465fe44afcccdb039216525baa9874f5c2e98921e5161430fa9d4be466b4",
+  "euribor12m.json": "67bae61bb1f7a3617d92ea87015d3982896c99a9f051dd1fe6cddc17d81defa7",
+  "_source": "StatFin raku/156f, asku/15fd, raku/15f6, rtp/11qp via aci-pxweb-proxy; ECB 12m Euribor via aci-ecb-proxy; fetched 2026-12-14"
+}

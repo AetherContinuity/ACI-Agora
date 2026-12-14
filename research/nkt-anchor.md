@@ -55,13 +55,31 @@ Sektoreittain kotitalouksien osuus oli 51 %, yritysten 29 % ja paikallishallinno
 
 Asuntojen hintojen nousu ei sellaisenaan kasvata reaalista pääomakantaa. Volyymisarjat on deflatoitu, ja maan arvo ei kuulu kiinteään pääomaan. Hintojen vaikutus kulkee rakentamisen määrän kautta: asuntopääoma kasvoi noin 28 %, kun väestö kasvoi samana aikana selvästi vähemmän. Asuntojen nettoinvestoinnit kääntyivät negatiivisiksi vuoteen 2025 mennessä.
 
+**9. Asuntopääoma kasvoi pienten kerrostaloasuntojen määrällä, ja rakentaminen seurasi korkoja.** Laskenta: `scripts/housing_credit.py` → `data/derived/housing-credit.json`; aineisto `research-archive/2026-12-14/housing-credit/`.
+
+| | 2008 | 2015 | 2018–2019 | 2021 | 2023 | 2025 |
+|---|---:|---:|---:|---:|---:|---:|
+| Aloitetut asunnot | 23 801 | 33 303 | 44 652 / 37 111 | 47 601 | 18 726 | 17 724 |
+| Valmistuneet asunnot | 31 079 | 27 624 | 44 253 / 43 860 | 38 075 | 41 552 | 19 629 |
+| Kerrosala / valmistunut asunto, m² | 132 | 103 | 82 / 82 | 87 | 85 | 93 |
+| Kerrostaloasuntojen osuus, % | 38 | 62 | 74 / 75 | 72 | 77 | 72 |
+| 12 kk Euribor, vuoden keskiarvo, % | 4,81 | 0,17 | −0,17 / −0,22 | −0,49 | 3,86 | 2,22 |
+
+- Valmistuneen asunnon keskikoko pieneni 132 neliöstä 82 neliöön, ja kerrostaloasuntojen osuus kaksinkertaistui. Kasvu ei tullut suuremmista asunnoista.
+- Aloitukset olivat korkeimmillaan negatiivisen Euriborin vuosina 2016–2021 ja puolittuivat, kun korot nousivat 2022–2023.
+- Asuntoyhteisöjen (S112) lainakanta kasvoi 12,5 mrd. eurosta (2008) 28,3 mrd. euroon (2025), eli 127 %. Kotitalouksien lainakanta kasvoi 97,0 mrd. eurosta 173,9 mrd. euroon (79 %), ja se on pysynyt ennallaan vuodesta 2022. S112:n rajaus poikkeaa Suomen Pankin taloyhtiölainatilastosta.
+- Kilpaileva selitys on kotitalouksien pieneneminen. Asuntokuntien määrä kasvoi vuosina 2008–2025 noin 15 % (2,50 → 2,87 milj.), asuntoväestö 6 %. Pinta-ala asukasta kohden kasvoi 38,6 neliöstä 41,6 neliöön.
+- Vuonna 2025 noin 394 000 asuntoa (12 %) ei ollut vakinaisesti asuttuja. Niistä 242 000 on rakennettu vuosina 1940–1989. Luokka sisältää sekä tyhjät että satunnaisesti käytetyt asunnot.
+
+Ajallinen yhteys tukee luottohypoteesia rakentamisen *ajoituksen* selittäjänä. Pienten asuntojen *suunta* sopii myös kotitalouksien pienenemiseen, eikä tämä aineisto erota näitä toisistaan. Matalat korot nostivat samaan aikaan hintoja ja sijoittajakysyntää, joten ajallinen yhteys ei yksin osoita syy-yhteyttä.
+
 ## Vastaus ankkurikysymykseen
 
 NKT ei kasvanut, koska pääomaa kertyi tuotantoa nopeammin ja kuluminen kasvoi kannan mukana. Kolme neljäsosaa kannan kasvusta vuosina 2008–2024 meni kiinteistöalalle, jonka tuotos kasvaa hitaasti suhteessa pääomaan. Kiinteistöalan ulkopuolella tuotannon ja pääoman suhde palasi vuoden 2008 huipusta lähelle vuoden 2000 tasoa. Elektroniikkateollisuuden romahdus pienensi tuotantoa vuosina 2008–2015, mutta koska sen pääomakin supistui, se selittää vain pienen osan pääoman tuottavuuden laskusta. Kulumisvauhti ei muuttunut, eikä pääoma siirtynyt lyhytikäisiin eriin. Vuosien 2019–2025 jakso on erillinen havainto: pääomakanta kasvoi 6,1 %, NKT pieneni.
 
 ## Mikä jää selittämättä
 
-- Kasvoiko asuntopääoma asuntojen määrän, koon vai laadun vuoksi. Erottelu vaatii asuntokanta-aineistoa (asuntojen lukumäärä ja pinta-ala).
+- Kuinka suuri osa vuosien 2016–2023 rakentamisesta oli sijoittajavetoista. Sijoittaja- ja omistusasuntojen erottelu vaatii Suomen Pankin tai ARA:n aineistoa.
 - Mikä selittää kiinteistöalan ulkopuolisen laskun vuoden 2008 huipusta, kun elektroniikka ei sitä selitä.
 - Oliko vuosien 1995–2008 korkea taso kestävä vai poikkeama.
 - Miksi t&k-pääoma pieneni.

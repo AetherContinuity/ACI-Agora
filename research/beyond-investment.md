@@ -262,7 +262,7 @@ Tilastokeskuksen 31.3.2026 julkaisema rahoitustilinpito, 2025Q4: julkisyhteisöj
 
 Kotitalouksien uudempi vuositilasto 30.9.2026: vuoden 2025 rahoitusvarat 436,9, velat 212,5 ja nettorahoitusvarat 224,4 mrd. euroa; viimeksi mainitut kasvoivat vuodessa 35,9 mrd. euroa. Lähde: https://stat.fi/fi/julkaisu/cmfpd4c8l0bab08vx4x0qfli3
 
-Luvut on aiemmin merkitty tarkistetuiksi Tilastokeskuksen julkaisuista; tällä toimituskierroksella niitä ei varmennettu uudelleen. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
+Varmennettu 14.12.2026 molemmista yllä mainituista Tilastokeskuksen alkuperäisjulkaisuista. Sosiaaliturvarahastojen 284,6 mrd. euron summa vastaa myös julkaistuja osia: työeläkelaitokset 283,0 ja muut sosiaaliturvarahastot 1,6 mrd. euroa. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
 
 Kuvitelkaamme kansakunta, jonka varallisuus kasvaa mutta jonka kyky huolehtia omaisuudestaan heikkenee. Onko kansakunta silloin vaurastunut? Vastaus riippuu siitä, mitä tarkoitamme vauraudella. Omaisuuden arvo voi kasvaa samaan aikaan, kun sen ylläpitämiseen käytettävissä olevat voimavarat vähenevät. Varallisuus voi lisäksi kertyä muualle kuin sinne, missä velvoitteista vastataan. Omaisuuden myynti ei itsessään osoita nettovarallisuuden laskua: vastikkeen arvo ja käyttö sekä tulevat tulovirrat ratkaisevat. Avoinna reaalivarat, kokonaisnettovarallisuus, ulkomainen nettovarallisuusasema ja vertailukelpoinen 2008–2025 aikasarja.
 
@@ -273,7 +273,7 @@ Kuvitelkaamme kansakunta, jonka varallisuus kasvaa mutta jonka kyky huolehtia om
 4. Kotitalouksien välttämättömät menot.
 
 ### Lähdevarmennus
-Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut on aiemmin merkitty tarkistetuiksi. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
+Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut ja esitetyt luvut varmennettu 14.12.2026. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
 
 ## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
 
@@ -331,7 +331,9 @@ Kytkentä §08: samanaikainen tehontarve ja alueelliset pullonkaulat. Kytkentä 
 
 ### 09.2 — Fingridin julkinen investointiohjelma
 
-Aiempi lähdevarmennusmerkintä 14.12.2026 Fingridin julkaisuista (ei uudelleen varmennettu tällä kierroksella): kehittämissuunnitelma 2026–2035 (joulukuu 2025), s. 5 ja 48, sekä tiedotteet 28.10. ja 2.12.2025. Investoinnit 2025–2028 arviolta 2,0 mrd. €, vuoteen 2035 yhteensä 5,2 mrd. €. Syyskuun 2025 lopussa noin 0,6 mrd. € oli sidottu sopimuksiin. Suunnitelma sisältää noin 3 800 km uusia 400 kV johtoja sekä muita johto- ja asemahankkeita. Investointisuunnitelman arvioidaan mahdollistavan 10 GW uutta teollista kulutusta; tämä ei ole toteutunut kuorma eikä takuu tuotannon riittävyydestä. Suunnittelun kulutuskuva noin 160 TWh, tuulivoima yli 30 GW ja aurinkovoima lähes 15 GW. Asiakastarpeet vaikuttavat toteutukseen.
+Lähteet: kehittämissuunnitelma 2026–2035 (joulukuu 2025), s. 5 ja 48, sekä tiedotteet 28.10. ja 2.12.2025. Investoinnit 2025–2028 arviolta 2,0 mrd. €, vuoteen 2035 yhteensä 5,2 mrd. €. Syyskuun 2025 lopussa noin 0,6 mrd. € oli sidottu sopimuksiin. Suunnitelma sisältää noin 3 800 km uusia 400 kV johtoja sekä muita johto- ja asemahankkeita. Investointisuunnitelman arvioidaan mahdollistavan 10 GW uutta teollista kulutusta; tämä ei ole toteutunut kuorma eikä takuu tuotannon riittävyydestä. Suunnittelun kulutuskuva noin 160 TWh, tuulivoima yli 30 GW ja aurinkovoima lähes 15 GW. Asiakastarpeet vaikuttavat toteutukseen.
+
+Varmennettu 14.12.2026 Fingridin tiedotteista 28.10. ja 2.12.2025: 2,0 ja 5,2 mrd. euron investointiarviot, 10 GW mahdollistettava uusi teollinen kulutus sekä suunnitelman ehdollisuus. Muut tämän alaluvun määrälliset tiedot jäävät kehittämissuunnitelmien ja esitysaineiston tarkistukseen.
 
 Aikaisemmat suunnitelmat 2022–2031: 2,1 mrd. €, 2024–2033: 4 mrd. €. Päällekkäisiä suunnitelmia ei summata. Vuoden 2024–2033 suunnitelman esitysaineisto: 6 100 km johtoja, 40 % nykyiselle johtokadulle, 30 % nykyisen rinnalle, 30 % uudelle johtokadulle; laskennallisesti 1 830 km uudelle käytävälle. Samassa aineistossa 46 uutta sähköasemaa ja 128 asemahanketta. Nämä eivät ole uusimman ohjelman lukuja. Uusimman ohjelman käytäväjakauma ja asemamäärä jäävät avoimiksi. Pituus ei yksin osoita muuttunutta maa-alaa. Pääosa uusimman ohjelman kustannuksista on Fingridin mukaan uusinvestointeja; aiheuttajakohtainen kustannusjako jää avoimeksi.
 

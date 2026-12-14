@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02–04 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -185,7 +185,7 @@ Maa: Google osti vuonna 2024 Metsähallitukselta noin 1 400 hehtaaria maata Kaja
 
 Verkko: Fingridin kantaverkkosuunnitelma mitoitetaan mahdollistamaan noin 10 gigawattia uutta teollista kulutusta, ja kantaverkon investoinnit ovat 5,2 miljardia euroa vuoteen 2035.[^17] Verkon kustannukset maksavat kaikki sähkönkäyttäjät siirtomaksuissaan. Google perustelee pohjoisia sijaintejaan sillä, että ne hyödyntävät olemassa olevaa verkkoa vähähiilisen tuotannon lähellä ja vähentävät uusien verkkoinvestointien tarvetta.[^43]
 
-Sähkö: eduskunnalle esitettyjen tietojen mukaan konesalit käyttivät noin 1,3 terawattituntia sähköä vuodessa.[^49] Arviot vuodelle 2030 vaihtelevat työ- ja elinkeinoministeriön 3,8 terawattitunnista Energiateollisuuden 11–18 terawattituntiin.[^46] Ero on kolmin- tai viisinkertainen, ja julkisen talouden ja verkon suunnittelu riippuu siitä, kumpi toteutuu.
+Sähkö: eduskunnalle esitettyjen tietojen mukaan konesalit käyttivät noin 1,3 terawattituntia sähköä vuodessa.[^49] Arviot vuodelle 2030 vaihtelevat työ- ja elinkeinoministeriön 3,8 terawattitunnista Energiateollisuuden 11–18 terawattituntiin.[^46] Ero on kolmin- tai viisinkertainen, ja julkisen talouden ja verkon suunnittelu riippuu siitä, kumpi toteutuu. Vuositason energia ei kuitenkaan ole pullonkaula, vaan talven huipputunnit. Kun kahdeksan viime talven pakkasviikon kulutukseen lisätään tasainen gigawatin datakeskuskuorma, tarvittava tuonti ylittää suurimman havaitun tuontihuipun noin joka kymmenennellä tunnilla, ja kahden gigawatin kuormalla lähes joka toisella.[^60] Luku 09 palaa tähän.
 
 ### Verotuki, joka poistettiin ja palautetaan
 
@@ -216,13 +216,74 @@ Avoimeksi jää, voisiko infrastruktuurin tarjoamiseen liittää pysyviä oikeuk
 [^48]: DatacenterDynamics, 2026: Google pledges €13bn investment in digital infrastructure in Finland.
 [^49]: Hallituksen esitys HE 156/2025 vp ja sen täysistuntokäsittely. Kulutus vastasi noin 1,6 % Suomen sähkönkulutuksesta.
 [^50]: HE 156/2025 vp; valtiovarainvaliokunnan mietintö VaVM 28/2025 vp.
+[^60]: ACI-Agora, research/datacenter-power.md: Fingridin kulutus- ja tuotantotiedot kahdeksalta talviviikolta 12/2023–2/2026 (1 344 tuntia), tuontikattona suurin havaittu nettotuonti 3 423 MW. Otos on valikoitu, ja tuotanto on pidetty havaitulla tasolla.
 [^51]: Valtioneuvosto, tiedote: Hallitus varmistaa Suomen kilpailukyvyn datakeskusinvestointien houkuttelemiseksi (2025).
 
 ---
 
-## 05
+## 05. F-35: hankinta on vasta alku
 
-*Kirjoitetaan luvun 06 mallilla: F-35.*
+Hävittäjän arvoa ei mitata samalla tavalla kuin rautatien tai datakeskuksen. Sen vastine on turvallisuus, ei tuotto. Turvallisuudesta ei tässä luvussa yritetä laskea euromääräistä arvoa. Luku kysyy, mitä suorituskyvyn ylläpitäminen maksaa ja kuka sen tietää.
+
+Tämän luvun havainto on, että **vertailumaissa hävittäjäkaluston elinkaarikustannus on lähes nelinkertainen hankintakehykseen nähden, mutta Suomen julkiset luvut kattavat vain hankintakehyksen ja vuosittaisen ylläpitorajan**. Suomi tietää, mitä koneet maksavat. Julkisesti ei tiedetä, mitä niiden käyttö maksaa vuoteen 2060 asti.
+
+### Mitä päätettiin
+
+Valtioneuvosto päätti joulukuussa 2021 hankkia 64 F-35A-hävittäjää. Hankkeen kehys oli 10 miljardia euroa. Siitä hankintakokonaisuuden osuus oli noin 8,4 miljardia euroa, josta lentokoneet 4,7 miljardia. Rakentamiseen ja muihin projektikustannuksiin varattiin 777 miljoonaa euroa ja myöhempiin hankintoihin ja sopimusmuutoksiin 824 miljoonaa euroa. Hankintakokonaisuus sisältää ylläpitopalveluja vuoden 2030 loppuun. Sen jälkeen käytön ja ylläpidon vuosittaisten kustannusten raja on 254 miljoonaa euroa.[^52]
+
+Nämä luvut ovat rajoja, eivät toteumia. Vuodesta 2031 menot rahoitetaan puolustusbudjetin toimintamenoista ja materiaalihankinnoista, ja niihin liittyy julkisesti tunnustettu epävarmuus.[^53]
+
+### Mitä vertailumaissa tiedetään
+
+Norja hankkii 52 F-35-konetta. Norjan puolustusministeriö päivittää elinkaariarvion vuosittain talousarvioesityksessä. Vuoden 2027 arviossa hankintakehys on 113,6 miljardia kruunua ja elinkaarikustannus vuosille 2012–2054 noin 443,6 miljardia kruunua.[^54] Kanadan parlamentin budjettivirasto arvioi vuonna 2023 maan 88 koneen hankinnan elinkaarikustannukseksi 73,9 miljardia dollaria nimellisin hinnoin, kun hankinnan osuus on 19,8 miljardia. Käytön ja ylläpidon osuus on 53,8 miljardia, josta välillinen tuki ja infrastruktuurin ylläpito 14,8 miljardia.[^55]
+
+Molemmissa maissa elinkaarikustannus on noin 3,7–3,9 kertaa hankintakehys. Suhdelukua ei voi siirtää Suomeen: hintatasot, aikajänteet, lentotuntimäärät ja kustannusrajaukset eroavat. Mutta se kertoo, mistä kustannuksen suurin osa syntyy. Ei koneista, vaan niiden käytöstä, henkilöstöstä, tukeutumisesta, päivityksistä ja lopulta käytöstä poistamisesta.
+
+Yhdysvaltain valtiontalouden tarkastusvirasto GAO raportoi keväällä 2024, että F-35-ohjelman ylläpitokustannusarvio oli kasvanut viidessä vuodessa 1 100 miljardista 1 580 miljardiin dollariin, vaikka koneiden suunniteltua käyttöä oli samalla vähennetty.[^56] Kyse on eri kokoisesta ohjelmasta, mutta suunta on sama kuin koko luvussa: ylläpito kasvaa, vaikka käyttö ei kasva.
+
+### Palautesilmukka, joka toimi Norjassa
+
+Norjan valtiontalouden tarkastusvirasto Riksrevisjonen julkaisi joulukuussa 2023 tarkastuksen hävittäjähankinnasta. Se totesi, että henkilöstötarve oli aliarvioitu, infrastruktuurin budjetointi riittämätöntä ja välilliset kustannukset ja tulevat kiinteistöinvestoinnit puuttuivat elinkaariarviosta. Tarkastus totesi myös, ettei vuoden 2019 havaintoihin ollut reagoitu riittävästi.[^57]
+
+Tämä on esimerkki toimivasta palautesilmukasta: ulkopuolinen tarkastaja löysi puutteen, kirjasi sen julkisesti ja palasi asiaan. Se ei osoita, että Suomessa olisi sama ongelma. Se osoittaa, millaista tietoa tarvitaan, jotta ongelman voisi tunnistaa.
+
+### Havainnollistava laskelma
+
+Jos Suomen 10 miljardin euron kehykseen lisätään vuodesta 2031 alkaen 30 vuoden ajan 254 miljoonan euron vuosittainen käyttö- ja ylläpitoraja, kokonaisuus on noin 17,6 miljardia euroa nimellisesti. Puolustusministeriön perustelumuistiossa mainittu noin 50 miljoonan euron vuosittainen kehittämisen vertailutaso nostaisi summan noin 19 miljardiin euroon.[^58] Laskelmassa ei ole inflaatiota, diskonttausta, henkilöstökuluja, erikseen rahoitettua infrastruktuuria eikä käytöstä poistamista. Se ei ole elinkaariarvio. Se on alaraja sille, mitä julkisista luvuista voi päätellä.
+
+### Tiet, jotka ovat myös kiitoteitä
+
+Kaikki hävittäjien vaatima infrastruktuuri ei näy hankintakehyksessä. Puolustuskiinteistöjen investoinnit nousivat vuonna 2025 noin 356 miljoonaan euroon, ja lähivuosina tasoksi arvioidaan 400–450 miljoonaa euroa vuodessa. Suurin kokonaisuus on F-35-infrastruktuuri.[^61] Naton yhteisrahoitusohjelma on hyväksynyt lähes koko Suomen F-35-infrastruktuuriohjelman rahoituskelpoiseksi.[^62]
+
+Lisäksi hävittäjien hajauttaminen edellyttää varalaskupaikkoja maanteillä. Karjalan lennoston lähelle valmistui varalaskupaikka valtatielle 9 vuonna 2025. Valtatie 5:n parantaminen Leppävirran ja Kuopion välillä maksaa noin 212 miljoonaa euroa, josta Paukarlahden varalaskupaikan osuus on noin 32 miljoonaa euroa.[^63] Hanke rahoitetaan liikenneväylien perusväylänpidon ja kehittämisen hankkeena, ei hävittäjähankinnan kehyksestä.
+
+Tässä yhdistyy kaksi tarvetta. Valtatie 5 on Itä-Suomen pääväylä, ja sen parantaminen hyödyttää siviililiikennettä joka tapauksessa. Varalaskupaikka on lisä, jonka aiheuttaa puolustus. Aiheuttamisperiaatteen mukaan hankkeen 32 miljoonan euron lisäkustannus kuuluu hävittäjäkaluston kokonaiskustannukseen, mutta 180 miljoonan euron perustiehanke ei, jos tie olisi parannettu ilman varalaskupaikkaakin. Julkisista luvuista ei voi koota, kuinka paljon varalaskupaikat yhteensä maksavat ja millä momenteilla ne ovat.
+
+### Mitä seuraava sukupolvi perii
+
+Seuraava sukupolvi perii kaluston, tukikohdat ja osaamisen. Suomi rakentaa Rissalaan uutta tukikohtainfrastruktuuria ja Nokian Linnavuoreen moottorien kokoonpano- ja huoltotilat. Jälkimmäinen on konkreettinen investointi kotimaiseen huoltokykyyn.[^59] Seuraava sukupolvi perii myös vuosittaisen ylläpitovastuun, joka kilpailee samasta puolustusbudjetista muiden suorituskykyjen kanssa, sekä riippuvuuden yhdysvaltalaisesta ohjelmistosta, varaosista ja päivityksistä.
+
+Tämä on luvun 06 kaava kolmannessa muodossa. Rakennukset kuluvat ja vaativat ylläpitoa, rata siirtyy valtiolle ylläpidettäväksi, ja hävittäjät vaativat käyttöä ja päivityksiä vuosikymmeniä. Hankintapäätös on näkyvä. Ylläpitovastuu ja osa infrastruktuurista on hajautettu tuleviin talousarvioihin ja muiden hallinnonalojen momenteille.
+
+### Vastanäyttö
+
+Hankinnan vastine on turvallisuus, eikä sitä voi mitata kustannuksilla. Kustannusraja on myös budjettikurin väline: se pakottaa sovittamaan käytön käytettävissä oleviin varoihin. Vertailumaiden elinkaariarviot sisältävät eriä, jotka Suomessa voivat kuulua muihin momentteihin, joten osa erosta on rajausta eikä piilossa olevaa kustannusta. Kotimainen huolto- ja kokoonpanokyky vähentää riippuvuutta, ja kansainvälinen yhteistyö voi vahvistaa toimitusvarmuutta.
+
+Avoimeksi jää, onko Suomessa julkaistu tai tehty F-35:n koko elinkaaren kattavaa kustannusarviota, joka olisi vertailukelpoinen Norjan ja Kanadan arvioiden kanssa.
+
+### Viitteet
+
+[^52]: Valtioneuvosto, tiedote 10.12.2021: Lockheed Martin F-35A Lightning II on Suomen seuraava monitoimihävittäjä. https://valtioneuvosto.fi/-/1951206/lockheed-martin-f-35a-lightning-ii-on-suomen-seuraava-monitoimihavittaja
+[^53]: Puolustusministeriö, hankintapäätöksen julkinen perustelumuistio 10.12.2021. https://www.defmin.fi/files/5295/Liite_2_-_Hankintapaatoksen_julkinen_perustelumuistio.pdf
+[^54]: Norjan puolustusministeriö, Prop. 1 S (2026–2027), projekti 7602. https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175722/
+[^55]: Parliamentary Budget Officer (Kanada), Life Cycle Cost of Canada's F-35 Program: A Fiscal Analysis, 2.11.2023.
+[^56]: GAO-24-106703, F-35 Aircraft: Actions Needed to Address Sustainment Cost and Readiness Challenges, 15.4.2024.
+[^57]: Riksrevisjonen, Dokument 3:9 (2023–2024): Innfasing av Norges nye kampfly F-35, 7.12.2023.
+[^58]: Ks. viite 53, s. 23. Perustelumuistion 50 miljoonan euron vertailutasoa ei ole tarkistettu alkuperäisasiakirjasta tällä toimituskierroksella.
+[^61]: Puolustuskiinteistöt, tilinpäätös 2025; Yle 2026: Kasarmeja uudistetaan nyt tiuhaa tahtia.
+[^62]: Puolustuskiinteistöt, puolivuotiskatsaus 2026: NSIP-rahoituskelpoisuus.
+[^63]: Verkkouutiset 2026: Saksassa ihmetellään – miksi Suomen tiellä on 2,7 kilometrin pimeä osuus?; Yle 2026: Karjalan rata ja Kuopion varalaskupaikka saivat hallitukselta kymmenien miljoonien potit. Rahoitus päätettiin liikennehankkeiden yhteydessä.
+[^59]: Senaatti-kiinteistöt: Rissalan tukikohdan materiaaliterminaali; valtioneuvosto: F-35-hävittäjän moottorin kokoonpano- ja huoltotilojen rakentaminen Nokian Linnavuoressa.
 
 ---
 

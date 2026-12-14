@@ -317,4 +317,16 @@ Arvioidaan koko tuotanto–siirto–kulutusketjun kumulatiivisia vaikutuksia ilm
 
 Kytkentä §08: samanaikainen tehontarve ja alueelliset pullonkaulat. Kytkentä §10: luonnon perintö, yhteisvaikutukset ja palautuvuus. Kytkentä §06: rahoitusvastuut ja pitkäaikainen liikkumavara. Avoinna ohjelman ajantasainen laajuus, kustannusten kohdentuminen, toteutuneet kuormat ja hankekohtaiset ympäristöarviot. Ei uutta laskentahaaraa.
 
+### 09.2 — Fingridin julkinen investointiohjelma
+
+Lähdevarmennus 14.12.2026 Fingridin julkaisuista: kehittämissuunnitelma 2026–2035 (joulukuu 2025), s. 5 ja 48, sekä tiedotteet 28.10. ja 2.12.2025. Investoinnit 2025–2028 arviolta 2,0 mrd. €, vuoteen 2035 yhteensä 5,2 mrd. €. Syyskuun 2025 lopussa noin 0,6 mrd. € oli sidottu sopimuksiin. Suunnitelma sisältää noin 3 800 km uusia 400 kV johtoja sekä muita johto- ja asemahankkeita. Investointisuunnitelman arvioidaan mahdollistavan 10 GW uutta teollista kulutusta; tämä ei ole toteutunut kuorma eikä takuu tuotannon riittävyydestä. Suunnittelun kulutuskuva noin 160 TWh, tuulivoima yli 30 GW ja aurinkovoima lähes 15 GW. Asiakastarpeet vaikuttavat toteutukseen.
+
+Aikaisemmat suunnitelmat 2022–2031: 2,1 mrd. €, 2024–2033: 4 mrd. €. Päällekkäisiä suunnitelmia ei summata. Vuoden 2024–2033 suunnitelman esitysaineisto: 6 100 km johtoja, 40 % nykyiselle johtokadulle, 30 % nykyisen rinnalle, 30 % uudelle johtokadulle; laskennallisesti 1 830 km uudelle käytävälle. Samassa aineistossa 46 uutta sähköasemaa ja 128 asemahanketta. Nämä eivät ole uusimman ohjelman lukuja. Uusimman ohjelman käytäväjakauma ja asemamäärä jäävät avoimiksi. Pituus ei yksin osoita muuttunutta maa-alaa. Pääosa uusimman ohjelman kustannuksista on Fingridin mukaan uusinvestointeja; aiheuttajakohtainen kustannusjako jää avoimeksi.
+
+Lähteet:
+- https://www.fingrid.fi/kantaverkko/kehittaminen/kehittamissuunnitelma/
+- https://www.fingrid.fi/ajankohtaista/tiedotteet/2025/kantaverkon-paivitetty-investointisuunnitelma-luo-edellytyksia-kestavalle-kasvulle/
+- https://www.fingrid.fi/ajankohtaista/tiedotteet/2025/kantaverkon-kehittamissuunnitelma-paivitetty-kantaverkon-vahvistaminen-luo-kasvun-edellytyksia-koko-maahan/
+- https://www.fingrid.fi/globalassets/dokumentit/fi/kantaverkko/kantaverkon-kehittaminen/kantaverkon-kehittamissuunnitelma-2024---2033_webinaari.pdf (s. 27)
+
 Muu käsikirjoitus täydennetään tähän samaan tiedostoon. Ei uusia tutkimushaaroja.

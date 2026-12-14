@@ -24,7 +24,7 @@ Marko Ruotsalainen, Aether Continuity Institute
 Kohdat, joissa päättely on ohuinta tai riippuu eniten valinnoistamme.
 
 ### Kansantalouden tilinpito (luvut 1 ja 06)
-1. **Vertailuvuosi 2008 on suhdannehuippu.** BKT/nettopääomakanta oli sarjan huipussa 2007–2008. Onko perusteltua kuvata ajanjaksoa tästä vuodesta alkaen, ja muuttuuko päätelmä toisella vertailuvuodella?
+1. **Vertailuvuosi 2008 on suhdannehuippu.** BKT/nettopääomakanta oli sarjan huipussa 2007–2008. Onko perusteltua kuvata ajanjaksoa tästä vuodesta alkaen, ja muuttuuko päätelmä toisella vertailuvuodella? Vuosien 2024–2025 luvut ovat ennakkotietoja (StatFin 15a9, päivitetty 27.11.2026, kesäkuun 2026 korjaus mukana): BKT 222 016 → 231 397 M€ (+4,2 %), NKT +0,6 %, kuluminen +7 909 M€ eli 84 % BKT:n kasvusta. Jos vuoden 2025 kasvu tarkentuu kymmenyksellä, kulumisen osuus siirtyy noin kaksi prosenttiyksikköä.
 2. **Ketjutetut volyymit eivät ole additiivisia.** Kulumisasteen hajotelma (rakenne −0,37, sisäinen +0,37 prosenttiyksikköä) ja omaisuuslajien osuudet kannan kasvusta on laskettu viitevuoden hinnoin. Onko menettely hyväksyttävä?
 3. **T&K-pääoman supistuminen (−11,5 %)** on mainittu, mutta syytä ei ole selvitetty.
 

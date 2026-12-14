@@ -448,6 +448,12 @@ Päällysteen kuluminen on kuitenkin vain osa tienpidosta. Talvikunnossapito, si
 
 Tästä seuraa luvun ydin: **veropohja oli sidottu polttoaineeseen, mutta tien käyttö ei ole**. Niin kauan kuin lähes kaikki ajoivat polttoaineella, ero ei näkynyt, koska polttoaine toimi kohtuullisena käytön mittarina. Sähköistyminen tekee eron näkyväksi. Ongelma ei ole se, että sähköautot kuluttaisivat tietä ilmaiseksi, vaan se, että käytön mittari katoaa veropohjasta ennen kuin tilalle on päätetty uusi.
 
+### Mitä muualla tehdään
+
+Useimmissa EU-maissa raskas liikenne maksaa tienkäytöstä erikseen, joko aikaperusteisella vinjetillä tai ajettuun matkaan perustuvalla tiemaksulla. EU:n Eurovignette-direktiivi ei velvoita maksuihin, mutta jos jäsenmaa niitä perii, sen on noudatettava direktiivin sääntöjä. Vuoden 2022 muutos suosii matkaan perustuvia maksuja ja edellyttää niiden porrastamista hiilidioksidipäästöjen mukaan.[^80] Tanska siirtyi vuoden 2025 alussa vinjetistä kilometriperusteiseen raskaan liikenteen tiemaksuun.[^81]
+
+Suomessa raskaan liikenteen aikaperusteista tienkäyttöveroa valmisteltiin vuonna 2018 hallituksen esityksenä, mutta järjestelmää ei ole otettu käyttöön.[^82] Ulkomaiset kuorma-autot osallistuvat suomalaisen tieverkon kustannuksiin vain sen polttoaineen verolla, jonka ne tankkaavat Suomessa. Kun polttoainevero menettää merkitystään, Suomella ei ole raskaalle liikenteelle käyttöön perustuvaa maksua, joka olisi jo käytössä useimmissa muissa EU-maissa.
+
 ### Mitä seuraava sukupolvi perii
 
 Seuraava sukupolvi perii tieverkon korjausvelkoineen, vähemmän tuontipolttoaineista riippuvan liikennejärjestelmän ja ratkaisemattoman kysymyksen siitä, millä tieliikennettä verotetaan, kun polttoaine ei enää ole veropohja. Ehdotuksia on tehty: ajoneuvoveron korottamisesta sähköautojen kohdalla, automaattisista inflaatiotarkistuksista ja liikennesuoritteeseen perustuvasta verotuksesta.[^73] Kaikki ne ovat poliittisesti vaikeampia kuin polttoainevero, joka on kertynyt huomaamatta tankkauksen yhteydessä.
@@ -469,6 +475,9 @@ Avoimeksi jää, millä liikenteen verotus rahoitetaan 2030-luvulla ja kuka sen 
 [^77]: HE 132/2025 vp, luku 2.2.
 [^78]: Traficom, SUMP-esitys 5.12.2025.
 [^79]: Autotuojat ja -teollisuus ry, Suomenmaan uutisoimana 2026.
+[^80]: Direktiivi (EU) 2022/362 (Eurovignette-direktiivin 1999/62/EY muutos); Euroopan komissio, Road charging.
+[^81]: Eurovignette-järjestelmä: Danmark Exit (vejafgifter.dk), 2024.
+[^82]: HE 314/2018 vp (laki raskaiden kuorma-autojen tienkäyttöverosta); eduskunnan täysistunto PTK 37/2023 vp: vinjetti on käytössä miltei kaikissa EU-maissa mutta ei Suomessa.
 
 ---
 

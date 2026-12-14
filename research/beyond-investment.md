@@ -248,7 +248,7 @@ Historiallisessa tarkastelussa T₀ tarkoittaa lähtötilaa ja päätöksiä, T�
 Alustavat tilastoluvut: julkinen velka 34,7 → 88,4 % BKT:stä; rahoitusasema +4,2 → −3,8 % BKT:stä. Alijäämä jokaisena vuonna 2009–2025. Vuonna 2025 valtio −11,7, paikallishallinto −0,8, sosiaaliturvarahastot +1,7 ja yhteensä −10,7 mrd. euroa (pyöristykset). Pitkäaikainen rahoituksellinen epätasapaino ei yksin osoita nettovarallisuuden heikkenemistä.
 
 ### Kansantalous
-Agoran aiemmat alustavat laskelmat 2008–2025: reaalinen pääomakanta +21,8 %, reaalinen BKT +4,6 %. Laskennallisen kiinteän pääoman kulumisen suhde bruttoinvestointeihin 73,2 → 92,9 %. Tämä ei tarkoita, että vastaava rahamäärä olisi tosiasiassa käytetty korvausinvestointeihin. Suhdeluku ei yksin osoita korjausvelan määrää eikä investointien kohdentumista.
+Agoran aiemmat alustavat laskelmat 2008–2025: reaalinen pääomakanta +21,8 %, reaalinen BKT +4,2 %. Laskennallisen kiinteän pääoman kulumisen suhde bruttoinvestointeihin 73,2 → 92,9 %. Tämä ei tarkoita, että vastaava rahamäärä olisi tosiasiassa käytetty korvausinvestointeihin. Suhdeluku ei yksin osoita korjausvelan määrää eikä investointien kohdentumista.
 
 ### Kotitaloudet
 Alustavat tilastoluvut: velkaantumisaste 133 → 119 % (2021–2025), säästämisaste 3,9 → 6,1 % (2024–2025). Vastanäyttö yhtenäiselle heikkenemiskertomukselle. Keskiarvo ei kerro jakaumaa. Neljän markan maan kuva VII:n 617 euron lasku säilytetään kirjallisena havainnollistuksena, ei empiirisenä tutkimustuloksena.

@@ -64,6 +64,10 @@ Kunnat siis maksavat korkoa omaisuudesta, jota ne eivät koskaan omista. Tämä 
 
 Järjestely on kuitenkin perintökysymys. Kunnan budjetissa radan hinta näkyy menona ja velkana. Kunnan taseeseen ei jää radasta mitään, mitä voisi myydä, panttata tai käyttää seuraavan päätöksen pohjana. Jos odotetut hyödyt jäävät pienemmiksi, kunta ei voi irtautua ja saada rahojaan takaisin: osakassopimuksen mukaan yhtiö ei ole velvollinen palauttamaan osakkaalle jo maksettua rahoitusta.[^25]
 
+### Laina on julkista velkaa
+
+Yhtiömuoto ei siirrä lainaa julkisen talouden ulkopuolelle. Tilastokeskus on luokitellut Länsirata Oy:n valtionhallintoon, samoin kuin Lentorata Oy:n (entinen Suomi-rata) ja Itärata Oy:n. Luokitus on väliaikainen: yhtiöt kuuluvat julkisyhteisöihin, kunnes niiden hanke voidaan arvioida sektoriluokituksen kannalta tai omistus muuttuu.[^30] Rahoitetaanpa 520 miljoonan euron osuus valtion lainalla yhtiölle tai yhtiön omalla valtion takaamalla lainalla, se näkyy julkisyhteisöjen velassa, jota EU:n alijäämä- ja velkasäännöt koskevat. Hankeyhtiö jakaa kustannukset valtion ja kuntien kesken, mutta ei piilota niitä.
+
 ### Aikataulu siirtyy, sitoumus pysyy
 
 Rakentaminen voisi alkaa ensimmäisillä osuuksilla aikaisintaan vuoden 2027 loppupuolella.[^26] Kuntien osakassopimuspäätöksistä tehtiin kaksitoista valitusta hallinto-oikeuksiin, ja sopimus on tarkoitus allekirjoittaa vasta, kun valitukset on käsitelty.[^27] Liikenne- ja viestintäministeri on arvioinut, että rakentaminen viivästyy seuraavalle hallituskaudelle.[^28]
@@ -96,6 +100,7 @@ Avoimeksi jää, millä ehdoilla kunnat ja valtio voisivat arvioida hyötyjä j�
 [^26]: Valtioneuvosto, Länsirata-hankkeen neuvottelut päätökseen, tiedote 31.10.2025.
 [^27]: Yle, Länsiradan osakassopimuksesta 12 valitusta, 2026.
 [^28]: Kaleva/STT, Ministeri Ranne STT:lle: Länsiradan rakentaminen viivästyy ensi hallituskauteen, 2026.
+[^30]: Tilastokeskus, Julkisyhteisöt-sektoriin kuuluvat yhteisöt, päivitetty 17.3.2026, välilehti S.1311 Valtionhallinto (kansantalouden tilinpito 2025). Arkistoitu: research-archive/2026-12-14/s13-units/.
 [^29]: Valtiontalouden tarkastusvirasto (2023). Hankeyhtiöt raideinvestointien suunnittelussa. Tarkastuskertomus 17/2023.
 
 ---

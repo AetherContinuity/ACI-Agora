@@ -1,0 +1,13 @@
+{
+  "julkisyhteisot_maaliskuu2026_julkaisu.xlsx": {
+    "source": "Tilastokeskus, Julkisyhteisöt-sektoriin kuuluvat yhteisöt, päivitetty 17.3.2026; https://media.stat.fi/A7H6ohk0S8qafyCM4bfDaz/cmwub9qmc7njl06vwo4t7t62u; toimittanut Marko Ruotsalainen 14.12.2026",
+    "sha256": "da02e594f966dd49605da7c5235d803e5d608ff360e1b0f5c058f40916e0e2ef",
+    "bytes": 109202,
+    "rail_rows_sheet_S1311": [
+      "3176746-6 Länsirata Oy (Turun Tunnin Juna Oy)",
+      "3176750-3 Lentorata Oy (Suomi-rata Oy)",
+      "3279613-8 Itärata Oy"
+    ],
+    "note": "Luokitellaan julkisyhteisöihin, kunnes yhtiön hanke voidaan arvioida sektoriluokituksen kannalta, tai mikäli hallintasuhde muuttuu omistuksesta tai muista hallinnan kriteereistä johtuen."
+  }
+}

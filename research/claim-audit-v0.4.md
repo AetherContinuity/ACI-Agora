@@ -29,6 +29,9 @@ Lähde [research/nkt-anchor.md](nkt-anchor.md), laskenta `scripts/nkt_anchor.py`
 | NVA/nettokanta 2008→2024 | −4,67 pp: NVA-osa −0,30, kantaosa −4,38 |
 | Kiinteistöala L | 75,4 % kannan kasvusta 2008–2024; osuus kannasta 51,9 % → 56,1 % |
 | NVA/nettokanta ilman L:ää | 2000 40,12 %, 2008 47,55 %, 2024 41,82 % |
+| Kannan kasvu 2008–2024 toimialoittain | 135 054 M€: asunnot L68201–02 +76 977 (57,0 %), muu L +24 886 (18,4 %), D35 +14 372 (10,6 %), Q +6 998, O +6 136, P +5 671, J62–63 +2 719, G47 +853 |
+| Kannan kasvu 2008–2025 sektoreittain | 138 438 M€: S14 +70 725 (51,1 %), S11 +40 768 (29,4 %), S1313 +26 889 (19,4 %), S1311 +3 560 |
+| Paikallishallinnon reaaliset investoinnit | 2008 3 679, 2020 6 392, 2025 5 560 M€ (research-archive/2026-12-14/capital-composition, haettu 14.12.2026) |
 
 ## Toimialahajotelman uusintalaskenta
 Arkiston industry-capital/results.json 14076 riviä; A–S 19 toimialaa, pääomakantapainot, r=NVA/kanta. Rakenne=sum((w1-w0)*r0), sisäinen=sum(w0*(r1-r0)), yhteisvaikutus=sum((w1-w0)*(r1-r0)). Prosenttiyksikköä:

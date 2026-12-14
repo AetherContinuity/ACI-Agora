@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–09; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–10; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -535,6 +535,64 @@ Avoimeksi jää, kuka kantaa riskin, jos verkko rakennetaan kulutukselle, joka e
 
 ---
 
-## 10–12
+## 10. Luonto: mitä mittarit eivät näe
+
+Edelliset luvut ovat mitanneet perintöä euroina, megawatteina ja kilometreinä. Luonnon perintöä ei voi mitata samalla tavalla, eikä sitä tässä yritetä muuttaa rahaksi. Silti juuri luonnon kohdalla mittarit kertovat selvimmin, mihin suuntaan perintö on kehittynyt.
+
+Tämän luvun havainto on, että **luonto on teoksen viidestä perinnöstä ainoa, jonka heikkeneminen on mitattu ja julkaistu, ja juuri se näkyy talouden taseissa heikoimmin**. Metsä näkyy kansantalouden tilinpidossa puuston tilavuutena ja hakkuutuloina. Sen ekologinen tila ja hiilivarasto näkyvät erillisissä raporteissa, jotka eivät vaikuta budjettiin ennen kuin niistä tulee velvoite.
+
+### Mitä on mitattu
+
+Suomen luontotyyppien uhanalaisuusarvioinnin mukaan Suomen metsäluontotyypeistä 76 prosenttia on uhanalaisia. Syynä on, että metsät ovat menettäneet luontaisia ominaispiirteitään: kuollutta puuta, järeitä puita ja lehtipuita.[^88] Soiden luontotyypeistä yli puolet on uhanalaisia, ja merkittävin syy on metsäojitus.[^89]
+
+Maankäyttösektori, eli maankäyttö, maankäytön muutokset ja metsätalous, on ollut Tilastokeskuksen mukaan nettopäästölähde vuonna 2018 ja vuosina 2021–2025. Vuonna 2025 sektorin päästöt ylittivät poistumat 9,4 miljoonalla hiilidioksiditonnilla, ja myös metsämaa oli nettopäästölähde.[^90] Suomen metsät, joiden piti olla ilmastopolitiikan nielu, ovat tilastojen mukaan kääntyneet päästölähteeksi.
+
+### Hallinnollinen määritelmä ja ekologinen todellisuus
+
+Valtioneuvosto hyväksyi maaliskuussa 2025 kansalliset kriteerit vanhoille metsille. Pääkriteerit ovat puuston ikä ja kuolleen puun määrä, ja raja-arvot vaihtelevat metsäkasvillisuusvyöhykkeen ja puuston mukaan.[^91] Kriteerit ratkaisevat, mitkä metsät lasketaan vanhoiksi ja tiukasti suojelluiksi EU:n biodiversiteettistrategian tavoitteissa.
+
+Kriteerin ulkopuolelle jääminen ei osoita, ettei metsällä olisi ekologista arvoa. Puuston tilavuus ja ekologinen toimintakyky eivät ole sama suure. Metsähallitus hoitaa valtion metsiä samanaikaisesti kaupallisen metsätalouden ja luonnonsuojelun tehtävissä, ja se joutuu sovittamaan yhteen tavoitteet, joita eri ministeriöt asettavat. Kansallisten suojelukriteerien hyväksyminen ei ole yksin Metsähallituksen tehtävä.
+
+Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän ekologista historiaa ei.
+
+### Osat mitataan, summaa ei
+
+Ympäristövaikutusten arviointi tehdään hanke kerrallaan. Jokainen tuulipuisto, voimajohto ja aurinkovoimala selvitetään yksityiskohtaisesti, mutta niiden yhteisvaikutusta ei arvioi kukaan. Suomen ympäristökeskuksen tutkijoiden mukaan tuuli- ja aurinkovoimahankkeita arvioidaan pääosin yksittäistapauksina. Kokonaisuutta ei valvo yksikään toimija, ja hankekohtainen raportointi on paisunut raskaaksi, vaikka ymmärrys yhteisvaikutuksista on jäänyt puutteelliseksi.[^96] Syken poronhoitoa koskevassa hankkeessa todettiin, ettei YVA-menettelyssä tehtävä yhteisvaikutusten arviointi riitä, koska aluetason kokonaiskuva ja -hallinta puuttuvat.[^97] Luonnonvarakeskus totesi saman merellä: Selkämeren lukuisten hankkeiden kumulatiivisia vaikutuksia ei yksittäisten hankkeiden arvioinneissa ole mahdollista ottaa riittävästi huomioon.[^98]
+
+Tämä on sama rakenne kuin luvun 09 johtokaduilla. Jokainen osa on mitattu, mutta luonto kohtaa summan. Menettely on muodollisesti kunnossa, ja juuri siksi summa jää näkymättömiin.
+
+Vastanäyttö on, että alueellinen ohjaus on olemassa. Maakuntakaava on väline kasautuvien vaikutusten hallintaan, ja tutkijat ehdottavat sen roolin säilyttämistä ja kaavojen ekologisten vaatimusten tiukentamista.[^96]
+
+### Perintö, josta tulee velvoite
+
+Luonnon heikkeneminen ei ole pelkästään ekologinen kysymys. Kun maankäyttösektori on päästölähde eikä nielu, Suomi jää jälkeen EU:n maankäyttösektoria koskevista velvoitteista. Valtioneuvoston ilmastovuosikertomuksen mukaan Suomi on jäämässä kauas kauden 2021–2025 velvoitteista, eikä vuoden 2030 tavoitettakaan saavuteta ilman merkittäviä lisätoimia.[^92] Vaje on katettava joko muiden sektorien lisävähennyksillä tai ostamalla jousto-oikeuksia muilta jäsenmailta. Kummassakin tapauksessa ekologinen perintö muuttuu rahalliseksi velvoitteeksi, jonka maksaa tuleva valtiontalous.
+
+Vuonna 2024 voimaan tullut EU:n ennallistamisasetus asettaa määräaikaisia velvoitteita luontotyyppien tilan parantamiseksi.[^93] Se on toinen tapa, jolla mittareiden havaitsema heikkeneminen palaa päätöksentekoon: tuleva sukupolvi perii paitsi heikentyneen luonnon myös velvoitteen korjata sitä.
+
+Luvun 09 johtokadut ovat tässä mittakaavassa pieni erä, mutta ne ovat pysyviä. Metsän hakkuuaukea kasvaa takaisin, johtoaukea ei.
+
+### Vastanäyttö
+
+Mittarit eivät ole yksiselitteisiä. Luonnonvarakeskuksen uusien laskelmien perusteella metsien nielua on arvioitu uudelleen, ja arviot ovat muuttuneet merkittävästi menetelmien kehittyessä.[^94] Maankäyttösektorin päästöistä suuri osa tulee turvepohjaisilta pelloilta, ei metsistä: vuonna 2025 viljelysmaan päästöt olivat noin 7,0 miljoonaa tonnia, josta 6,1 miljoonaa turvepeltojen maaperästä.[^90] Talousmetsien säästöpuut ja lahopuu ovat lisänneet joidenkin lajien elinympäristöjä, ja suojelulla on pysäytetty osan metsälajien uhanalaistumisen kiihtyminen.[^95] Puun käyttö korvaa myös fossiilisia materiaaleja ja energiaa.
+
+Avoimeksi jää, millä mittarilla luonnon perintö saataisiin samaan päätöksentekoon kuin raha ja omaisuus ilman, että se muutetaan euroiksi.
+
+### Viitteet
+
+[^88]: Suomen ympäristökeskus, Luontotyyppien uhanalaisuus 2018: metsät. Kontula, T. & Raunio, A. (toim.) 2018. Suomen luontotyyppien uhanalaisuus 2018. Suomen ympäristö 5/2018.
+[^89]: Suomen ympäristökeskus, Luontotyyppien uhanalaisuus 2018: suot.
+[^90]: Tilastokeskus, Kasvihuonekaasut 2025 (pikaennakko) ja Kasvihuonekaasut 2024.
+[^91]: Valtioneuvoston periaatepäätös YM/2024/57, 20.3.2025; valtioneuvoston tiedote: Kansalliset kriteerit vanhoille metsille on hyväksytty.
+[^92]: Valtioneuvosto, Ilmastovuosikertomus 2025.
+[^93]: Suomen ympäristökeskus, Luontodirektiivin laaja-alaisten metsäluontotyyppien tilan ja suotuisan viitealan arviointi 2025, SYKEn raportteja 45/2025 (EU:n ennallistamisasetus).
+[^94]: Verkkouutiset 2026: Laskelma uusiksi – metsät ovatkin hiilinielu (Luonnonvarakeskuksen uudet laskelmat).
+[^95]: Luomus, Helsingin yliopisto: Suomen luonto jatkaa uhanalaistumistaan.
+[^96]: Puustinen, T., Heinilä, A., Hytönen, J. ym. 2026. Ekologinen energiasiirtymä: Suosituksia kestävämpään tuuli- ja aurinkovoiman suunnitteluun. Wisdom Letters 2026(3), https://doi.org/10.17011/wl/16; Jyväskylän yliopiston tiedote 29.6.2026. Kirjoittajien näkemyksiä, ei Syken virallinen kanta.
+[^97]: Oinonen, K. (Syke): Uusi työkalu samanaikaisten tuulivoimahankkeiden poronhoitoon kohdistuvien vaikutusten arviointiin, MONIARVIO-hanke (Luke & Syke).
+[^98]: Luonnonvarakeskus, lausunto SYKE/2025/1479, 5.9.2025 (Mimer-merituulivoimapuisto, Ruotsin talousvyöhyke).
+
+---
+
+## 11–12
 
 *Kirjoitetaan luvun 06 mallilla.*

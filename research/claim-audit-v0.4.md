@@ -24,6 +24,11 @@ Lähde [research/nkt-anchor.md](nkt-anchor.md), laskenta `scripts/nkt_anchor.py`
 | Asuntojen osuus kannan kasvusta | 52,3 %; kanta ilman asuntoja +18,1 % (likimääräinen) |
 | T&k-pääoma N1171 | 35 025 → 31 002 M€ (−11,5 %) |
 | Ketjutusero NKT | 405 M€ |
+| C26 nettoarvonlisäys 2008–2015 | −5 304 M€, 32,7 % koko talouden pudotuksesta; C yhteensä 59,6 % |
+| NVA/nettokanta 2008→2015 | kaikki −4,17 pp, ilman C26:ta −3,61 pp |
+| NVA/nettokanta 2008→2024 | −4,67 pp: NVA-osa −0,30, kantaosa −4,38 |
+| Kiinteistöala L | 75,4 % kannan kasvusta 2008–2024; osuus kannasta 51,9 % → 56,1 % |
+| NVA/nettokanta ilman L:ää | 2000 40,12 %, 2008 47,55 %, 2024 41,82 % |
 
 ## Toimialahajotelman uusintalaskenta
 Arkiston industry-capital/results.json 14076 riviä; A–S 19 toimialaa, pääomakantapainot, r=NVA/kanta. Rakenne=sum((w1-w0)*r0), sisäinen=sum(w0*(r1-r0)), yhteisvaikutus=sum((w1-w0)*(r1-r0)). Prosenttiyksikköä:

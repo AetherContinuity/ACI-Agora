@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02, 03 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1, 02–04 ja 06; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -163,9 +163,66 @@ Avoimeksi jää, olisiko verkon pitäminen Fortumilla vuonna 2013 tuottanut valt
 
 ---
 
-## 04–05
+## 04. Datakeskukset: sijainti ei ole hallintaa
 
-*Kirjoitetaan luvun 06 mallilla: datakeskukset, F-35.*
+Euroopan komissio tavoittelee unionin datakeskuskapasiteetin vähintään kolminkertaistamista viidessä–seitsemässä vuodessa.[^42] Suomi on tavoitteen kannalta houkutteleva: sähkö on vähäpäästöistä, ilmasto viileä ja maata on. Syyskuussa 2026 Google ilmoitti investoivansa Suomeen vähintään 13 miljardia euroa vuosina 2027–2028, Hamina laajenee ja Kajaaniin, Muhokselle ja Vaalaan rakennetaan uudet datakeskukset.[^43] Se on yhtiön suurin yksittäinen investointi Euroopassa.
+
+Tämän luvun havainto on, että **datakeskus sijaitsee Suomessa, mutta sen tuotos kirjautuu pääosin omistajalle**. Suomeen jäävät sähkönkulutus, maa, verkko ja rakennusvaiheen työ. Laskentakapasiteetti, sen käyttö ja siitä syntyvä arvo kuuluvat yhtiölle, joka voi siirtää ne toiseen maahan.
+
+### Mitä Suomeen jää
+
+Google on toiminut Haminassa vuodesta 2009, jolloin se osti vanhan paperitehtaan ja muutti sen datakeskukseksi. Yhtiö on investoinut Haminaan 15 vuodessa noin 4,5 miljardia euroa.[^44] Googlen suomalaisen datakeskusyhtiön liikevaihto oli vuonna 2025 noin 574 miljoonaa euroa, liikevoitto 30 miljoonaa euroa ja henkilöstö noin 120.[^45]
+
+Luvut kertovat datakeskuksen taloudellisesta rakenteesta: pääoma on suuri, palkkasumma pieni ja suomalaisen yhtiön voitto maltillinen suhteessa investointeihin. ACI:n laskelmassa datakeskuksen palkat ovat 9–24 euroa käytettyä megawattituntia kohden. Sähköä eniten käyttävät toimialat tuottavat Suomessa vähiten arvonlisää ja palkkoja megawattituntia kohden, ja datakeskukset asettuvat samaan joukkoon.[^46]
+
+Googlen omien arvioiden mukaan rakennusvaihe tukee keskimäärin noin 37 000 työpaikkaa vuodessa ja valmiit laitokset noin 7 000 työpaikkaa välillisesti ja välittömästi.[^47] Arviot ovat yhtiön teettämiä, ja niihin sisältyvät alihankinta- ja kerrannaisvaikutukset. Ne kertovat rakentamisen mittakaavasta, eivät sitä, kuinka monta pysyvää työpaikkaa itse laitoksiin syntyy.
+
+### Mitä Suomi antaa
+
+Datakeskus tarvitsee kolmea asiaa, jotka Suomessa ovat yhteisiä tai julkisia: maata, verkkoa ja sähköä.
+
+Maa: Google osti vuonna 2024 Metsähallitukselta noin 1 400 hehtaaria maata Kajaanista ja Muhokselta.[^48] Valtion metsämaa muuttui yhtiön omaisuudeksi.
+
+Verkko: Fingridin kantaverkkosuunnitelma mitoitetaan mahdollistamaan noin 10 gigawattia uutta teollista kulutusta, ja kantaverkon investoinnit ovat 5,2 miljardia euroa vuoteen 2035.[^17] Verkon kustannukset maksavat kaikki sähkönkäyttäjät siirtomaksuissaan. Google perustelee pohjoisia sijaintejaan sillä, että ne hyödyntävät olemassa olevaa verkkoa vähähiilisen tuotannon lähellä ja vähentävät uusien verkkoinvestointien tarvetta.[^43]
+
+Sähkö: eduskunnalle esitettyjen tietojen mukaan konesalit käyttivät noin 1,3 terawattituntia sähköä vuodessa.[^49] Arviot vuodelle 2030 vaihtelevat työ- ja elinkeinoministeriön 3,8 terawattitunnista Energiateollisuuden 11–18 terawattituntiin.[^46] Ero on kolmin- tai viisinkertainen, ja julkisen talouden ja verkon suunnittelu riippuu siitä, kumpi toteutuu.
+
+### Verotuki, joka poistettiin ja palautetaan
+
+Suurten konesalien sähkö kuului vuodesta 2014 alempaan sähköveroluokkaan, jossa vero oli 0,05 senttiä kilowattitunnilta. Heinäkuun alusta 2026 konesalien sähkö siirtyi yleiseen veroluokkaan, jossa vero on 2,24 senttiä. Muutos lisää valtion verotuloja noin 47 miljoonaa euroa vuodessa.[^50] Hallitus ilmoitti samalla valmistelevansa datakeskuksille uutta tukea, jonka kustannus voi olla enintään poistetun verotuen suuruinen.[^51]
+
+Valtio siis poisti tuen sopeutustoimena ja valmistelee samansuuruista tukea toisessa muodossa. Julkisen talouden kannalta nettovaikutus voi jäädä nollaan. ACI:n laskelmassa datakeskusten ja muun energiaintensiivisen kasvun lisätulot kattaisivat vuonna 2030 nollasta kahdeksaan prosenttia julkisen talouden alijäämän ja kolmen prosentin viitearvon välisestä erosta, riippuen siitä, kuinka paljon sähköä datakeskukset lopulta käyttävät.[^46]
+
+### Sijainti, omistus ja hallinta
+
+Komission tavoitteessa yhdistyvät kapasiteetin kasvattaminen ja eurooppalainen teknologinen suvereniteetti. Ne eivät toteudu samalla investoinnilla. Yhdysvaltalaisen yhtiön datakeskus Suomessa kasvattaa Euroopassa sijaitsevaa laskentakapasiteettia. Se ei kasvata eurooppalaista määräysvaltaa siihen, mihin kapasiteettia käytetään ja kenen ehdoilla.
+
+Tämä on sama kysymys kuin luvussa 03, mutta toisin päin. Siellä suomalainen yhtiö myi verkon ja omistus lähti. Täällä omistus tulee ulkomailta ja Suomi tarjoaa sijainnin. Molemmissa tapauksissa fyysinen omaisuus on Suomessa, mutta päätösvalta ja tulovirta ovat muualla.
+
+### Vastanäyttö
+
+Datakeskukset eivät ole pelkkää sijaintia. Rakennusvaihe työllistää tuhansia, ja investoinnit tuovat sähköntuotannolle pitkäaikaisia ostajia: Googlen Loviisa-sopimus on luvun 03 mukaan yksi ydinvoimalan käyttöiän pidentämisen rahoitusperusteista. Espoossa Microsoftin datakeskuksen hukkalämpö on tarkoitus käyttää Fortumin kaukolämpöverkossa. Google tukee myös uusia tuulivoimahankkeita ja akkuvarastoa Kajaanin seudulle.[^47] Ulkomainen omistus ei sellaisenaan sulje pois kotimaista hyötyä.
+
+Avoimeksi jää, voisiko infrastruktuurin tarjoamiseen liittää pysyviä oikeuksia, esimerkiksi osuuden laskentakapasiteetista kotimaiseen käyttöön, samaan tapaan kuin Norjassa vesivoiman toimilupiin on liitetty kuntien oikeus osaan tuotetusta sähköstä.[^46]
+
+### Viitteet
+
+[^42]: Euroopan komissio, AI continent -toimintasuunnitelma (2025) ja aihesivu, tarkistettu 14.12.2026. https://commission.europa.eu/topics/competitiveness/ai-continent_en
+[^43]: Google, tiedote 9.9.2026: Google Deepens Commitment to Finland with Two-Year €13 Billion Investment in AI Infrastructure.
+[^44]: Helsinki Times, 2026: Google invests €13bn in Finland and plans three new data centres.
+[^45]: Tuike Finland Oy, tilinpäätöstiedot 2025, ACI SM-023:n mukaan.
+[^46]: ACI, SM-023: Energiaintensiivinen kasvu ja julkinen talous (2026). https://aethercontinuity.org/papers/sm-023-energiaintensiivinen-kasvu-julkinen-talous.html
+[^47]: Google, tiedote 9.9.2026; yhtiön teettämä vaikutusarvio rakennusvaiheelle 2027–2028.
+[^48]: DatacenterDynamics, 2026: Google pledges €13bn investment in digital infrastructure in Finland.
+[^49]: Hallituksen esitys HE 156/2025 vp ja sen täysistuntokäsittely. Kulutus vastasi noin 1,6 % Suomen sähkönkulutuksesta.
+[^50]: HE 156/2025 vp; valtiovarainvaliokunnan mietintö VaVM 28/2025 vp.
+[^51]: Valtioneuvosto, tiedote: Hallitus varmistaa Suomen kilpailukyvyn datakeskusinvestointien houkuttelemiseksi (2025).
+
+---
+
+## 05
+
+*Kirjoitetaan luvun 06 mallilla: F-35.*
 
 ---
 

@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–07; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–08; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -420,6 +420,69 @@ Avoimeksi jää, kuka arvioi muutaman vuoden kuluttua, kasvoiko veropohja suhtee
 
 ---
 
-## 08–12
+## 08. Liikenne: käyttövoima vaihtuu, tie jää
+
+Kun auto vaihtaa käyttövoimaa, tie jää paikalleen. Sähköistyminen vähentää polttoaineiden tuontia ja päästöjä. Samalla se kaventaa tulopohjaa, josta valtio on vuosikymmeniä kerännyt merkittävän osan tuloistaan, ilman että tiestön ylläpitotarve pienenee.
+
+Tämän luvun havainto on, että **tieliikenteen verotulot pienenevät sähköistymisen myötä reaalisesti noin miljardilla eurolla tällä vuosikymmenellä, koska veropohja on sidottu polttoaineeseen, vaikka tiestöä käytetään polttoaineesta riippumatta**.
+
+### Tulopohja, joka sulaa
+
+Liikenteen polttoaineveroilla, ajoneuvoverolla ja autoverolla kerätään vuosittain noin 4,5 miljardia euroa.[^71] Pelkästään tieliikenteen erillisverot tuottivat vuonna 2024 noin 3,9 miljardia euroa. Palvelualojen työnantajat Paltan arvion mukaan ne alenevat vuosina 2025–2030 reaalisesti lähes miljardilla eurolla, ja liikennepolttoaineiden verot yksinään noin 614 miljoonalla eurolla.[^72] Valtiovarainministeriön työryhmä päätyi jo vuonna 2021 samaan suuruusluokkaan: nykyisillä verotasoilla liikenteen verotulot olisivat vuonna 2030 reaalisesti noin 1,7 miljardia euroa pienemmät kuin vuonna 2019.[^73]
+
+Syy näkyy autokannassa. Vuoden 2025 lopussa liikennekäytössä oli 164 705 täyssähköautoa, noin kuusi prosenttia 2,7 miljoonan henkilöauton kannasta.[^74] Kesäkuussa 2026 ladattavia autoja oli kaikkiaan 385 000 eli 13,9 prosenttia kannasta.[^75] Täyssähköautot ovat olleet autoverottomia lokakuusta 2021, ja niiden ajoneuvoveron perusvero on noin 53 euroa vuodessa.[^76] Tieliikenteessä käytetystä sähköstä kertyi vuonna 2024 valmisteveroa noin 22 miljoonaa euroa.[^77]
+
+### Tie ei kevene
+
+Polttoaineveroja ei ole korvamerkitty tienpitoon. Ne ovat yleisiä verotuloja, ja tienpito rahoitetaan talousarviosta muiden menojen tapaan. Tulopohjan kaventuminen ei siksi suoraan leikkaa tienpitoa, mutta se kasvattaa sitä aukkoa, jonka sopeuttaminen jää seuraaville hallituksille.
+
+Tiestö ei odota. Väylävirasto arvioi valtion tieverkon korjausvelaksi vuonna 2025 noin 2,6 miljardia euroa, ja arvio on kasvanut joka vuosi vuodesta 2022.[^14] Sähköautot kuluttavat tietä siinä missä polttomoottoriautotkin, ja akkujen vuoksi ne ovat usein hieman painavampia.
+
+Siirtymäkaudella ylläpidetään myös kahta energiajärjestelmää rinnakkain. Polttoaineiden jakeluverkko säilyy niin kauan kuin autokannassa on polttomoottoreita, ja samaan aikaan rakennetaan latausverkkoa ja sen vaatimia sähköverkon vahvistuksia. Ne kuuluvat luvun 09 kysymykseen: samaa sähköverkkoa tarvitsevat myös datakeskukset, teollisuus ja lämmitys.
+
+### Kuka kuluttaa tietä
+
+Tien kuluminen riippuu ennen kaikkea akselipainoista, ja niitä kantaa raskas liikenne. Raskas liikenne sähköistyy hitaasti: vuoden 2025 marraskuun loppuun mennessä Suomessa oli ensirekisteröity 69 täyssähköistä kuorma-autoa 2 675:stä.[^78] Raskas liikenne maksaa siis edelleen dieselveroa, ja tulojen menetys tulee pääosin henkilöautoista, jotka kuluttavat tietä vähemmän.
+
+Päällysteen kuluminen on kuitenkin vain osa tienpidosta. Talvikunnossapito, sillat, valaistus, liikenteen ohjaus ja koko verkon ylläpito maksavat saman verran riippumatta siitä, millä käyttövoimalla tiellä ajetaan. Ne ovat verkon kiinteitä kustannuksia, ja niistä hyötyy jokainen tienkäyttäjä.
+
+Tästä seuraa luvun ydin: **veropohja oli sidottu polttoaineeseen, mutta tien käyttö ei ole**. Niin kauan kuin lähes kaikki ajoivat polttoaineella, ero ei näkynyt, koska polttoaine toimi kohtuullisena käytön mittarina. Sähköistyminen tekee eron näkyväksi. Ongelma ei ole se, että sähköautot kuluttaisivat tietä ilmaiseksi, vaan se, että käytön mittari katoaa veropohjasta ennen kuin tilalle on päätetty uusi.
+
+### Mitä muualla tehdään
+
+Useimmissa EU-maissa raskas liikenne maksaa tienkäytöstä erikseen, joko aikaperusteisella vinjetillä tai ajettuun matkaan perustuvalla tiemaksulla. EU:n Eurovignette-direktiivi ei velvoita maksuihin, mutta jos jäsenmaa niitä perii, sen on noudatettava direktiivin sääntöjä. Vuoden 2022 muutos suosii matkaan perustuvia maksuja ja edellyttää niiden porrastamista hiilidioksidipäästöjen mukaan.[^80] Tanska siirtyi vuoden 2025 alussa vinjetistä kilometriperusteiseen raskaan liikenteen tiemaksuun.[^81]
+
+Suomessa raskaan liikenteen aikaperusteista tienkäyttöveroa valmisteltiin vuonna 2018 hallituksen esityksenä, mutta järjestelmää ei ole otettu käyttöön.[^82] Ulkomaiset kuorma-autot osallistuvat suomalaisen tieverkon kustannuksiin vain sen polttoaineen verolla, jonka ne tankkaavat Suomessa, ja moni tankkaa muualla. Ajoneuvon vakiosäiliöissä olevan polttoaineen saa tuoda maahan verotta.[^83] Marraskuussa 2026 diesel maksoi Suomessa keskimäärin 2,39 euroa litralta, Virossa 2,00 ja Ruotsissa 1,81 euroa.[^84] Kun säiliöt täytetään Tallinnassa tai Ruotsissa, Suomen tieverkkoa käytetään maksamatta siitä mitään. Kun polttoainevero menettää merkitystään, Suomella ei ole raskaalle liikenteelle käyttöön perustuvaa maksua, joka olisi jo käytössä useimmissa muissa EU-maissa.
+
+### Mitä seuraava sukupolvi perii
+
+Seuraava sukupolvi perii tieverkon korjausvelkoineen, vähemmän tuontipolttoaineista riippuvan liikennejärjestelmän ja ratkaisemattoman kysymyksen siitä, millä tieliikennettä verotetaan, kun polttoaine ei enää ole veropohja. Ehdotuksia on tehty: ajoneuvoveron korottamisesta sähköautojen kohdalla, automaattisista inflaatiotarkistuksista ja liikennesuoritteeseen perustuvasta verotuksesta.[^73] Kaikki ne ovat poliittisesti vaikeampia kuin polttoainevero, joka on kertynyt huomaamatta tankkauksen yhteydessä.
+
+### Vastanäyttö
+
+Verotulon menetys ei ole kansantaloudellinen tappio. Sähköistyminen vähentää öljyn tuontia, ja kotimaisella sähköllä ajettu kilometri jättää enemmän rahaa Suomeen kuin tuontibensiinillä ajettu. Sähköautojen myynnistä kertyy myös arvonlisäveroa: autoalan arvion mukaan uusien henkilöautojen myynnistä kertyi yhtenä vuonna noin 830 miljoonaa euroa arvonlisäveroa, josta täyssähköautoista noin 340 miljoonaa.[^79] Arvonlisävero ei kuitenkaan ole liikenteen oma tulopohja eikä korvaa polttoaineveroa: se kertyy kerran auton ostosta, polttoainevero jokaisesta ajetusta kilometristä.
+
+Avoimeksi jää, millä liikenteen verotus rahoitetaan 2030-luvulla ja kuka sen päättää ennen kuin aukko on jo budjetissa.
+
+### Viitteet
+
+[^71]: Valtiovarainministeriö: Voisiko liikenteen verotus perustua litrojen sijasta liikenteeseen?
+[^72]: Palvelualojen työnantajat Palta, Paltan ehdotus liikenteen verojen ja maksujen kokonaisuudistukseksi, 20.10.2026.
+[^73]: Valtioneuvosto: Liikenteen verotulot laskevat liikenteen sähköistymisen myötä (VM:n työryhmä, 2021).
+[^74]: Tilastokeskus, Moottoriajoneuvokanta 2025.
+[^75]: Sähköinen liikenne ry, Sähköisen liikenteen tilannekatsaus Q2/2026 (Traficomin tiedot).
+[^76]: Veronmaksajain Keskusliitto: Autoilun verotus; HE 107/2024 vp.
+[^77]: HE 132/2025 vp, luku 2.2.
+[^78]: Traficom, SUMP-esitys 5.12.2025.
+[^79]: Autotuojat ja -teollisuus ry, Suomenmaan uutisoimana 2026.
+[^80]: Direktiivi (EU) 2022/362 (Eurovignette-direktiivin 1999/62/EY muutos); Euroopan komissio, Road charging.
+[^81]: Eurovignette-järjestelmä: Danmark Exit (vejafgifter.dk), 2024.
+[^83]: Polttoaineiden verottomasta maahantuonnista ajoneuvon vakiosäiliöissä ks. eduskunnan kirjallinen kysymys venäläisten kuorma-autojen polttoaineista (Verkkouutiset).
+[^84]: EU Weekly Oil Bulletin, viikko 23.11.2026, kansalliset keskihinnat veroineen (fuel-prices.eu).
+[^82]: HE 314/2018 vp (laki raskaiden kuorma-autojen tienkäyttöverosta); eduskunnan täysistunto PTK 37/2023 vp: vinjetti on käytössä miltei kaikissa EU-maissa mutta ei Suomessa.
+
+---
+
+## 09–12
 
 *Kirjoitetaan luvun 06 mallilla.*

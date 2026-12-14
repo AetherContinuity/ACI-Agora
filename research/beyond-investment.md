@@ -209,6 +209,31 @@ Yhteinen arviointiperiaate myös lukuihin 02, 04 ja 09: erotetaan ilman hanketta
 
 Hankkeen budjetti ja hankkeen synnyttämä yhteiskunnallinen resurssitarve ovat eri asioita.
 
+### 05.3 — Kansainvälinen elinkaarivertailu
+
+Hävittäjän hankintahinta kertoo vasta osan siitä, mitä suorituskyvyn ylläpitäminen edellyttää. Norjan ja Kanadan julkiset laskelmat tarjoavat tähän vertailukohdan.
+
+| Maa ja arvio | Hankintakehys | Elinkaarikustannus |
+|---|---:|---:|
+| Norja, 52 konetta, talousarvioesitys 2027 | 113,628 mrd. NOK | 443,6 mrd. NOK (2012–2054) |
+| Kanada, 88 konetta, PBO 2023 | 19,8 mrd. CAD | 73,9 mrd. CAD (nimellisin hinnoin) |
+
+Norjan arvio päivitetään vuosittain. Valuuttakurssit, polttoaine, reaalihintojen kehitys ja toimintamallin muutokset vaikuttavat arvioon. Kanadan PBO:n laskelmassa käyttö ja ylläpito muodostavat 53,8 mrd. CAD, josta välillinen tuki ja infrastruktuurin ylläpito 14,8 mrd. CAD. Laskelma sisältää myös kehittämisen ja käytöstä poistamisen; ennen kilpailun päättymistä maksettuja ohjelmaosuuksia (noin 0,5 mrd. CAD) on rajattu pois.
+
+Norjan Riksrevisjonen julkaisi 7.12.2023 tarkastuksen, jossa todettiin henkilöstötarpeen aliarviointi, riittämätön infrastruktuuribudjetointi sekä välillisten kustannusten ja tulevien kiinteistöinvestointien puuttuminen elinkaariarviosta. Tarkastuksessa todettiin myös, ettei vuoden 2019 havaintoihin ollut reagoitu riittävästi. Tämä on dokumentoitu esimerkki palautesilmukan ongelmasta Norjassa, ei näyttö samasta ongelmasta Suomessa. Vuoden 2023 tarkastus ei myöskään osoita, että kaikki puutteet olisivat edelleen korjaamatta vuoden 2027 arviossa.
+
+Yhdysvaltain GAO raportoi 15.4.2024 ylläpitokustannusarvion kasvaneen 1 100 miljardista dollarista 1 580 miljardiin vuosien 2018 ja 2023 välillä samalla, kun suunniteltu käyttö ja käytettävyys vähenivät. Kyse on eri kokoisesta ja eri variantteja sisältävästä järjestelmästä, ei Suomen kustannusennusteesta.
+
+Norjan ja Kanadan kokonaisarviot ovat noin 3,90 ja 3,73 kertaa omat hankintakehyksensä. Suomen §05.1:n 19,12 mrd. euron havainnollistava laskelma ei ole vastaavan kattavuuden elinkaariarvio. Suhdelukuja ei siirretä Suomeen: hintatasot, aikajänteet, käyttömäärät ja kustannusrajaukset eroavat. Suomen tarkastelussa on selvitettävä henkilöstö, välillinen tuki, infrastruktuurin rakentaminen ja ylläpito, päivitykset sekä käytöstä poistaminen, ja erotettava jo budjetoidut menot lisämenoista §05.2:n aiheuttamisperiaatteella.
+
+Turvallisuushyötyä ei arvioida pelkän kustannussumman perusteella. Kysymys on siitä, millä resursseilla tavoiteltu suorituskyky voidaan ylläpitää.
+
+Lähteet (verkkotekstit tarkistettu 14.12.2026):
+- [Norjan puolustusministeriö, Prop. 1 S (2026–2027), projekti 7602](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175722/?ch=2)
+- [Riksrevisjonen, Dokument 3:9 (2023–2024), 7.12.2023](https://www.riksrevisjonen.no/rapporter-mappe/no-2023-2024/innfasing-av-norges-nye-kampfly-f-35/)
+- [Kanadan PBO, 2.11.2023](https://www.pbo-dpb.ca/en/publications/RP-2324-018-S--life-cycle-cost-canada-f-35-program-fiscal-analysis--cout-cycle-vie-programme-f-35-canada-une-analyse-financiere)
+- [GAO-24-106703, 15.4.2024](https://www.gao.gov/products/gao-24-106703)
+
 ## Osa II — Millä ylläpidämme rakentamaamme?
 
 Ensimmäisen osan hankkeet ovat erilaisia, eikä niiden hyötyjä voida arvioida yhdellä mittarilla. Niillä on kuitenkin yhteinen ajallinen piirre: päätösten jälkeen tarvitaan voimavaroja omaisuuden, palvelujen ja suorituskyvyn ylläpitämiseen. Seuraavaksi tarkastelemme näiden voimavarojen muodostumista ja jakautumista.

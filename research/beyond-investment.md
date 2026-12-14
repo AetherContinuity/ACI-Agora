@@ -357,6 +357,30 @@ Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytk
 
 LUONNOS · 14.12.2026
 
+### Mittaristo ennen palautesilmukkaa
+
+Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018) toimii käsitteellisenä lähtökohtana. BKT mittaa tuotantoa, ei kokonaisvaltaista hyvinvointia, varallisuutta tai tulevaa toimintakykyä. Ongelma ei ole välttämättä mittarin virheellisyys vaan päätöksenteon tilannekuvan rajallisuus. Muissa tilastoissa saatavilla oleva tieto voi jäädä yhdistämättä. Omaisuuden myyntihinta, velka, kapasiteetti ja verotulo eivät sellaisinaan ole BKT:n mittareita.
+
+| Tapaus | Näkyvä tavoite tai tunnusluku | Täydentävä arviointitarve |
+|---|---|---|
+| Länsirata | Rakentaminen ja saavutettavuus | Takaukset, ylläpito ja vaihtoehdot |
+| Fortum | Kauppahinta ja sopimukset | Tulevat tulovirrat, oikeudet ja riskit |
+| Datakeskukset | Investoinnit ja kapasiteetti | Käyttöoikeudet, määräysvalta ja kotimainen arvonmuodostus |
+| F-35 | Hankinta ja suorituskyky | Elinkaarimenot ja turvallisuushyöty |
+| Julkinen talous | Velka ja vuositasapaino | Varallisuus, korkorasitus ja liikkumavara |
+| Yhteisövero | Verotulot ja verokanta | Veropohjan kehitys suhteessa vaihtoehtoon |
+| Liikenne | Sähköistyminen | Rinnakkaisten järjestelmien ylläpito |
+| Sähköverkko | Investointi ja kapasiteetti | Käyttöaste, kustannusjako ja vajaakäyttöriski |
+| Luonto | Puuston määrä ja suojeluala | Ekologinen rakenne, jatkuvuus ja palautuvuus |
+
+Agora tarkastelee havaintokykyä: mitä tietoa on olemassa, mitä puuttuu, mitä yhdistetään ja mikä vaikuttaa päätöksiin? SM-015:n mekanismihypoteesi yhdistää osittaiset tavoitteet, toimivaltarajat ja ajallisesti hajaantuvat vaikutukset. Osittainen mittaristo voi vaikeuttaa kokonaisvaikutusten tunnistamista, mutta ei yksin osoita korjauskyvyttömyyttä. Metsähallituksen tapauksessa hallinnollisen kriteerin ja ekologisen arvon mahdollinen ero on tutkittava, ei oletettava.
+
+Aiheuttamisperiaatteen viisi erottelua (§05.2) ovat yhteinen arviointimenetelmä, eivät uusi BKT:n korvaava mittari. Niitä täydennetään viiden perinnön fyysisillä, taloudellisilla ja institutionaalisilla tunnusluvuilla. Ei yhdistelmäindeksiä.
+
+Mittari voi olla oikea, vaikka sen perusteella muodostettu tilannekuva olisi puutteellinen.
+
+### Palautesilmukan mekanismi
+
 Lukujen 02–10 yhteinen tutkimushypoteesi: yksittäisen toimijan tavoitteen saavuttaminen ei takaa yhteiskunnan kokonaisvaltaisen toimintakyvyn paranemista. Eri toimijoiden tavoitteet voivat olla perusteltuja mutta keskenään jännitteisiä. Tämä ei osoita päätöksentekijöiden motiiveja eikä yksittäisen hankkeen epäonnistumista.
 
 Tarkastellaan neljää mahdollista katkosta: havaintovaje (muutos ei näy mittareissa), arviointivaje (yhteisvaikutus jää tunnistamatta), korjausvaje (korjaava päätös viivästyy), aikajännevaje (vaikutus ei ehdi ennen päätösikkunan sulkeutumista). Nämä ovat tutkimushypoteeseja, eivät validoituja kausaalisia tuloksia.

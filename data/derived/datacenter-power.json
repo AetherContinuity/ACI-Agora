@@ -1,0 +1,82 @@
+{
+  "windows": [
+    "2023-12-05",
+    "2024-01-10",
+    "2024-12-15",
+    "2025-01-12",
+    "2025-02-15",
+    "2025-12-15",
+    "2026-01-20",
+    "2026-02-15"
+  ],
+  "hours": 1344,
+  "note": "selected (not random) winter weeks incl. known cold spells; production held as observed; result is a share of sampled hours, not an annual count",
+  "observed": {
+    "max_net_import_mw": 3172,
+    "mean_net_import_mw": 1052,
+    "max_consumption_mw": 14996,
+    "min_wind_mw": 6
+  },
+  "deficit": {
+    "ceiling_3423_load_0": {
+      "hours": 0,
+      "share_pct": 0.0,
+      "worst_mw": -251
+    },
+    "ceiling_3423_load_1000": {
+      "hours": 103,
+      "share_pct": 7.7,
+      "worst_mw": 749
+    },
+    "ceiling_3423_load_2000": {
+      "hours": 589,
+      "share_pct": 43.8,
+      "worst_mw": 1749
+    },
+    "ceiling_3423_load_3000": {
+      "hours": 999,
+      "share_pct": 74.3,
+      "worst_mw": 2749
+    },
+    "ceiling_4000_load_0": {
+      "hours": 0,
+      "share_pct": 0.0,
+      "worst_mw": -828
+    },
+    "ceiling_4000_load_1000": {
+      "hours": 13,
+      "share_pct": 1.0,
+      "worst_mw": 172
+    },
+    "ceiling_4000_load_2000": {
+      "hours": 251,
+      "share_pct": 18.7,
+      "worst_mw": 1172
+    },
+    "ceiling_4000_load_3000": {
+      "hours": 784,
+      "share_pct": 58.3,
+      "worst_mw": 2172
+    },
+    "ceiling_5000_load_0": {
+      "hours": 0,
+      "share_pct": 0.0,
+      "worst_mw": -1828
+    },
+    "ceiling_5000_load_1000": {
+      "hours": 0,
+      "share_pct": 0.0,
+      "worst_mw": -828
+    },
+    "ceiling_5000_load_2000": {
+      "hours": 13,
+      "share_pct": 1.0,
+      "worst_mw": 172
+    },
+    "ceiling_5000_load_3000": {
+      "hours": 251,
+      "share_pct": 18.7,
+      "worst_mw": 1172
+    }
+  }
+}

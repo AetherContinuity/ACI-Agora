@@ -251,11 +251,19 @@ Tämä on esimerkki toimivasta palautesilmukasta: ulkopuolinen tarkastaja löysi
 
 Jos Suomen 10 miljardin euron kehykseen lisätään vuodesta 2031 alkaen 30 vuoden ajan 254 miljoonan euron vuosittainen käyttö- ja ylläpitoraja, kokonaisuus on noin 17,6 miljardia euroa nimellisesti. Puolustusministeriön perustelumuistiossa mainittu noin 50 miljoonan euron vuosittainen kehittämisen vertailutaso nostaisi summan noin 19 miljardiin euroon.[^58] Laskelmassa ei ole inflaatiota, diskonttausta, henkilöstökuluja, erikseen rahoitettua infrastruktuuria eikä käytöstä poistamista. Se ei ole elinkaariarvio. Se on alaraja sille, mitä julkisista luvuista voi päätellä.
 
+### Tiet, jotka ovat myös kiitoteitä
+
+Kaikki hävittäjien vaatima infrastruktuuri ei näy hankintakehyksessä. Puolustuskiinteistöjen investoinnit nousivat vuonna 2025 noin 356 miljoonaan euroon, ja lähivuosina tasoksi arvioidaan 400–450 miljoonaa euroa vuodessa. Suurin kokonaisuus on F-35-infrastruktuuri.[^61] Naton yhteisrahoitusohjelma on hyväksynyt lähes koko Suomen F-35-infrastruktuuriohjelman rahoituskelpoiseksi.[^62]
+
+Lisäksi hävittäjien hajauttaminen edellyttää varalaskupaikkoja maanteillä. Karjalan lennoston lähelle valmistui varalaskupaikka valtatielle 9 vuonna 2025. Valtatie 5:n parantaminen Leppävirran ja Kuopion välillä maksaa noin 212 miljoonaa euroa, josta Paukarlahden varalaskupaikan osuus on noin 32 miljoonaa euroa.[^63] Hanke rahoitetaan liikenneväylien perusväylänpidon ja kehittämisen hankkeena, ei hävittäjähankinnan kehyksestä.
+
+Tässä yhdistyy kaksi tarvetta. Valtatie 5 on Itä-Suomen pääväylä, ja sen parantaminen hyödyttää siviililiikennettä joka tapauksessa. Varalaskupaikka on lisä, jonka aiheuttaa puolustus. Aiheuttamisperiaatteen mukaan hankkeen 32 miljoonan euron lisäkustannus kuuluu hävittäjäkaluston kokonaiskustannukseen, mutta 180 miljoonan euron perustiehanke ei, jos tie olisi parannettu ilman varalaskupaikkaakin. Julkisista luvuista ei voi koota, kuinka paljon varalaskupaikat yhteensä maksavat ja millä momenteilla ne ovat.
+
 ### Mitä seuraava sukupolvi perii
 
 Seuraava sukupolvi perii kaluston, tukikohdat ja osaamisen. Suomi rakentaa Rissalaan uutta tukikohtainfrastruktuuria ja Nokian Linnavuoreen moottorien kokoonpano- ja huoltotilat. Jälkimmäinen on konkreettinen investointi kotimaiseen huoltokykyyn.[^59] Seuraava sukupolvi perii myös vuosittaisen ylläpitovastuun, joka kilpailee samasta puolustusbudjetista muiden suorituskykyjen kanssa, sekä riippuvuuden yhdysvaltalaisesta ohjelmistosta, varaosista ja päivityksistä.
 
-Tämä on luvun 06 kaava kolmannessa muodossa. Rakennukset kuluvat ja vaativat ylläpitoa, rata siirtyy valtiolle ylläpidettäväksi, ja hävittäjät vaativat käyttöä ja päivityksiä vuosikymmeniä. Hankintapäätös on näkyvä. Ylläpitovastuu on hajautettu tuleviin talousarvioihin.
+Tämä on luvun 06 kaava kolmannessa muodossa. Rakennukset kuluvat ja vaativat ylläpitoa, rata siirtyy valtiolle ylläpidettäväksi, ja hävittäjät vaativat käyttöä ja päivityksiä vuosikymmeniä. Hankintapäätös on näkyvä. Ylläpitovastuu ja osa infrastruktuurista on hajautettu tuleviin talousarvioihin ja muiden hallinnonalojen momenteille.
 
 ### Vastanäyttö
 
@@ -272,6 +280,9 @@ Avoimeksi jää, onko Suomessa julkaistu tai tehty F-35:n koko elinkaaren kattav
 [^56]: GAO-24-106703, F-35 Aircraft: Actions Needed to Address Sustainment Cost and Readiness Challenges, 15.4.2024.
 [^57]: Riksrevisjonen, Dokument 3:9 (2023–2024): Innfasing av Norges nye kampfly F-35, 7.12.2023.
 [^58]: Ks. viite 53, s. 23. Perustelumuistion 50 miljoonan euron vertailutasoa ei ole tarkistettu alkuperäisasiakirjasta tällä toimituskierroksella.
+[^61]: Puolustuskiinteistöt, tilinpäätös 2025; Yle 2026: Kasarmeja uudistetaan nyt tiuhaa tahtia.
+[^62]: Puolustuskiinteistöt, puolivuotiskatsaus 2026: NSIP-rahoituskelpoisuus.
+[^63]: Verkkouutiset 2026: Saksassa ihmetellään – miksi Suomen tiellä on 2,7 kilometrin pimeä osuus?; Yle 2026: Karjalan rata ja Kuopion varalaskupaikka saivat hallitukselta kymmenien miljoonien potit. Rahoitus päätettiin liikennehankkeiden yhteydessä.
 [^59]: Senaatti-kiinteistöt: Rissalan tukikohdan materiaaliterminaali; valtioneuvosto: F-35-hävittäjän moottorin kokoonpano- ja huoltotilojen rakentaminen Nokian Linnavuoressa.
 
 ---

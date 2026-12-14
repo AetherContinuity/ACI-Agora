@@ -37,6 +37,54 @@ Julkaisu ei lähde siitä, että päätökset olivat vääriä tai Suomi epäonn
 
 Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiallisten esimerkkien tarkennus ja alkuperäislähteiden uudelleenlukeminen jäävät avoimiksi. Tämä luku perustuu keskustelussa laadittuun luonnokseen.
 
+## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
+
+LUONNOS · 14.12.2026
+
+Henna Virkkusen Tivi-haastattelu, Kauppalehdessä 13.12.2026 julkaistu käyttäjän toimittama artikkeli, yhdistää kolme tavoitetta: Euroopan datakeskuskapasiteetin kolminkertaistamisen, Suomen puhtaan energian hyödyntämisen ja eurooppalaisen teknologisen suvereniteetin vahvistamisen. Nämä kolme tavoitetta eivät automaattisesti toteudu samalla investoinnilla.
+
+Suomeen rakennettu yhdysvaltalaisen teknologiayhtiön datakeskus voi kasvattaa Euroopan alueella sijaitsevaa laskentakapasiteettia ilman, että eurooppalainen määräysvalta teknologiaan kasvaa vastaavassa suhteessa. Kapasiteetin maantieteellinen sijainti ja kapasiteetin hallinta ovat kaksi eri asiaa. Ulkomainen omistus ei kuitenkaan yksin osoita kotimaisen hyödyn tai määräysvallan puuttumista.
+
+### EU-kehys
+
+Keskustelussa tunnistetut lähteet: EU:n tekoälytoimintasuunnitelma 9.4.2025, Cloud and AI Development Act (CADA) sekä [Europe’s Industrial AI Opportunity — Part B](https://commission.europa.eu/document/download/e4976dca-25f4-4673-af63-fca8d493d55f_en). Keskustelussa raporttiin liitetty kapasiteettiarvio on 12 → noin 37 GW (+25 GW), ja CADAan liitetty tavoite vähintään kolminkertainen kapasiteetti 5–7 vuodessa. Näitä lukuja, kapasiteetin määritelmää, säädösehdotuksen päivämäärää ja käsittelytilannetta ei tässä tallennuksessa riippumattomasti varmennettu. Haastattelu ei itsessään aseta Suomelle sitovaa kapasiteettivelvoitetta.
+
+Raportin sivuun 78 keskustelussa liitetyt suositukset, tarkistettava alkuperäisestä raportista:
+
+| Suositus | ACI:n tarkastelukohde |
+|---|---|
+| Nopeutetun rakentamisen alueet | Maankäyttö ja alueellinen työnjako |
+| Verkkokapasiteettirekisterit | TEM:n datakeskusrekisteri |
+| Liittymisjonojen uudistaminen | Fingrid ja kapasiteetin kohdentaminen |
+| Joustavat verkkoliitynnät | WEM ja Satama |
+| Datakeskusten oma energiantuotanto | Toimitusvarmuus ja tuotantokapasiteetti |
+| Takauksiin perustuva laskentakapasiteetin rahoitus | Ehdolliset vastuut, luku 06 |
+
+Suosituksia ei käsitellä sitovina velvoitteina. Takauksen myöntäjä, edunsaaja, ehdot ja riskinjako on selvitettävä ennen fiskaalisia johtopäätöksiä.
+
+### T₀ → T₃
+
+| Aikataso | Datakeskusstrategia |
+|---|---|
+| T₀ — päätös | Kapasiteetin kolminkertaistaminen |
+| T₁ — toteutus | Voimalat, sähköverkot, datakeskukset ja rahoitus |
+| T₂ — käyttö | Laskentapalvelut, tulovirrat ja teknologinen määräysvalta |
+| T₃ — perintö | Omaisuus, osaaminen, käyttöoikeudet ja ylläpitovastuut |
+
+Norjan luonnonvarahallinta tarjoaa vertailukysymyksen, ei suoraan siirrettävää ratkaisua: voisiko infrastruktuurin tarjoamiseen liittyä pysyviä oikeuksia laskentakapasiteettiin, kotimaista osaamista ja uusia tuotannollisia kyvykkyyksiä? Oikeuksien toteuttamiskelpoisuus ja kustannukset ovat avoimia.
+
+Tarkastelussa huomioidaan myös vientitulot, verot, työpaikat, hukkalämpö, verkon kustannusten mahdollinen jakautuminen, vaihtoehtoinen sähkön käyttö ja paikalliset ympäristövaikutukset. Kapasiteetti GW-yksikössä ei yksin kerro laskentasuorituskyvystä, energiankulutuksesta tai kansallisesta vastineesta.
+
+### Kytkentä lukuihin 11 ja 12
+
+SM-015:n mekanismihypoteesin ajankohtainen sovellus: EU:n, yrityksen ja Suomen omista lähtökohdista perustellut ratkaisut voivat yhdessä eriyttää infrastruktuurin sijainnin, määräysvallan, tulovirrat ja ylläpitovastuut. Tämä on testattava hypoteesi, ei osoitettu seuraus. Fortumin ja Länsiradan rinnastukset koskevat oikeuksien ja vastuiden kohdentumista, eivät hankkeiden taloudellista samanlaisuutta.
+
+Luvun 12 avaukseksi varataan:
+
+**Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle.**
+
+**Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.**
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.

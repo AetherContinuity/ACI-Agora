@@ -30,7 +30,7 @@ V2 tarkoittaa arkistoidun aineiston tai johdetun tuloksen tarkastusta, ei tuoret
 | Nettoinvestointi | 48742040083 / 16499323126 | V2, pysyvä kopio data/runs/48742040083/ |
 | Nettosäästö | domestic-saving/annual.json | V2 |
 | FDI | national-fdi/data.json | V2 uusintalaskenta |
-| Työtunnit | 48489461670 / 16374349995 | V2, pysyvä kopio avoin |
+| Työtunnit | 48489461670 / 16374349995 | V2, pysyvä kopio data/runs/48489461670/ |
 | Rakennukset | municipal/building-concepts.json | V2 |
 Arkistopolut research-archive/ haarassa archive/agora-phase1-2026-12-12, lähtöcommit c7dc57996aecc85d6d45d5433678500a6f430225. Katselmointivastine ja inventaario research/-hakemistossa.
 

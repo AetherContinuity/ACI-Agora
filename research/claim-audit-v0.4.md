@@ -1,5 +1,5 @@
 # Väitekohtainen arkistotarkastus — 12.12.2026
-Arkistohaara experiment/pt-metadata-20261211. Ei uutta ulkoista hakua.
+Arkisto [research-archive/](../research-archive/) (siirretty mainiin 14.12.2026 haarasta experiment/pt-metadata-20261211, commit c7dc579). Ei uutta ulkoista hakua.
 | Väite | Arkistopolku (research-archive/) | Tarkastus |
 |---|---|---|
 | 2008/2025 kanta 633651/772089, BKT 222016/231397, NKT 184273/185353 M€ | 2026-12-11/real-capital/results.json; 15a9-query.json; 15af-query.json | V2: tulosrivit ja molempien kyselyiden ntp-vv_hinta_2015 tarkastettu; raakadataa ei tässä laskettu uudelleen |
@@ -7,9 +7,9 @@ Arkistohaara experiment/pt-metadata-20261211. Ei uutta ulkoista hakua.
 | FDI 2013–25 | 2026-12-11/national-fdi/data.json, query.json, manifest.json | V2: JSON-stat luokkien NII (sijoitus Suomeen) ja NIO (sijoitus ulkomaille) summat laskettu uudelleen: 85056, 138883 M€; Suomen nettotulo NIO−NII=53827 M€. Ei kassavirta. |
 | Toimialahajotelma ja rakentamisen kanta/NVA | 2026-12-11/industry-capital/results.json ja raakadata | tiedostot löytyvät, tämän kierroksen sisältötarkastus kesken |
 | Nettoinvestointi omaisuuslajeittain | [data/runs/48742040083/national-capital-structure/capital-structure.csv](../data/runs/48742040083/national-capital-structure/capital-structure.csv) (ajo 48742040083) | pysyvä kopio mainissa 14.12.2026; ZIP SHA256 täsmää alla kirjattuun |
-| Rakentamisen työtunnit | NKT ajo 48489461670 (ACI-päärepo) | pysyvä kopio avoin: arkistoija hakee ajon jatkossa myös päärepon ajoista, ks. [data/runs/index.json](../data/runs/index.json) |
+| Rakentamisen työtunnit | [data/runs/48489461670/nkt-income-source/](../data/runs/48489461670/nkt-income-source/) regional_hours.SSS.json, regional_hours.MK11.json (ACI-päärepon ajo 48489461670) | pysyvä kopio mainissa 14.12.2026; ZIP SHA256 täsmää alla kirjattuun; E2-luvut 2018/2024 (F, J, M; SSS ja MK11) luettu arkistoidusta tiedostosta ja täsmäävät |
 | Kuntatalous | 2026-12-12/municipal | semanttinen vertailu avoin |
-Ajonumerolla viitattujen ajojen pysyvät kopiot: [data/runs/](../data/runs/README.md); tila ajoittain [index.json](../data/runs/index.json). Arkistohaaran research-archive/-polut eivät ole mainissa.
+Ajonumerolla viitattujen ajojen pysyvät kopiot: [data/runs/](../data/runs/README.md); tila ajoittain [index.json](../data/runs/index.json).
 V2 ei tarkoita tuoretta alkuperäislähdehakua tai riippumatonta replikaatiota. SHA256-manifestien sisältöä ei tässä kierroksessa verrattu tiedostotavuihin. v0.4 ei vielä valmis.
 
 ## Toimialahajotelman uusintalaskenta

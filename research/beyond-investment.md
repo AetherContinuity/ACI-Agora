@@ -1,6 +1,10 @@
 # Beyond Investment — Kansakunnan perintö
 
-LUONNOS · 13.12.2026 · Ei julkaisuvalmis
+TOIMITETTU LUONNOS · 14.12.2026 · Ei julkaisuvalmis
+
+Lähdekäytäntö: alustavat luvut, laskennalliset esimerkit ja avoimet kysymykset erotetaan lähteisiin liitetyistä tiedoista. Aiemmat varmennusmerkinnät eivät tarkoita riippumatonta varmennusta tällä toimituskierroksella.
+
+## Osa I — Mitä rakennamme ja mistä luovumme?
 
 ## 01 — Toistaako historia itseään?
 
@@ -14,6 +18,10 @@ Kysymys ei ole siitä, toistaako historia itseään sellaisenaan. Kysymys on sii
 - **T₃ — perintö.** Omaisuus, velat, oikeudet, velvoitteet ja ymmärrys. Seuraava sukupolvi tekee omat päätöksensä aikaisempien päätösten asettamissa rajoissa.
 
 Mitä T₀:ssa päätettiin, mitä T₁:ssä maksettiin, mitä T₂:ssa saatiin ja mitä T₃:ssa jää? Aikatasot ovat analyyttisiä, voivat limittyä eivätkä ole kaikissa tapauksissa samanpituisia.
+
+### Yhteinen arviointimenetelmä
+
+Jokaisessa tapauksessa erotetaan ilman hanketta toteutuva kehitys, hankkeen aiheuttama lisä, aikaistamisen kustannus, jatkuva ylläpito ja uusiminen sekä muille syntyvät hyödyt ja kustannukset. Vertailukohta määritellään ennen vaikutusten kohdentamista. Sama erä kirjataan vain kerran. Menetelmä soveltuu myös veromuutoksiin ja luonnonmuutoksiin; historiallisessa tarkastelussa se ohjaa kysymyksiä eikä osoita yksittäisen päätöksen kausaalista vaikutusta.
 
 ### Neljä perintöä — ja viides
 
@@ -38,8 +46,6 @@ Julkaisu ei lähde siitä, että päätökset olivat vääriä tai Suomi epäonn
 Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiallisten esimerkkien tarkennus ja alkuperäislähteiden uudelleenlukeminen jäävät avoimiksi. Tämä luku perustuu keskustelussa laadittuun luonnokseen.
 
 ## 02 — Länsirata: investointi ja sitoutuminen
-
-LUONNOS · 14.12.2026
 
 Länsiradan perintö muodostuu radan lisäksi rahoitusjärjestelystä, ylläpitovastuista, alueellisen talouden muutoksista ja tulevien sukupolvien päätösmahdollisuuksista.
 
@@ -71,8 +77,6 @@ OGAS3:n aiempi Länsirata-tutkimus toimii jatkotarkastelun pohjana. Hyöty-kusta
 Kytkentä lukuihin 04, 06 ja 11: ehdolliset vastuut, vastineen kohdentuminen ja tulevan päätösvallan rajautuminen. Länsirata on keskeneräinen perintökoe, ei toteutuneiden pitkän aikavälin seurausten arviointi.
 
 ## 03 — Fortum: omaisuus, pääomien kohdentaminen ja tulevat tulovirrat
-
-LUONNOS · 14.12.2026
 
 Kolme tapausta muodostavat ajallisen tarkastelun, eivät osoitettua kausaaliketjua: Carunan sähköverkkokauppa 2013–2014, Uniper ja Venäjän liiketoiminnan riskien toteutuminen sekä Loviisan ja Googlen pitkä PPA vuonna 2026. Carunan myyntitulojen suoraa kohdentumista Uniper-hankintaan ei oleteta.
 
@@ -107,9 +111,7 @@ Luvun aineisto rajataan näihin tapauksiin. Ei uusia selvityshaaroja tässä vai
 
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
 
-LUONNOS · 14.12.2026
-
-Henna Virkkusen Tivi-haastattelu, Kauppalehdessä 13.12.2026 julkaistu käyttäjän toimittama artikkeli, yhdistää kolme tavoitetta: Euroopan datakeskuskapasiteetin kolminkertaistamisen, Suomen puhtaan energian hyödyntämisen ja eurooppalaisen teknologisen suvereniteetin vahvistamisen. Nämä kolme tavoitetta eivät automaattisesti toteudu samalla investoinnilla.
+Henna Virkkusen Tivi-haastattelu, Kauppalehdessä 13.12.2026 julkaistu tarkastelun lähtökohtana oleva artikkeli, yhdistää kolme tavoitetta: Euroopan datakeskuskapasiteetin kolminkertaistamisen, Suomen puhtaan energian hyödyntämisen ja eurooppalaisen teknologisen suvereniteetin vahvistamisen. Nämä kolme tavoitetta eivät automaattisesti toteudu samalla investoinnilla.
 
 Suomeen rakennettu yhdysvaltalaisen teknologiayhtiön datakeskus voi kasvattaa Euroopan alueella sijaitsevaa laskentakapasiteettia ilman, että eurooppalainen määräysvalta teknologiaan kasvaa vastaavassa suhteessa. Kapasiteetin maantieteellinen sijainti ja kapasiteetin hallinta ovat kaksi eri asiaa. Ulkomainen omistus ei kuitenkaan yksin osoita kotimaisen hyödyn tai määräysvallan puuttumista.
 
@@ -147,15 +149,7 @@ Tarkastelussa huomioidaan myös vientitulot, verot, työpaikat, hukkalämpö, ve
 
 SM-015:n mekanismihypoteesin ajankohtainen sovellus: EU:n, yrityksen ja Suomen omista lähtökohdista perustellut ratkaisut voivat yhdessä eriyttää infrastruktuurin sijainnin, määräysvallan, tulovirrat ja ylläpitovastuut. Tämä on testattava hypoteesi, ei osoitettu seuraus. Fortumin ja Länsiradan rinnastukset koskevat oikeuksien ja vastuiden kohdentumista, eivät hankkeiden taloudellista samanlaisuutta.
 
-Luvun 12 avaukseksi varataan:
-
-**Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle.**
-
-**Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.**
-
 ## 05 — F-35: turvallisuus, toimintakyky ja pitkäaikainen sitoutuminen
-
-LUONNOS · 14.12.2026
 
 Puolustusinvestoinnin ensisijainen vastine on turvallisuus, ei kaupallinen tuotto. Tarkastelun kohteena ovat saavutettava kansallinen suorituskyky ja sen ylläpitämisen pitkäaikaiset edellytykset.
 
@@ -204,9 +198,13 @@ Yhteinen arviointiperiaate myös lukuihin 02, 04 ja 09: erotetaan ilman hanketta
 
 Hankkeen budjetti ja hankkeen synnyttämä yhteiskunnallinen resurssitarve ovat eri asioita.
 
+## Osa II — Millä ylläpidämme rakentamaamme?
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.
+
+Historiallisessa tarkastelussa T₀ tarkoittaa lähtötilaa ja päätöksiä, T₁ pääomien muodostumista ja rahoitusta, T₂ tuotantoa, tulovirtoja ja korkomenoja sekä T₃ jäljellä olevaa varallisuutta, velvoitteita ja liikkumavaraa. Aikasarja ei yksin tunnista päätösten vaikutuksia.
 
 ### Julkinen talous
 Keskustelussa kootut alustavat luvut: julkinen velka 34,7 → 88,4 % BKT:stä; rahoitusasema +4,2 → −3,8 % BKT:stä. Alijäämä jokaisena vuonna 2009–2025. Vuonna 2025 valtio −11,7, paikallishallinto −0,8, sosiaaliturvarahastot +1,7 ja yhteensä −10,7 mrd. euroa (pyöristykset). Pitkäaikainen rahoituksellinen epätasapaino ei yksin osoita nettovarallisuuden heikkenemistä.
@@ -226,7 +224,7 @@ Käytettävissä oleva tulo ei ole sama asia kuin tosiasiallinen liikkumavara. J
 
 ### 06.1 — Korkomenot: aikaisempien päätösten vuosittainen rahoituskustannus
 
-Käyttäjän toimittama alustava budjettimomentin 90 sarja (lähdeviite: https://budjetti.vm.fi/; alkuperäisiä momenttiasiakirjoja ei tässä tallennuksessa tarkistettu):
+Alustava budjettimomentin 90 sarja (lähdeviite: https://budjetti.vm.fi/; alkuperäisiä momenttiasiakirjoja ei tässä tallennuksessa tarkistettu):
 
 | Vuosi | Korot, euroa | Tiedon luonne |
 |---|---:|---|
@@ -238,11 +236,11 @@ Käyttäjän toimittama alustava budjettimomentin 90 sarja (lähdeviite: https:/
 
 Vuosien 2022–2025 vuosittaisen korkomenon erotus on 2 164 906 343 euroa (+263,1 %). Vuonna 2025 korkomenot laskivat edellisvuodesta noin 195 miljoonaa euroa. Vuoden 2025 ilmoitettuihin budjettituloihin ilman nettolainanottoa (76,9 mrd. euroa) suhteutettuna korkomenot ovat noin 3,9 %. Tämä ei ole suhde verotuloihin. Vuoden 2026 vastaavaa suhdetta ei esitetä yhtenäisenä toteumatietona.
 
-Käyttäjän ilmoittamat julkisyhteisöjen tilinpidon korkomenot 2024 (4,55 mrd. euroa) ja 2025 (4,6 mrd. euroa) ovat eri rajauksen alustavia vertailulukuja. Niitä ei yhdistetä budjettisarjaan. Ilmoitettu valtion takaus- ja takuukanta 2010 (23 mrd.) ja 2025 (73 mrd.) on ehdollisten vastuiden erillinen tarkastelukohde, ei toteutunut meno. Länsiradan suunniteltua takausta ei oleteta sisältyväksi vuoden 2025 kantaan.
+Alustavat julkisyhteisöjen tilinpidon korkomenot 2024 (4,55 mrd. euroa) ja 2025 (4,6 mrd. euroa) ovat eri rajauksen alustavia vertailulukuja. Niitä ei yhdistetä budjettisarjaan. Ilmoitettu valtion takaus- ja takuukanta 2010 (23 mrd.) ja 2025 (73 mrd.) on ehdollisten vastuiden erillinen tarkastelukohde, ei toteutunut meno. Länsiradan suunniteltua takausta ei oleteta sisältyväksi vuoden 2025 kantaan.
 
 Avoimeksi jää yhtenäinen vuosien 2008–2025 tilinpidon sarja maksetuista ja saaduista koroista, verotuloista ja kokonaistuloista valtiolle ja kunnille. StatFin 15ac/15ah ovat ehdokastaulukoita; muuttujat ja sektorikattavuus tarkistettava. Sosiaaliturvamaksut erotetaan varsinaisista verotuloista. Vuoden 2023 sote-uudistus muuttaa kuntien tehtäviä ja tulopohjaa; hyvinvointialueiden erottaminen ei yksin poista vertailukatkosta.
 
-Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä. Seuraava tarkastelu: sektorien nettovarallisuus. Korkomenosarjan puuttuva osa ei pysäytä käsikirjoituksen etenemistä.
+Velan korkokustannus ei osoita velalla hankitun omaisuuden arvoa tai hyötyä.  
 
 ### 06.2 — Nettorahoitusvarallisuus ja sen sektorijakauma
 
@@ -250,7 +248,7 @@ Tilastokeskuksen 31.3.2026 julkaisema rahoitustilinpito, 2025Q4: julkisyhteisöj
 
 Kotitalouksien uudempi vuositilasto 30.9.2026: vuoden 2025 rahoitusvarat 436,9, velat 212,5 ja nettorahoitusvarat 224,4 mrd. euroa; viimeksi mainitut kasvoivat vuodessa 35,9 mrd. euroa. Lähde: https://stat.fi/fi/julkaisu/cmfpd4c8l0bab08vx4x0qfli3
 
-Nämä luvut tarkistettiin suoraan Tilastokeskuksen julkaisuista. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
+Luvut on aiemmin merkitty tarkistetuiksi Tilastokeskuksen julkaisuista; tällä toimituskierroksella niitä ei varmennettu uudelleen. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
 
 Varallisuuden olemassaolo ei tarkoita, että se olisi velvoitteista vastaavan toimijan käytettävissä. Omaisuuden myynti ei itsessään osoita nettovarallisuuden laskua: vastikkeen arvo ja käyttö sekä tulevat tulovirrat ratkaisevat. Avoinna reaalivarat, kokonaisnettovarallisuus, ulkomainen nettovarallisuusasema ja vertailukelpoinen 2008–2025 aikasarja.
 
@@ -261,11 +259,9 @@ Varallisuuden olemassaolo ei tarkoita, että se olisi velvoitteista vastaavan to
 4. Kotitalouksien välttämättömät menot.
 
 ### Lähdevarmennus
-Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut on tarkistettu erikseen. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
+Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja. Luvun 06.2 lähdejulkaisut on aiemmin merkitty tarkistetuiksi. Ennen julkaisua tarkistetaan alkuperäiset StatFin-taulukot, määritelmät, julkaisuversiot ja Agoran laskelmat. Ei yhteistä euromääräistä perintötasetta eikä kausaalista johtopäätöstä tässä vaiheessa.
 
 ## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
-
-LUONNOS · 14.12.2026
 
 Verokanta, verotettava tulos ja verotuotto ovat eri suureita. Investointien houkutteleminen ja julkisen talouden rahoituspohjan vahvistaminen eivät automaattisesti toteudu samalla veromuutoksella. Ennustettavuudella on itsenäinen arvo pitkäikäisille investoinneille; toistuvien suunnanmuutosten vaikutus on arvioitava erikseen, eikä pysyvyys tarkoita muuttumattomuutta kaikissa oloissa.
 
@@ -277,11 +273,9 @@ Investoinnin määrä ei ole verotettavan tuloksen määrä. Poistot, tappiot, r
 
 Vastanäyttö: veronalennus voi vahvistaa investointeja, tuottavuutta ja veropohjaa; toisaalta vaikutus voi jäädä pieneksi tai viivästyä. Verotulojen kasvua ei automaattisesti lueta muutoksen ansioksi. Ei oleteta optimaalista verokantaa eikä tehdä politiikkasuositusta ilman vertailunäyttöä.
 
-Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakykyä suhteessa siirtymäajan tulonmenetyksiin ja uusiin velvoitteisiin. Kytkennät lukuihin 04, 06 ja 11. Ei uutta laskentahaaraa tässä vaiheessa.
+Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakykyä suhteessa siirtymäajan tulonmenetyksiin ja uusiin velvoitteisiin. Kytkennät lukuihin 04, 06 ja 11. 
 
 ## 08 — Liikenteen sähköistyminen ja infrastruktuurin kaksoisvastuu
-
-LUONNOS · 14.12.2026
 
 Liikenteen sähköistyminen voi vähentää fossiilisten polttoaineiden tuontia, päästöjä ja polttoaineveropohjaa. Tiestön kunnossapito- ja uusimistarve ei samalla automaattisesti vähene. Polttoaineverot eivät ole suoraan korvamerkittyjä tienpitoon. Tarkastellaan erikseen julkisen talouden kokonaisrahoitusta, liikenteen käyttäjäkustannuksia ja infrastruktuurin resurssitarvetta.
 
@@ -295,13 +289,11 @@ Liikenteen sähköistymistä ei arvioida erillään datakeskuksista, sähkökatt
 
 Kotilatauksen ajoitus voi pienentää huippuja; raskaan liikenteen lataus on sidoksissa aikatauluihin. Muiden kuormien jousto riippuu prosesseista, sopimuksista, varastoista ja säästä. Joustoa ei oleteta automaattisesti käytettävissä olevaksi. Tarkastellaan yhteisiä huipputunteja, alueellisia rajoitteita ja vaihtoehtoisia investointijärjestyksiä. Verkon vahvistaminen voi hyödyttää useita käyttäjiä; kustannuksia ei kohdisteta yhdelle ilman vertailukohtaa.
 
-Kytkentä §09: kuka aiheuttaa verkkoinvestoinnin, kuka maksaa liittymisestä ja jatkuvasta verkkopalvelusta, kuka hyötyy kapasiteetista ja kuka kantaa vajaakäytön riskin? Kytkentä WEM- ja Satama-tarkasteluihin: tehon ja energian riittävyys erikseen. Ei uutta laskentamallia tässä vaiheessa.
+Kytkentä §09: kuka aiheuttaa verkkoinvestoinnin, kuka maksaa liittymisestä ja jatkuvasta verkkopalvelusta, kuka hyötyy kapasiteetista ja kuka kantaa vajaakäytön riskin? Kytkentä WEM- ja Satama-tarkasteluihin: tehon ja energian riittävyys erikseen. 
 
 Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöinen verkko voivat vähentää lisäinvestointitarvetta. Verotulon menetys ei ole sama kuin kansantaloudellinen tappio. Tuontisäästö ei ole suoraan valtion verotulo. Lähdevarmennus avoin: liikenteen verotulot, tienpidon menot, latauskuormien aikasarjat ja verkon kapasiteettitiedot. Ei määrällistä riittävyysväitettä ilman niitä.
 
 ## 09 — Sähkönsiirto: kustannukset, kapasiteetti ja luonnonvarat
-
-LUONNOS · 14.12.2026
 
 Sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
 
@@ -315,11 +307,11 @@ Voimajohdot, sähköasemat ja niiden rakentaminen voivat muuttaa elinympäristö
 
 Arvioidaan koko tuotanto–siirto–kulutusketjun kumulatiivisia vaikutuksia ilman saman maa-alan tai päästöjen kaksinkertaista laskentaa. Fyysiset mittarit: uusi ja levennetty johtokäytävä, muuttunut maa-ala, elinympäristöjen kytkeytyneisyys, hiilivarastojen muutos ja materiaalitarve. Ilmastohyöty ei yksin osoita luonnon monimuotoisuuden paranemista. Maanomistajakorvaus ei itsessään mittaa ekologista haittaa.
 
-Kytkentä §08: samanaikainen tehontarve ja alueelliset pullonkaulat. Kytkentä §10: luonnon perintö, yhteisvaikutukset ja palautuvuus. Kytkentä §06: rahoitusvastuut ja pitkäaikainen liikkumavara. Avoinna ohjelman ajantasainen laajuus, kustannusten kohdentuminen, toteutuneet kuormat ja hankekohtaiset ympäristöarviot. Ei uutta laskentahaaraa.
+Kytkentä §08: samanaikainen tehontarve ja alueelliset pullonkaulat. Kytkentä §10: luonnon perintö, yhteisvaikutukset ja palautuvuus. Kytkentä §06: rahoitusvastuut ja pitkäaikainen liikkumavara. Avoinna ohjelman ajantasainen laajuus, kustannusten kohdentuminen, toteutuneet kuormat ja hankekohtaiset ympäristöarviot. 
 
 ### 09.2 — Fingridin julkinen investointiohjelma
 
-Lähdevarmennus 14.12.2026 Fingridin julkaisuista: kehittämissuunnitelma 2026–2035 (joulukuu 2025), s. 5 ja 48, sekä tiedotteet 28.10. ja 2.12.2025. Investoinnit 2025–2028 arviolta 2,0 mrd. €, vuoteen 2035 yhteensä 5,2 mrd. €. Syyskuun 2025 lopussa noin 0,6 mrd. € oli sidottu sopimuksiin. Suunnitelma sisältää noin 3 800 km uusia 400 kV johtoja sekä muita johto- ja asemahankkeita. Investointisuunnitelman arvioidaan mahdollistavan 10 GW uutta teollista kulutusta; tämä ei ole toteutunut kuorma eikä takuu tuotannon riittävyydestä. Suunnittelun kulutuskuva noin 160 TWh, tuulivoima yli 30 GW ja aurinkovoima lähes 15 GW. Asiakastarpeet vaikuttavat toteutukseen.
+Aiempi lähdevarmennusmerkintä 14.12.2026 Fingridin julkaisuista (ei uudelleen varmennettu tällä kierroksella): kehittämissuunnitelma 2026–2035 (joulukuu 2025), s. 5 ja 48, sekä tiedotteet 28.10. ja 2.12.2025. Investoinnit 2025–2028 arviolta 2,0 mrd. €, vuoteen 2035 yhteensä 5,2 mrd. €. Syyskuun 2025 lopussa noin 0,6 mrd. € oli sidottu sopimuksiin. Suunnitelma sisältää noin 3 800 km uusia 400 kV johtoja sekä muita johto- ja asemahankkeita. Investointisuunnitelman arvioidaan mahdollistavan 10 GW uutta teollista kulutusta; tämä ei ole toteutunut kuorma eikä takuu tuotannon riittävyydestä. Suunnittelun kulutuskuva noin 160 TWh, tuulivoima yli 30 GW ja aurinkovoima lähes 15 GW. Asiakastarpeet vaikuttavat toteutukseen.
 
 Aikaisemmat suunnitelmat 2022–2031: 2,1 mrd. €, 2024–2033: 4 mrd. €. Päällekkäisiä suunnitelmia ei summata. Vuoden 2024–2033 suunnitelman esitysaineisto: 6 100 km johtoja, 40 % nykyiselle johtokadulle, 30 % nykyisen rinnalle, 30 % uudelle johtokadulle; laskennallisesti 1 830 km uudelle käytävälle. Samassa aineistossa 46 uutta sähköasemaa ja 128 asemahanketta. Nämä eivät ole uusimman ohjelman lukuja. Uusimman ohjelman käytäväjakauma ja asemamäärä jäävät avoimiksi. Pituus ei yksin osoita muuttunutta maa-alaa. Pääosa uusimman ohjelman kustannuksista on Fingridin mukaan uusinvestointeja; aiheuttajakohtainen kustannusjako jää avoimeksi.
 
@@ -330,8 +322,6 @@ Lähteet:
 - https://www.fingrid.fi/globalassets/dokumentit/fi/kantaverkko/kantaverkon-kehittaminen/kantaverkon-kehittamissuunnitelma-2024---2033_webinaari.pdf (s. 27)
 
 ## 10 — Luonto vihreän siirtymän taseessa
-
-LUONNOS · 14.12.2026
 
 Luonnon perintöä arvioidaan lukujen 02–09 yhteisvaikutuksena, ei uutena erillisenä laskentahankkeena. Ilmastohyöty, luonnon monimuotoisuus ja luonnonvarojen käyttö ovat erillisiä arviointikohteita. Vähäpäästöinen tuotanto voi samalla aiheuttaa paikallisia ekologisia haittoja; vaihtoehtoisen kehityskulun päästöt ja luontohaitat on huomioitava.
 
@@ -351,11 +341,11 @@ Luonnon korjausvelka on tässä käsitteellinen vertaus, ei laskettu velka: ekol
 
 Hallinnollista määritelmää voidaan muuttaa seuraavassa kokouksessa. Metsän ekologista historiaa ei.
 
-Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytkentä §12: luonnon perintö ja seuraavan sukupolven toimintamahdollisuudet. Ei uusia tutkimushaaroja tässä vaiheessa.
+Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytkentä §12: luonnon perintö ja seuraavan sukupolven toimintamahdollisuudet. 
+
+## Osa III — Ymmärrämmekö, mitä olemme tekemässä?
 
 ## 11 — Institutionaalinen palautesilmukka
-
-LUONNOS · 14.12.2026
 
 ### Mittaristo ennen palautesilmukkaa
 
@@ -397,8 +387,6 @@ Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 
 ## 12 — Kansakunnan perintö
 
-LUONNOS · 14.12.2026
-
 Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle. Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.
 
 Investointien määrä kertoo rakentamisesta, ei yksin jäljelle jäävästä toimintakyvystä. Viisi perintöä: raha (varallisuus, velat ja liikkumavara); omaisuus (tuotantokyky, infrastruktuuri, käyttöoikeudet ja ylläpitovastuut); ihmiset (osaaminen, terveys ja luottamus); maa (luonnonvarat ja ekologinen tila); ymmärrys (havainto-, oppimis- ja korjauskyky). Ei yhdistelmäindeksiä eikä oletusta keskinäisestä korvattavuudesta. Kansainvälinen yhteistyö ja keskinäiset riippuvuudet voivat vahvistaa toimintakykyä; suvereniteetti ei tarkoita autarkiaa.
@@ -411,7 +399,7 @@ Länsiradan saavutettavuus, energiasopimusten ja omistuksen tuottamat oikeudet, 
 
 ### Ymmärrys ja korjauskyky
 
-SM-015 v0.2 §4 kuvaa ajallista hajaantumista, toimivaltarajojen ylittämistä ja erikseen perusteltavien päätösten yhteisvaikutusta. §6 sisältää falsifiointiehtoja. Beyond Investment käyttää tätä mekanismihypoteesina, ei todistettuna yleislakina. PPA:n riskinsiirto, omistuksen vaikutukset ja päätösikkunan ajoitus vaativat erillistä näyttöä. Lähde: https://aethercontinuity.org/papers/sm-015-political-feedback-loop.html (avattu 14.12.2026).
+SM-015 v0.2 §4 kuvaa ajallista hajaantumista, toimivaltarajojen ylittämistä ja erikseen perusteltavien päätösten yhteisvaikutusta. §6 sisältää falsifiointiehtoja. Beyond Investment käyttää tätä mekanismihypoteesina, ei todistettuna yleislakina. PPA:n riskinsiirto, omistuksen vaikutukset ja päätösikkunan ajoitus vaativat erillistä näyttöä. Lähde: https://aethercontinuity.org/papers/sm-015-political-feedback-loop.html (aiempi avausmerkintä 14.12.2026; ei uudelleen tarkistettu).
 
 Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018, https://doi.org/10.1787/9789264307292-en) on mittaamisen ja hyvinvoinnin käsitteellinen tausta. Viiden perinnön kehikko on tämän käsikirjoituksen oma synteesi, ei OECD:n luokittelu. Koko OECD-teosta ei luettu uudelleen tällä tallennuskierroksella.
 
@@ -421,6 +409,6 @@ Investointien määrä kertoo, kuinka paljon yhteiskunta rakentaa. Kansakunnan p
 
 Kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?
 
-Kaikki 12 lukua luonnosteltu. Lähdevarmennus ja toimituksellinen katselmointi kesken.
+---
 
- tähän samaan tiedostoon. Ei uusia tutkimushaaroja.
+Toimituksellinen tila: kaikki 12 lukua luonnosteltu ja ensimmäinen toimituskierros tehty. Alkuperäislähteiden lopullinen varmennus kesken.

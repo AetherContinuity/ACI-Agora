@@ -452,7 +452,7 @@ Tästä seuraa luvun ydin: **veropohja oli sidottu polttoaineeseen, mutta tien k
 
 Useimmissa EU-maissa raskas liikenne maksaa tienkäytöstä erikseen, joko aikaperusteisella vinjetillä tai ajettuun matkaan perustuvalla tiemaksulla. EU:n Eurovignette-direktiivi ei velvoita maksuihin, mutta jos jäsenmaa niitä perii, sen on noudatettava direktiivin sääntöjä. Vuoden 2022 muutos suosii matkaan perustuvia maksuja ja edellyttää niiden porrastamista hiilidioksidipäästöjen mukaan.[^80] Tanska siirtyi vuoden 2025 alussa vinjetistä kilometriperusteiseen raskaan liikenteen tiemaksuun.[^81]
 
-Suomessa raskaan liikenteen aikaperusteista tienkäyttöveroa valmisteltiin vuonna 2018 hallituksen esityksenä, mutta järjestelmää ei ole otettu käyttöön.[^82] Ulkomaiset kuorma-autot osallistuvat suomalaisen tieverkon kustannuksiin vain sen polttoaineen verolla, jonka ne tankkaavat Suomessa. Kun polttoainevero menettää merkitystään, Suomella ei ole raskaalle liikenteelle käyttöön perustuvaa maksua, joka olisi jo käytössä useimmissa muissa EU-maissa.
+Suomessa raskaan liikenteen aikaperusteista tienkäyttöveroa valmisteltiin vuonna 2018 hallituksen esityksenä, mutta järjestelmää ei ole otettu käyttöön.[^82] Ulkomaiset kuorma-autot osallistuvat suomalaisen tieverkon kustannuksiin vain sen polttoaineen verolla, jonka ne tankkaavat Suomessa, ja moni tankkaa muualla. Ajoneuvon vakiosäiliöissä olevan polttoaineen saa tuoda maahan verotta.[^83] Marraskuussa 2026 diesel maksoi Suomessa keskimäärin 2,39 euroa litralta, Virossa 2,00 ja Ruotsissa 1,81 euroa.[^84] Kun säiliöt täytetään Tallinnassa tai Ruotsissa, Suomen tieverkkoa käytetään maksamatta siitä mitään. Kun polttoainevero menettää merkitystään, Suomella ei ole raskaalle liikenteelle käyttöön perustuvaa maksua, joka olisi jo käytössä useimmissa muissa EU-maissa.
 
 ### Mitä seuraava sukupolvi perii
 
@@ -477,6 +477,8 @@ Avoimeksi jää, millä liikenteen verotus rahoitetaan 2030-luvulla ja kuka sen 
 [^79]: Autotuojat ja -teollisuus ry, Suomenmaan uutisoimana 2026.
 [^80]: Direktiivi (EU) 2022/362 (Eurovignette-direktiivin 1999/62/EY muutos); Euroopan komissio, Road charging.
 [^81]: Eurovignette-järjestelmä: Danmark Exit (vejafgifter.dk), 2024.
+[^83]: Polttoaineiden verottomasta maahantuonnista ajoneuvon vakiosäiliöissä ks. eduskunnan kirjallinen kysymys venäläisten kuorma-autojen polttoaineista (Verkkouutiset).
+[^84]: EU Weekly Oil Bulletin, viikko 23.11.2026, kansalliset keskihinnat veroineen (fuel-prices.eu).
 [^82]: HE 314/2018 vp (laki raskaiden kuorma-autojen tienkäyttöverosta); eduskunnan täysistunto PTK 37/2023 vp: vinjetti on käytössä miltei kaikissa EU-maissa mutta ei Suomessa.
 
 ---

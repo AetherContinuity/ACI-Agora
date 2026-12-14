@@ -1,0 +1,30 @@
+{
+  "run_id": 48591395872,
+  "workflow": "Municipal financial indicators",
+  "head_branch": "main",
+  "head_sha": "be20932e32291feee9a39419b8ab8e2cb58b8260",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:20:01Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48591395872",
+  "artifacts": [
+    {
+      "id": 16427061353,
+      "name": "municipal-indicators",
+      "expired": false,
+      "zip_sha256": "9c8477d282defe4324d1c2c0b2c816cf0e3da37783f72f3f9ecef2c0db6ac43a",
+      "files": [
+        {
+          "path": "comparison.csv",
+          "bytes": 788483,
+          "sha256": "32e3f04d8ea00f7230ea8e0806c6317dd5bd47dbc745b36a9f2edbb895df298f"
+        },
+        {
+          "path": "definitions.json",
+          "bytes": 233737,
+          "sha256": "8637de11c4b3facfd9eda899764c320f3b369833286d5dd4c79ca537186e5fea"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

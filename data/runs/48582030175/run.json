@@ -1,0 +1,25 @@
+{
+  "run_id": 48582030175,
+  "workflow": "Municipal historical replay",
+  "head_branch": "main",
+  "head_sha": "3b655fb53c9380e922cfabe7fa3534bf91ef3899",
+  "conclusion": "success",
+  "created_at": "2026-12-10T15:34:26Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48582030175",
+  "artifacts": [
+    {
+      "id": 16421692952,
+      "name": "municipal-replay",
+      "expired": false,
+      "zip_sha256": "602fe8527a71a22dfcb0d10514250e3c1860725a1fe16958fd2cef302b9dfc50",
+      "files": [
+        {
+          "path": "municipal-replay.csv",
+          "bytes": 5194,
+          "sha256": "0fad74d2dd7d332b9afd42d1a0b6e3327b6736f585cb9456637e6e5e71910c61"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

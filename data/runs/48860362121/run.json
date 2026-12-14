@@ -1,0 +1,11 @@
+{
+  "run_id": 48860362121,
+  "workflow": "Industry coverage review",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "94b04f494cd06e8a83c476c44b95d25c52c12e5e",
+  "conclusion": "success",
+  "created_at": "2026-12-11T19:38:36Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48860362121",
+  "artifacts": [],
+  "status": "no_artifacts"
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": 48943309890,
+  "workflow": "Corporate finance replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "623a6767348c9547e362496e14235454c8b25111",
+  "conclusion": "success",
+  "created_at": "2026-12-12T06:45:57Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48943309890",
+  "artifacts": [
+    {
+      "id": 16603224043,
+      "name": "corporate-finance",
+      "expired": false,
+      "zip_sha256": "e2caab078907e99f5a8cfe459724b2e84a8662c5774bd8fc89a7227fba8c61bf",
+      "files": [
+        {
+          "path": "manifest.json",
+          "bytes": 341,
+          "sha256": "a8f4186c045cfecf2ef882871fb4e8e2c26591f14ffb57e9c8e18b257b3322a7"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 6237,
+          "sha256": "3404cb0232b9d250eb1a3172bac26778e3ca21ed8b98513a2de9fda60dfa265c"
+        },
+        {
+          "path": "query.json",
+          "bytes": 818,
+          "sha256": "ba1234ae20a39eb1fef95eb880aa6b7867952c859572acf819d62b8c5de5b7b2"
+        },
+        {
+          "path": "rows.json",
+          "bytes": 1594547,
+          "sha256": "cbf9ed3b449672a43f64a4cd1dfe38cbdad956a591b282145d5ef41471245f38"
+        },
+        {
+          "path": "source.json",
+          "bytes": 56415,
+          "sha256": "854c2adf1b8b68ed466318b5c708ae624776dd3ef392b4dd4420b02802d3f77e"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": 48599377095,
+  "workflow": "Household observed indicators",
+  "head_branch": "main",
+  "head_sha": "2ea06414c24c0b534227028ed614f1b574082166",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:58:16Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48599377095",
+  "artifacts": [
+    {
+      "id": 16431370060,
+      "name": "household-observed",
+      "expired": false,
+      "zip_sha256": "09d01c40a503dba36534c000b7dc11d6999aaa8e31368c2ce7c70e69d33e99d9",
+      "files": [
+        {
+          "path": "118w.csv",
+          "bytes": 140147,
+          "sha256": "ed790e4236dbbedb97eb6076ab879f7ce1ece3072ee3223c64b29ffd73c3baab"
+        },
+        {
+          "path": "14ww.csv",
+          "bytes": 100719,
+          "sha256": "aa6d766c4e552e2428d167a5f386f613ad04f3b05bd50f06c94274f3b8c7813f"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": 48887277935,
+  "workflow": "Archive capital research",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "57f91d6f31d7a9389f32b1c547f59b20024a5845",
+  "conclusion": "success",
+  "created_at": "2026-12-11T22:15:43Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48887277935",
+  "artifacts": [],
+  "status": "no_artifacts"
+}

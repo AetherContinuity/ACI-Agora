@@ -1,0 +1,50 @@
+{
+  "run_id": 48820289885,
+  "workflow": "Input-output metadata probe",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "421c7d0e650e9b884177f15d353daba775ee9a91",
+  "conclusion": "success",
+  "created_at": "2026-12-11T16:01:54Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48820289885",
+  "artifacts": [
+    {
+      "id": 16542550321,
+      "name": "pt-metadata",
+      "expired": false,
+      "zip_sha256": "0d762751f1b0c904ebce84893c7f8926ad4771e969bd3aa7c3ec799fd8238242",
+      "files": [
+        {
+          "path": "14yg.json",
+          "bytes": 8948,
+          "sha256": "b531ebb73adc341d1fdaeae3966f2043ba82a9e249af632716b20d9850ebf162"
+        },
+        {
+          "path": "14yp.json",
+          "bytes": 7739,
+          "sha256": "6ce72b93c4bf701db1db01435b646de4deaec6f9b321e68f73b8aff0328baf05"
+        },
+        {
+          "path": "14yn.json",
+          "bytes": 9117,
+          "sha256": "9a1cbe871b3300ebe4b96a71e48d4a95242acc2a5610ec4690c8dbf256e83c97"
+        },
+        {
+          "path": "14yq.json",
+          "bytes": 7875,
+          "sha256": "be938cd38eb95e087a135e57dfeedfdd0508b6363269ec14659b52e09f35b6b1"
+        },
+        {
+          "path": "14yr.json",
+          "bytes": 4470,
+          "sha256": "bb10f560cc400b4477881b9c7e748583ef036e2c4e006f16b1bc7a126dfae4ca"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 3618,
+          "sha256": "8f81d94936e417d6c29aced3799fafbeb1347ab9fab6f61a6599fb372ccf0fb8"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

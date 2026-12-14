@@ -1,0 +1,60 @@
+{
+  "run_id": 48857832954,
+  "workflow": "Real capital replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "cbb3d22ec1b48b3109b7663c320d574d6f6aba63",
+  "conclusion": "success",
+  "created_at": "2026-12-11T19:24:25Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48857832954",
+  "artifacts": [
+    {
+      "id": 16561317223,
+      "name": "real-capital-replay",
+      "expired": false,
+      "zip_sha256": "ddec066a63d3438ab9738f0d23d148fdef91ba8b679186714ec08859be4b70f8",
+      "files": [
+        {
+          "path": "15a9-data.json",
+          "bytes": 3972,
+          "sha256": "f4e1ec4cf9af96a9cbde47b7879a3197394a81c5750d04aaad2ff919fea9d743"
+        },
+        {
+          "path": "15a9-query.json",
+          "bytes": 719,
+          "sha256": "646b8f02ca9705e952918e0d45ac0aab3ff0ec95575e73e09bd1b5a9c7daa12a"
+        },
+        {
+          "path": "15a9-metadata.json",
+          "bytes": 4768,
+          "sha256": "699868b9cab70ab866faad70b015b25e0ae05797a14a1e366c6ce8537c40d526"
+        },
+        {
+          "path": "15af-data.json",
+          "bytes": 5625,
+          "sha256": "127ac4097067029cca6d32d058e6bd51112a64f4c36f516aa4bd4090cc84b92e"
+        },
+        {
+          "path": "15af-metadata.json",
+          "bytes": 10567,
+          "sha256": "28956808699f351af935e7e1dba2c5e74f419623d2cb9f5bc1bca1a826579e5f"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 626,
+          "sha256": "bf96a29f51dbf88b85ec68ee021f7779de046f04eb149d6775306ed5276b6fef"
+        },
+        {
+          "path": "15af-query.json",
+          "bytes": 996,
+          "sha256": "bc640899ff6bb4dd6aa5620dce83cadd577b9eee9f62c5aad6c9ef19e0622104"
+        },
+        {
+          "path": "results.json",
+          "bytes": 12622,
+          "sha256": "ff067b32f151a53d5f02c74145c1443ae07a0c8ae489c1fcda2592580d043397"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

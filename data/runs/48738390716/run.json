@@ -1,0 +1,100 @@
+{
+  "run_id": 48738390716,
+  "workflow": "Complete national accounts",
+  "head_branch": "main",
+  "head_sha": "863d6b55b2ec9e03f3ce45b6a85af67074245e97",
+  "conclusion": "failure",
+  "created_at": "2026-12-11T07:41:23Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48738390716",
+  "artifacts": [
+    {
+      "id": 16497729349,
+      "name": "agora-national-complete",
+      "expired": false,
+      "zip_sha256": "c4f545b6f6dc888a3c857c40b8ff78b3b196f2a3a06e29a7c62c38df97bf04e7",
+      "files": [
+        {
+          "path": "15a9-metadata.json",
+          "bytes": 4768,
+          "sha256": "699868b9cab70ab866faad70b015b25e0ae05797a14a1e366c6ce8537c40d526"
+        },
+        {
+          "path": "15a9-query.json",
+          "bytes": 1443,
+          "sha256": "c4d103f59b28e84e22025959aaf67b0681644b1c02e81e940cd0166be75de407"
+        },
+        {
+          "path": "15a9.json",
+          "bytes": 389487,
+          "sha256": "4e3a9286071fec445bc47715e2e168a98901efb4c7219c9a8e4f45eb8696030b"
+        },
+        {
+          "path": "15ac-metadata.json",
+          "bytes": 20862,
+          "sha256": "f2b42b7fb814b4b5e5c460af265373ba6f175003fb52d7e32a2006c96ba6c58b"
+        },
+        {
+          "path": "15ac-query.json",
+          "bytes": 2167,
+          "sha256": "e28ed3fbb91aae964c0df1ebcb5172aed91e9b3dd375ad80f7fa66d072789ba3"
+        },
+        {
+          "path": "15ae-metadata.json",
+          "bytes": 2071,
+          "sha256": "ea6860e851c8cf80c3509f71842298e23758f776b29a352af5f8a26afe51608a"
+        },
+        {
+          "path": "15ae-query.json",
+          "bytes": 912,
+          "sha256": "34c14be1240cb5b12e63dfb0de732db395801dc355a528fc311e7dfa53468539"
+        },
+        {
+          "path": "15ae.json",
+          "bytes": 32923,
+          "sha256": "8fc59a2505401b3f50fcce4f47f24f069c0341c002a223a4bd4edb978bab11ea"
+        },
+        {
+          "path": "15af-metadata.json",
+          "bytes": 10567,
+          "sha256": "28956808699f351af935e7e1dba2c5e74f419623d2cb9f5bc1bca1a826579e5f"
+        },
+        {
+          "path": "15af-query.json",
+          "bytes": 1246,
+          "sha256": "5d456bbcf675953b24e753aceef42cc6923280a9591bbe56d8847a6595c0ba65"
+        },
+        {
+          "path": "15af.json",
+          "bytes": 165371,
+          "sha256": "7ed61c3de9a0e64e27e9360535522e87a3f487c782aa990eee30e9c22b51a54c"
+        },
+        {
+          "path": "15aj-metadata.json",
+          "bytes": 7320,
+          "sha256": "82ee2fb00a283c112de447a271d3582476393c8e25500df95d691c76ec32c133"
+        },
+        {
+          "path": "15aj-query.json",
+          "bytes": 2130,
+          "sha256": "e61b659dc2d260d7ec3c9d78e6469c85da6a2ab9ba4d5042faee164310d0e618"
+        },
+        {
+          "path": "completion.json",
+          "bytes": 192,
+          "sha256": "899f2ad597c54cb2758ea9f1709e468b791e089cb99fea747e39326bf7d5bf7d"
+        },
+        {
+          "path": "provenance.json",
+          "bytes": 201,
+          "sha256": "f21d93ab32be73c22583930a052e6490da5cdd4328260e01b6cee6cedb4e0b07"
+        },
+        {
+          "path": "sha256.json",
+          "bytes": 1334,
+          "sha256": "925859a9f041322ee8406a4a5d550e1818d97cb720bd82847021ebc217644a24"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

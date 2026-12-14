@@ -1,0 +1,25 @@
+{
+  "run_id": 48742040083,
+  "workflow": "National capital structure",
+  "head_branch": "main",
+  "head_sha": "070c297a62a327547562971542a0a92979c26fe7",
+  "conclusion": "success",
+  "created_at": "2026-12-11T08:07:28Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48742040083",
+  "artifacts": [
+    {
+      "id": 16499323126,
+      "name": "national-capital-structure",
+      "expired": false,
+      "zip_sha256": "357e6b709541dbf3dae89f2412cf5aeff675a9b8da4979194fccd85bc7342218",
+      "files": [
+        {
+          "path": "capital-structure.csv",
+          "bytes": 164386,
+          "sha256": "7a19c44f00fa1f88e7b338016261221ed691ab6b510a698b0d63f38830ccc7f3"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

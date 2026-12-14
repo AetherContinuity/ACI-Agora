@@ -1,0 +1,50 @@
+{
+  "run_id": 48581548236,
+  "workflow": "Municipal finance dimensions",
+  "head_branch": "main",
+  "head_sha": "5164025c45fd9f645024d390e49ab898551da5b8",
+  "conclusion": "success",
+  "created_at": "2026-12-10T15:32:08Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48581548236",
+  "artifacts": [
+    {
+      "id": 16421417555,
+      "name": "municipal-dimensions",
+      "expired": false,
+      "zip_sha256": "4cf6dd750495cfdfc0889e601cc10dfcc0cd0f25debb07bc85f70ee15d46c50b",
+      "files": [
+        {
+          "path": "KKOTR.headers.txt",
+          "bytes": 382,
+          "sha256": "aef9dce7a97e25d86b7e76121e5cbae5d3aca6d6ea867ffc69df3a46d1b16ba9"
+        },
+        {
+          "path": "KKOTR.json",
+          "bytes": 147681,
+          "sha256": "2f20223f26321a760d32c8826a99bdbeb8b86a6a1cef5cb3ddb808bf7c70a81c"
+        },
+        {
+          "path": "KKOTR.sha256",
+          "bytes": 65,
+          "sha256": "13b77fb990bfb83f60c792f7cfa83ed3e5a2129e66338f1e4ed1bc7ce7736629"
+        },
+        {
+          "path": "KKTR.headers.txt",
+          "bytes": 381,
+          "sha256": "f799eb79e1aff8277b96c2dd1bc3eef09f84c3e843f65cb55d4b303447dfc6f7"
+        },
+        {
+          "path": "KKTR.json",
+          "bytes": 36655,
+          "sha256": "1dd7154190d8edbcff013e9bfe7f9310d4e448bc9380b57c14f2947a461a1cc7"
+        },
+        {
+          "path": "KKTR.sha256",
+          "bytes": 65,
+          "sha256": "44643c00d02205d5327099b771501e006ace759f929300b4b7d1ef46917eb7e1"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,25 @@
+{
+  "run_id": 48863289201,
+  "workflow": "Real capital decomposition",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "b566f06e5ae307974e34a7a60fb62f56df6d6dad",
+  "conclusion": "success",
+  "created_at": "2026-12-11T19:55:18Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48863289201",
+  "artifacts": [
+    {
+      "id": 16563888024,
+      "name": "real-capital-decomposition",
+      "expired": false,
+      "zip_sha256": "36acd9f552b4354ae50c8205be9550470e831ada2ede4c2f91e36fc3b6e50038",
+      "files": [
+        {
+          "path": "real-decomposition.json",
+          "bytes": 1152,
+          "sha256": "89c352a9ab41efcf29c8cbd59a534bf731543c7ee26e03c9a2cd87ef2d181585"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": 48643807378,
+  "workflow": "P1 income decomposition",
+  "head_branch": "main",
+  "head_sha": "4f25bfe1cc6740b1071278b1af00864083a91edf",
+  "conclusion": "success",
+  "created_at": "2026-12-10T20:46:35Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48643807378",
+  "artifacts": [
+    {
+      "id": 16453324859,
+      "name": "p1-decomposition",
+      "expired": false,
+      "zip_sha256": "84bfadf788cd4e287946f5e1019525f65d31361b2983c04fd88c94d17d420d93",
+      "files": [
+        {
+          "path": "annual.csv",
+          "bytes": 55795,
+          "sha256": "6bf1610c92cb8cf3c86e3a4ed004c8574fc12c0caca3c97264940423322bf65b"
+        },
+        {
+          "path": "changes.csv",
+          "bytes": 7403,
+          "sha256": "f9249cfcf484e0a4d8fa7db3fa3187001b984aeb07fa43dac2b4a689463b6f1f"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

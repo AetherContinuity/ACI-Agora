@@ -1,0 +1,35 @@
+{
+  "run_id": 48581381721,
+  "workflow": "Municipal finance taxonomy",
+  "head_branch": "main",
+  "head_sha": "2b64251bef233ec60287aa85e58226405f5cb4bb",
+  "conclusion": "success",
+  "created_at": "2026-12-10T15:31:20Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48581381721",
+  "artifacts": [
+    {
+      "id": 16422437104,
+      "name": "municipal-taxonomy",
+      "expired": false,
+      "zip_sha256": "1caa3fa0591a8d8fc4d9c269af615432d5cd1bc7f9807e6e7dcd4530176de708",
+      "files": [
+        {
+          "path": "sha256.txt",
+          "bytes": 65,
+          "sha256": "4dcdcc46bd4632cbf6af70cd092fd8cb3d7b273524498af7a862749a23988672"
+        },
+        {
+          "path": "taxonomy.json",
+          "bytes": 3083,
+          "sha256": "2c5de17da2eb3be96dced1e28a76857f9277da458bf6de36f2d65fc1136eab00"
+        },
+        {
+          "path": "headers.txt",
+          "bytes": 272,
+          "sha256": "fe4b31d72f194d2afb404a6dc5c8ea9d53ce7976effb1a3cb47538512b547403"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

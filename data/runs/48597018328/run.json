@@ -1,0 +1,25 @@
+{
+  "run_id": 48597018328,
+  "workflow": "Municipal finance and population",
+  "head_branch": "main",
+  "head_sha": "5c340632362228bfe72087f6b6a84535c7fe770d",
+  "conclusion": "success",
+  "created_at": "2026-12-10T16:46:51Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48597018328",
+  "artifacts": [
+    {
+      "id": 16428967310,
+      "name": "municipal-finance-population",
+      "expired": false,
+      "zip_sha256": "1bc2779f9bbae10d27518a40aa1e45be6ba2d0e501fa42bc1d84e41b1b8c20ef",
+      "files": [
+        {
+          "path": "finance-population.csv",
+          "bytes": 7110,
+          "sha256": "ba8bd8f5728a23badb7c3e7b322aadbdadc9ee2ae4f1f23eb79490f8e716a0f8"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

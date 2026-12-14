@@ -1,0 +1,25 @@
+{
+  "run_id": 48740285468,
+  "workflow": "National income replay",
+  "head_branch": "main",
+  "head_sha": "75f47f81e10f4c7e78f4815da1cf2c000f6038a7",
+  "conclusion": "success",
+  "created_at": "2026-12-11T07:55:11Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48740285468",
+  "artifacts": [
+    {
+      "id": 16498299101,
+      "name": "national-replay",
+      "expired": false,
+      "zip_sha256": "5a44459e6e72cd427ea1286adf56ac8c714cf6fc143bab58e25c59888f2ef2b0",
+      "files": [
+        {
+          "path": "national-replay.csv",
+          "bytes": 4797,
+          "sha256": "0ecd2fe45ac7aefc976e838ef95d0f8ad68a97d6944108a49e0e34d6690c6e8b"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

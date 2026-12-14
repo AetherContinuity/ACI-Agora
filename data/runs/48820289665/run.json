@@ -1,0 +1,25 @@
+{
+  "run_id": 48820289665,
+  "workflow": "Validate research archive",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "421c7d0e650e9b884177f15d353daba775ee9a91",
+  "conclusion": "success",
+  "created_at": "2026-12-11T16:01:54Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48820289665",
+  "artifacts": [
+    {
+      "id": 16542560352,
+      "name": "archive-validation",
+      "expired": false,
+      "zip_sha256": "0a4df9c317bd76b277a89dae087312862689582286b23caa8ea93ca4c4a43239",
+      "files": [
+        {
+          "path": "archive-validation.json",
+          "bytes": 20182,
+          "sha256": "50b89825e4e976231e7c3ccb905c1b515e5730590017eb52111c3eb4acdcf46c"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

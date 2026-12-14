@@ -1,0 +1,147 @@
+[
+  {
+    "table": "14yn",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/14yn.px",
+    "retrieved": "2026-12-11T16:01:58.588667+00:00",
+    "status": 200,
+    "sha256": "9a1cbe871b3300ebe4b96a71e48d4a95242acc2a5610ec4690c8dbf256e83c97",
+    "variables": [
+      {
+        "code": "timeperiod_y",
+        "text": "Vuosi",
+        "count": 3
+      },
+      {
+        "code": "yhdistelma_1_20180101-tol_tt_lisa_rivi",
+        "text": "Toimiala, taloustoimi, lisätietoja",
+        "count": 80
+      },
+      {
+        "code": "contentscode",
+        "text": "Tiedot",
+        "count": 1
+      },
+      {
+        "code": "yhdistelma_1_20180101-tol_tt_lisa_sarake",
+        "text": "Toimiala, taloustoimi,  lisätietoja",
+        "count": 79
+      }
+    ]
+  },
+  {
+    "table": "14yp",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/14yp.px",
+    "retrieved": "2026-12-11T16:01:59.539709+00:00",
+    "status": 200,
+    "sha256": "6ce72b93c4bf701db1db01435b646de4deaec6f9b321e68f73b8aff0328baf05",
+    "variables": [
+      {
+        "code": "timeperiod_y",
+        "text": "Vuosi",
+        "count": 3
+      },
+      {
+        "code": "yhdistelma_2_20180101",
+        "text": "Tuote, taloustoimi, lisätietoja",
+        "count": 54
+      },
+      {
+        "code": "contentscode",
+        "text": "Tiedot",
+        "count": 1
+      },
+      {
+        "code": "yhdistelma_1_20180101",
+        "text": "Toimiala, taloustoimi, lisätietoja",
+        "count": 79
+      }
+    ]
+  },
+  {
+    "table": "14yg",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/14yg.px",
+    "retrieved": "2026-12-11T16:02:00.261975+00:00",
+    "status": 200,
+    "sha256": "b531ebb73adc341d1fdaeae3966f2043ba82a9e249af632716b20d9850ebf162",
+    "variables": [
+      {
+        "code": "timeperiod_y",
+        "text": "Vuosi",
+        "count": 3
+      },
+      {
+        "code": "yhdistelma_2_20180101",
+        "text": "Tuote, taloustoimi, lisätietoja",
+        "count": 77
+      },
+      {
+        "code": "contentscode",
+        "text": "Tiedot",
+        "count": 2
+      },
+      {
+        "code": "yhdistelma_1_20180101",
+        "text": "Toimiala, taloustoimi, lisätietoja",
+        "count": 79
+      }
+    ]
+  },
+  {
+    "table": "14yq",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/14yq.px",
+    "retrieved": "2026-12-11T16:02:01.022016+00:00",
+    "status": 200,
+    "sha256": "be938cd38eb95e087a135e57dfeedfdd0508b6363269ec14659b52e09f35b6b1",
+    "variables": [
+      {
+        "code": "timeperiod_y",
+        "text": "Vuosi",
+        "count": 3
+      },
+      {
+        "code": "yhdistelma_1_20180101",
+        "text": "Toimiala, taloustoimi, lisätietoja",
+        "count": 73
+      },
+      {
+        "code": "contentscode",
+        "text": "Tiedot",
+        "count": 1
+      },
+      {
+        "code": "toimiala_79_20180101",
+        "text": "Toimiala",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "table": "14yr",
+    "url": "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/pt/14yr.px",
+    "retrieved": "2026-12-11T16:02:01.728075+00:00",
+    "status": 200,
+    "sha256": "bb10f560cc400b4477881b9c7e748583ef036e2c4e006f16b1bc7a126dfae4ca",
+    "variables": [
+      {
+        "code": "timeperiod_y",
+        "text": "Vuosi",
+        "count": 3
+      },
+      {
+        "code": "toimiala_79_20180101",
+        "text": "Toimiala",
+        "count": 65
+      },
+      {
+        "code": "contentscode",
+        "text": "Tiedot",
+        "count": 1
+      },
+      {
+        "code": "taloustoimi_1_20180101",
+        "text": "Taloustoimi",
+        "count": 7
+      }
+    ]
+  }
+]

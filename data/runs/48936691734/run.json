@@ -1,0 +1,45 @@
+{
+  "run_id": 48936691734,
+  "workflow": "Domestic saving replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "a7bea0ff3ac465e2988ddf6491d410d84d19bb96",
+  "conclusion": "success",
+  "created_at": "2026-12-12T05:31:49Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48936691734",
+  "artifacts": [
+    {
+      "id": 16600831064,
+      "name": "domestic-saving",
+      "expired": false,
+      "zip_sha256": "5aeb24a36965337399c86da0e4521c620e43ffa1e9181c0542b815fc7418eb84",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 73385,
+          "sha256": "f264879540f7578b7d6909b5d99679d9696f92da13aca620980ca7edd4111b21"
+        },
+        {
+          "path": "query.json",
+          "bytes": 622,
+          "sha256": "1f374a766ed7973d4bb514e6bdd9133e3f2be1fa35bc50780e45826da556689f"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 343,
+          "sha256": "b604ec105b5d211c236f0e3847c936f0bf81c48f401b7d8797a53a04a81058eb"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 20862,
+          "sha256": "f2b42b7fb814b4b5e5c460af265373ba6f175003fb52d7e32a2006c96ba6c58b"
+        },
+        {
+          "path": "source.json",
+          "bytes": 7187,
+          "sha256": "31c3be8abadf20e4ec6a2c40f45bf8355c401399c40c8d23778eeacef018ff2e"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

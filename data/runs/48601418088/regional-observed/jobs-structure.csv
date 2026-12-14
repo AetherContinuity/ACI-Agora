@@ -1,0 +1,2113 @@
+area,year,code,label,jobs,total_jobs,balance_residual
+KU140,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",538,8992,0
+KU140,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),11,8992,0
+KU140,2009,C,C Teollisuus (10-33) (Taso 1),1459,8992,0
+KU140,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",31,8992,0
+KU140,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",76,8992,0
+KU140,2009,F,F Rakentaminen (41-43) (Taso 1),424,8992,0
+KU140,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1207,8992,0
+KU140,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),519,8992,0
+KU140,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),327,8992,0
+KU140,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),106,8992,0
+KU140,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),181,8992,0
+KU140,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),102,8992,0
+KU140,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",270,8992,0
+KU140,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),338,8992,0
+KU140,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),291,8992,0
+KU140,2009,P,P Koulutus (85) (Taso 1),714,8992,0
+KU140,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1906,8992,0
+KU140,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",101,8992,0
+KU140,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),295,8992,0
+KU140,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),5,8992,0
+KU140,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8992,0
+KU140,2009,X,X Tuntematon (Taso 1),91,8992,0
+KU140,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",539,9374,0
+KU140,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),12,9374,0
+KU140,2010,C,C Teollisuus (10-33) (Taso 1),1685,9374,0
+KU140,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",25,9374,0
+KU140,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",78,9374,0
+KU140,2010,F,F Rakentaminen (41-43) (Taso 1),457,9374,0
+KU140,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1213,9374,0
+KU140,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),522,9374,0
+KU140,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),330,9374,0
+KU140,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),110,9374,0
+KU140,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),172,9374,0
+KU140,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),103,9374,0
+KU140,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",267,9374,0
+KU140,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),437,9374,0
+KU140,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),337,9374,0
+KU140,2010,P,P Koulutus (85) (Taso 1),733,9374,0
+KU140,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1858,9374,0
+KU140,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",93,9374,0
+KU140,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),288,9374,0
+KU140,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),3,9374,0
+KU140,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9374,0
+KU140,2010,X,X Tuntematon (Taso 1),112,9374,0
+KU140,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",538,9610,0
+KU140,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),18,9610,0
+KU140,2011,C,C Teollisuus (10-33) (Taso 1),1800,9610,0
+KU140,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",19,9610,0
+KU140,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",81,9610,0
+KU140,2011,F,F Rakentaminen (41-43) (Taso 1),518,9610,0
+KU140,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1241,9610,0
+KU140,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),555,9610,0
+KU140,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),322,9610,0
+KU140,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),149,9610,0
+KU140,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),188,9610,0
+KU140,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),112,9610,0
+KU140,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",254,9610,0
+KU140,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),499,9610,0
+KU140,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),313,9610,0
+KU140,2011,P,P Koulutus (85) (Taso 1),723,9610,0
+KU140,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1755,9610,0
+KU140,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",103,9610,0
+KU140,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),291,9610,0
+KU140,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),7,9610,0
+KU140,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9610,0
+KU140,2011,X,X Tuntematon (Taso 1),124,9610,0
+KU140,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",531,9490,0
+KU140,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),11,9490,0
+KU140,2012,C,C Teollisuus (10-33) (Taso 1),1714,9490,0
+KU140,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",16,9490,0
+KU140,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",70,9490,0
+KU140,2012,F,F Rakentaminen (41-43) (Taso 1),502,9490,0
+KU140,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1195,9490,0
+KU140,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),572,9490,0
+KU140,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),310,9490,0
+KU140,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),135,9490,0
+KU140,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),182,9490,0
+KU140,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),86,9490,0
+KU140,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",269,9490,0
+KU140,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),467,9490,0
+KU140,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),342,9490,0
+KU140,2012,P,P Koulutus (85) (Taso 1),709,9490,0
+KU140,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1895,9490,0
+KU140,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",114,9490,0
+KU140,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),283,9490,0
+KU140,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,9490,0
+KU140,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9490,0
+KU140,2012,X,X Tuntematon (Taso 1),86,9490,0
+KU140,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",537,9258,0
+KU140,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),12,9258,0
+KU140,2013,C,C Teollisuus (10-33) (Taso 1),1460,9258,0
+KU140,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",19,9258,0
+KU140,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",66,9258,0
+KU140,2013,F,F Rakentaminen (41-43) (Taso 1),502,9258,0
+KU140,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1207,9258,0
+KU140,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),590,9258,0
+KU140,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),319,9258,0
+KU140,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),117,9258,0
+KU140,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),172,9258,0
+KU140,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),93,9258,0
+KU140,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",288,9258,0
+KU140,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),472,9258,0
+KU140,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),335,9258,0
+KU140,2013,P,P Koulutus (85) (Taso 1),705,9258,0
+KU140,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1787,9258,0
+KU140,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",107,9258,0
+KU140,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),326,9258,0
+KU140,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),42,9258,0
+KU140,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9258,0
+KU140,2013,X,X Tuntematon (Taso 1),102,9258,0
+KU140,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",478,9019,0
+KU140,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),8,9019,0
+KU140,2014,C,C Teollisuus (10-33) (Taso 1),1463,9019,0
+KU140,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",20,9019,0
+KU140,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",63,9019,0
+KU140,2014,F,F Rakentaminen (41-43) (Taso 1),491,9019,0
+KU140,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1170,9019,0
+KU140,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),552,9019,0
+KU140,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),323,9019,0
+KU140,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),131,9019,0
+KU140,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),164,9019,0
+KU140,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),95,9019,0
+KU140,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",270,9019,0
+KU140,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),468,9019,0
+KU140,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),358,9019,0
+KU140,2014,P,P Koulutus (85) (Taso 1),702,9019,0
+KU140,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1725,9019,0
+KU140,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",113,9019,0
+KU140,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),287,9019,0
+KU140,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),53,9019,0
+KU140,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9019,0
+KU140,2014,X,X Tuntematon (Taso 1),85,9019,0
+KU140,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",452,8839,0
+KU140,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),11,8839,0
+KU140,2015,C,C Teollisuus (10-33) (Taso 1),1479,8839,0
+KU140,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",16,8839,0
+KU140,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",59,8839,0
+KU140,2015,F,F Rakentaminen (41-43) (Taso 1),442,8839,0
+KU140,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1169,8839,0
+KU140,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),565,8839,0
+KU140,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),302,8839,0
+KU140,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),129,8839,0
+KU140,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),156,8839,0
+KU140,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),93,8839,0
+KU140,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",240,8839,0
+KU140,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),493,8839,0
+KU140,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),357,8839,0
+KU140,2015,P,P Koulutus (85) (Taso 1),671,8839,0
+KU140,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1679,8839,0
+KU140,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",103,8839,0
+KU140,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),271,8839,0
+KU140,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),57,8839,0
+KU140,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8839,0
+KU140,2015,X,X Tuntematon (Taso 1),95,8839,0
+KU140,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",422,8947,0
+KU140,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,8947,0
+KU140,2016,C,C Teollisuus (10-33) (Taso 1),1557,8947,0
+KU140,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",15,8947,0
+KU140,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",61,8947,0
+KU140,2016,F,F Rakentaminen (41-43) (Taso 1),508,8947,0
+KU140,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1139,8947,0
+KU140,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),553,8947,0
+KU140,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),305,8947,0
+KU140,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),125,8947,0
+KU140,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),157,8947,0
+KU140,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),88,8947,0
+KU140,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",254,8947,0
+KU140,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),531,8947,0
+KU140,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),374,8947,0
+KU140,2016,P,P Koulutus (85) (Taso 1),629,8947,0
+KU140,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1681,8947,0
+KU140,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",103,8947,0
+KU140,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),272,8947,0
+KU140,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),67,8947,0
+KU140,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8947,0
+KU140,2016,X,X Tuntematon (Taso 1),90,8947,0
+KU140,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",408,9204,0
+KU140,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),13,9204,0
+KU140,2017,C,C Teollisuus (10-33) (Taso 1),1759,9204,0
+KU140,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",13,9204,0
+KU140,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",60,9204,0
+KU140,2017,F,F Rakentaminen (41-43) (Taso 1),506,9204,0
+KU140,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1146,9204,0
+KU140,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),565,9204,0
+KU140,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),295,9204,0
+KU140,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),133,9204,0
+KU140,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),146,9204,0
+KU140,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),88,9204,0
+KU140,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",226,9204,0
+KU140,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),557,9204,0
+KU140,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),382,9204,0
+KU140,2017,P,P Koulutus (85) (Taso 1),634,9204,0
+KU140,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1730,9204,0
+KU140,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",110,9204,0
+KU140,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),256,9204,0
+KU140,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),72,9204,0
+KU140,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9204,0
+KU140,2017,X,X Tuntematon (Taso 1),105,9204,0
+KU140,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",387,9159,0
+KU140,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),10,9159,0
+KU140,2018,C,C Teollisuus (10-33) (Taso 1),1802,9159,0
+KU140,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",13,9159,0
+KU140,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",62,9159,0
+KU140,2018,F,F Rakentaminen (41-43) (Taso 1),527,9159,0
+KU140,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1121,9159,0
+KU140,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),577,9159,0
+KU140,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),309,9159,0
+KU140,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),121,9159,0
+KU140,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),143,9159,0
+KU140,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),78,9159,0
+KU140,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",239,9159,0
+KU140,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),528,9159,0
+KU140,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),371,9159,0
+KU140,2018,P,P Koulutus (85) (Taso 1),603,9159,0
+KU140,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1697,9159,0
+KU140,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",119,9159,0
+KU140,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),266,9159,0
+KU140,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),68,9159,0
+KU140,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9159,0
+KU140,2018,X,X Tuntematon (Taso 1),118,9159,0
+KU140,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",394,9154,0
+KU140,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),21,9154,0
+KU140,2019,C,C Teollisuus (10-33) (Taso 1),1809,9154,0
+KU140,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",14,9154,0
+KU140,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",69,9154,0
+KU140,2019,F,F Rakentaminen (41-43) (Taso 1),520,9154,0
+KU140,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1124,9154,0
+KU140,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),622,9154,0
+KU140,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),297,9154,0
+KU140,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),121,9154,0
+KU140,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),149,9154,0
+KU140,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),93,9154,0
+KU140,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",237,9154,0
+KU140,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),475,9154,0
+KU140,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),376,9154,0
+KU140,2019,P,P Koulutus (85) (Taso 1),630,9154,0
+KU140,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1709,9154,0
+KU140,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",98,9154,0
+KU140,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),229,9154,0
+KU140,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),48,9154,0
+KU140,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9154,0
+KU140,2019,X,X Tuntematon (Taso 1),119,9154,0
+KU140,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",365,8602,0
+KU140,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),27,8602,0
+KU140,2020,C,C Teollisuus (10-33) (Taso 1),1589,8602,0
+KU140,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",18,8602,0
+KU140,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",63,8602,0
+KU140,2020,F,F Rakentaminen (41-43) (Taso 1),455,8602,0
+KU140,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1059,8602,0
+KU140,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),590,8602,0
+KU140,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),256,8602,0
+KU140,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),126,8602,0
+KU140,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),178,8602,0
+KU140,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),71,8602,0
+KU140,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",217,8602,0
+KU140,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),468,8602,0
+KU140,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),369,8602,0
+KU140,2020,P,P Koulutus (85) (Taso 1),633,8602,0
+KU140,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1651,8602,0
+KU140,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",82,8602,0
+KU140,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),241,8602,0
+KU140,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),44,8602,0
+KU140,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8602,0
+KU140,2020,X,X Tuntematon (Taso 1),100,8602,0
+KU140,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",348,9048,0
+KU140,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),22,9048,0
+KU140,2021,C,C Teollisuus (10-33) (Taso 1),1876,9048,0
+KU140,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",18,9048,0
+KU140,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",62,9048,0
+KU140,2021,F,F Rakentaminen (41-43) (Taso 1),522,9048,0
+KU140,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1066,9048,0
+KU140,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),595,9048,0
+KU140,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),256,9048,0
+KU140,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),117,9048,0
+KU140,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),176,9048,0
+KU140,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),75,9048,0
+KU140,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",230,9048,0
+KU140,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),548,9048,0
+KU140,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),332,9048,0
+KU140,2021,P,P Koulutus (85) (Taso 1),641,9048,0
+KU140,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1724,9048,0
+KU140,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",92,9048,0
+KU140,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),232,9048,0
+KU140,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),33,9048,0
+KU140,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,9048,0
+KU140,2021,X,X Tuntematon (Taso 1),83,9048,0
+KU140,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",316,8931,0
+KU140,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),12,8931,0
+KU140,2022,C,C Teollisuus (10-33) (Taso 1),1871,8931,0
+KU140,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",17,8931,0
+KU140,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",65,8931,0
+KU140,2022,F,F Rakentaminen (41-43) (Taso 1),538,8931,0
+KU140,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1060,8931,0
+KU140,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),590,8931,0
+KU140,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),283,8931,0
+KU140,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),103,8931,0
+KU140,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),181,8931,0
+KU140,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),79,8931,0
+KU140,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",212,8931,0
+KU140,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),517,8931,0
+KU140,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),321,8931,0
+KU140,2022,P,P Koulutus (85) (Taso 1),647,8931,0
+KU140,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1669,8931,0
+KU140,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",103,8931,0
+KU140,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),245,8931,0
+KU140,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),27,8931,0
+KU140,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8931,0
+KU140,2022,X,X Tuntematon (Taso 1),75,8931,0
+KU140,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",313,8667,0
+KU140,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),11,8667,0
+KU140,2023,C,C Teollisuus (10-33) (Taso 1),1767,8667,0
+KU140,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",15,8667,0
+KU140,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",66,8667,0
+KU140,2023,F,F Rakentaminen (41-43) (Taso 1),473,8667,0
+KU140,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1055,8667,0
+KU140,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),573,8667,0
+KU140,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),293,8667,0
+KU140,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),91,8667,0
+KU140,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),186,8667,0
+KU140,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),79,8667,0
+KU140,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",223,8667,0
+KU140,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),488,8667,0
+KU140,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),275,8667,0
+KU140,2023,P,P Koulutus (85) (Taso 1),672,8667,0
+KU140,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1643,8667,0
+KU140,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",98,8667,0
+KU140,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),244,8667,0
+KU140,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),19,8667,0
+KU140,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8667,0
+KU140,2023,X,X Tuntematon (Taso 1),83,8667,0
+KU140,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",317,8540,0
+KU140,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),13,8540,0
+KU140,2024,C,C Teollisuus (10-33) (Taso 1),1731,8540,0
+KU140,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",17,8540,0
+KU140,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",65,8540,0
+KU140,2024,F,F Rakentaminen (41-43) (Taso 1),430,8540,0
+KU140,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),1013,8540,0
+KU140,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),581,8540,0
+KU140,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),260,8540,0
+KU140,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),80,8540,0
+KU140,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),177,8540,0
+KU140,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),76,8540,0
+KU140,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",210,8540,0
+KU140,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),452,8540,0
+KU140,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),290,8540,0
+KU140,2024,P,P Koulutus (85) (Taso 1),678,8540,0
+KU140,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1739,8540,0
+KU140,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",108,8540,0
+KU140,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),221,8540,0
+KU140,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),13,8540,0
+KU140,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,8540,0
+KU140,2024,X,X Tuntematon (Taso 1),69,8540,0
+KU263,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",752,2915,0
+KU263,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),39,2915,0
+KU263,2009,C,C Teollisuus (10-33) (Taso 1),268,2915,0
+KU263,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,2915,0
+KU263,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2915,0
+KU263,2009,F,F Rakentaminen (41-43) (Taso 1),148,2915,0
+KU263,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),295,2915,0
+KU263,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),167,2915,0
+KU263,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),60,2915,0
+KU263,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2915,0
+KU263,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),42,2915,0
+KU263,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),25,2915,0
+KU263,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",50,2915,0
+KU263,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),67,2915,0
+KU263,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),51,2915,0
+KU263,2009,P,P Koulutus (85) (Taso 1),190,2915,0
+KU263,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),559,2915,0
+KU263,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",29,2915,0
+KU263,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),97,2915,0
+KU263,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,2915,0
+KU263,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2915,0
+KU263,2009,X,X Tuntematon (Taso 1),54,2915,0
+KU263,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",754,2929,0
+KU263,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),36,2929,0
+KU263,2010,C,C Teollisuus (10-33) (Taso 1),272,2929,0
+KU263,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",3,2929,0
+KU263,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,2929,0
+KU263,2010,F,F Rakentaminen (41-43) (Taso 1),153,2929,0
+KU263,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),271,2929,0
+KU263,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),185,2929,0
+KU263,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),78,2929,0
+KU263,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),13,2929,0
+KU263,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),49,2929,0
+KU263,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),21,2929,0
+KU263,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",56,2929,0
+KU263,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),71,2929,0
+KU263,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),69,2929,0
+KU263,2010,P,P Koulutus (85) (Taso 1),174,2929,0
+KU263,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),539,2929,0
+KU263,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",28,2929,0
+KU263,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),94,2929,0
+KU263,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,2929,0
+KU263,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2929,0
+KU263,2010,X,X Tuntematon (Taso 1),51,2929,0
+KU263,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",749,2864,0
+KU263,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),30,2864,0
+KU263,2011,C,C Teollisuus (10-33) (Taso 1),289,2864,0
+KU263,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",3,2864,0
+KU263,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",8,2864,0
+KU263,2011,F,F Rakentaminen (41-43) (Taso 1),150,2864,0
+KU263,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),246,2864,0
+KU263,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),157,2864,0
+KU263,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),73,2864,0
+KU263,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2864,0
+KU263,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),42,2864,0
+KU263,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),18,2864,0
+KU263,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",45,2864,0
+KU263,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),78,2864,0
+KU263,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),72,2864,0
+KU263,2011,P,P Koulutus (85) (Taso 1),182,2864,0
+KU263,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),525,2864,0
+KU263,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",35,2864,0
+KU263,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),85,2864,0
+KU263,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,2864,0
+KU263,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2864,0
+KU263,2011,X,X Tuntematon (Taso 1),68,2864,0
+KU263,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",718,2862,0
+KU263,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),38,2862,0
+KU263,2012,C,C Teollisuus (10-33) (Taso 1),275,2862,0
+KU263,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",2,2862,0
+KU263,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",14,2862,0
+KU263,2012,F,F Rakentaminen (41-43) (Taso 1),150,2862,0
+KU263,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),239,2862,0
+KU263,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),164,2862,0
+KU263,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),85,2862,0
+KU263,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2862,0
+KU263,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),45,2862,0
+KU263,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),19,2862,0
+KU263,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",44,2862,0
+KU263,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),89,2862,0
+KU263,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),78,2862,0
+KU263,2012,P,P Koulutus (85) (Taso 1),175,2862,0
+KU263,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),555,2862,0
+KU263,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",39,2862,0
+KU263,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),76,2862,0
+KU263,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,2862,0
+KU263,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2862,0
+KU263,2012,X,X Tuntematon (Taso 1),49,2862,0
+KU263,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",717,2765,0
+KU263,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),33,2765,0
+KU263,2013,C,C Teollisuus (10-33) (Taso 1),242,2765,0
+KU263,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",2,2765,0
+KU263,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2765,0
+KU263,2013,F,F Rakentaminen (41-43) (Taso 1),163,2765,0
+KU263,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),219,2765,0
+KU263,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),162,2765,0
+KU263,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),83,2765,0
+KU263,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),10,2765,0
+KU263,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),37,2765,0
+KU263,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),18,2765,0
+KU263,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",50,2765,0
+KU263,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),91,2765,0
+KU263,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),78,2765,0
+KU263,2013,P,P Koulutus (85) (Taso 1),169,2765,0
+KU263,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),519,2765,0
+KU263,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",38,2765,0
+KU263,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),72,2765,0
+KU263,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),16,2765,0
+KU263,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2765,0
+KU263,2013,X,X Tuntematon (Taso 1),36,2765,0
+KU263,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",680,2724,0
+KU263,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),39,2724,0
+KU263,2014,C,C Teollisuus (10-33) (Taso 1),186,2724,0
+KU263,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,2724,0
+KU263,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2724,0
+KU263,2014,F,F Rakentaminen (41-43) (Taso 1),142,2724,0
+KU263,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),226,2724,0
+KU263,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),161,2724,0
+KU263,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),79,2724,0
+KU263,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),13,2724,0
+KU263,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),32,2724,0
+KU263,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),19,2724,0
+KU263,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",57,2724,0
+KU263,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),90,2724,0
+KU263,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),64,2724,0
+KU263,2014,P,P Koulutus (85) (Taso 1),170,2724,0
+KU263,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),555,2724,0
+KU263,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",38,2724,0
+KU263,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),74,2724,0
+KU263,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),29,2724,0
+KU263,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2724,0
+KU263,2014,X,X Tuntematon (Taso 1),56,2724,0
+KU263,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",665,2632,0
+KU263,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),32,2632,0
+KU263,2015,C,C Teollisuus (10-33) (Taso 1),200,2632,0
+KU263,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",8,2632,0
+KU263,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,2632,0
+KU263,2015,F,F Rakentaminen (41-43) (Taso 1),156,2632,0
+KU263,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),201,2632,0
+KU263,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),153,2632,0
+KU263,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),73,2632,0
+KU263,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),9,2632,0
+KU263,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),31,2632,0
+KU263,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),18,2632,0
+KU263,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",56,2632,0
+KU263,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),78,2632,0
+KU263,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),62,2632,0
+KU263,2015,P,P Koulutus (85) (Taso 1),160,2632,0
+KU263,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),525,2632,0
+KU263,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",49,2632,0
+KU263,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),71,2632,0
+KU263,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),21,2632,0
+KU263,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2632,0
+KU263,2015,X,X Tuntematon (Taso 1),53,2632,0
+KU263,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",641,2559,0
+KU263,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),28,2559,0
+KU263,2016,C,C Teollisuus (10-33) (Taso 1),203,2559,0
+KU263,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",7,2559,0
+KU263,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,2559,0
+KU263,2016,F,F Rakentaminen (41-43) (Taso 1),174,2559,0
+KU263,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),192,2559,0
+KU263,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),136,2559,0
+KU263,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),67,2559,0
+KU263,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),10,2559,0
+KU263,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),32,2559,0
+KU263,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),15,2559,0
+KU263,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",54,2559,0
+KU263,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),86,2559,0
+KU263,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),61,2559,0
+KU263,2016,P,P Koulutus (85) (Taso 1),159,2559,0
+KU263,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),509,2559,0
+KU263,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",39,2559,0
+KU263,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),63,2559,0
+KU263,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),26,2559,0
+KU263,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2559,0
+KU263,2016,X,X Tuntematon (Taso 1),45,2559,0
+KU263,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",627,2585,0
+KU263,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),44,2585,0
+KU263,2017,C,C Teollisuus (10-33) (Taso 1),197,2585,0
+KU263,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,2585,0
+KU263,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",14,2585,0
+KU263,2017,F,F Rakentaminen (41-43) (Taso 1),153,2585,0
+KU263,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),198,2585,0
+KU263,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),147,2585,0
+KU263,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),75,2585,0
+KU263,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),9,2585,0
+KU263,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),32,2585,0
+KU263,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),12,2585,0
+KU263,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",51,2585,0
+KU263,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),89,2585,0
+KU263,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),63,2585,0
+KU263,2017,P,P Koulutus (85) (Taso 1),159,2585,0
+KU263,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),526,2585,0
+KU263,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",35,2585,0
+KU263,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),78,2585,0
+KU263,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),20,2585,0
+KU263,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2585,0
+KU263,2017,X,X Tuntematon (Taso 1),50,2585,0
+KU263,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",590,2479,0
+KU263,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),46,2479,0
+KU263,2018,C,C Teollisuus (10-33) (Taso 1),152,2479,0
+KU263,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,2479,0
+KU263,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",13,2479,0
+KU263,2018,F,F Rakentaminen (41-43) (Taso 1),172,2479,0
+KU263,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),193,2479,0
+KU263,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),145,2479,0
+KU263,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),73,2479,0
+KU263,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2479,0
+KU263,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),27,2479,0
+KU263,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),15,2479,0
+KU263,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",54,2479,0
+KU263,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),78,2479,0
+KU263,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),57,2479,0
+KU263,2018,P,P Koulutus (85) (Taso 1),158,2479,0
+KU263,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),507,2479,0
+KU263,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",37,2479,0
+KU263,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),64,2479,0
+KU263,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),29,2479,0
+KU263,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2479,0
+KU263,2018,X,X Tuntematon (Taso 1),57,2479,0
+KU263,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",609,2456,0
+KU263,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),43,2456,0
+KU263,2019,C,C Teollisuus (10-33) (Taso 1),129,2456,0
+KU263,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",11,2456,0
+KU263,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2456,0
+KU263,2019,F,F Rakentaminen (41-43) (Taso 1),154,2456,0
+KU263,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),181,2456,0
+KU263,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),128,2456,0
+KU263,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),68,2456,0
+KU263,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),7,2456,0
+KU263,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),25,2456,0
+KU263,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),14,2456,0
+KU263,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",71,2456,0
+KU263,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),84,2456,0
+KU263,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),54,2456,0
+KU263,2019,P,P Koulutus (85) (Taso 1),168,2456,0
+KU263,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),528,2456,0
+KU263,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",40,2456,0
+KU263,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),61,2456,0
+KU263,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),24,2456,0
+KU263,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2456,0
+KU263,2019,X,X Tuntematon (Taso 1),47,2456,0
+KU263,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",574,2328,0
+KU263,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),20,2328,0
+KU263,2020,C,C Teollisuus (10-33) (Taso 1),102,2328,0
+KU263,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",1,2328,0
+KU263,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2328,0
+KU263,2020,F,F Rakentaminen (41-43) (Taso 1),186,2328,0
+KU263,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),166,2328,0
+KU263,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),104,2328,0
+KU263,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),62,2328,0
+KU263,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2328,0
+KU263,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),15,2328,0
+KU263,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),13,2328,0
+KU263,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",86,2328,0
+KU263,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),70,2328,0
+KU263,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),59,2328,0
+KU263,2020,P,P Koulutus (85) (Taso 1),176,2328,0
+KU263,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),504,2328,0
+KU263,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",43,2328,0
+KU263,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),70,2328,0
+KU263,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),21,2328,0
+KU263,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2328,0
+KU263,2020,X,X Tuntematon (Taso 1),38,2328,0
+KU263,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",538,2312,0
+KU263,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),21,2312,0
+KU263,2021,C,C Teollisuus (10-33) (Taso 1),154,2312,0
+KU263,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",1,2312,0
+KU263,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,2312,0
+KU263,2021,F,F Rakentaminen (41-43) (Taso 1),192,2312,0
+KU263,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),179,2312,0
+KU263,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),97,2312,0
+KU263,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),73,2312,0
+KU263,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),5,2312,0
+KU263,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),14,2312,0
+KU263,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),11,2312,0
+KU263,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",55,2312,0
+KU263,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),108,2312,0
+KU263,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),51,2312,0
+KU263,2021,P,P Koulutus (85) (Taso 1),155,2312,0
+KU263,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),480,2312,0
+KU263,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",42,2312,0
+KU263,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),67,2312,0
+KU263,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),16,2312,0
+KU263,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2312,0
+KU263,2021,X,X Tuntematon (Taso 1),42,2312,0
+KU263,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",536,2280,0
+KU263,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),17,2280,0
+KU263,2022,C,C Teollisuus (10-33) (Taso 1),152,2280,0
+KU263,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",2,2280,0
+KU263,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2280,0
+KU263,2022,F,F Rakentaminen (41-43) (Taso 1),162,2280,0
+KU263,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),182,2280,0
+KU263,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),88,2280,0
+KU263,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),62,2280,0
+KU263,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),9,2280,0
+KU263,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),13,2280,0
+KU263,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),13,2280,0
+KU263,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",63,2280,0
+KU263,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),101,2280,0
+KU263,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),55,2280,0
+KU263,2022,P,P Koulutus (85) (Taso 1),151,2280,0
+KU263,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),498,2280,0
+KU263,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",38,2280,0
+KU263,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),72,2280,0
+KU263,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),14,2280,0
+KU263,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2280,0
+KU263,2022,X,X Tuntematon (Taso 1),42,2280,0
+KU263,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",540,2231,0
+KU263,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),17,2231,0
+KU263,2023,C,C Teollisuus (10-33) (Taso 1),169,2231,0
+KU263,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",2,2231,0
+KU263,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,2231,0
+KU263,2023,F,F Rakentaminen (41-43) (Taso 1),129,2231,0
+KU263,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),174,2231,0
+KU263,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),98,2231,0
+KU263,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),82,2231,0
+KU263,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),8,2231,0
+KU263,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),13,2231,0
+KU263,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),12,2231,0
+KU263,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",50,2231,0
+KU263,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),95,2231,0
+KU263,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),60,2231,0
+KU263,2023,P,P Koulutus (85) (Taso 1),141,2231,0
+KU263,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),477,2231,0
+KU263,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",35,2231,0
+KU263,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),69,2231,0
+KU263,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),13,2231,0
+KU263,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2231,0
+KU263,2023,X,X Tuntematon (Taso 1),36,2231,0
+KU263,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",539,2236,0
+KU263,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),12,2236,0
+KU263,2024,C,C Teollisuus (10-33) (Taso 1),157,2236,0
+KU263,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",2,2236,0
+KU263,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2236,0
+KU263,2024,F,F Rakentaminen (41-43) (Taso 1),153,2236,0
+KU263,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),182,2236,0
+KU263,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),98,2236,0
+KU263,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),70,2236,0
+KU263,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),9,2236,0
+KU263,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),16,2236,0
+KU263,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),13,2236,0
+KU263,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",46,2236,0
+KU263,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),88,2236,0
+KU263,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),46,2236,0
+KU263,2024,P,P Koulutus (85) (Taso 1),135,2236,0
+KU263,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),509,2236,0
+KU263,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",35,2236,0
+KU263,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),75,2236,0
+KU263,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),14,2236,0
+KU263,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2236,0
+KU263,2024,X,X Tuntematon (Taso 1),27,2236,0
+KU297,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1887,49761,0
+KU297,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),60,49761,0
+KU297,2009,C,C Teollisuus (10-33) (Taso 1),3909,49761,0
+KU297,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",341,49761,0
+KU297,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",242,49761,0
+KU297,2009,F,F Rakentaminen (41-43) (Taso 1),3264,49761,0
+KU297,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5538,49761,0
+KU297,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),2724,49761,0
+KU297,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1828,49761,0
+KU297,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),1560,49761,0
+KU297,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),857,49761,0
+KU297,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),531,49761,0
+KU297,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2796,49761,0
+KU297,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),3454,49761,0
+KU297,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2504,49761,0
+KU297,2009,P,P Koulutus (85) (Taso 1),4591,49761,0
+KU297,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),10985,49761,0
+KU297,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",850,49761,0
+KU297,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),1397,49761,0
+KU297,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,49761,0
+KU297,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,49761,0
+KU297,2009,X,X Tuntematon (Taso 1),443,49761,0
+KU297,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1875,50164,0
+KU297,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),67,50164,0
+KU297,2010,C,C Teollisuus (10-33) (Taso 1),3861,50164,0
+KU297,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",300,50164,0
+KU297,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",258,50164,0
+KU297,2010,F,F Rakentaminen (41-43) (Taso 1),3433,50164,0
+KU297,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5621,50164,0
+KU297,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),2794,50164,0
+KU297,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1828,50164,0
+KU297,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),1588,50164,0
+KU297,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),887,50164,0
+KU297,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),541,50164,0
+KU297,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2822,50164,0
+KU297,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),3465,50164,0
+KU297,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2422,50164,0
+KU297,2010,P,P Koulutus (85) (Taso 1),4577,50164,0
+KU297,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),10901,50164,0
+KU297,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",923,50164,0
+KU297,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),1459,50164,0
+KU297,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),2,50164,0
+KU297,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,50164,0
+KU297,2010,X,X Tuntematon (Taso 1),540,50164,0
+KU297,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1844,51253,0
+KU297,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),76,51253,0
+KU297,2011,C,C Teollisuus (10-33) (Taso 1),3868,51253,0
+KU297,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",236,51253,0
+KU297,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",255,51253,0
+KU297,2011,F,F Rakentaminen (41-43) (Taso 1),3635,51253,0
+KU297,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5850,51253,0
+KU297,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),2763,51253,0
+KU297,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1830,51253,0
+KU297,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),1525,51253,0
+KU297,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),901,51253,0
+KU297,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),555,51253,0
+KU297,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2856,51253,0
+KU297,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),3669,51253,0
+KU297,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2530,51253,0
+KU297,2011,P,P Koulutus (85) (Taso 1),4674,51253,0
+KU297,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11228,51253,0
+KU297,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",914,51253,0
+KU297,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),1494,51253,0
+KU297,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,51253,0
+KU297,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,51253,0
+KU297,2011,X,X Tuntematon (Taso 1),549,51253,0
+KU297,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1803,52213,0
+KU297,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),58,52213,0
+KU297,2012,C,C Teollisuus (10-33) (Taso 1),3901,52213,0
+KU297,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",176,52213,0
+KU297,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",252,52213,0
+KU297,2012,F,F Rakentaminen (41-43) (Taso 1),3807,52213,0
+KU297,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),6057,52213,0
+KU297,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),2850,52213,0
+KU297,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1984,52213,0
+KU297,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),1591,52213,0
+KU297,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),927,52213,0
+KU297,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),558,52213,0
+KU297,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2842,52213,0
+KU297,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),3781,52213,0
+KU297,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2326,52213,0
+KU297,2012,P,P Koulutus (85) (Taso 1),4755,52213,0
+KU297,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11661,52213,0
+KU297,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",934,52213,0
+KU297,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),1474,52213,0
+KU297,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),2,52213,0
+KU297,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,52213,0
+KU297,2012,X,X Tuntematon (Taso 1),474,52213,0
+KU297,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1786,51596,0
+KU297,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),56,51596,0
+KU297,2013,C,C Teollisuus (10-33) (Taso 1),3336,51596,0
+KU297,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",168,51596,0
+KU297,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",276,51596,0
+KU297,2013,F,F Rakentaminen (41-43) (Taso 1),3777,51596,0
+KU297,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5873,51596,0
+KU297,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),2807,51596,0
+KU297,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),2142,51596,0
+KU297,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),1624,51596,0
+KU297,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),902,51596,0
+KU297,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),559,51596,0
+KU297,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2886,51596,0
+KU297,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4250,51596,0
+KU297,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2273,51596,0
+KU297,2013,P,P Koulutus (85) (Taso 1),4634,51596,0
+KU297,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11193,51596,0
+KU297,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1039,51596,0
+KU297,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),1429,51596,0
+KU297,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),139,51596,0
+KU297,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,51596,0
+KU297,2013,X,X Tuntematon (Taso 1),447,51596,0
+KU297,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1596,50571,0
+KU297,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),50,50571,0
+KU297,2014,C,C Teollisuus (10-33) (Taso 1),3025,50571,0
+KU297,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",173,50571,0
+KU297,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",280,50571,0
+KU297,2014,F,F Rakentaminen (41-43) (Taso 1),3518,50571,0
+KU297,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5801,50571,0
+KU297,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),2741,50571,0
+KU297,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1986,50571,0
+KU297,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),1604,50571,0
+KU297,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),930,50571,0
+KU297,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),551,50571,0
+KU297,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2891,50571,0
+KU297,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4232,50571,0
+KU297,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2416,50571,0
+KU297,2014,P,P Koulutus (85) (Taso 1),4489,50571,0
+KU297,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11041,50571,0
+KU297,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",998,50571,0
+KU297,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),1441,50571,0
+KU297,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),309,50571,0
+KU297,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,50571,0
+KU297,2014,X,X Tuntematon (Taso 1),499,50571,0
+KU297,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1573,50347,0
+KU297,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),50,50347,0
+KU297,2015,C,C Teollisuus (10-33) (Taso 1),3010,50347,0
+KU297,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",164,50347,0
+KU297,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",262,50347,0
+KU297,2015,F,F Rakentaminen (41-43) (Taso 1),3313,50347,0
+KU297,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5750,50347,0
+KU297,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),2671,50347,0
+KU297,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1986,50347,0
+KU297,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),1612,50347,0
+KU297,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),865,50347,0
+KU297,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),571,50347,0
+KU297,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2961,50347,0
+KU297,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4314,50347,0
+KU297,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2309,50347,0
+KU297,2015,P,P Koulutus (85) (Taso 1),4411,50347,0
+KU297,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11295,50347,0
+KU297,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",973,50347,0
+KU297,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),1361,50347,0
+KU297,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),350,50347,0
+KU297,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,50347,0
+KU297,2015,X,X Tuntematon (Taso 1),546,50347,0
+KU297,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1484,50877,0
+KU297,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),51,50877,0
+KU297,2016,C,C Teollisuus (10-33) (Taso 1),2977,50877,0
+KU297,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",168,50877,0
+KU297,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",271,50877,0
+KU297,2016,F,F Rakentaminen (41-43) (Taso 1),3591,50877,0
+KU297,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5790,50877,0
+KU297,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),2632,50877,0
+KU297,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1925,50877,0
+KU297,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),1609,50877,0
+KU297,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),889,50877,0
+KU297,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),608,50877,0
+KU297,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2972,50877,0
+KU297,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4509,50877,0
+KU297,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2187,50877,0
+KU297,2016,P,P Koulutus (85) (Taso 1),4394,50877,0
+KU297,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11516,50877,0
+KU297,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1047,50877,0
+KU297,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),1335,50877,0
+KU297,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),362,50877,0
+KU297,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,50877,0
+KU297,2016,X,X Tuntematon (Taso 1),560,50877,0
+KU297,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1418,51833,0
+KU297,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),56,51833,0
+KU297,2017,C,C Teollisuus (10-33) (Taso 1),3046,51833,0
+KU297,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",161,51833,0
+KU297,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",283,51833,0
+KU297,2017,F,F Rakentaminen (41-43) (Taso 1),3969,51833,0
+KU297,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5724,51833,0
+KU297,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),2596,51833,0
+KU297,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1950,51833,0
+KU297,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),1673,51833,0
+KU297,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),911,51833,0
+KU297,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),606,51833,0
+KU297,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",2992,51833,0
+KU297,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4580,51833,0
+KU297,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2300,51833,0
+KU297,2017,P,P Koulutus (85) (Taso 1),4346,51833,0
+KU297,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),11885,51833,0
+KU297,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1085,51833,0
+KU297,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),1319,51833,0
+KU297,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),351,51833,0
+KU297,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,51833,0
+KU297,2017,X,X Tuntematon (Taso 1),582,51833,0
+KU297,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1403,52932,0
+KU297,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),61,52932,0
+KU297,2018,C,C Teollisuus (10-33) (Taso 1),3063,52932,0
+KU297,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",171,52932,0
+KU297,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",302,52932,0
+KU297,2018,F,F Rakentaminen (41-43) (Taso 1),4064,52932,0
+KU297,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5672,52932,0
+KU297,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),2584,52932,0
+KU297,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1943,52932,0
+KU297,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),1730,52932,0
+KU297,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1002,52932,0
+KU297,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),490,52932,0
+KU297,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3109,52932,0
+KU297,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4992,52932,0
+KU297,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2382,52932,0
+KU297,2018,P,P Koulutus (85) (Taso 1),4516,52932,0
+KU297,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),12110,52932,0
+KU297,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1064,52932,0
+KU297,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),1288,52932,0
+KU297,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),349,52932,0
+KU297,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,52932,0
+KU297,2018,X,X Tuntematon (Taso 1),637,52932,0
+KU297,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1376,53394,0
+KU297,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),59,53394,0
+KU297,2019,C,C Teollisuus (10-33) (Taso 1),3059,53394,0
+KU297,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",182,53394,0
+KU297,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",326,53394,0
+KU297,2019,F,F Rakentaminen (41-43) (Taso 1),4155,53394,0
+KU297,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5762,53394,0
+KU297,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),2579,53394,0
+KU297,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1878,53394,0
+KU297,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),1721,53394,0
+KU297,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1025,53394,0
+KU297,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),490,53394,0
+KU297,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3481,53394,0
+KU297,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4971,53394,0
+KU297,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2446,53394,0
+KU297,2019,P,P Koulutus (85) (Taso 1),4414,53394,0
+KU297,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),12177,53394,0
+KU297,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1025,53394,0
+KU297,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),1279,53394,0
+KU297,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),297,53394,0
+KU297,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,53394,0
+KU297,2019,X,X Tuntematon (Taso 1),692,53394,0
+KU297,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1342,52118,0
+KU297,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),64,52118,0
+KU297,2020,C,C Teollisuus (10-33) (Taso 1),2950,52118,0
+KU297,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",143,52118,0
+KU297,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",343,52118,0
+KU297,2020,F,F Rakentaminen (41-43) (Taso 1),4002,52118,0
+KU297,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5436,52118,0
+KU297,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),2471,52118,0
+KU297,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1607,52118,0
+KU297,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),1735,52118,0
+KU297,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1013,52118,0
+KU297,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),608,52118,0
+KU297,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3397,52118,0
+KU297,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4637,52118,0
+KU297,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2480,52118,0
+KU297,2020,P,P Koulutus (85) (Taso 1),4526,52118,0
+KU297,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),12331,52118,0
+KU297,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",904,52118,0
+KU297,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),1217,52118,0
+KU297,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),312,52118,0
+KU297,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,52118,0
+KU297,2020,X,X Tuntematon (Taso 1),600,52118,0
+KU297,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1347,54297,0
+KU297,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),54,54297,0
+KU297,2021,C,C Teollisuus (10-33) (Taso 1),3358,54297,0
+KU297,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",173,54297,0
+KU297,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",308,54297,0
+KU297,2021,F,F Rakentaminen (41-43) (Taso 1),4435,54297,0
+KU297,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5686,54297,0
+KU297,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),2472,54297,0
+KU297,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1717,54297,0
+KU297,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),1813,54297,0
+KU297,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1031,54297,0
+KU297,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),596,54297,0
+KU297,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3729,54297,0
+KU297,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),4934,54297,0
+KU297,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2423,54297,0
+KU297,2021,P,P Koulutus (85) (Taso 1),4631,54297,0
+KU297,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),12501,54297,0
+KU297,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",977,54297,0
+KU297,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),1242,54297,0
+KU297,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),262,54297,0
+KU297,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,54297,0
+KU297,2021,X,X Tuntematon (Taso 1),608,54297,0
+KU297,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1333,55401,0
+KU297,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),50,55401,0
+KU297,2022,C,C Teollisuus (10-33) (Taso 1),3361,55401,0
+KU297,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",179,55401,0
+KU297,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",314,55401,0
+KU297,2022,F,F Rakentaminen (41-43) (Taso 1),4436,55401,0
+KU297,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5779,55401,0
+KU297,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),2425,55401,0
+KU297,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1783,55401,0
+KU297,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),1979,55401,0
+KU297,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1048,55401,0
+KU297,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),602,55401,0
+KU297,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3891,55401,0
+KU297,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),5120,55401,0
+KU297,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2479,55401,0
+KU297,2022,P,P Koulutus (85) (Taso 1),4637,55401,0
+KU297,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),12953,55401,0
+KU297,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",1019,55401,0
+KU297,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),1243,55401,0
+KU297,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),200,55401,0
+KU297,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,55401,0
+KU297,2022,X,X Tuntematon (Taso 1),570,55401,0
+KU297,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1309,55391,0
+KU297,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),56,55391,0
+KU297,2023,C,C Teollisuus (10-33) (Taso 1),3198,55391,0
+KU297,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",191,55391,0
+KU297,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",320,55391,0
+KU297,2023,F,F Rakentaminen (41-43) (Taso 1),3794,55391,0
+KU297,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5732,55391,0
+KU297,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),2459,55391,0
+KU297,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1794,55391,0
+KU297,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),2118,55391,0
+KU297,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1075,55391,0
+KU297,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),509,55391,0
+KU297,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3761,55391,0
+KU297,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),5213,55391,0
+KU297,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2612,55391,0
+KU297,2023,P,P Koulutus (85) (Taso 1),4812,55391,0
+KU297,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),13353,55391,0
+KU297,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",993,55391,0
+KU297,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),1308,55391,0
+KU297,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),199,55391,0
+KU297,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,55391,0
+KU297,2023,X,X Tuntematon (Taso 1),585,55391,0
+KU297,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",1304,55759,0
+KU297,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),63,55759,0
+KU297,2024,C,C Teollisuus (10-33) (Taso 1),3665,55759,0
+KU297,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",179,55759,0
+KU297,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",351,55759,0
+KU297,2024,F,F Rakentaminen (41-43) (Taso 1),3601,55759,0
+KU297,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),5620,55759,0
+KU297,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),2418,55759,0
+KU297,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),1808,55759,0
+KU297,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),2108,55759,0
+KU297,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),1243,55759,0
+KU297,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),513,55759,0
+KU297,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",3342,55759,0
+KU297,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),5046,55759,0
+KU297,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),2678,55759,0
+KU297,2024,P,P Koulutus (85) (Taso 1),4801,55759,0
+KU297,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),14091,55759,0
+KU297,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",973,55759,0
+KU297,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),1301,55759,0
+KU297,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),170,55759,0
+KU297,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,55759,0
+KU297,2024,X,X Tuntematon (Taso 1),484,55759,0
+KU402,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",610,3222,0
+KU402,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),15,3222,0
+KU402,2009,C,C Teollisuus (10-33) (Taso 1),613,3222,0
+KU402,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,3222,0
+KU402,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",13,3222,0
+KU402,2009,F,F Rakentaminen (41-43) (Taso 1),151,3222,0
+KU402,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),248,3222,0
+KU402,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),142,3222,0
+KU402,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),47,3222,0
+KU402,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),5,3222,0
+KU402,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),59,3222,0
+KU402,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),13,3222,0
+KU402,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",80,3222,0
+KU402,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),176,3222,0
+KU402,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),101,3222,0
+KU402,2009,P,P Koulutus (85) (Taso 1),214,3222,0
+KU402,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),565,3222,0
+KU402,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",21,3222,0
+KU402,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),94,3222,0
+KU402,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,3222,0
+KU402,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3222,0
+KU402,2009,X,X Tuntematon (Taso 1),51,3222,0
+KU402,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",630,3266,0
+KU402,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),12,3266,0
+KU402,2010,C,C Teollisuus (10-33) (Taso 1),691,3266,0
+KU402,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,3266,0
+KU402,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",9,3266,0
+KU402,2010,F,F Rakentaminen (41-43) (Taso 1),149,3266,0
+KU402,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),218,3266,0
+KU402,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),151,3266,0
+KU402,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),52,3266,0
+KU402,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),6,3266,0
+KU402,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),67,3266,0
+KU402,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),10,3266,0
+KU402,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",94,3266,0
+KU402,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),119,3266,0
+KU402,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),99,3266,0
+KU402,2010,P,P Koulutus (85) (Taso 1),195,3266,0
+KU402,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),592,3266,0
+KU402,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",22,3266,0
+KU402,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),102,3266,0
+KU402,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,3266,0
+KU402,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3266,0
+KU402,2010,X,X Tuntematon (Taso 1),44,3266,0
+KU402,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",643,3328,0
+KU402,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),15,3328,0
+KU402,2011,C,C Teollisuus (10-33) (Taso 1),721,3328,0
+KU402,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",3,3328,0
+KU402,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",3,3328,0
+KU402,2011,F,F Rakentaminen (41-43) (Taso 1),145,3328,0
+KU402,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),194,3328,0
+KU402,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),151,3328,0
+KU402,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),71,3328,0
+KU402,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),7,3328,0
+KU402,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),58,3328,0
+KU402,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),10,3328,0
+KU402,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",98,3328,0
+KU402,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),146,3328,0
+KU402,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),79,3328,0
+KU402,2011,P,P Koulutus (85) (Taso 1),204,3328,0
+KU402,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),602,3328,0
+KU402,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",22,3328,0
+KU402,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),96,3328,0
+KU402,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,3328,0
+KU402,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3328,0
+KU402,2011,X,X Tuntematon (Taso 1),60,3328,0
+KU402,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",618,3158,0
+KU402,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,3158,0
+KU402,2012,C,C Teollisuus (10-33) (Taso 1),630,3158,0
+KU402,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,3158,0
+KU402,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",9,3158,0
+KU402,2012,F,F Rakentaminen (41-43) (Taso 1),146,3158,0
+KU402,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),207,3158,0
+KU402,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),126,3158,0
+KU402,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),64,3158,0
+KU402,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),7,3158,0
+KU402,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),60,3158,0
+KU402,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),14,3158,0
+KU402,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",85,3158,0
+KU402,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),105,3158,0
+KU402,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),93,3158,0
+KU402,2012,P,P Koulutus (85) (Taso 1),199,3158,0
+KU402,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),602,3158,0
+KU402,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",27,3158,0
+KU402,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),97,3158,0
+KU402,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,3158,0
+KU402,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3158,0
+KU402,2012,X,X Tuntematon (Taso 1),47,3158,0
+KU402,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",623,3141,0
+KU402,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),15,3141,0
+KU402,2013,C,C Teollisuus (10-33) (Taso 1),602,3141,0
+KU402,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",7,3141,0
+KU402,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",6,3141,0
+KU402,2013,F,F Rakentaminen (41-43) (Taso 1),128,3141,0
+KU402,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),217,3141,0
+KU402,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),138,3141,0
+KU402,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),80,3141,0
+KU402,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),7,3141,0
+KU402,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),52,3141,0
+KU402,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),12,3141,0
+KU402,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",88,3141,0
+KU402,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),100,3141,0
+KU402,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),91,3141,0
+KU402,2013,P,P Koulutus (85) (Taso 1),180,3141,0
+KU402,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),611,3141,0
+KU402,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",24,3141,0
+KU402,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),100,3141,0
+KU402,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),22,3141,0
+KU402,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3141,0
+KU402,2013,X,X Tuntematon (Taso 1),38,3141,0
+KU402,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",596,3124,0
+KU402,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,3124,0
+KU402,2014,C,C Teollisuus (10-33) (Taso 1),602,3124,0
+KU402,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",3,3124,0
+KU402,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,3124,0
+KU402,2014,F,F Rakentaminen (41-43) (Taso 1),134,3124,0
+KU402,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),228,3124,0
+KU402,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),115,3124,0
+KU402,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),76,3124,0
+KU402,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),16,3124,0
+KU402,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),45,3124,0
+KU402,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),12,3124,0
+KU402,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",86,3124,0
+KU402,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),110,3124,0
+KU402,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),95,3124,0
+KU402,2014,P,P Koulutus (85) (Taso 1),184,3124,0
+KU402,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),598,3124,0
+KU402,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",25,3124,0
+KU402,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),99,3124,0
+KU402,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),30,3124,0
+KU402,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3124,0
+KU402,2014,X,X Tuntematon (Taso 1),42,3124,0
+KU402,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",559,3015,0
+KU402,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,3015,0
+KU402,2015,C,C Teollisuus (10-33) (Taso 1),596,3015,0
+KU402,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,3015,0
+KU402,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",22,3015,0
+KU402,2015,F,F Rakentaminen (41-43) (Taso 1),136,3015,0
+KU402,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),209,3015,0
+KU402,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),116,3015,0
+KU402,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),74,3015,0
+KU402,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),7,3015,0
+KU402,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),35,3015,0
+KU402,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),14,3015,0
+KU402,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",83,3015,0
+KU402,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),125,3015,0
+KU402,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),88,3015,0
+KU402,2015,P,P Koulutus (85) (Taso 1),178,3015,0
+KU402,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),555,3015,0
+KU402,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",27,3015,0
+KU402,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),103,3015,0
+KU402,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),30,3015,0
+KU402,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3015,0
+KU402,2015,X,X Tuntematon (Taso 1),37,3015,0
+KU402,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",545,3049,0
+KU402,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),14,3049,0
+KU402,2016,C,C Teollisuus (10-33) (Taso 1),608,3049,0
+KU402,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,3049,0
+KU402,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",14,3049,0
+KU402,2016,F,F Rakentaminen (41-43) (Taso 1),146,3049,0
+KU402,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),219,3049,0
+KU402,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),113,3049,0
+KU402,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),71,3049,0
+KU402,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),9,3049,0
+KU402,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),33,3049,0
+KU402,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),9,3049,0
+KU402,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",87,3049,0
+KU402,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),128,3049,0
+KU402,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),78,3049,0
+KU402,2016,P,P Koulutus (85) (Taso 1),185,3049,0
+KU402,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),580,3049,0
+KU402,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",22,3049,0
+KU402,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),99,3049,0
+KU402,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),43,3049,0
+KU402,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3049,0
+KU402,2016,X,X Tuntematon (Taso 1),40,3049,0
+KU402,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",528,3014,0
+KU402,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),15,3014,0
+KU402,2017,C,C Teollisuus (10-33) (Taso 1),597,3014,0
+KU402,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,3014,0
+KU402,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",13,3014,0
+KU402,2017,F,F Rakentaminen (41-43) (Taso 1),154,3014,0
+KU402,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),223,3014,0
+KU402,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),107,3014,0
+KU402,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),81,3014,0
+KU402,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),12,3014,0
+KU402,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),15,3014,0
+KU402,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),15,3014,0
+KU402,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",77,3014,0
+KU402,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),142,3014,0
+KU402,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),83,3014,0
+KU402,2017,P,P Koulutus (85) (Taso 1),185,3014,0
+KU402,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),553,3014,0
+KU402,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",25,3014,0
+KU402,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),103,3014,0
+KU402,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),38,3014,0
+KU402,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,3014,0
+KU402,2017,X,X Tuntematon (Taso 1),42,3014,0
+KU402,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",519,2975,0
+KU402,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),17,2975,0
+KU402,2018,C,C Teollisuus (10-33) (Taso 1),547,2975,0
+KU402,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,2975,0
+KU402,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",14,2975,0
+KU402,2018,F,F Rakentaminen (41-43) (Taso 1),148,2975,0
+KU402,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),214,2975,0
+KU402,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),107,2975,0
+KU402,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),83,2975,0
+KU402,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),6,2975,0
+KU402,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),13,2975,0
+KU402,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),15,2975,0
+KU402,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",50,2975,0
+KU402,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),176,2975,0
+KU402,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),69,2975,0
+KU402,2018,P,P Koulutus (85) (Taso 1),200,2975,0
+KU402,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),565,2975,0
+KU402,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",19,2975,0
+KU402,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),114,2975,0
+KU402,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),42,2975,0
+KU402,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2975,0
+KU402,2018,X,X Tuntematon (Taso 1),51,2975,0
+KU402,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",527,2872,0
+KU402,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),15,2872,0
+KU402,2019,C,C Teollisuus (10-33) (Taso 1),568,2872,0
+KU402,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",12,2872,0
+KU402,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",15,2872,0
+KU402,2019,F,F Rakentaminen (41-43) (Taso 1),137,2872,0
+KU402,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),183,2872,0
+KU402,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),94,2872,0
+KU402,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),75,2872,0
+KU402,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),7,2872,0
+KU402,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),13,2872,0
+KU402,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),12,2872,0
+KU402,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",55,2872,0
+KU402,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),139,2872,0
+KU402,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),73,2872,0
+KU402,2019,P,P Koulutus (85) (Taso 1),214,2872,0
+KU402,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),561,2872,0
+KU402,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",21,2872,0
+KU402,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),76,2872,0
+KU402,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),25,2872,0
+KU402,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2872,0
+KU402,2019,X,X Tuntematon (Taso 1),50,2872,0
+KU402,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",469,2846,0
+KU402,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),29,2846,0
+KU402,2020,C,C Teollisuus (10-33) (Taso 1),555,2846,0
+KU402,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",8,2846,0
+KU402,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,2846,0
+KU402,2020,F,F Rakentaminen (41-43) (Taso 1),105,2846,0
+KU402,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),183,2846,0
+KU402,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),105,2846,0
+KU402,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),68,2846,0
+KU402,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),7,2846,0
+KU402,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),11,2846,0
+KU402,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),14,2846,0
+KU402,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",40,2846,0
+KU402,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),175,2846,0
+KU402,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),75,2846,0
+KU402,2020,P,P Koulutus (85) (Taso 1),210,2846,0
+KU402,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),609,2846,0
+KU402,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",20,2846,0
+KU402,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),72,2846,0
+KU402,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),33,2846,0
+KU402,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2846,0
+KU402,2020,X,X Tuntematon (Taso 1),46,2846,0
+KU402,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",464,2759,0
+KU402,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),28,2759,0
+KU402,2021,C,C Teollisuus (10-33) (Taso 1),541,2759,0
+KU402,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",7,2759,0
+KU402,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,2759,0
+KU402,2021,F,F Rakentaminen (41-43) (Taso 1),120,2759,0
+KU402,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),176,2759,0
+KU402,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),86,2759,0
+KU402,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),62,2759,0
+KU402,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),13,2759,0
+KU402,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,2759,0
+KU402,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),13,2759,0
+KU402,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",41,2759,0
+KU402,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),158,2759,0
+KU402,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),62,2759,0
+KU402,2021,P,P Koulutus (85) (Taso 1),202,2759,0
+KU402,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),616,2759,0
+KU402,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",17,2759,0
+KU402,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),82,2759,0
+KU402,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),22,2759,0
+KU402,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2759,0
+KU402,2021,X,X Tuntematon (Taso 1),33,2759,0
+KU402,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",457,2763,0
+KU402,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),33,2763,0
+KU402,2022,C,C Teollisuus (10-33) (Taso 1),540,2763,0
+KU402,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,2763,0
+KU402,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,2763,0
+KU402,2022,F,F Rakentaminen (41-43) (Taso 1),115,2763,0
+KU402,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),176,2763,0
+KU402,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),101,2763,0
+KU402,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),67,2763,0
+KU402,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),17,2763,0
+KU402,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),13,2763,0
+KU402,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),12,2763,0
+KU402,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",38,2763,0
+KU402,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),138,2763,0
+KU402,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),53,2763,0
+KU402,2022,P,P Koulutus (85) (Taso 1),203,2763,0
+KU402,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),629,2763,0
+KU402,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",14,2763,0
+KU402,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),86,2763,0
+KU402,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),15,2763,0
+KU402,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2763,0
+KU402,2022,X,X Tuntematon (Taso 1),38,2763,0
+KU402,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",463,2648,0
+KU402,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),42,2648,0
+KU402,2023,C,C Teollisuus (10-33) (Taso 1),476,2648,0
+KU402,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",7,2648,0
+KU402,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",15,2648,0
+KU402,2023,F,F Rakentaminen (41-43) (Taso 1),115,2648,0
+KU402,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),169,2648,0
+KU402,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),105,2648,0
+KU402,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),62,2648,0
+KU402,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),15,2648,0
+KU402,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),15,2648,0
+KU402,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),15,2648,0
+KU402,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",38,2648,0
+KU402,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),118,2648,0
+KU402,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),51,2648,0
+KU402,2023,P,P Koulutus (85) (Taso 1),205,2648,0
+KU402,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),574,2648,0
+KU402,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",19,2648,0
+KU402,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),83,2648,0
+KU402,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),22,2648,0
+KU402,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2648,0
+KU402,2023,X,X Tuntematon (Taso 1),39,2648,0
+KU402,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",441,2671,0
+KU402,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),33,2671,0
+KU402,2024,C,C Teollisuus (10-33) (Taso 1),489,2671,0
+KU402,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,2671,0
+KU402,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",14,2671,0
+KU402,2024,F,F Rakentaminen (41-43) (Taso 1),132,2671,0
+KU402,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),172,2671,0
+KU402,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),114,2671,0
+KU402,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),64,2671,0
+KU402,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),15,2671,0
+KU402,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),17,2671,0
+KU402,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),17,2671,0
+KU402,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",33,2671,0
+KU402,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),115,2671,0
+KU402,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),47,2671,0
+KU402,2024,P,P Koulutus (85) (Taso 1),198,2671,0
+KU402,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),609,2671,0
+KU402,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",15,2671,0
+KU402,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),86,2671,0
+KU402,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),22,2671,0
+KU402,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2671,0
+KU402,2024,X,X Tuntematon (Taso 1),32,2671,0
+KU749,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",359,6445,0
+KU749,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),70,6445,0
+KU749,2009,C,C Teollisuus (10-33) (Taso 1),924,6445,0
+KU749,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",16,6445,0
+KU749,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",16,6445,0
+KU749,2009,F,F Rakentaminen (41-43) (Taso 1),681,6445,0
+KU749,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),593,6445,0
+KU749,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),335,6445,0
+KU749,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),209,6445,0
+KU749,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),37,6445,0
+KU749,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),68,6445,0
+KU749,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),29,6445,0
+KU749,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",133,6445,0
+KU749,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),304,6445,0
+KU749,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),618,6445,0
+KU749,2009,P,P Koulutus (85) (Taso 1),427,6445,0
+KU749,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1183,6445,0
+KU749,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",88,6445,0
+KU749,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),253,6445,0
+KU749,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),9,6445,0
+KU749,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,6445,0
+KU749,2009,X,X Tuntematon (Taso 1),93,6445,0
+KU749,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",354,6750,0
+KU749,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),21,6750,0
+KU749,2010,C,C Teollisuus (10-33) (Taso 1),1006,6750,0
+KU749,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",24,6750,0
+KU749,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",15,6750,0
+KU749,2010,F,F Rakentaminen (41-43) (Taso 1),737,6750,0
+KU749,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),620,6750,0
+KU749,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),320,6750,0
+KU749,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),212,6750,0
+KU749,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),38,6750,0
+KU749,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),69,6750,0
+KU749,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),26,6750,0
+KU749,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",140,6750,0
+KU749,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),329,6750,0
+KU749,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),652,6750,0
+KU749,2010,P,P Koulutus (85) (Taso 1),459,6750,0
+KU749,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1249,6750,0
+KU749,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",100,6750,0
+KU749,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),258,6750,0
+KU749,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),8,6750,0
+KU749,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,6750,0
+KU749,2010,X,X Tuntematon (Taso 1),113,6750,0
+KU749,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",317,6771,0
+KU749,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),30,6771,0
+KU749,2011,C,C Teollisuus (10-33) (Taso 1),979,6771,0
+KU749,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",92,6771,0
+KU749,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",13,6771,0
+KU749,2011,F,F Rakentaminen (41-43) (Taso 1),784,6771,0
+KU749,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),609,6771,0
+KU749,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),322,6771,0
+KU749,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),218,6771,0
+KU749,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),49,6771,0
+KU749,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),67,6771,0
+KU749,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),32,6771,0
+KU749,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",169,6771,0
+KU749,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),330,6771,0
+KU749,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),543,6771,0
+KU749,2011,P,P Koulutus (85) (Taso 1),480,6771,0
+KU749,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1235,6771,0
+KU749,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",108,6771,0
+KU749,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),265,6771,0
+KU749,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),8,6771,0
+KU749,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,6771,0
+KU749,2011,X,X Tuntematon (Taso 1),121,6771,0
+KU749,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",349,7001,0
+KU749,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,7001,0
+KU749,2012,C,C Teollisuus (10-33) (Taso 1),937,7001,0
+KU749,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",130,7001,0
+KU749,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,7001,0
+KU749,2012,F,F Rakentaminen (41-43) (Taso 1),884,7001,0
+KU749,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),606,7001,0
+KU749,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),324,7001,0
+KU749,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),227,7001,0
+KU749,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),55,7001,0
+KU749,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),67,7001,0
+KU749,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),36,7001,0
+KU749,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",171,7001,0
+KU749,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),313,7001,0
+KU749,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),657,7001,0
+KU749,2012,P,P Koulutus (85) (Taso 1),484,7001,0
+KU749,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1265,7001,0
+KU749,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",100,7001,0
+KU749,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),267,7001,0
+KU749,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),8,7001,0
+KU749,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7001,0
+KU749,2012,X,X Tuntematon (Taso 1),94,7001,0
+KU749,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",330,6881,0
+KU749,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),16,6881,0
+KU749,2013,C,C Teollisuus (10-33) (Taso 1),989,6881,0
+KU749,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",130,6881,0
+KU749,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",15,6881,0
+KU749,2013,F,F Rakentaminen (41-43) (Taso 1),860,6881,0
+KU749,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),599,6881,0
+KU749,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),355,6881,0
+KU749,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),232,6881,0
+KU749,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),54,6881,0
+KU749,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),55,6881,0
+KU749,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),31,6881,0
+KU749,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",165,6881,0
+KU749,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),307,6881,0
+KU749,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),604,6881,0
+KU749,2013,P,P Koulutus (85) (Taso 1),475,6881,0
+KU749,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1161,6881,0
+KU749,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",123,6881,0
+KU749,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),268,6881,0
+KU749,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),27,6881,0
+KU749,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,6881,0
+KU749,2013,X,X Tuntematon (Taso 1),85,6881,0
+KU749,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",328,7089,0
+KU749,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),19,7089,0
+KU749,2014,C,C Teollisuus (10-33) (Taso 1),1056,7089,0
+KU749,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",130,7089,0
+KU749,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",16,7089,0
+KU749,2014,F,F Rakentaminen (41-43) (Taso 1),857,7089,0
+KU749,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),652,7089,0
+KU749,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),368,7089,0
+KU749,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),224,7089,0
+KU749,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),39,7089,0
+KU749,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),51,7089,0
+KU749,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),35,7089,0
+KU749,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",151,7089,0
+KU749,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),331,7089,0
+KU749,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),653,7089,0
+KU749,2014,P,P Koulutus (85) (Taso 1),463,7089,0
+KU749,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1175,7089,0
+KU749,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",116,7089,0
+KU749,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),281,7089,0
+KU749,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),69,7089,0
+KU749,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7089,0
+KU749,2014,X,X Tuntematon (Taso 1),75,7089,0
+KU749,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",304,7017,0
+KU749,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),14,7017,0
+KU749,2015,C,C Teollisuus (10-33) (Taso 1),1051,7017,0
+KU749,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",137,7017,0
+KU749,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,7017,0
+KU749,2015,F,F Rakentaminen (41-43) (Taso 1),872,7017,0
+KU749,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),624,7017,0
+KU749,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),338,7017,0
+KU749,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),235,7017,0
+KU749,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),46,7017,0
+KU749,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),57,7017,0
+KU749,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),27,7017,0
+KU749,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",151,7017,0
+KU749,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),387,7017,0
+KU749,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),630,7017,0
+KU749,2015,P,P Koulutus (85) (Taso 1),445,7017,0
+KU749,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1119,7017,0
+KU749,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",116,7017,0
+KU749,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),284,7017,0
+KU749,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),73,7017,0
+KU749,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7017,0
+KU749,2015,X,X Tuntematon (Taso 1),95,7017,0
+KU749,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",296,7038,0
+KU749,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),22,7038,0
+KU749,2016,C,C Teollisuus (10-33) (Taso 1),1075,7038,0
+KU749,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",128,7038,0
+KU749,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",10,7038,0
+KU749,2016,F,F Rakentaminen (41-43) (Taso 1),848,7038,0
+KU749,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),629,7038,0
+KU749,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),309,7038,0
+KU749,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),229,7038,0
+KU749,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),50,7038,0
+KU749,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),54,7038,0
+KU749,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),27,7038,0
+KU749,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",157,7038,0
+KU749,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),439,7038,0
+KU749,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),637,7038,0
+KU749,2016,P,P Koulutus (85) (Taso 1),438,7038,0
+KU749,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1125,7038,0
+KU749,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",104,7038,0
+KU749,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),287,7038,0
+KU749,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),83,7038,0
+KU749,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7038,0
+KU749,2016,X,X Tuntematon (Taso 1),91,7038,0
+KU749,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",297,7129,0
+KU749,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),26,7129,0
+KU749,2017,C,C Teollisuus (10-33) (Taso 1),1114,7129,0
+KU749,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",131,7129,0
+KU749,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",12,7129,0
+KU749,2017,F,F Rakentaminen (41-43) (Taso 1),879,7129,0
+KU749,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),644,7129,0
+KU749,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),283,7129,0
+KU749,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),247,7129,0
+KU749,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),53,7129,0
+KU749,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),54,7129,0
+KU749,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),31,7129,0
+KU749,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",176,7129,0
+KU749,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),383,7129,0
+KU749,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),637,7129,0
+KU749,2017,P,P Koulutus (85) (Taso 1),439,7129,0
+KU749,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1144,7129,0
+KU749,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",98,7129,0
+KU749,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),313,7129,0
+KU749,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),74,7129,0
+KU749,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7129,0
+KU749,2017,X,X Tuntematon (Taso 1),94,7129,0
+KU749,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",283,7303,0
+KU749,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),38,7303,0
+KU749,2018,C,C Teollisuus (10-33) (Taso 1),1148,7303,0
+KU749,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",135,7303,0
+KU749,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,7303,0
+KU749,2018,F,F Rakentaminen (41-43) (Taso 1),863,7303,0
+KU749,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),632,7303,0
+KU749,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),332,7303,0
+KU749,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),265,7303,0
+KU749,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),59,7303,0
+KU749,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),56,7303,0
+KU749,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),25,7303,0
+KU749,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",170,7303,0
+KU749,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),441,7303,0
+KU749,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),611,7303,0
+KU749,2018,P,P Koulutus (85) (Taso 1),450,7303,0
+KU749,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1212,7303,0
+KU749,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",121,7303,0
+KU749,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),271,7303,0
+KU749,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),80,7303,0
+KU749,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7303,0
+KU749,2018,X,X Tuntematon (Taso 1),100,7303,0
+KU749,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",281,7091,0
+KU749,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),36,7091,0
+KU749,2019,C,C Teollisuus (10-33) (Taso 1),1084,7091,0
+KU749,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",105,7091,0
+KU749,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",11,7091,0
+KU749,2019,F,F Rakentaminen (41-43) (Taso 1),806,7091,0
+KU749,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),652,7091,0
+KU749,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),279,7091,0
+KU749,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),281,7091,0
+KU749,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),26,7091,0
+KU749,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),50,7091,0
+KU749,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),34,7091,0
+KU749,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",187,7091,0
+KU749,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),406,7091,0
+KU749,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),644,7091,0
+KU749,2019,P,P Koulutus (85) (Taso 1),477,7091,0
+KU749,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1206,7091,0
+KU749,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",96,7091,0
+KU749,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),263,7091,0
+KU749,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),69,7091,0
+KU749,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7091,0
+KU749,2019,X,X Tuntematon (Taso 1),98,7091,0
+KU749,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",267,6984,0
+KU749,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),32,6984,0
+KU749,2020,C,C Teollisuus (10-33) (Taso 1),1039,6984,0
+KU749,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",120,6984,0
+KU749,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",8,6984,0
+KU749,2020,F,F Rakentaminen (41-43) (Taso 1),815,6984,0
+KU749,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),632,6984,0
+KU749,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),254,6984,0
+KU749,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),251,6984,0
+KU749,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),24,6984,0
+KU749,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),33,6984,0
+KU749,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),54,6984,0
+KU749,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",178,6984,0
+KU749,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),374,6984,0
+KU749,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),677,6984,0
+KU749,2020,P,P Koulutus (85) (Taso 1),488,6984,0
+KU749,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1225,6984,0
+KU749,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",107,6984,0
+KU749,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),247,6984,0
+KU749,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),69,6984,0
+KU749,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,6984,0
+KU749,2020,X,X Tuntematon (Taso 1),90,6984,0
+KU749,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",268,7103,0
+KU749,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),83,7103,0
+KU749,2021,C,C Teollisuus (10-33) (Taso 1),1130,7103,0
+KU749,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",120,7103,0
+KU749,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",3,7103,0
+KU749,2021,F,F Rakentaminen (41-43) (Taso 1),782,7103,0
+KU749,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),665,7103,0
+KU749,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),269,7103,0
+KU749,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),245,7103,0
+KU749,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),40,7103,0
+KU749,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),35,7103,0
+KU749,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),77,7103,0
+KU749,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",191,7103,0
+KU749,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),379,7103,0
+KU749,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),643,7103,0
+KU749,2021,P,P Koulutus (85) (Taso 1),480,7103,0
+KU749,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1190,7103,0
+KU749,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",114,7103,0
+KU749,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),249,7103,0
+KU749,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),53,7103,0
+KU749,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7103,0
+KU749,2021,X,X Tuntematon (Taso 1),87,7103,0
+KU749,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",257,7227,0
+KU749,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),174,7227,0
+KU749,2022,C,C Teollisuus (10-33) (Taso 1),1129,7227,0
+KU749,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",120,7227,0
+KU749,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",16,7227,0
+KU749,2022,F,F Rakentaminen (41-43) (Taso 1),760,7227,0
+KU749,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),652,7227,0
+KU749,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),294,7227,0
+KU749,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),253,7227,0
+KU749,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),33,7227,0
+KU749,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),38,7227,0
+KU749,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),81,7227,0
+KU749,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",171,7227,0
+KU749,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),339,7227,0
+KU749,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),704,7227,0
+KU749,2022,P,P Koulutus (85) (Taso 1),512,7227,0
+KU749,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1197,7227,0
+KU749,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",117,7227,0
+KU749,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),246,7227,0
+KU749,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),50,7227,0
+KU749,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7227,0
+KU749,2022,X,X Tuntematon (Taso 1),84,7227,0
+KU749,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",252,7145,0
+KU749,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),184,7145,0
+KU749,2023,C,C Teollisuus (10-33) (Taso 1),1028,7145,0
+KU749,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",127,7145,0
+KU749,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,7145,0
+KU749,2023,F,F Rakentaminen (41-43) (Taso 1),762,7145,0
+KU749,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),607,7145,0
+KU749,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),297,7145,0
+KU749,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),254,7145,0
+KU749,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),35,7145,0
+KU749,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),38,7145,0
+KU749,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),72,7145,0
+KU749,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",158,7145,0
+KU749,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),367,7145,0
+KU749,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),677,7145,0
+KU749,2023,P,P Koulutus (85) (Taso 1),516,7145,0
+KU749,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1236,7145,0
+KU749,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",127,7145,0
+KU749,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),276,7145,0
+KU749,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),47,7145,0
+KU749,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7145,0
+KU749,2023,X,X Tuntematon (Taso 1),84,7145,0
+KU749,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",258,7153,0
+KU749,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),229,7153,0
+KU749,2024,C,C Teollisuus (10-33) (Taso 1),1064,7153,0
+KU749,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",131,7153,0
+KU749,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",2,7153,0
+KU749,2024,F,F Rakentaminen (41-43) (Taso 1),646,7153,0
+KU749,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),627,7153,0
+KU749,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),299,7153,0
+KU749,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),255,7153,0
+KU749,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),35,7153,0
+KU749,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),33,7153,0
+KU749,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),73,7153,0
+KU749,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",176,7153,0
+KU749,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),362,7153,0
+KU749,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),677,7153,0
+KU749,2024,P,P Koulutus (85) (Taso 1),510,7153,0
+KU749,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),1291,7153,0
+KU749,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",113,7153,0
+KU749,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),269,7153,0
+KU749,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),39,7153,0
+KU749,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,7153,0
+KU749,2024,X,X Tuntematon (Taso 1),64,7153,0
+KU925,2009,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",503,1739,0
+KU925,2009,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),37,1739,0
+KU925,2009,C,C Teollisuus (10-33) (Taso 1),539,1739,0
+KU925,2009,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1739,0
+KU925,2009,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,1739,0
+KU925,2009,F,F Rakentaminen (41-43) (Taso 1),51,1739,0
+KU925,2009,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),93,1739,0
+KU925,2009,H,H Kuljetus ja varastointi (49-53) (Taso 1),77,1739,0
+KU925,2009,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),24,1739,0
+KU925,2009,J,J Informaatio ja viestintä (58-63) (Taso 1),1,1739,0
+KU925,2009,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),10,1739,0
+KU925,2009,L,L Kiinteistöalan toiminta (68) (Taso 1),2,1739,0
+KU925,2009,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",14,1739,0
+KU925,2009,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),33,1739,0
+KU925,2009,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),34,1739,0
+KU925,2009,P,P Koulutus (85) (Taso 1),61,1739,0
+KU925,2009,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),174,1739,0
+KU925,2009,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",8,1739,0
+KU925,2009,S,S Muu palvelutoiminta (94-96) (Taso 1),52,1739,0
+KU925,2009,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,1739,0
+KU925,2009,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1739,0
+KU925,2009,X,X Tuntematon (Taso 1),21,1739,0
+KU925,2010,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",489,1825,0
+KU925,2010,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),28,1825,0
+KU925,2010,C,C Teollisuus (10-33) (Taso 1),607,1825,0
+KU925,2010,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1825,0
+KU925,2010,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,1825,0
+KU925,2010,F,F Rakentaminen (41-43) (Taso 1),64,1825,0
+KU925,2010,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),105,1825,0
+KU925,2010,H,H Kuljetus ja varastointi (49-53) (Taso 1),82,1825,0
+KU925,2010,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),26,1825,0
+KU925,2010,J,J Informaatio ja viestintä (58-63) (Taso 1),1,1825,0
+KU925,2010,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),10,1825,0
+KU925,2010,L,L Kiinteistöalan toiminta (68) (Taso 1),1,1825,0
+KU925,2010,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",14,1825,0
+KU925,2010,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),36,1825,0
+KU925,2010,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),39,1825,0
+KU925,2010,P,P Koulutus (85) (Taso 1),63,1825,0
+KU925,2010,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),172,1825,0
+KU925,2010,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",5,1825,0
+KU925,2010,S,S Muu palvelutoiminta (94-96) (Taso 1),49,1825,0
+KU925,2010,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,1825,0
+KU925,2010,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1825,0
+KU925,2010,X,X Tuntematon (Taso 1),29,1825,0
+KU925,2011,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",481,1905,0
+KU925,2011,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),33,1905,0
+KU925,2011,C,C Teollisuus (10-33) (Taso 1),676,1905,0
+KU925,2011,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,1905,0
+KU925,2011,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,1905,0
+KU925,2011,F,F Rakentaminen (41-43) (Taso 1),56,1905,0
+KU925,2011,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),117,1905,0
+KU925,2011,H,H Kuljetus ja varastointi (49-53) (Taso 1),80,1905,0
+KU925,2011,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),30,1905,0
+KU925,2011,J,J Informaatio ja viestintä (58-63) (Taso 1),2,1905,0
+KU925,2011,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),11,1905,0
+KU925,2011,L,L Kiinteistöalan toiminta (68) (Taso 1),0,1905,0
+KU925,2011,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",19,1905,0
+KU925,2011,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),56,1905,0
+KU925,2011,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),19,1905,0
+KU925,2011,P,P Koulutus (85) (Taso 1),62,1905,0
+KU925,2011,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),180,1905,0
+KU925,2011,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",7,1905,0
+KU925,2011,S,S Muu palvelutoiminta (94-96) (Taso 1),37,1905,0
+KU925,2011,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,1905,0
+KU925,2011,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1905,0
+KU925,2011,X,X Tuntematon (Taso 1),33,1905,0
+KU925,2012,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",464,1792,0
+KU925,2012,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),29,1792,0
+KU925,2012,C,C Teollisuus (10-33) (Taso 1),632,1792,0
+KU925,2012,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1792,0
+KU925,2012,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,1792,0
+KU925,2012,F,F Rakentaminen (41-43) (Taso 1),64,1792,0
+KU925,2012,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),106,1792,0
+KU925,2012,H,H Kuljetus ja varastointi (49-53) (Taso 1),83,1792,0
+KU925,2012,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),37,1792,0
+KU925,2012,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1792,0
+KU925,2012,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),9,1792,0
+KU925,2012,L,L Kiinteistöalan toiminta (68) (Taso 1),2,1792,0
+KU925,2012,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",13,1792,0
+KU925,2012,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),33,1792,0
+KU925,2012,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),22,1792,0
+KU925,2012,P,P Koulutus (85) (Taso 1),62,1792,0
+KU925,2012,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),173,1792,0
+KU925,2012,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",5,1792,0
+KU925,2012,S,S Muu palvelutoiminta (94-96) (Taso 1),32,1792,0
+KU925,2012,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),0,1792,0
+KU925,2012,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1792,0
+KU925,2012,X,X Tuntematon (Taso 1),20,1792,0
+KU925,2013,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",461,1824,0
+KU925,2013,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),36,1824,0
+KU925,2013,C,C Teollisuus (10-33) (Taso 1),640,1824,0
+KU925,2013,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1824,0
+KU925,2013,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,1824,0
+KU925,2013,F,F Rakentaminen (41-43) (Taso 1),64,1824,0
+KU925,2013,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),108,1824,0
+KU925,2013,H,H Kuljetus ja varastointi (49-53) (Taso 1),90,1824,0
+KU925,2013,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),26,1824,0
+KU925,2013,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1824,0
+KU925,2013,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),9,1824,0
+KU925,2013,L,L Kiinteistöalan toiminta (68) (Taso 1),3,1824,0
+KU925,2013,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",10,1824,0
+KU925,2013,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),41,1824,0
+KU925,2013,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),21,1824,0
+KU925,2013,P,P Koulutus (85) (Taso 1),62,1824,0
+KU925,2013,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),179,1824,0
+KU925,2013,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",7,1824,0
+KU925,2013,S,S Muu palvelutoiminta (94-96) (Taso 1),37,1824,0
+KU925,2013,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),2,1824,0
+KU925,2013,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1824,0
+KU925,2013,X,X Tuntematon (Taso 1),23,1824,0
+KU925,2014,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",437,1869,0
+KU925,2014,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),32,1869,0
+KU925,2014,C,C Teollisuus (10-33) (Taso 1),705,1869,0
+KU925,2014,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,1869,0
+KU925,2014,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,1869,0
+KU925,2014,F,F Rakentaminen (41-43) (Taso 1),58,1869,0
+KU925,2014,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),116,1869,0
+KU925,2014,H,H Kuljetus ja varastointi (49-53) (Taso 1),72,1869,0
+KU925,2014,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),32,1869,0
+KU925,2014,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1869,0
+KU925,2014,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),8,1869,0
+KU925,2014,L,L Kiinteistöalan toiminta (68) (Taso 1),4,1869,0
+KU925,2014,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",9,1869,0
+KU925,2014,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),43,1869,0
+KU925,2014,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),32,1869,0
+KU925,2014,P,P Koulutus (85) (Taso 1),68,1869,0
+KU925,2014,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),172,1869,0
+KU925,2014,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",6,1869,0
+KU925,2014,S,S Muu palvelutoiminta (94-96) (Taso 1),39,1869,0
+KU925,2014,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),7,1869,0
+KU925,2014,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1869,0
+KU925,2014,X,X Tuntematon (Taso 1),25,1869,0
+KU925,2015,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",429,1847,0
+KU925,2015,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),32,1847,0
+KU925,2015,C,C Teollisuus (10-33) (Taso 1),719,1847,0
+KU925,2015,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,1847,0
+KU925,2015,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",2,1847,0
+KU925,2015,F,F Rakentaminen (41-43) (Taso 1),57,1847,0
+KU925,2015,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),124,1847,0
+KU925,2015,H,H Kuljetus ja varastointi (49-53) (Taso 1),60,1847,0
+KU925,2015,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),27,1847,0
+KU925,2015,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1847,0
+KU925,2015,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,1847,0
+KU925,2015,L,L Kiinteistöalan toiminta (68) (Taso 1),1,1847,0
+KU925,2015,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",7,1847,0
+KU925,2015,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),43,1847,0
+KU925,2015,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),33,1847,0
+KU925,2015,P,P Koulutus (85) (Taso 1),61,1847,0
+KU925,2015,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),171,1847,0
+KU925,2015,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",8,1847,0
+KU925,2015,S,S Muu palvelutoiminta (94-96) (Taso 1),41,1847,0
+KU925,2015,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),6,1847,0
+KU925,2015,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1847,0
+KU925,2015,X,X Tuntematon (Taso 1),14,1847,0
+KU925,2016,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",425,1970,0
+KU925,2016,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),36,1970,0
+KU925,2016,C,C Teollisuus (10-33) (Taso 1),827,1970,0
+KU925,2016,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,1970,0
+KU925,2016,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,1970,0
+KU925,2016,F,F Rakentaminen (41-43) (Taso 1),62,1970,0
+KU925,2016,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),109,1970,0
+KU925,2016,H,H Kuljetus ja varastointi (49-53) (Taso 1),71,1970,0
+KU925,2016,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),28,1970,0
+KU925,2016,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1970,0
+KU925,2016,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),5,1970,0
+KU925,2016,L,L Kiinteistöalan toiminta (68) (Taso 1),1,1970,0
+KU925,2016,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",16,1970,0
+KU925,2016,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),44,1970,0
+KU925,2016,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),33,1970,0
+KU925,2016,P,P Koulutus (85) (Taso 1),63,1970,0
+KU925,2016,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),166,1970,0
+KU925,2016,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",8,1970,0
+KU925,2016,S,S Muu palvelutoiminta (94-96) (Taso 1),43,1970,0
+KU925,2016,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),9,1970,0
+KU925,2016,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1970,0
+KU925,2016,X,X Tuntematon (Taso 1),17,1970,0
+KU925,2017,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",411,2052,0
+KU925,2017,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),38,2052,0
+KU925,2017,C,C Teollisuus (10-33) (Taso 1),917,2052,0
+KU925,2017,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,2052,0
+KU925,2017,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,2052,0
+KU925,2017,F,F Rakentaminen (41-43) (Taso 1),80,2052,0
+KU925,2017,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),115,2052,0
+KU925,2017,H,H Kuljetus ja varastointi (49-53) (Taso 1),59,2052,0
+KU925,2017,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),37,2052,0
+KU925,2017,J,J Informaatio ja viestintä (58-63) (Taso 1),0,2052,0
+KU925,2017,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),5,2052,0
+KU925,2017,L,L Kiinteistöalan toiminta (68) (Taso 1),1,2052,0
+KU925,2017,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",12,2052,0
+KU925,2017,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),42,2052,0
+KU925,2017,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),38,2052,0
+KU925,2017,P,P Koulutus (85) (Taso 1),60,2052,0
+KU925,2017,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),161,2052,0
+KU925,2017,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",8,2052,0
+KU925,2017,S,S Muu palvelutoiminta (94-96) (Taso 1),32,2052,0
+KU925,2017,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),4,2052,0
+KU925,2017,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2052,0
+KU925,2017,X,X Tuntematon (Taso 1),26,2052,0
+KU925,2018,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",379,2056,0
+KU925,2018,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),43,2056,0
+KU925,2018,C,C Teollisuus (10-33) (Taso 1),970,2056,0
+KU925,2018,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",7,2056,0
+KU925,2018,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",0,2056,0
+KU925,2018,F,F Rakentaminen (41-43) (Taso 1),68,2056,0
+KU925,2018,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),123,2056,0
+KU925,2018,H,H Kuljetus ja varastointi (49-53) (Taso 1),61,2056,0
+KU925,2018,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),32,2056,0
+KU925,2018,J,J Informaatio ja viestintä (58-63) (Taso 1),0,2056,0
+KU925,2018,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,2056,0
+KU925,2018,L,L Kiinteistöalan toiminta (68) (Taso 1),1,2056,0
+KU925,2018,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",10,2056,0
+KU925,2018,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),41,2056,0
+KU925,2018,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),33,2056,0
+KU925,2018,P,P Koulutus (85) (Taso 1),61,2056,0
+KU925,2018,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),155,2056,0
+KU925,2018,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",9,2056,0
+KU925,2018,S,S Muu palvelutoiminta (94-96) (Taso 1),21,2056,0
+KU925,2018,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),9,2056,0
+KU925,2018,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2056,0
+KU925,2018,X,X Tuntematon (Taso 1),27,2056,0
+KU925,2019,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",403,2158,0
+KU925,2019,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),36,2158,0
+KU925,2019,C,C Teollisuus (10-33) (Taso 1),1029,2158,0
+KU925,2019,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",6,2158,0
+KU925,2019,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,2158,0
+KU925,2019,F,F Rakentaminen (41-43) (Taso 1),70,2158,0
+KU925,2019,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),124,2158,0
+KU925,2019,H,H Kuljetus ja varastointi (49-53) (Taso 1),65,2158,0
+KU925,2019,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),34,2158,0
+KU925,2019,J,J Informaatio ja viestintä (58-63) (Taso 1),0,2158,0
+KU925,2019,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,2158,0
+KU925,2019,L,L Kiinteistöalan toiminta (68) (Taso 1),1,2158,0
+KU925,2019,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",9,2158,0
+KU925,2019,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),39,2158,0
+KU925,2019,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),35,2158,0
+KU925,2019,P,P Koulutus (85) (Taso 1),70,2158,0
+KU925,2019,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),175,2158,0
+KU925,2019,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",10,2158,0
+KU925,2019,S,S Muu palvelutoiminta (94-96) (Taso 1),20,2158,0
+KU925,2019,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),4,2158,0
+KU925,2019,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2158,0
+KU925,2019,X,X Tuntematon (Taso 1),21,2158,0
+KU925,2020,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",360,1777,0
+KU925,2020,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),35,1777,0
+KU925,2020,C,C Teollisuus (10-33) (Taso 1),755,1777,0
+KU925,2020,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1777,0
+KU925,2020,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,1777,0
+KU925,2020,F,F Rakentaminen (41-43) (Taso 1),62,1777,0
+KU925,2020,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),110,1777,0
+KU925,2020,H,H Kuljetus ja varastointi (49-53) (Taso 1),40,1777,0
+KU925,2020,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),17,1777,0
+KU925,2020,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1777,0
+KU925,2020,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),7,1777,0
+KU925,2020,L,L Kiinteistöalan toiminta (68) (Taso 1),1,1777,0
+KU925,2020,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",10,1777,0
+KU925,2020,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),35,1777,0
+KU925,2020,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),40,1777,0
+KU925,2020,P,P Koulutus (85) (Taso 1),68,1777,0
+KU925,2020,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),181,1777,0
+KU925,2020,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",7,1777,0
+KU925,2020,S,S Muu palvelutoiminta (94-96) (Taso 1),21,1777,0
+KU925,2020,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),6,1777,0
+KU925,2020,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1777,0
+KU925,2020,X,X Tuntematon (Taso 1),16,1777,0
+KU925,2021,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",339,2023,0
+KU925,2021,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),37,2023,0
+KU925,2021,C,C Teollisuus (10-33) (Taso 1),1032,2023,0
+KU925,2021,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,2023,0
+KU925,2021,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,2023,0
+KU925,2021,F,F Rakentaminen (41-43) (Taso 1),59,2023,0
+KU925,2021,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),112,2023,0
+KU925,2021,H,H Kuljetus ja varastointi (49-53) (Taso 1),41,2023,0
+KU925,2021,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),19,2023,0
+KU925,2021,J,J Informaatio ja viestintä (58-63) (Taso 1),0,2023,0
+KU925,2021,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,2023,0
+KU925,2021,L,L Kiinteistöalan toiminta (68) (Taso 1),1,2023,0
+KU925,2021,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",11,2023,0
+KU925,2021,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),55,2023,0
+KU925,2021,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),36,2023,0
+KU925,2021,P,P Koulutus (85) (Taso 1),58,2023,0
+KU925,2021,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),160,2023,0
+KU925,2021,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",6,2023,0
+KU925,2021,S,S Muu palvelutoiminta (94-96) (Taso 1),23,2023,0
+KU925,2021,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),5,2023,0
+KU925,2021,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2023,0
+KU925,2021,X,X Tuntematon (Taso 1),17,2023,0
+KU925,2022,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",337,2018,0
+KU925,2022,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),39,2018,0
+KU925,2022,C,C Teollisuus (10-33) (Taso 1),1020,2018,0
+KU925,2022,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,2018,0
+KU925,2022,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,2018,0
+KU925,2022,F,F Rakentaminen (41-43) (Taso 1),64,2018,0
+KU925,2022,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),112,2018,0
+KU925,2022,H,H Kuljetus ja varastointi (49-53) (Taso 1),41,2018,0
+KU925,2022,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),24,2018,0
+KU925,2022,J,J Informaatio ja viestintä (58-63) (Taso 1),1,2018,0
+KU925,2022,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),7,2018,0
+KU925,2022,L,L Kiinteistöalan toiminta (68) (Taso 1),3,2018,0
+KU925,2022,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",14,2018,0
+KU925,2022,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),50,2018,0
+KU925,2022,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),39,2018,0
+KU925,2022,P,P Koulutus (85) (Taso 1),57,2018,0
+KU925,2022,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),162,2018,0
+KU925,2022,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",4,2018,0
+KU925,2022,S,S Muu palvelutoiminta (94-96) (Taso 1),18,2018,0
+KU925,2022,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),4,2018,0
+KU925,2022,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,2018,0
+KU925,2022,X,X Tuntematon (Taso 1),17,2018,0
+KU925,2023,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",327,1936,0
+KU925,2023,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),42,1936,0
+KU925,2023,C,C Teollisuus (10-33) (Taso 1),955,1936,0
+KU925,2023,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",4,1936,0
+KU925,2023,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,1936,0
+KU925,2023,F,F Rakentaminen (41-43) (Taso 1),56,1936,0
+KU925,2023,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),113,1936,0
+KU925,2023,H,H Kuljetus ja varastointi (49-53) (Taso 1),40,1936,0
+KU925,2023,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),22,1936,0
+KU925,2023,J,J Informaatio ja viestintä (58-63) (Taso 1),1,1936,0
+KU925,2023,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,1936,0
+KU925,2023,L,L Kiinteistöalan toiminta (68) (Taso 1),2,1936,0
+KU925,2023,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",9,1936,0
+KU925,2023,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),48,1936,0
+KU925,2023,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),43,1936,0
+KU925,2023,P,P Koulutus (85) (Taso 1),61,1936,0
+KU925,2023,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),160,1936,0
+KU925,2023,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",7,1936,0
+KU925,2023,S,S Muu palvelutoiminta (94-96) (Taso 1),22,1936,0
+KU925,2023,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,1936,0
+KU925,2023,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1936,0
+KU925,2023,X,X Tuntematon (Taso 1),16,1936,0
+KU925,2024,A,"A Maatalous, metsätalous ja kalatalous (01-03) (Taso 1)",324,1798,0
+KU925,2024,B,B Kaivostoiminta ja louhinta (05-09) (Taso 1),42,1798,0
+KU925,2024,C,C Teollisuus (10-33) (Taso 1),832,1798,0
+KU925,2024,D,"D Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta (35) (Taso 1)",5,1798,0
+KU925,2024,E,"E Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito (36-39) (Taso 1)",1,1798,0
+KU925,2024,F,F Rakentaminen (41-43) (Taso 1),62,1798,0
+KU925,2024,G,G Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus (45-47) (Taso 1),112,1798,0
+KU925,2024,H,H Kuljetus ja varastointi (49-53) (Taso 1),38,1798,0
+KU925,2024,I,I Majoitus- ja ravitsemistoiminta (55-56) (Taso 1),21,1798,0
+KU925,2024,J,J Informaatio ja viestintä (58-63) (Taso 1),0,1798,0
+KU925,2024,K,K Rahoitus- ja vakuutustoiminta (64-66) (Taso 1),6,1798,0
+KU925,2024,L,L Kiinteistöalan toiminta (68) (Taso 1),0,1798,0
+KU925,2024,M,"M Ammatillinen, tieteellinen ja tekninen toiminta (69-75) (Taso 1)",10,1798,0
+KU925,2024,N,N Hallinto- ja tukipalvelutoiminta (77-82) (Taso 1),39,1798,0
+KU925,2024,O,O Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus (84) (Taso 1),38,1798,0
+KU925,2024,P,P Koulutus (85) (Taso 1),60,1798,0
+KU925,2024,Q,Q Terveys- ja sosiaalipalvelut (86-88) (Taso 1),169,1798,0
+KU925,2024,R,"R Taiteet, viihde ja virkistys (90-93) (Taso 1)",6,1798,0
+KU925,2024,S,S Muu palvelutoiminta (94-96) (Taso 1),18,1798,0
+KU925,2024,T,T Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön (97-98) (Taso 1),1,1798,0
+KU925,2024,U,U Kansainvälisten organisaatioiden ja toimielinten toiminta (99) (Taso 1),0,1798,0
+KU925,2024,X,X Tuntematon (Taso 1),14,1798,0

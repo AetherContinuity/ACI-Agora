@@ -1,0 +1,40 @@
+{
+  "run_id": 48844536808,
+  "workflow": "National FDI totals",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "a3d35d6408406b13a9f41d5c0b912fc57c7f129c",
+  "conclusion": "success",
+  "created_at": "2026-12-11T18:11:24Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48844536808",
+  "artifacts": [
+    {
+      "id": 16555930255,
+      "name": "national-fdi",
+      "expired": false,
+      "zip_sha256": "ae2af43323632b2fb1fb31bb282767c6b6063ae1145625ef077b9c0c04efa4e7",
+      "files": [
+        {
+          "path": "data.json",
+          "bytes": 4383,
+          "sha256": "5d0d3ac50be1c2f43346259068b3c335a0461ac0bda8ec06c224547810cc3cb0"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 368,
+          "sha256": "e75123bef1807d202b1215383e55d1ba4fe18c9053dc3b91b7f40c2e74823724"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 11055,
+          "sha256": "1569f8a29f176bb61a36c29e34bd8761b749516543d03426f03afc44f1a5f22b"
+        },
+        {
+          "path": "query.json",
+          "bytes": 612,
+          "sha256": "755fdd1a4823750a5cfdacab8a7ed3fb4bea2bc334b90fc7f0169caa0af0d2d8"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

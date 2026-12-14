@@ -1,0 +1,45 @@
+{
+  "run_id": 48890676186,
+  "workflow": "External balance sheet replay",
+  "head_branch": "experiment/pt-metadata-20261211",
+  "head_sha": "7f844ef55a08224b276ae8a55fdf4b67193e02c2",
+  "conclusion": "success",
+  "created_at": "2026-12-11T22:37:18Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48890676186",
+  "artifacts": [
+    {
+      "id": 16576127370,
+      "name": "external-balance",
+      "expired": false,
+      "zip_sha256": "2bb48dffcca834930a67f695ca2c6d6af19b64e99c48e87261627455a2fa5562",
+      "files": [
+        {
+          "path": "annual.json",
+          "bytes": 310856,
+          "sha256": "017a61cfd9db896f5ac9947768658abcaa5a46cf56324d1ff94439f1cfd374d1"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 343,
+          "sha256": "7eda79c563cfbacc2e51281438fc50223500a1ff17ed00067e158764d80ad39f"
+        },
+        {
+          "path": "metadata.json",
+          "bytes": 4523,
+          "sha256": "0918c0ce3bc5ea917f4349d4c53e9ffb09988bb4d936ca8720168f22a76455b6"
+        },
+        {
+          "path": "query.json",
+          "bytes": 756,
+          "sha256": "066251ffcc84dc67d7e154ab2e5d015613a4ef77463f94bd9803ee0b2de27a31"
+        },
+        {
+          "path": "source.json",
+          "bytes": 23375,
+          "sha256": "f38461043abe4589698471e21b4d775171892c5096b4deea22a60cf6eb09926f"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

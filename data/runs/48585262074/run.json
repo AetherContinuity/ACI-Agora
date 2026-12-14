@@ -1,0 +1,30 @@
+{
+  "run_id": 48585262074,
+  "workflow": "Municipal accounts audit",
+  "head_branch": "main",
+  "head_sha": "abbf4db8c8d0f19624487a96548cec1533d7dcf3",
+  "conclusion": "success",
+  "created_at": "2026-12-10T15:51:15Z",
+  "html_url": "https://github.com/AetherContinuity/ACI-Agora/actions/runs/48585262074",
+  "artifacts": [
+    {
+      "id": 16422733927,
+      "name": "municipal-audit",
+      "expired": false,
+      "zip_sha256": "14ba7cf3e81c3d8a1126e001e98edfd97a0d09221b4874b63eebed58e760d39a",
+      "files": [
+        {
+          "path": "lapinlahti.json",
+          "bytes": 5885,
+          "sha256": "840ff91151299e99c2ef77484f1b4b45d9489f8fbd1b37322544e86d43bd2cd4"
+        },
+        {
+          "path": "report.json",
+          "bytes": 18776,
+          "sha256": "3b5c701f04df377e355d3064b5b021785b8b50d3d494fa8621f79324c8c56f0e"
+        }
+      ]
+    }
+  ],
+  "status": "archived"
+}

@@ -1,0 +1,674 @@
+[
+  {
+    "year": "2015",
+    "product": "E",
+    "country": "RU",
+    "quantity": 2566.4,
+    "value": 526.1
+  },
+  {
+    "year": "2015",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2566.4,
+    "value": 526.1
+  },
+  {
+    "year": "2015",
+    "product": "F",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2015",
+    "product": "F",
+    "country": "SSS",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2015",
+    "product": "G",
+    "country": "RU",
+    "quantity": 9037.9,
+    "value": 2919.8
+  },
+  {
+    "year": "2015",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 10887.4,
+    "value": 3603.4
+  },
+  {
+    "year": "2015",
+    "product": "T",
+    "country": "RU",
+    "quantity": 3926.1,
+    "value": 94.3
+  },
+  {
+    "year": "2015",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 21459.5,
+    "value": 635.7
+  },
+  {
+    "year": "2016",
+    "product": "E",
+    "country": "RU",
+    "quantity": 2359.6,
+    "value": 381.8
+  },
+  {
+    "year": "2016",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2359.6,
+    "value": 381.8
+  },
+  {
+    "year": "2016",
+    "product": "F",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2016",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 13.200000000000001,
+    "value": 4.5
+  },
+  {
+    "year": "2016",
+    "product": "G",
+    "country": "RU",
+    "quantity": 10709.5,
+    "value": 2972.9
+  },
+  {
+    "year": "2016",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 12153.6,
+    "value": 3427.4
+  },
+  {
+    "year": "2016",
+    "product": "T",
+    "country": "RU",
+    "quantity": 5858.5,
+    "value": 143.1
+  },
+  {
+    "year": "2016",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 22109.8,
+    "value": 690.0
+  },
+  {
+    "year": "2017",
+    "product": "E",
+    "country": "RU",
+    "quantity": 2360.2,
+    "value": 435.7
+  },
+  {
+    "year": "2017",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2360.2,
+    "value": 435.7
+  },
+  {
+    "year": "2017",
+    "product": "F",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2017",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 52.5,
+    "value": 21.0
+  },
+  {
+    "year": "2017",
+    "product": "G",
+    "country": "RU",
+    "quantity": 10455.099999999999,
+    "value": 3592.7
+  },
+  {
+    "year": "2017",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 12381.2,
+    "value": 4357.7
+  },
+  {
+    "year": "2017",
+    "product": "T",
+    "country": "RU",
+    "quantity": 5791.5,
+    "value": 143.2
+  },
+  {
+    "year": "2017",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 22203.7,
+    "value": 718.3000000000001
+  },
+  {
+    "year": "2018",
+    "product": "E",
+    "country": "RU",
+    "quantity": 2442.9,
+    "value": 577.6
+  },
+  {
+    "year": "2018",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2472.9,
+    "value": 577.6
+  },
+  {
+    "year": "2018",
+    "product": "F",
+    "country": "RU",
+    "quantity": 0.2,
+    "value": 0.1
+  },
+  {
+    "year": "2018",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 58.0,
+    "value": 24.1
+  },
+  {
+    "year": "2018",
+    "product": "G",
+    "country": "RU",
+    "quantity": 10328.1,
+    "value": 4370.5
+  },
+  {
+    "year": "2018",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 12699.6,
+    "value": 5517.0
+  },
+  {
+    "year": "2018",
+    "product": "T",
+    "country": "RU",
+    "quantity": 7849.7,
+    "value": 301.7
+  },
+  {
+    "year": "2018",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 22548.1,
+    "value": 1024.3
+  },
+  {
+    "year": "2019",
+    "product": "E",
+    "country": "RU",
+    "quantity": 2287.9,
+    "value": 512.4
+  },
+  {
+    "year": "2019",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2287.9,
+    "value": 512.4
+  },
+  {
+    "year": "2019",
+    "product": "F",
+    "country": "RU",
+    "quantity": 88.8,
+    "value": 27.7
+  },
+  {
+    "year": "2019",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 150.8,
+    "value": 50.3
+  },
+  {
+    "year": "2019",
+    "product": "G",
+    "country": "RU",
+    "quantity": 10992.4,
+    "value": 4511.2
+  },
+  {
+    "year": "2019",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 12450.7,
+    "value": 5183.1
+  },
+  {
+    "year": "2019",
+    "product": "T",
+    "country": "RU",
+    "quantity": 7594.9,
+    "value": 306.5
+  },
+  {
+    "year": "2019",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 23938.2,
+    "value": 1072.1000000000001
+  },
+  {
+    "year": "2020",
+    "product": "E",
+    "country": "RU",
+    "quantity": 1498.6,
+    "value": 232.1
+  },
+  {
+    "year": "2020",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2248.6,
+    "value": 349.2
+  },
+  {
+    "year": "2020",
+    "product": "F",
+    "country": "RU",
+    "quantity": 137.2,
+    "value": 38.3
+  },
+  {
+    "year": "2020",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 176.9,
+    "value": 46.9
+  },
+  {
+    "year": "2020",
+    "product": "G",
+    "country": "RU",
+    "quantity": 9191.5,
+    "value": 2324.5
+  },
+  {
+    "year": "2020",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 11362.8,
+    "value": 3003.4
+  },
+  {
+    "year": "2020",
+    "product": "T",
+    "country": "RU",
+    "quantity": 2981.5,
+    "value": 93.1
+  },
+  {
+    "year": "2020",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 21774.4,
+    "value": 625.2
+  },
+  {
+    "year": "2021",
+    "product": "E",
+    "country": "RU",
+    "quantity": 1673.0,
+    "value": 702.6
+  },
+  {
+    "year": "2021",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 2230.4,
+    "value": 927.3
+  },
+  {
+    "year": "2021",
+    "product": "F",
+    "country": "RU",
+    "quantity": 142.3,
+    "value": 56.5
+  },
+  {
+    "year": "2021",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 196.3,
+    "value": 87.2
+  },
+  {
+    "year": "2021",
+    "product": "G",
+    "country": "RU",
+    "quantity": 6833.4,
+    "value": 2882.7000000000003
+  },
+  {
+    "year": "2021",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 8407.1,
+    "value": 3621.8
+  },
+  {
+    "year": "2021",
+    "product": "T",
+    "country": "RU",
+    "quantity": 9148.300000000001,
+    "value": 562.9
+  },
+  {
+    "year": "2021",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 24491.8,
+    "value": 1729.8
+  },
+  {
+    "year": "2022",
+    "product": "E",
+    "country": "RU",
+    "quantity": 415.4,
+    "value": 542.2
+  },
+  {
+    "year": "2022",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 1066.4,
+    "value": 1374.3
+  },
+  {
+    "year": "2022",
+    "product": "F",
+    "country": "RU",
+    "quantity": 186.9,
+    "value": 98.2
+  },
+  {
+    "year": "2022",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 234.1,
+    "value": 177.9
+  },
+  {
+    "year": "2022",
+    "product": "G",
+    "country": "RU",
+    "quantity": 1660.2,
+    "value": 970.2
+  },
+  {
+    "year": "2022",
+    "product": "G",
+    "country": "SSS",
+    "quantity": 9843.9,
+    "value": 6975.1
+  },
+  {
+    "year": "2022",
+    "product": "T",
+    "country": "RU",
+    "quantity": 3636.7000000000003,
+    "value": 331.7
+  },
+  {
+    "year": "2022",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 19397.3,
+    "value": 3005.0
+  },
+  {
+    "year": "2023",
+    "product": "E",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2023",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 284.4,
+    "value": 236.4
+  },
+  {
+    "year": "2023",
+    "product": "F",
+    "country": "RU",
+    "quantity": 133.0,
+    "value": 57.3
+  },
+  {
+    "year": "2023",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 1370.7,
+    "value": 692.2
+  },
+  {
+    "year": "2023",
+    "product": "G",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2023",
+    "product": "G",
+    "country": "SSS",
+    "quantity": null,
+    "value": 5914.3
+  },
+  {
+    "year": "2023",
+    "product": "T",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2023",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 9644.0,
+    "value": 547.5
+  },
+  {
+    "year": "2024",
+    "product": "E",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2024",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 107.1,
+    "value": 56.2
+  },
+  {
+    "year": "2024",
+    "product": "F",
+    "country": "RU",
+    "quantity": 105.5,
+    "value": 44.400000000000006
+  },
+  {
+    "year": "2024",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 1626.9,
+    "value": 827.9
+  },
+  {
+    "year": "2024",
+    "product": "G",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2024",
+    "product": "G",
+    "country": "SSS",
+    "quantity": null,
+    "value": 5035.0
+  },
+  {
+    "year": "2024",
+    "product": "T",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2024",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 8715.7,
+    "value": 373.2
+  },
+  {
+    "year": "2025",
+    "product": "E",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2025",
+    "product": "E",
+    "country": "SSS",
+    "quantity": 523.1,
+    "value": 255.5
+  },
+  {
+    "year": "2025",
+    "product": "F",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2025",
+    "product": "F",
+    "country": "SSS",
+    "quantity": 834.5,
+    "value": 448.2
+  },
+  {
+    "year": "2025",
+    "product": "G",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2025",
+    "product": "G",
+    "country": "SSS",
+    "quantity": null,
+    "value": 4984.7
+  },
+  {
+    "year": "2025",
+    "product": "T",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2025",
+    "product": "T",
+    "country": "SSS",
+    "quantity": 11108.9,
+    "value": 400.9
+  },
+  {
+    "year": "2026",
+    "product": "E",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "E",
+    "country": "SSS",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "F",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "F",
+    "country": "SSS",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "G",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "G",
+    "country": "SSS",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "T",
+    "country": "RU",
+    "quantity": null,
+    "value": null
+  },
+  {
+    "year": "2026",
+    "product": "T",
+    "country": "SSS",
+    "quantity": null,
+    "value": null
+  }
+]

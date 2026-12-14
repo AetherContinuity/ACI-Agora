@@ -37,6 +37,39 @@ Julkaisu ei lähde siitä, että päätökset olivat vääriä tai Suomi epäonn
 
 Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/papers/toistaako-historia-itseaan.html), SM-015 sekä Stiglitz, Fitoussi ja Durand, *Beyond GDP* (2018), https://doi.org/10.1787/9789264307292-en. Historiallisten esimerkkien tarkennus ja alkuperäislähteiden uudelleenlukeminen jäävät avoimiksi. Tämä luku perustuu keskustelussa laadittuun luonnokseen.
 
+## 02 — Länsirata: investointi ja sitoutuminen
+
+LUONNOS · 14.12.2026
+
+Länsiradan perintö muodostuu radan lisäksi rahoitusjärjestelystä, ylläpitovastuista, alueellisen talouden muutoksista ja tulevien sukupolvien päätösmahdollisuuksista.
+
+| Aikataso | Tarkastelukohde |
+|---|---|
+| T₀ — päätös | Kustannusarvio, rahoitussitoumukset, takaukset ja hyötyodotukset |
+| T₁ — toteutus | Rakentaminen, toteutuneet kustannukset ja kustannusylitykset |
+| T₂ — käyttö | Matkustajamäärät, saavutettavuus, liikennöinti ja taloudelliset vaikutukset |
+| T₃ — perintö | Rata, velat, ylläpito, alueellinen rakenne ja jäljellä oleva päätösvalta |
+
+### Rahoitus ja vastine
+
+Aiemmassa keskustelussa kootut alustavat luvut: ensimmäisen vaiheen kustannusarvio 1,32 mrd. euroa, valtion ja kuntien rahoitusosuudet kumpikin 385 milj. euroa sekä enintään 520 milj. euron suunniteltu valtion takaama lainarahoitus. Kuntien osuus on yhteinen, ei yksittäisen kunnan sitoumus. Luvut ja sopimusehdot tarkistetaan alkuperäisistä asiakirjoista; tässä niitä ei varmennettu uudelleen. Takaus ei ole toteutunut meno, eikä lainaa ja sen takausta lasketa kahdeksi erilliseksi kustannukseksi. Kustannusarvio ei ole omaisuuden arvo.
+
+Valtion näkökulmasta tarkastellaan kansallista liikennejärjestelmää, rahoitusriskiä ja julkista vastinetta; kuntien näkökulmasta saavutettavuutta, maankäyttöä, veropohjaa ja vaihtoehtoiskustannuksia; käyttäjien ja yritysten näkökulmasta matka-aikoja, palvelutasoa, hintoja ja saavutettavuushyötyjä. Hyödyt voivat olla yhteiskunnallisia ilman suoraa omistus- tai tulovirtaoikeutta. Takaus ilman pysyvää vastineoikeutta ei sellaisenaan ole lahja.
+
+### Vaiheistus ja päätösikkuna
+
+Voidaanko ensimmäinen vaihe arvioida itsenäisenä investointina, vai synnyttääkö se taloudellisen ja poliittisen paineen toteuttaa myös seuraava vaihe? Tutkitaan ensimmäisen vaiheen käyttöarvoa ilman jatkovaihetta, jatkovaiheen lisäkustannuksia ja lisähyötyjä sekä vaihtoehtoisia liikenneinvestointeja. Sitoutumisen peruuttamattomuus on tutkimuskysymys, ei oletettu lopputulos.
+
+### Viisi perintöä
+
+Raha: rahoitus, korko, takausriski ja ylläpitomenot. Omaisuus: rata, käyttöarvo ja päätösoikeudet. Ihmiset: saavutettavuus, työmarkkinat ja hyötyjen alueellinen jakauma. Maa: maankäyttö, elinympäristöt ja elinkaaren ympäristövaikutukset. Ymmärrys: alkuperäisten ennusteiden ja toteumien vertailukelpoisuus.
+
+OGAS3:n aiempi Länsirata-tutkimus toimii jatkotarkastelun pohjana. Hyöty-kustannussuhteiden eri laskentakehykset, kiinteistöinvestointien osuus arvioiduista talousvaikutuksista ja julkisen talouden nettovaikutus erotetaan toisistaan. Niitä ei tässä luvussa vielä lasketa uudelleen. Rakentamisen työllisyysarvio ei sellaisenaan osoita pysyvää osaamista eikä BKT-vaikutus julkisen talouden tuottoa.
+
+**Mitä julkinen toimija saa vastineeksi sitoumuksistaan, ja kuka kantaa riskin, jos käyttö ja hyödyt jäävät ennakoitua pienemmiksi?**
+
+Kytkentä lukuihin 04, 06 ja 11: ehdolliset vastuut, vastineen kohdentuminen ja tulevan päätösvallan rajautuminen. Länsirata on keskeneräinen perintökoe, ei toteutuneiden pitkän aikavälin seurausten arviointi.
+
 ## 04 — Datakeskukset: kapasiteetti, määräysvalta ja kansallinen vastine
 
 LUONNOS · 14.12.2026

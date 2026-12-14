@@ -196,6 +196,14 @@ Puolustuskiinteistöjen kaikki investoinnit olivat 2025 356 M€ ja 2026 arvio 4
 
 Käyttäjän mainitsemien varalaskupaikkahankkeiden kustannukset, toteutustilanne ja rahoitusyhteys F-35-ohjelmaan jäivät varmentamatta. Tutkimuksessa erotetaan hankintakehykseen sisältyvä infra, erikseen rahoitettu infra ja yleinen puolustusvalmiuden kehittäminen. Kiinteistöjen ylläpito, vuokrat ja uusiminen huomioidaan ilman investointimenojen kaksinkertaista laskentaa.
 
+### 05.2 — Aiheuttamisperiaate ja hallinnonalojen rajat
+
+Raskaan liikenteen tarvitsema tie ja lentotoiminnan edellyttämä varalaskupaikka eivät ole sama investointitarve. Yhteiskäyttöisen infrastruktuurin siviili- ja puolustushyödyt erotetaan. Leppävirran esimerkissä keskustelussa esitetyt 180 M€ perustiehankkeelle ja 32 M€ varalaskupaikan lisäkustannukselle ovat alustavia, tässä tallennuksessa varmentamattomia lukuja. Rissalan erilliskustannus ja valtakunnallisen ohjelman laajuus jäävät avoimiksi.
+
+Yhteinen arviointiperiaate myös lukuihin 02, 04 ja 09: erotetaan ilman hanketta toteutuva perusinvestointi, hankkeen aiheuttama lisäinvestointi, aikaistamisen kustannus, jatkuvat ylläpito- ja uusimismenot sekä muille käyttäjille syntyvät hyödyt ja kustannukset. Vertailukohta määritellään eksplisiittisesti. Budjettimomentti ei yksin osoita kustannuksen aiheuttajaa. Yhteiskäyttöisen investoinnin kustannuksia ei kohdisteta kokonaan yhdelle hankkeelle ilman perustelua; vältetään kaksinkertainen laskenta. Sama periaate koskee datakeskusten sähköverkkotarpeita.
+
+Hankkeen budjetti ja hankkeen synnyttämä yhteiskunnallinen resurssitarve ovat eri asioita.
+
 ## 06 — Liikkumavara 2008–2025
 
 Kolme erillistä tarkastelutasoa: kansantalous, julkinen talous ja kotitaloudet. Ei yhdistelmäindeksiä.

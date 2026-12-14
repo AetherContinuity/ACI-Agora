@@ -8,7 +8,9 @@ Lähdekäytäntö: alustavat luvut, laskennalliset esimerkit ja avoimet kysymyks
 
 ## 01 — Toistaako historia itseään?
 
-Kysymys ei ole siitä, toistaako historia itseään sellaisenaan. Kysymys on siitä, toistuvatko samat rakenteet eri nimillä ja jääkö seuraavalle sukupolvelle samanlainen perintö eri muodossa.
+Kun kansakunta rakentaa rautatien, hankkii hävittäjiä tai myy sähköverkon, päätöksistä jää jälki paljon pidemmäksi aikaa kuin niiden tekijät ovat tehtävissään. Rakennukset, sopimukset ja velat jatkavat elämäänsä. Myös tekemättä jätetyt päätökset voivat jättää jäljen.
+
+Historia ei välttämättä toista itseään sellaisenaan. Kiinnostavampaa on kysyä, toistuvatko samat rakenteet eri nimillä ja millaisen perinnön ne jättävät.
 
 ### Neljä aikatasoa: T₀ → T₃
 
@@ -47,7 +49,7 @@ Taustajulkaisut: [Toistaako historia itseään?](https://aethercontinuity.org/pa
 
 ## 02 — Länsirata: investointi ja sitoutuminen
 
-Länsiradan perintö muodostuu radan lisäksi rahoitusjärjestelystä, ylläpitovastuista, alueellisen talouden muutoksista ja tulevien sukupolvien päätösmahdollisuuksista.
+Rautatien rakentaminen päättyy aikanaan. Rautatien taloudellinen elämä ei pääty siihen. Matkustajat, liikennöitsijät, kunnat ja valtio kohtaavat sen seuraukset vielä vuosikymmeniä myöhemmin. Länsiradan perintöön kuuluvat siten myös rahoitus, ylläpito, alueellisen talouden muutokset ja tulevien sukupolvien päätösmahdollisuudet.
 
 | Aikataso | Tarkastelukohde |
 |---|---|
@@ -151,7 +153,7 @@ SM-015:n mekanismihypoteesin ajankohtainen sovellus: EU:n, yrityksen ja Suomen o
 
 ## 05 — F-35: turvallisuus, toimintakyky ja pitkäaikainen sitoutuminen
 
-Puolustusinvestoinnin ensisijainen vastine on turvallisuus, ei kaupallinen tuotto. Tarkastelun kohteena ovat saavutettava kansallinen suorituskyky ja sen ylläpitämisen pitkäaikaiset edellytykset.
+Hävittäjän arvoa ei voida arvioida samalla tavalla kuin tehtaan kannattavuutta. Puolustusinvestoinnin ensisijainen vastine on turvallisuus, ei kaupallinen tuotto. Tarkastelun kohteena ovat saavutettava kansallinen suorituskyky ja sen ylläpitämisen pitkäaikaiset edellytykset.
 
 | Aikataso | Tarkastelukohde |
 |---|---|
@@ -250,7 +252,7 @@ Kotitalouksien uudempi vuositilasto 30.9.2026: vuoden 2025 rahoitusvarat 436,9, 
 
 Luvut on aiemmin merkitty tarkistetuiksi Tilastokeskuksen julkaisuista; tällä toimituskierroksella niitä ei varmennettu uudelleen. Julkaisuversiot eroavat, eikä lukuja yhdistetä yhteiseksi taseeksi. Nettorahoitusvarallisuus ei sisällä suoraan reaalivaroja kuten rakennuksia, maata ja infrastruktuuria. Eläkevarat eivät ole valtion vapaasti käytettävää kassaa; eläkevastuut ja tilinpidon rajaukset huomioitava. Kotitalouksien vahvistuminen on vastanäyttöä yhtenäiselle heikkenemiskertomukselle, mutta jakauma on avoin.
 
-Varallisuuden olemassaolo ei tarkoita, että se olisi velvoitteista vastaavan toimijan käytettävissä. Omaisuuden myynti ei itsessään osoita nettovarallisuuden laskua: vastikkeen arvo ja käyttö sekä tulevat tulovirrat ratkaisevat. Avoinna reaalivarat, kokonaisnettovarallisuus, ulkomainen nettovarallisuusasema ja vertailukelpoinen 2008–2025 aikasarja.
+Kuvitelkaamme kansakunta, jonka varallisuus kasvaa mutta jonka kyky huolehtia omaisuudestaan heikkenee. Onko kansakunta silloin vaurastunut? Vastaus riippuu siitä, mitä tarkoitamme vauraudella. Omaisuuden arvo voi kasvaa samaan aikaan, kun sen ylläpitämiseen käytettävissä olevat voimavarat vähenevät. Varallisuus voi lisäksi kertyä muualle kuin sinne, missä velvoitteista vastataan. Omaisuuden myynti ei itsessään osoita nettovarallisuuden laskua: vastikkeen arvo ja käyttö sekä tulevat tulovirrat ratkaisevat. Avoinna reaalivarat, kokonaisnettovarallisuus, ulkomainen nettovarallisuusasema ja vertailukelpoinen 2008–2025 aikasarja.
 
 ### Neljä avointa täydennystä
 1. Valtion ja kuntien korkomenot 2008–2025.
@@ -263,7 +265,7 @@ Lukujen 06 ja 06.1 tilastoluvut ovat keskustelusta siirrettyjä alustavia lukuja
 
 ## 07 — Yhteisöverotus: verokanta, veropohja ja ennustettavuus
 
-Verokanta, verotettava tulos ja verotuotto ovat eri suureita. Investointien houkutteleminen ja julkisen talouden rahoituspohjan vahvistaminen eivät automaattisesti toteudu samalla veromuutoksella. Ennustettavuudella on itsenäinen arvo pitkäikäisille investoinneille; toistuvien suunnanmuutosten vaikutus on arvioitava erikseen, eikä pysyvyys tarkoita muuttumattomuutta kaikissa oloissa.
+Verokannan muuttaminen on suhteellisen yksinkertainen päätös. Sen seuraukset eivät ole yhtä yksinkertaisia. Verokanta, verotettava tulos ja verotuotto ovat eri suureita. Investointien houkutteleminen ja julkisen talouden rahoituspohjan vahvistaminen eivät automaattisesti toteudu samalla veromuutoksella. Ennustettavuudella on itsenäinen arvo pitkäikäisille investoinneille; toistuvien suunnanmuutosten vaikutus on arvioitava erikseen, eikä pysyvyys tarkoita muuttumattomuutta kaikissa oloissa.
 
 Havainnollistava 20 → 18 prosentin muutos: samalla veropohjalla verotuotto pienenee 10 %. Entisen tuoton saavuttaminen edellyttää 20/18 − 1 = 11,11 % suurempaa veropohjaa. Tämä on aritmeettinen ehto, ei käyttäytymisennuste. Varsinainen takaisinmaksukoe vertaa toteumaa veropohjaan, joka olisi muodostunut ilman muutosta. Verokannan muutoksen oikeudellinen tila ja virallinen vaikutusarvio tarkistetaan ennen julkaisua.
 
@@ -277,7 +279,7 @@ Perintökokeessa arvioidaan, syntyykö pysyvää rahoituspohjaa ja toimintakyky�
 
 ## 08 — Liikenteen sähköistyminen ja infrastruktuurin kaksoisvastuu
 
-Liikenteen sähköistyminen voi vähentää fossiilisten polttoaineiden tuontia, päästöjä ja polttoaineveropohjaa. Tiestön kunnossapito- ja uusimistarve ei samalla automaattisesti vähene. Polttoaineverot eivät ole suoraan korvamerkittyjä tienpitoon. Tarkastellaan erikseen julkisen talouden kokonaisrahoitusta, liikenteen käyttäjäkustannuksia ja infrastruktuurin resurssitarvetta.
+Kun auto vaihtaa käyttövoimaa, tie jää paikalleen. Liikenteen sähköistyminen voi vähentää fossiilisten polttoaineiden tuontia, päästöjä ja polttoaineveropohjaa. Tiestön kunnossapito- ja uusimistarve ei samalla automaattisesti vähene. Polttoaineverot eivät ole suoraan korvamerkittyjä tienpitoon. Tarkastellaan erikseen julkisen talouden kokonaisrahoitusta, liikenteen käyttäjäkustannuksia ja infrastruktuurin resurssitarvetta.
 
 T₀: sähköistymisen tavoitteet ja veropohja. T₁: ajoneuvot, latausverkosto ja sähköverkon vahvistukset. T₂: liikennesuorite, energiankulutus, verotulot, tuontipolttoaineiden säästö ja ylläpito. T₃: tiestön, latausjärjestelmän ja sähköverkon jäljellä oleva käyttöarvo, uusimisvastuut ja rahoituspohja.
 
@@ -295,7 +297,7 @@ Vastanäyttö: hallittu lataus, tehokkaampi energiankäyttö ja yhteiskäyttöin
 
 ## 09 — Sähkönsiirto: kustannukset, kapasiteetti ja luonnonvarat
 
-Sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
+Sähköverkko rakennetaan tulevaa käyttöä varten. Rakentamispäätös on kuitenkin tehtävä ennen kuin tulevan käytön määrä varmasti tunnetaan. Siksi sähköverkon rakentamisohjelmaa tarkastellaan itsenäisenä pitkäikäisenä investointikokonaisuutena. Kantaverkko, alueverkot, jakeluverkot ja asiakaskohtaiset liittymät erotetaan. Aiemman tutkimuksen Fingridin investointi- ja liittymätietoja hyödynnetään myöhemmin lähdevarmennettuina; tässä ei esitetä uutta ohjelman euromäärää tai toteutumisennustetta.
 
 T₀: kulutus- ja tuotantoskenaariot, liittymät ja investointipäätökset. T₁: johdot, sähköasemat, muuntajat, maa-alueet ja rahoitus. T₂: toteutunut käyttö, siirtokyky, häviöt, tariffit ja ylläpito. T₃: jäljellä oleva kapasiteetti, uusimisvastuut, käyttöoikeudet ja luonnon tilan muutokset.
 
@@ -323,7 +325,7 @@ Lähteet:
 
 ## 10 — Luonto vihreän siirtymän taseessa
 
-Luonnon perintöä arvioidaan lukujen 02–09 yhteisvaikutuksena, ei uutena erillisenä laskentahankkeena. Ilmastohyöty, luonnon monimuotoisuus ja luonnonvarojen käyttö ovat erillisiä arviointikohteita. Vähäpäästöinen tuotanto voi samalla aiheuttaa paikallisia ekologisia haittoja; vaihtoehtoisen kehityskulun päästöt ja luontohaitat on huomioitava.
+Luonnossa eri hankkeiden vaikutukset eivät noudata hallinnonalojen rajoja. Sama metsä voi olla osa liikennejärjestelmän, energiantuotannon ja sähkönsiirron suunnitelmia. Luonnon perintöä arvioidaan siksi lukujen 02–09 yhteisvaikutusten kautta. Ilmastohyöty, luonnon monimuotoisuus ja luonnonvarojen käyttö ovat erillisiä arviointikohteita. Vähäpäästöinen tuotanto voi samalla aiheuttaa paikallisia ekologisia haittoja; vaihtoehtoisen kehityskulun päästöt ja luontohaitat on huomioitava.
 
 T₀: luonnon lähtötila ja vaihtoehtoinen kehitys. T₁: rakentaminen, raivaus, materiaalit ja vesitalous. T₂: käytön päästöt, luonnonvarojen kulutus, elinympäristöjen muutokset ja kunnossapito. T₃: jäljellä oleva ekologinen toimintakyky, palautumisaika, ennallistamisvastuu ja mahdollisesti peruuttamattomat menetykset.
 
@@ -349,7 +351,7 @@ Kytkentä §11: havaintovaje, arviointivaje, korjausvaje ja aikajännevaje. Kytk
 
 ### Mittaristo ennen palautesilmukkaa
 
-Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018) toimii käsitteellisenä lähtökohtana. BKT mittaa tuotantoa, ei kokonaisvaltaista hyvinvointia, varallisuutta tai tulevaa toimintakykyä. Ongelma ei ole välttämättä mittarin virheellisyys vaan päätöksenteon tilannekuvan rajallisuus. Muissa tilastoissa saatavilla oleva tieto voi jäädä yhdistämättä. Omaisuuden myyntihinta, velka, kapasiteetti ja verotulo eivät sellaisinaan ole BKT:n mittareita.
+Mistä tiedämme, että olemme menossa oikeaan suuntaan? Ennen kuin voimme vastata, meidän on kysyttävä, mitä oikeastaan havaitsemme. Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018) toimii käsitteellisenä lähtökohtana. BKT mittaa tuotantoa, ei kokonaisvaltaista hyvinvointia, varallisuutta tai tulevaa toimintakykyä. Ongelma ei ole välttämättä mittarin virheellisyys vaan päätöksenteon tilannekuvan rajallisuus. Muissa tilastoissa saatavilla oleva tieto voi jäädä yhdistämättä. Omaisuuden myyntihinta, velka, kapasiteetti ja verotulo eivät sellaisinaan ole BKT:n mittareita.
 
 | Tapaus | Näkyvä tavoite tai tunnusluku | Täydentävä arviointitarve |
 |---|---|---|
@@ -402,6 +404,8 @@ Länsiradan saavutettavuus, energiasopimusten ja omistuksen tuottamat oikeudet, 
 SM-015 v0.2 §4 kuvaa ajallista hajaantumista, toimivaltarajojen ylittämistä ja erikseen perusteltavien päätösten yhteisvaikutusta. §6 sisältää falsifiointiehtoja. Beyond Investment käyttää tätä mekanismihypoteesina, ei todistettuna yleislakina. PPA:n riskinsiirto, omistuksen vaikutukset ja päätösikkunan ajoitus vaativat erillistä näyttöä. Lähde: https://aethercontinuity.org/papers/sm-015-political-feedback-loop.html (aiempi avausmerkintä 14.12.2026; ei uudelleen tarkistettu).
 
 Beyond GDP (Stiglitz, Fitoussi ja Durand, 2018, https://doi.org/10.1787/9789264307292-en) on mittaamisen ja hyvinvoinnin käsitteellinen tausta. Viiden perinnön kehikko on tämän käsikirjoituksen oma synteesi, ei OECD:n luokittelu. Koko OECD-teosta ei luettu uudelleen tällä tallennuskierroksella.
+
+Tutkimuksen nykyinen tulos on ennen kaikkea yhteinen arviointikehikko, ei vielä empiirinen osoitus Suomen kansallisen kokonaisperinnön heikkenemisestä.
 
 Tutkimuksen raja: vuosien 2008–2025 havaintoja, nykyisiä päätöksiä ja tulevia skenaarioita ei sekoiteta. Luonnos ei osoita Suomen kokonaisperinnön heikentyneen eikä yksittäisten hankkeiden epäonnistuneen. Vastanäyttö ja vaihtoehtoiset kehityskulut säilytetään. Alkuperäislähteiden ja lukujen tarkistus ennen julkaisua on kesken.
 

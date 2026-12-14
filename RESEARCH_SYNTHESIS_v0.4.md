@@ -27,7 +27,7 @@ V2 tarkoittaa arkistoidun aineiston tai johdetun tuloksen tarkastusta, ei tuoret
 |---|---|---|
 | Kanta, BKT, NKT | real-capital/results.json, 15a9/15af-kyselyt; 48857832954 | V2 |
 | Hajotelma, toimialat | industry-capital/results.json | V2 uusintalaskenta |
-| Nettoinvestointi | 48742040083 / 16499323126 | V2, pysyvä kopio avoin |
+| Nettoinvestointi | 48742040083 / 16499323126 | V2, pysyvä kopio data/runs/48742040083/ |
 | Nettosäästö | domestic-saving/annual.json | V2 |
 | FDI | national-fdi/data.json | V2 uusintalaskenta |
 | Työtunnit | 48489461670 / 16374349995 | V2, pysyvä kopio avoin |

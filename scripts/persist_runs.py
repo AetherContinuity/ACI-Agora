@@ -5,7 +5,8 @@ This script scans the repository's Markdown files for run ids, downloads the
 artifacts of every cited run that is not yet archived, verifies each zip
 against GitHub's digest, and extracts it to data/runs/<run_id>/<artifact>/.
 
-Standard library only. Needs GITHUB_TOKEN (or GH_TOKEN) and GITHUB_REPOSITORY.
+Standard library only. Needs GITHUB_TOKEN (or GH_TOKEN) and GITHUB_REPOSITORY. Runs not found
+there are looked up in PERSIST_EXTRA_REPOS (comma-separated).
 """
 import hashlib
 import io
@@ -78,17 +79,22 @@ def _safe_extract(data, dest):
     return files
 
 
-def archive_run(repo, run_id, token):
-    base = f"{API}/repos/{repo}/actions/runs/{run_id}"
-    try:
-        run = _get(base, token)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return {"run_id": int(run_id), "status": "not_found_in_repository"}
-        raise
+def archive_run(repos, run_id, token):
+    """Look the run up in each repository in turn; the first match is archived."""
+    for repo in repos:
+        base = f"{API}/repos/{repo}/actions/runs/{run_id}"
+        try:
+            run = _get(base, token)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+    else:
+        return {"run_id": int(run_id), "status": "not_found_in_repository", "searched": repos}
     arts = _get(f"{base}/artifacts?per_page=100", token)["artifacts"]
     record = {
         "run_id": run["id"],
+        "repository": repo,
         "workflow": run["name"],
         "head_branch": run["head_branch"],
         "head_sha": run["head_sha"],
@@ -111,12 +117,15 @@ def archive_run(repo, run_id, token):
     record["status"] = "archived" if any("files" in x for x in record["artifacts"]) else "no_artifacts"
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "run.json").write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n")
-    return {k: record[k] for k in ("run_id", "workflow", "status")}
+    return {k: record[k] for k in ("run_id", "repository", "workflow", "status")}
 
 
 def main():
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     repo = os.environ.get("GITHUB_REPOSITORY", "AetherContinuity/ACI-Agora")
+    # Runs cited here were also made in other ACI repositories.
+    extra = os.environ.get("PERSIST_EXTRA_REPOS", "AetherContinuity/aethercontinuity.github.io")
+    repos = [repo] + [r.strip() for r in extra.split(",") if r.strip() and r.strip() != repo]
     if not token:
         sys.exit("GITHUB_TOKEN or GH_TOKEN required")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -127,7 +136,7 @@ def main():
         if run_id in index and index[run_id]["status"] != "not_found_in_repository":
             continue
         try:
-            index[run_id] = archive_run(repo, run_id, token)
+            index[run_id] = archive_run(repos, run_id, token)
         except Exception as e:  # keep archiving the rest; report at the end
             failures += 1
             print(run_id, "FAILED", e, file=sys.stderr)

@@ -3,7 +3,7 @@
 
 Aether Continuity Institute · Luonnos v2 · 14.12.2026
 
-Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Valmiina luvut 1–11; muut luvut kirjoitetaan samalla mallilla. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
+Kirjoitettu ohjeen [`beyond-investment-v2-brief.md`](beyond-investment-v2-brief.md) mukaan. Kaikki luvut 1–12 kirjoitettu; seuraava vaihe on asiantuntijakatselmointi. Lähteet ja rajaukset ovat viitteissä luvun lopussa, varmennukset [claim-auditissa](claim-audit-v0.4.md).
 
 ---
 
@@ -182,6 +182,8 @@ Googlen omien arvioiden mukaan rakennusvaihe tukee keskimäärin noin 37 000 ty�
 Datakeskus tarvitsee kolmea asiaa, jotka Suomessa ovat yhteisiä tai julkisia: maata, verkkoa ja sähköä.
 
 Maa: Google osti vuonna 2024 Metsähallitukselta noin 1 400 hehtaaria maata Kajaanista ja Muhokselta.[^48] Valtion metsämaa muuttui yhtiön omaisuudeksi.
+
+Mitä maalle sen jälkeen tapahtui, näyttää, miten valvonta jakautuu. Syksyllä 2026 Lupa- ja valvontavirasto kehotti Googlen hankeyhtiötä keskeyttämään molempien hankealueiden valmistelutyöt ja määräsi ne keskeytettäviksi, kunnes ympäristövaikutusten arviointi on valmis. Viraston mukaan alueilla oli muun muassa poistettu puita, kuorittu pintamaita ja rakennettu työmaateitä. Muhoksen työmaasta virasto teki tutkintapyynnön poliisille. Valvonta jakautuu kolmelle: kunta valvoo rakentamista, Metsäkeskus metsälakia ja Lupa- ja valvontavirasto ympäristövaikutusten arviointia ja vesilakia. Oikeusasiamiehelle antamissaan lausunnoissa virasto katsoo toimineensa toimivaltansa rajoissa, mutta pitää ympäristölainsäädäntöä riittämättömänä datakeskusten energiatarpeen, hukkalämmön, melun ja alueidenkäytön osalta.[^117] Oikeusasiamiehen ratkaisu on kesken, eikä tässä väitetä kenenkään toimineen väärin. Havainto on toinen: jokainen kolmesta valvojasta voi olla toiminut oikein, ja kokonaisuus silti jäänyt valvomatta.
 
 Verkko: Fingridin kantaverkkosuunnitelma mitoitetaan mahdollistamaan noin 10 gigawattia uutta teollista kulutusta, ja kantaverkon investoinnit ovat 5,2 miljardia euroa vuoteen 2035.[^17] Verkon kustannukset maksavat kaikki sähkönkäyttäjät siirtomaksuissaan. Google perustelee pohjoisia sijaintejaan sillä, että ne hyödyntävät olemassa olevaa verkkoa vähähiilisen tuotannon lähellä ja vähentävät uusien verkkoinvestointien tarvetta.[^43]
 
@@ -660,6 +662,64 @@ Korjaantumista odottava yhteiskunta ei ole muuttumattomassa tilassa.
 
 ---
 
-## 12
+## 12. Kansakunnan perintö
 
-*Kirjoitetaan luvun 06 mallilla.*
+Eurooppa tavoittelee teknologista suvereniteettia. Suomen pitäisi samalla määritellä, mitä suvereniteetti tarkoittaa Suomelle. Muuten saatamme onnistua erinomaisesti jonkun toisen strategian toteuttamisessa.
+
+Tässä teoksessa suvereniteetti ei tarkoita omavaraisuutta eikä irtautumista. Se tarkoittaa seuraavan sukupolven kykyä tehdä omat päätöksensä: muuttaa suuntaa, ylläpitää perimäänsä ja jättää ylläpitämättä se, mitä se ei tarvitse. Tämän luvun havainto on, että **tätä kykyä ei kuluta mikään yksittäinen päätös, vaan velvoitteiden siirtyminen korista toiseen niin, ettei kukaan laske niitä yhteen**.
+
+### Siirto korista toiseen
+
+Tapaukset kertovat saman asian eri muodoissa. Länsirata rakennetaan yhtiössä, mutta sen velka luetaan julkiseksi velaksi (luku 02). Fortumin sähköverkko vaihtoi omistajaa, ja hinnoitteluvalta lähti verkon mukana (luku 03). Datakeskus sijaitsee Suomessa, mutta päätökset sen käytöstä tehdään muualla (luku 04). Hävittäjähankinnan elinkaarikulut ja lentotukikohtien ylläpito siirtyvät tuleville budjeteille (luku 05). Kunnat rakensivat palvelurakennuksia, ja niiden ylläpito siirtyi osin hyvinvointialueille (luku 06). Polttoaineveron pohja sulaa, mutta tien kuluminen jää (luku 08). Maankäyttösektorin päästövaje muuttuu jousto-oikeuksien ostoksi (luku 10). Eläkeiän nosto siirtää osan eläkemenosta työttömyysturvaan (luku 11). Myös valvonta jakautuu koreihin: datakeskuksen hankealueella kunta, Metsäkeskus ja Lupa- ja valvontavirasto valvovat kukin omaa osaansa (luku 04).
+
+Jokainen kori on erikseen tasapainossa. Hankeyhtiöllä on rahoitussuunnitelma, eläkelaitoksella vakavaraisuus, hyvinvointialueella talousarvio. Kokonaisuuden tasetta ei laadi kukaan.
+
+Rahoitustilinpito näyttää, miten korit eroavat toisistaan. Vuoden 2025 lopussa julkisyhteisöjen nettorahoitusvarat olivat 172,6 miljardia euroa. Luku on positiivinen, koska työeläkelaitoksilla oli 283,0 miljardia euroa. Valtionhallinnon nettorahoitusvarat olivat −101,7 ja hyvinvointialueiden −10,0 miljardia euroa.[^111] Kotitalouksien nettorahoitusvarat olivat 224,4 miljardia euroa ja kasvoivat vuodessa 35,9 miljardia.[^112] Yhteenlaskettu luku kertoisi vauraasta kansakunnasta. Korikohtaiset luvut kertovat, kenellä on varat ja kenellä velvoitteet. Eläkevarat eivät ole valtion kassaa, vaan niiden vastapuolena ovat tulevat eläkkeet.
+
+### Ihmisten perintö
+
+Väestöllinen huoltosuhde on nyt noin 62. Tilastokeskuksen vuoden 2024 ennusteen mukaan se pysyisi noin 60:ssä vuoteen 2039 ja nousisi sen jälkeen 72:een vuoteen 2070 mennessä.[^113] Ennuste olettaa kokonaishedelmällisyysluvun pysyvän 1,26:ssa ja nettomaahanmuuton suureksi. Työikäisten määrä kasvaisi ennusteen mukaan lähes 300 000:lla vuoteen 2040 mennessä, mutta kasvu nojaa maahanmuuttoon.[^113] Asuntokuntia oli vuonna 2025 15 prosenttia enemmän kuin vuonna 2008, mutta asuntoväestöä vain kuusi prosenttia enemmän.[^114]
+
+Luvun 11 havainnot kuuluvat tähän. Pidentyneet työurat on tehty pääosin hoivassa, opetuksessa ja terveydenhuollossa, ja pisimpään jatkavat ne, jotka voivat itse muokata työtään. Ihmisten perintö ei ole vain väestön määrä, vaan myös se, kenellä on mahdollisuus käyttää osaamistaan.
+
+Osaamisella on oma putkensa. Yhdysvaltalaisen palkka-aineiston mukaan 22–25-vuotiaiden työllisyys tekoälylle altistuneissa ammateissa on jäänyt noin viidenneksen jälkeen vähemmän altistuneista, kun kokeneiden työllisyys samoissa ammateissa on pysynyt vakaana. Kirjoittajat pitävät tulosta varhaisena kuvailevana indikaattorina, ei kausaalisena arviona.[^115] Suomessa työnantajat kertovat samasta: aloittelijoiden on vaikea työllistyä, kokeneista on pulaa.[^116] Jos sisääntulo sulkeutuu, kukaan ei kerrytä kokemusta, joka nyt suojaa vanhempia. Paalupaikat ovat tänään varattuja, mutta 10–15 vuoden päästä niille ei ole seuraajia. Osaaminen kuluu kuten tie: ylläpidon laiminlyönti ei näy heti.
+
+### Viisi perintöä ja Beyond GDP
+
+Teos lähti liikkeelle *Beyond GDP* -teoksen kysymyksestä: mitä mittarit eivät näe? Viiden perinnön kehikko on sukua pääomalähestymistavalle, jota käytetään esimerkiksi Stiglitzin, Senin ja Fitoussin raportissa (2009), OECD:n How's Life -raporteissa ja Maailmanpankin Changing Wealth of Nations -sarjassa. Kehikko on tämän teoksen oma synteesi, ei OECD:n luokittelu.
+
+| Perintö | Beyond GDP:n vastine | Mitä otimme | Mitä lisäämme tai mistä olemme eri mieltä |
+|---|---|---|---|
+| Raha | Kestävyys, julkinen velka, taloudellinen epävarmuus | Varallisuus- ja velkamittarit BKT:n rinnalle | Korikohtainen tarkastelu: kuka kantaa velvoitteen, ei vain kuinka suuri se on |
+| Omaisuus | Tuotettu pääoma, nettokansantuote | Pääoman kuluminen ja nettomittarit | Ylläpitovastuu ja korjausvelka osana perintöä; omistus ja hallinta erikseen |
+| Ihmiset | Inhimillinen pääoma, hyvinvoinnin jakautuminen | Osaaminen ja terveys pääomana | Osaamisputki ja se, kuka voi käyttää osaamistaan; eläkejärjestelmän yksipuolinen silmukka |
+| Maa | Luonnonpääoma, ympäristön kestävyys | Ekologinen tila erillisenä, ei rahaksi muutettuna | Hankekohtainen arviointi ei näe summaa; palautumaton erikseen palautuvasta |
+| Ymmärrys | Luottamus, instituutiot, tilastojärjestelmä | Mittaamisen rajat | Havaintokyky ja korjauskyky: havainnolla pitää olla ennalta sovittu seuraus |
+
+Teoksen oma lisä on kaksi asiaa. Ensimmäinen on aikataso: jokainen päätös tarkastellaan päätöksen, toteutuksen, käytön ja perinnön vaiheessa. Toinen on aiheuttamisperiaate: kysymme, kuka hyötyy, kuka maksaa ja kenellä on mahdollisuus poistua. Perintöjä ei lasketa yhteen, eikä yhden kasvu korvaa toisen heikkenemistä.
+
+### Miksi nämä tapaukset
+
+Tapaukset on valittu kolmella perusteella. Jokaisessa päätöksen seuraukset ulottuvat selvästi yli vaalikauden. Jokainen edustaa ainakin yhtä viidestä perinnöstä. Jokaisesta on julkista aineistoa, jonka lukija voi tarkistaa. Valinnassa on myös vinouma: tapaukset valittiin, koska niissä epäilimme jotakin jäävän näkemättä. Siksi mukana on tapauksia, joissa palautesilmukka toimi: Norjan tarkastusviraston hävittäjätarkastus (luku 05) ja eläkejärjestelmä (luku 11). Teos ei osoita, että Suomen kokonaisperintö olisi heikentynyt tai että yksittäiset hankkeet olisivat epäonnistuneet.
+
+### Vastanäyttö
+
+Kansakunnan perintö ei ole yksiselitteisesti heikkenemässä. Kotitalouksien varallisuus on kasvanut, eläkevarat ovat suuret, työikäinen väestö kasvaa ja korjausvelkaa mitataan. Monet tapausten päätöksistä ovat perusteltuja: rata parantaa saavutettavuutta, hävittäjät turvallisuutta, verkko sähköistymistä. Keskinäinen riippuvuus Euroopan unionissa ja Natossa voi vahvistaa toimintakykyä enemmän kuin heikentää sitä. Suvereniteetti ei ole autarkiaa. Korien välinen siirto ei myöskään aina ole virhe: joskus kustannus kuuluukin toiseen koriin, ja juuri sen arvioiminen on politiikkaa.
+
+### Lopuksi
+
+Lähdimme tutkimaan, miksi pääomakanta kasvoi mutta nettokansantuote ei. Vastaus löytyi rakennuksista. Matkan varrella kysymys muuttui. Rakennukset ovat näkyviä, sopimukset, velvoitteet ja menetetty osaaminen eivät.
+
+Investointien määrä kertoo, kuinka paljon yhteiskunta rakentaa. Kansakunnan perintö kertoo, mitä rakentamisen jälkeen jää jäljelle, ja ennen kaikkea sen, kykeneekö seuraava sukupolvi vielä muuttamaan suuntaa.
+
+Avoimeksi jää kysymys, johon yksikään tilasto ei vastaa yksin: kasvatammeko seuraavan sukupolven toimintamahdollisuuksia vai sen velvoitteita?
+
+### Viitteet
+
+[^111]: Tilastokeskus, rahoitustilinpito 2025Q4, julkaistu 31.3.2026. Sosiaaliturvarahastot 284,6 mrd. euroa, josta työeläkelaitokset 283,0 mrd. euroa. Lukuja ei yhdistetä yhteiseksi taseeksi; ks. research/beyond-investment.md, luku 06.2.
+[^112]: Tilastokeskus, kotitalouksien rahoitusvarat ja velat 2025, julkaistu 30.9.2026.
+[^113]: Tilastokeskus, väestöennuste 31.12.2024 ja tiedote "Nykyinen maahanmuutto ylläpitää väkiluvun kasvua, ei estä huoltosuhteen heikkenemistä".
+[^114]: Tilastokeskus, asuntokunnat ja asuntoväestö 2008–2025; data/derived/housing-credit.json, osio households.
+[^115]: Brynjolfsson, E., Chandar, B. ja Chen, R. (2025, päivitetty elokuu 2026). Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. Stanford Digital Economy Lab.
+[^116]: Duunitori, it-alan ja teollisuuden työmarkkinatilanne 2026.
+[^117]: Lupa- ja valvontavirasto, tiedotteet 6.10.2026 ja 14.12.2026 (lausunnot oikeusasiamiehelle Tuike Finland Oy:n Muhoksen ja Kajaanin hankkeista); Yle 14.12.2026. Ks. research-archive/2026-12-14/datacenter-supervision/.

@@ -6,9 +6,10 @@ Arkistohaara experiment/pt-metadata-20261211. Ei uutta ulkoista hakua.
 | 2025 nettosäästö S1 8095, S13 -9027, S14 8621, S11 5496, S12 2499 M€ | 2026-12-12/domestic-saving/annual.json | V2: B8N-rivit tarkastettu; sektorit eivät kata kaikkia S1-eriä |
 | FDI 2013–25 | 2026-12-11/national-fdi/data.json, query.json, manifest.json | V2: JSON-stat luokkien NII (sijoitus Suomeen) ja NIO (sijoitus ulkomaille) summat laskettu uudelleen: 85056, 138883 M€; Suomen nettotulo NIO−NII=53827 M€. Ei kassavirta. |
 | Toimialahajotelma ja rakentamisen kanta/NVA | 2026-12-11/industry-capital/results.json ja raakadata | tiedostot löytyvät, tämän kierroksen sisältötarkastus kesken |
-| Nettoinvestointi omaisuuslajeittain | ajo 48742040083 | pysyvä arkistokattavuus vielä osoittamatta |
-| Rakentamisen työtunnit | NKT ajo 48489461670 | pysyvä arkistokattavuus vielä osoittamatta |
+| Nettoinvestointi omaisuuslajeittain | [data/runs/48742040083/national-capital-structure/capital-structure.csv](../data/runs/48742040083/national-capital-structure/capital-structure.csv) (ajo 48742040083) | pysyvä kopio mainissa 14.12.2026; ZIP SHA256 täsmää alla kirjattuun |
+| Rakentamisen työtunnit | NKT ajo 48489461670 (ACI-päärepo) | pysyvä kopio avoin: arkistoija hakee ajon jatkossa myös päärepon ajoista, ks. [data/runs/index.json](../data/runs/index.json) |
 | Kuntatalous | 2026-12-12/municipal | semanttinen vertailu avoin |
+Ajonumerolla viitattujen ajojen pysyvät kopiot: [data/runs/](../data/runs/README.md); tila ajoittain [index.json](../data/runs/index.json). Arkistohaaran research-archive/-polut eivät ole mainissa.
 V2 ei tarkoita tuoretta alkuperäislähdehakua tai riippumatonta replikaatiota. SHA256-manifestien sisältöä ei tässä kierroksessa verrattu tiedostotavuihin. v0.4 ei vielä valmis.
 
 ## Toimialahajotelman uusintalaskenta

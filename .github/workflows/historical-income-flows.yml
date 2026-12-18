@@ -1,0 +1,56 @@
+name: Historical income flows archive
+on:
+  push:
+    branches: ['research/historical-income-flows']
+    paths: ['.github/workflows/historical-income-flows.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch source metadata and current-price series
+        shell: python
+        run: |
+          import json, pathlib, urllib.request, datetime
+          root = pathlib.Path('research-archive/historical-income-flows')
+          root.mkdir(parents=True, exist_ok=True)
+          base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'
+          for table in ['15a9','15ac','15ad','15ah']:
+              url = base + table + '.px'
+              with urllib.request.urlopen(url, timeout=60) as response:
+                  meta = json.load(response)
+              (root / (table + '-metadata.json')).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding='utf-8')
+              query = []
+              for var in meta['variables']:
+                  code = var['code']
+                  values = var['values']
+                  if code == 'timeperiod_y':
+                      values = [v for v in values if v.isdigit() and 1975 <= int(v) <= 2025]
+                  elif code == 'contentscode':
+                      values = [v for v,t in zip(values,var['valueTexts']) if v == 'ntp-cp' or 'käyp' in t.lower()]
+                      if not values:
+                          raise ValueError('Current-price measure not identified: ' + table)
+                  query.append({'code':code,'selection':{'filter':'item','values':values}})
+              body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
+              req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
+              with urllib.request.urlopen(req, timeout=120) as response:
+                  raw = json.load(response)
+              (root / (table + '-raw.json')).write_text(json.dumps(raw, ensure_ascii=False), encoding='utf-8')
+          (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base,'years':[1975,2025]}, indent=2))
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-income-flows
+          path: research-archive/historical-income-flows/
+      - name: Archive successful retrieval on research branch
+        if: github.ref == 'refs/heads/research/historical-income-flows'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research-archive/historical-income-flows
+          git commit -m "Archive historical income flow source responses" || exit 0
+          git push

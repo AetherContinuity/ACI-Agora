@@ -1,0 +1,11 @@
+# A16 Evidence 001 – Vesivoimapääoman lähtötaso
+18.12.2026. Verkkohakutulosten lähdekatkelmat, ei täydellinen aineistoauditointi.
+Motiva: 3190 MW, noin 250 laitosta. https://www.motiva.fi/tietopankki/vesivoima-suomessa/
+Energiateollisuus: noin 3100 MW, yli 220 verkkoon liitettyä laitosta, noin 13 TWh/v, noin 2/3 säädettävää. https://energia.fi/energiatietoa/energiantuotanto/sahkontuotanto/vesivoima/
+ZETVESI raportti s.22: noin 2100 MW säätökykyistä. https://www.motiva.fi/wp-content/uploads/sites/2/2025/09/Vesivoiman-merkitys-Suomen-energiajarjestelmalle.pdf#page=22
+StatFin 12sv: 2024 vesivoima 14132 GWh, sähköntuotanto 79872 GWh, kulutus 83053 GWh. https://pxweb2.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ehk/12sv.px/table/tableViewLayout1/
+Fortum Suomessa: 33 omaa/yhteisomisteista laitosta, noin 1500 MW, 13 omaa ja 20 Kemijoki-yhteisomistuksen kautta. https://www.fortum.com/fi/tietoa-meista/yhtiomme/fortum-maailmalla/tietoa-toimintamaistamme/fortum-suomessa
+1500/3190=47.0 %, suuruusluokka, ei varmennettu omistus- tai markkinaosuus.
+Fortum laitosluettelon näkyvä 11 laitoksen otos (käyttöönotto, nykyinen MW): Imatra 1929 192; Tainionkoski 1949 62; Aittokoski 1960 45; Ala-Utos 1957 1; Jylhämä 1952 55; Leppikoski 1963 21; Montta 1957 47; Nuojua 1955 81; Pyhäkoski 1951 149; Pälli 1954 51; Seitenoikea 1961 39. Summa 743 MW, vuosikymmenittäin 1920 192, 1940 62, 1950 384, 1960 105. Ei alkuperäinen kapasiteetti, ei täydellinen luettelo. https://www.fortum.com/fi/tietoa-meista/energiantuotanto/voimalaitokset/vesivoimalaitokset
+Fortumin 2012 raportti ilmoitti Suomessa noin 1500 MW. https://www.fortum.com/fi/sites/default/files/documents/kestavan_kehityksen_raportti_2012.pdf#page=14
+Vastanäyttö: pyöristetyt 2012 ja nykyiset luvut eivät tue huomattavaa kapasiteetin laskua; laskentaperusteet tarkistettava. Ei näyttöä hyödyn kohdentumisen muutoksesta. Seuraava: täydellinen laitosluettelo, Kemijoki Oy:n osakelajit ja tuotanto-oikeudet, historiallinen rahoitus, sopimukset, tulovirrat ja ekologiset kustannukset. Lähteiden kapasiteetti- ja laitosmääräerot säilytetään näkyvissä.

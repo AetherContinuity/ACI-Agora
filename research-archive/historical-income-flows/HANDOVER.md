@@ -1,0 +1,27 @@
+# AGORA II — palautuspiste 2026-12-19
+
+## Alkuperäinen kysymys (säilytettävä)
+Kun Suomeen on aikojen saatossa kertynyt väestöä, hallintoa ja tukipalveluja, samaan aikaan ne on kustannettu jollain. Nyt on havaittu että tuo jokin ei ole kustantanut pitkään aikaan kaikkea. Mitä jollekin on oikein tapahtunut?
+
+## Tutkimuslogiikka
+Rekonstruoi 1975–2025 ansaintaperusta, yhteiskunnan kertymä ja rahoitusvaje. Neljä tiliä: A tuotanto, B omaisuus ja omistus, C rakenteet ja vastuut, D rahoitus. Älä oleta palveluja rasitteeksi tai vuotta 2007 normaaliksi. Erota brutto/netto, nimellinen/reaalinen, kotimainen tuotanto/kansantulo, varanto/virta ja kirjanpito/kausaliteetti. Kilpailevat mekanismit: tulolähteiden menetys, korvautumattomuus, jakautuminen, kertymä, väestörakenne. Nämä eivät korvaa aiempaa hypoteesirekisteriä.
+
+## Aineistokartta ja palautusjärjestys
+Kaikki polut suhteessa repoon AetherContinuity/ACI-Agora, haara research/historical-income-flows.
+1. data/derived/nkt-anchor.json — aiempi reaalinen pääomakanta ja nettotuotanto. 2008–25 kanta +21.85%, NDP +0.59%, GDP +4.23%, CFC +20.78%. Tarkista lähdevuosikerta, ketjutettujen volyymien epäadditiivisuus.
+2. research-archive/historical-income-flows/15a9-{metadata,query,raw}.json ja 15ac-{metadata,query,raw}.json — alkuperäiset sektoritilit; retrieval.json. 15ac blob 49c2baa7feb0b4dc75ab1976c16f97d81c3cab29.
+3. research-archive/historical-income-flows/net-saving-by-sector.json — commit 3352df1b54204924d58e7fd4fb2485524965d395. Sektorien summa täsmää 51 vuotta. 2007–25 S1 B8N 23549→7625; S11 13364→5282; S13 10339→-9235; S14 -310→8587; S12 500→2496; S15 -344→495 (milj. euroa).
+4. research-archive/historical-income-flows/corporate-income-bridge.json — e26a0b9b3e017b3b7c8f1d9ebbe9e4e89be14dc8. S11 B13N 31483→28466; net D4 -11820→-17858; redistribution -6299→-5326. Muutos B8N -8082 = -3017-6038+973.
+5. research-archive/historical-income-flows/property-income/15ac-raw.json ja net-property-income.json — 97d8917a031e10d49cda29e3742f66d2cf97d553. Raw blob 8494941b81f2ee6392817bde2a07cb90e263e533. 7 sektoria, 18 erää, 51 vuotta, ei puuttuvia, pääluokkien täsmäytysero max 1 milj. S11 net D421 -5919→-12069; D41 -3028→-5935; D43 -708→1888. Vastaanottajasektorit eivät osoita kahdenvälisiä maksuja.
+6. research-archive/historical-income-flows/government-income-bridge.json — e8c4f78b00fa1132bf604bbc79b608df47c7a5d3. S13 B5N 26808→42862; B6N 49182→63686; P3K 38843→72921. B8N muutos -19574 = +16054 -1550 -34078. Julkisyhteisöt sisältävät työeläkelaitokset.
+7. research-archive/historical-income-flows/industry-income/15ad-raw.json ja industry-surplus-shares.json — 606433d9681fbb66945c5fd1652a497e914600ee. Raw blob 2bc7935ab53a145ffa0a564cb82c2c83ab1f2a92. 1×7×26×51×1, 111 null-arvoa. B13N osuudet 1975/2007/2015: A 31/8.1/8.5%; C 21.8/31.7/15.2%; L 17.3/14.4/23.8%; C26 0.7/12/-2.3%. C26 sisältyy C:hen. 2025 B13N osuudet puuttuvat. Aiempi täsmäytystesti käytti JS:n null-koersiota: uusittava vain täydellisille vuosille, eikä puuttuvia saa tulkita nolliksi. B13N sisältää sekatulon, L laskennallista omistusasumista. Osuudet eivät osoita reaalista kasvua.
+
+## Seuraavat työt (järjestyksessä)
+- Tarkista lähdeaineistojen olemassaolo ja blob-tunnisteet, vuosikerrat ja puuttuvat arvot; korjaa industry-surplus-shares null-käsittely.
+- Ulkoinen ansaintakyky: tavara- ja palveluvienti, tuonti, ulkomaiset ensitulot, reaalinen ostovoima. Varmista lähdetaulukon metatiedot ennen hakua.
+- Toimialojen reaalinen arvonlisäys ja työtunnit; väestö ja NNI/asukas. Historialliset poikkileikkaukset 1975,1985,1995,2005,2015,2025 (puuttuvat näkyviin).
+- Julkisyhteisöjen alasektorit, palvelutyöpanos, pääomakanta ja vastuut; velka ja nettoluotonotto.
+- Lähtövuosiherkkyys, vastahypoteesit, riippumaton varmennus ja synteesi. Älä väitä syy-yhteyttä kirjanpidollisesta erittelystä.
+
+## Jatkamissääntö
+Pysy tutkimushaarassa; älä muuta mainia. Lue tämä tiedosto ja lähdeaineistot, älä aloita tutkimusta uudelleen. Päivitä palautuspiste jokaisen merkittävän työvaiheen jälkeen. Viimeisin hakutyönkulku .github/workflows/historical-income-flows.yml; se on muutettu vaiheittain ja vanhat versiot löytyvät Git-historiasta. Tarkista ajot ennen tulosväitteitä. Älä käynnistä tarpeettomia CI-ajoja. Tämä on keskustelun rekonstruoitu handoff, ei riippumaton auditointi.

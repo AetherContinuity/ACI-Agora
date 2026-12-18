@@ -1,0 +1,5 @@
+# A16 Koe 001 – Vesivoiman kansallinen käyttöarvo
+18.12.2026. Ehdotettu aineistokartoitus, ei kerättyä empiiristä aineistoa.
+Lähteet: Energiavirasto ja Tilastokeskus (kapasiteetti ja tuotanto), Fingrid (säätö ja järjestelmäarvo), yhtiöiden vuosikertomukset ja historiikit (omistus, investoinnit), vesitalousluvat (käyttöoikeudet), SYKE (ekologia), valtion tilinpäätökset ja verotilastot (julkiset tulot). Saatavuus ja vertailukelpoisuus tarkastamatta.
+Ensimmäinen rajaus: Suomen vesivoimakanta ja Fortumin Suomessa sijaitseva vesivoima erillisinä populaatioina. Erota MW, MWh, säätökyky, varastointitilavuus, omistus ja sopimusoikeudet. Historiallinen rahoitus ei yksin osoita nykyistä oikeutta tuotannon hyötyihin. Vertaa omistuksen, tuotannon, käyttöoikeuksien ja tulovirtojen muutoksia; huomioi ekologiset kustannukset, investoinnit, vaihtoehtoinen käyttö ja kansainvälisen kaupan hyödyt. Ei oleteta heikkenemistä. Sopimustietojen puuttuminen merkitään tuntemattomaksi. Ei päätelmiä yksittäisten sopimusten vaikutuksista ilman ehtoja ja vastahypoteesia.
+Seuraava: varmista lähteiden saatavuus, valitse yhteinen havaintojakso ja lukitse mittarit ennen tulosten arviointia.

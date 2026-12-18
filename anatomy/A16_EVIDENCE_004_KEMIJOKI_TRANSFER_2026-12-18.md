@@ -1,0 +1,8 @@
+# A16 Evidence 004 – Kemijoki tuotanto-oikeuksien siirtymä
+18.12.2026. Verkkohakukatkelmat, ei täydellinen arkistoauditointi.
+HE 11/1987 s.42: ehdotettu 20 milj. mk määräraha 298 vesivoimaosakkeen ja 2590 rahaosakkeen hankintaan IVO:lta korkoineen ja kuluineen; toteuma avoin. https://www.edilex.fi/he/fi19870011.pdf#page=42
+1991 talousarvioaineisto s.42: vuoden 1990 Kemijoki-tuotto 29,3 milj. mk, sisältää noin 24 milj. mk voittoa sähkön myynnistä IVO:lle. Osuus 81,9 %. https://doria.fi/bitstream/handle/10024/148235/k017.pdf?isAllowed=y&sequence=1#page=48
+KKO 1990:171: 39216 vesiosaketta valtiolla (37,01 %), joista 7590 Ounasjokeen perustuvia. Alempi oikeus sovitteli oikeuksia; lopullinen KKO-ratkaisu tarkastettava erikseen. https://www.finlex.fi/fi/oikeuskaytanto/korkein-oikeus/ennakkopaatokset/1990/171
+HE192/2000: vain rahaosakkeita, 69,99 % omistus ja äänivalta; 1997 I lisätalousarvio valtuutti laskemaan 51 %:iin; rahaosakkeiden tuottoarvo alle nimellisarvon, hallitus ehdotti valtuutta 1/3:een paremman myyntihinnan mahdollistamiseksi. https://www.edilex.fi/he/20000192
+TaVM11/2001: lisävaltuuksia ei pidetty tarpeellisina, B-enemmistön säilyttäminen energiahuollon ja alueellisen merkityksen vuoksi. https://www.eduskunta.fi/asiat-ja-aanestykset/valtiopaivaasiat/asiakirjat/edktunnus/EDK_TaVM_11_2001_vp
+Tutkimusikkuna 1990–2000. Vastaanottaja, hinta ja luovutuspäätös edelleen avoimia. Ei osoitettu kansallista nettomenetystä. Seuraava: 1997 lisätalousarvio, IVO/Neste/Fortum-järjestelyt, valtion omaisuusluovutukset ja lopullinen KKO-ratkaisu.

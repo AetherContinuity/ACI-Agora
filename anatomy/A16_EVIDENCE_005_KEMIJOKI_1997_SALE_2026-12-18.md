@@ -1,0 +1,9 @@
+# A16 Evidence 005 – Kemijoki 1997 kauppa
+18.12.2026. Hakutuloskatkelmat, koko asiakirjojen auditointi avoin.
+Uutiskronikka (sekundäärinen blogi 2015) ilmoittaa 4.2.1997 kaupan Ensolle, IVOlle ja UPM-Kymmenelle, yhteensä 2,1 mrd mk (353,2 M€ nimellinen). https://kuutiset.blogspot.com/2015/01/helmikuu-1997.html
+IVO 1997 vuosikertomus s.30: valtiolta Kemijoki-osakkeita 1567 Mmk, A-osuus 42,8→61,6 %, kokonaisosuus 16,1→16,9 %. https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1997/fivoyhti.pdf#page=30
+UPM 1996 vuosikertomus s.30: helmikuussa 1997 valtiolta 5,2 % A-osakkeista 476 Mmk. https://www.vuosikertomukset.net/resources/UPM/fin/vuosikertomukset/UPM_vuosikertomus_1996.pdf#page=30
+Yhteensä 2043 Mmk ostajien kertomuksissa; 57 Mmk erotus pyöristettyyn kronikkahintaan, ei Enson varmennettu hinta. IVO valtionyhtiö, konsernirajan vaikutus huomioitava. KKV 206/81/2000: Fortum hankki Stora Ensolta 2,22 % A-osakkeista ja 0,52 % B-osakkeista, aiempi A 61,58 %. https://www.kkv.fi/paatokset/kilpailuasiat/yrityskauppavalvonta/206-81-2000/
+TA314/1997 vp, vireille 11.2.1997, myyntitulojen käyttö Lapin elinkeinoelämän hyväksi, rauennut valiokuntavaiheessa. https://www.eduskunta.fi/fi/haku?asiasanat=Kemijoki&category=asioiden-kasittelytiedot
+Kainuun Sähkö 1996 vuosikertomus s.10: syyskuussa talouspoliittinen ministerivaliokunta hyväksyi neuvottelutuloksen, pohjoiset sähkölaitokset luopuvat valtion osakkuussähkön käyttöoikeudesta vastineeksi osakkeista ja käypähintaisesta osto-optiosta, lopulliset järjestelyt 1997. https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1996/fkainuun.pdf#page=10
+Avoin: valtion myyntipäätös, täsmällinen kokonaishinta, Enson osuus, alueelliset vastikkeet, budjettimomentti, toteutunut käyttö ja nettovarallisuusvaikutus. Rauennut aloite ei osoita ettei Lappiin kohdennettu muita varoja. Seuraava: 1997 tilinpäätös ja myyntitulomomentti, TA314 koko asiakirja.

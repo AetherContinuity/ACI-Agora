@@ -31,3 +31,6 @@ Lue myös SESSION_SYNTHESIS_2026-12-19.md: havaintojen yhteys alkuperäiseen kys
 
 ## Jatkohypoteesit: omistus ja kotimainen kysyntä
 Lue OWNERSHIP_AND_DOMESTIC_DEMAND.md ennen ulkoisen ansaintakyvyn tutkimusta. Sisältää myös olemassa olevan vastanäytön.
+
+## Ulkoinen ansaintakyky — ensimmäinen laskenta
+external-income-bridge.json, commit 1a2f151760cde724e0c0b11ee6760c2d8fa9cce7, source blob c608513c85ed6ca099eb615683d94121d00adab8. Nettovienti/BKT 1975 -6.10%, 1985 0.67%, 1995 7.46%, 2000 9.17%, 2007 4.79%, 2015 -0.40%, 2019 0.67%, 2025 1.51%. Tavarakaupan saldo 2000 16015, 2025 8665 milj. euroa; palvelusaldo -3507 ja -4425. Nettoensitulot ulkomailta -850 ja +495. Ei kausaalista näyttöä omistusvuodosta. FATS lähteet https://stat.fi/fi/tilasto/ulkoy ja https://stat.fi/fi/tilasto/stu sekä https://stat.fi/fi/dokumentaatio/tilastojen-dokumentaatio/stu ; outward FATS arvonlisäys ja konsernin sisäinen kauppa kerätty kertaluonteisesti 2007, aikasarjakatkoja. 2024 inward liikevaihto 127608 milj., henkilöstö 334332, yhtiöt 5685; outward noin 241000 milj., 599820, 5963. Ei vertailua BKT:hen liikevaihdolla. Seuraavaksi maksutaseen suorien sijoitusten tulot ja panos-tuotos. Uusi laskenta ei vielä täsmäytetty kaikkien vuosien osalta; 15a9 ja 15ac säästölukujen eroja varhaisvuosina tutkittava.

@@ -28,3 +28,6 @@ Pysy tutkimushaarassa; älä muuta mainia. Lue tämä tiedosto ja lähdeaineisto
 
 ## Session päätelmät
 Lue myös SESSION_SYNTHESIS_2026-12-19.md: havaintojen yhteys alkuperäiseen kysymykseen, alustava vastaus ja avoimet kysymykset.
+
+## Jatkohypoteesit: omistus ja kotimainen kysyntä
+Lue OWNERSHIP_AND_DOMESTIC_DEMAND.md ennen ulkoisen ansaintakyvyn tutkimusta. Sisältää myös olemassa olevan vastanäytön.

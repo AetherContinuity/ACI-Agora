@@ -25,3 +25,6 @@ Kaikki polut suhteessa repoon AetherContinuity/ACI-Agora, haara research/histori
 
 ## Jatkamissääntö
 Pysy tutkimushaarassa; älä muuta mainia. Lue tämä tiedosto ja lähdeaineistot, älä aloita tutkimusta uudelleen. Päivitä palautuspiste jokaisen merkittävän työvaiheen jälkeen. Viimeisin hakutyönkulku .github/workflows/historical-income-flows.yml; se on muutettu vaiheittain ja vanhat versiot löytyvät Git-historiasta. Tarkista ajot ennen tulosväitteitä. Älä käynnistä tarpeettomia CI-ajoja. Tämä on keskustelun rekonstruoitu handoff, ei riippumaton auditointi.
+
+## Session päätelmät
+Lue myös SESSION_SYNTHESIS_2026-12-19.md: havaintojen yhteys alkuperäiseen kysymykseen, alustava vastaus ja avoimet kysymykset.

@@ -16,10 +16,10 @@ jobs:
         shell: python
         run: |
           import json, pathlib, urllib.request, urllib.error, datetime
-          root = pathlib.Path('research-archive/historical-income-flows')
+          root = pathlib.Path('research-archive/historical-income-flows/property-income')
           root.mkdir(parents=True, exist_ok=True)
           base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'
-          for table in ['15a9','15ac']:
+          for table in ['15ac']:
               url = base + table + '.px'
               with urllib.request.urlopen(url, timeout=60) as response:
                   meta = json.load(response)
@@ -33,7 +33,7 @@ jobs:
                   elif code.startswith('sektoriluokitus'):
                       values = [v for v in values if v in ['S1','S11','S12','S13','S14','S15','S2']]
                   elif code.startswith('taloustoimi') and table == '15ac':
-                      values = [v for v in values if v in ['B1GPH','P51CK','D1K','B13N','B2N','B3N','D4R','D4K','B5N','D5R','D61R','D62K','B6N','P3K','B8N','B9']]
+                      values = [v for v in values if v in ['D4R','D4K','D41R','D41K','D411R','D411K','D42R','D42K','D421R','D421K','D422R','D422K','D43R','D43K','D44R','D44K','D45R','D45K']]
                   elif code == 'contentscode':
                       values = [v for v,t in zip(values,var['valueTexts']) if v == 'ntp-cp' or 'käyp' in t.lower()]
                       if not values:
@@ -57,7 +57,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: historical-income-flows
+          name: historical-property-income
           path: research-archive/historical-income-flows/
       - name: Archive successful retrieval on research branch
         if: always() && github.ref == 'refs/heads/research/historical-income-flows'

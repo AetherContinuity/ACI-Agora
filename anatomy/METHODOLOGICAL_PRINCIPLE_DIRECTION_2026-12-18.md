@@ -1,0 +1,5 @@
+# Anatomy – metodologinen periaate: taso ja suunta
+18.12.2026
+Käyttäjän linjaus: Suomessa tilanne ei ole kokonaisuudessaan huono. Suunta on se jota pitää tarkkailla.
+Anatomy ei oleta rapautumista eikä etsi romahdusta. Arvioi erikseen toimintakyvyn taso, muutoksen suunta, muutosnopeus, turvamarginaali ja korjauskyky. Hyvä lähtötaso voi yhdistyä heikkenemiseen; heikko taso paranemiseen. Käsittele myönteinen ja kielteinen näyttö symmetrisesti. Älä tulkitse puuttuvaa aineistoa heikkenemiseksi. Erota muodollinen suoja, käytännön kapasiteetti ja vaikuttavuus. Käytä vertailukelpoisia aikasarjoja, dokumentoi määritelmämuutokset, epävarmuus ja vaihtoehtoiset selitykset. Turvamarginaalia ei kvantifioida ilman perusteltua toimintarajaa. Ei yhdistelmäindeksiä ennen validointia.
+A15: tutki sekä poliittisen ohjauksen mahdollisia haittoja että virkamieskunnan kykyä estää lainmukaisia demokraattisia uudistuksia. Jatkuvuus ei tarkoita muuttumattomuutta. Seuraava empiirinen työ: kansliapäälliköiden toimikausihistoria ja nimityssääntelyn muutokset. Ei vielä kerättyä aikasarjaa.

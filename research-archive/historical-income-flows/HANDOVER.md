@@ -72,3 +72,7 @@ WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yh
 
 ## 19.12.2026 – ulkopuolinen energiatutkimus ja ansaintakyky
 [ENERGY_RESEARCH_AND_NATIONAL_INCOME.md](ENERGY_RESEARCH_AND_NATIONAL_INCOME.md), commit c3702f17aeaf22444ffbebba307e2fc97588694a. LKAB/Vattenfall/Fortum, STACKIT, yliopistot, SYKE ja VM–SM-023 vertailu. VM 46.27 vs SM-023 26.6 €/MWh, rajaukset täsmäyttämättä. Lähteet uudelleen varmennettava, SYKE kokoraportti puuttuu. Ei mallimuutoksia.
+
+
+## J/M alatoimialat 19.12.2026
+[jm-industry-detail/derived-series.json](jm-industry-detail/derived-series.json), commit fd152a18f83409cc651ac595d0ff0561348c29f4, raw blob 9f30314aa90d661a8449b16fb7f00c163c7eb851. 15ad, 2008–2024, 15 toimialariviä, 3 taloustointa, 2 hintasarjaa, 0 null. Reaalinen NVA muutos M€: J +6281, J62_J63 +3215, J61 +1600, J58 +1187; M +2066, M70 +1293, M69 +506, M71 +366, M72 +14. Aiempi J +6296 ja M +2082 poikkeavat hieman; vuosikerta täsmäytettävä. Ketjutetut volyymit epäadditiivisia, päällekkäiset aggregaatit. M72 ei koko T&K; J62_J63 ei erottele DC:tä. Ei näyttöä ulkoistamisen osuudesta. Työtunnit ja vienti avoinna.

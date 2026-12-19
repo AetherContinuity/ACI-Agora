@@ -88,3 +88,5 @@ DIGITAL_OWNERSHIP_CASES.md: e48933827829a4bd7175cdfe6d33d7f0c4205649. AMD, DoorD
 Supercell alkuperäislähteet varmennettu ja Remedy alustavana itsenäisen listayhtiön verrokkina (ei varmennettu kotimainen määräysvalta). DIGITAL_OWNERSHIP_CASES.md commit ea5fbc2acf2dc166664c1a92968a851559a9b694. Vuoden 2016 ilmoitettu ja toteutunut omistus erotettu. Tulovirrat ja myyjien residenssi avoimia.
 
 Fortum Uniper/Venäjä täydennetty olemassa olevaan AGORA_II_SYNTHESIS_v0.1.md, commit a44e95908bddbe59f4b1ecf7f9be2b1a88054f49. Fortumin rahavirtaluvut varmennettu; TrVM 10/2026 koko teksti ei palautunut, omistajaohjauksen tiedonkulku avoin. Ei uutta tutkimushaaraa.
+
+TrVM 10/2026 vp PDF varmennettu s. 4–14, 18–20; synteesi täydennetty commit bcb7a6b1c104407635fdff1dd2b74ae8d715bc3d. Seuraava aineistotyö 2011–2025 omaisuusmyynnit, erilliset omistajatasot, ei vielä koottu. Puskurihypoteesi ei kausaalinen tulos.

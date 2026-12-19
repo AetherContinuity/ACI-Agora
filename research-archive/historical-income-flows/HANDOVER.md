@@ -63,3 +63,6 @@ TN-022 katselmus: [TN022_AUDIT.md](TN022_AUDIT.md). 20 MW PEM:n ideaalinen synte
 
 
 WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yhdenmukaista suorituskykyä; 20–50 MW PEM metaanin bruttokorvausarvo TTF 30 €/MWh 2.66–6.64 M€/v ennen kustannuksia. IRR ei jäljitettävissä. §07 suojausesimerkin 50 % korjaus 7.5 M€/v. Julkaisut ennallaan.
+
+
+[TN025_EXISTING_WORK_BRIDGE.md](TN025_EXISTING_WORK_BRIDGE.md): Kuopion A–G vertailu on jo Genossa. Ei rinnakkaista mallia; hyödynnä olemassa olevia tuloksia, elinkaaritalous edelleen avoin.

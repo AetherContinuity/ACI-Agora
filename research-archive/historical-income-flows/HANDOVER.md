@@ -37,3 +37,6 @@ external-income-bridge.json, commit 1a2f151760cde724e0c0b11ee6760c2d8fa9cce7, so
 
 ## Rajatut tytäryhtiötalouden tapaukset
 TUIKE_IRELAND_CASES.md: Tuike Finland ja Irlannin GNI*, lähteet, tunnusluvut ja rajoitteet. Ei edustava otos.
+
+## Työjärjestyksen muutos
+HISTORICAL_EVENTS.md on ensisijainen jatkopolku: konkreettinen taloushistoriallinen rekonstruktio, ei yleisten tunnuslukujen laajentaminen. Nokia, metsäteollisuus ja avoin metalliteollisuuden vertailutapaus. Lue myös vastanäyttö.

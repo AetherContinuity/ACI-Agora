@@ -90,3 +90,5 @@ Supercell alkuperäislähteet varmennettu ja Remedy alustavana itsenäisen lista
 Fortum Uniper/Venäjä täydennetty olemassa olevaan AGORA_II_SYNTHESIS_v0.1.md, commit a44e95908bddbe59f4b1ecf7f9be2b1a88054f49. Fortumin rahavirtaluvut varmennettu; TrVM 10/2026 koko teksti ei palautunut, omistajaohjauksen tiedonkulku avoin. Ei uutta tutkimushaaraa.
 
 TrVM 10/2026 vp PDF varmennettu s. 4–14, 18–20; synteesi täydennetty commit bcb7a6b1c104407635fdff1dd2b74ae8d715bc3d. Seuraava aineistotyö 2011–2025 omaisuusmyynnit, erilliset omistajatasot, ei vielä koottu. Puskurihypoteesi ei kausaalinen tulos.
+
+SOLIDIUM_TRANSACTION_BASELINE.md: 2011–25 alustava transaktiopoiminta bed950b; 2025 tuloutus 585 = 363 osinko + 222 pääomanpalautus, SVOP täsmää, lähteet kirjattu commit 85690b936a6e6799e128cca9ddfb35e405c72a3a. Koko aikasarja ja budjettikäyttö avoinna.

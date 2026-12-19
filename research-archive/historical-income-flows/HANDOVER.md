@@ -66,3 +66,5 @@ WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yh
 
 
 [TN025_EXISTING_WORK_BRIDGE.md](TN025_EXISTING_WORK_BRIDGE.md): Kuopion A–G vertailu on jo Genossa. Ei rinnakkaista mallia; hyödynnä olemassa olevia tuloksia, elinkaaritalous edelleen avoin.
+
+- 19.12.2026: [THERMAL_PLATFORM_FIRST.md](THERMAL_PLATFORM_FIRST.md): TN-018/TN-025 yhteinen lämpöpuskuri ensin, nykykaluston parivertailu ennen uusia tuotantoinvestointeja. Ei ajoja eikä Geno-muutoksia.

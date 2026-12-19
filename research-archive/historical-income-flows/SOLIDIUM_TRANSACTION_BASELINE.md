@@ -1,0 +1,8 @@
+# Solidium – alustava transaktiopoiminta 2011–2025
+19.12.2026. Lähde https://www.solidium.fi/en/share-transactions/ (hakutulos avattu, rivit 47–74, 81–119, 126–131). Nimelliset miljoonat EUR, lähteen pyöristetyt arvot. Ei täydelliseksi varmennettu.
+Myynnit (uusimmasta vanhimpaan): [19.9,131.4,124,129.2,497.8,86.5,276.8,23.6,190.2,457.7,36.3,83.7,245.7,466.4,517,150.6,36.2,67.3,93.7,7.9,95.2,1068.9,546.5,449.2,365.9,147.6,450.1,152.5].
+Ostot: [28.6,104.8,10.4,33.9,51.9,28.7,25.5,16.5,42.3,98.6,33.3,2.1,171.2,55.4,122.6,22.6,35.7,30.3,204.8,28.5,94.9,25.4,844.9,58.7,0.1,28.8,68.6,93.4,116.2,41.3,23.1,4.6,8.5,38.6,25.5,120,35,22.9,60.1].
+Osakeannit: [10.3,97,198.8,47.2,315,6.8].
+Summat ja lukumäärät: {"sales":6917.8,"purchases":2858.3,"issues":675.1,"sales_count":28,"purchases_count":39,"issues_count":6}.
+Myynnit sisältävät 2011 TeliaSoneran takaisinostotarjouksen 152,5. Ostot sisältävät 2017 HVK:lta Elisa 0,1. Monivuotisia ostorivejä ei jaeta vuosille. ICEYE 2024 vaihtovelkakirjat 40+15 ja 2025 rahoituskierros/konversio 19,4 jätetty erilleen mahdollisen kaksinkertaisen laskennan vuoksi. Osakesiirrot valtiolle/valtiolta eivät ulkoisia myyntejä. Erotus ei osoita varojen käyttökohdetta eikä salkun tuottoa. Täsmäytettävä vuosikertomuksiin ja tuloutuksiin.
+Vastanäyttö: https://www.solidium.fi/tiedotteet/solidium-oyn-tilinpaatoskatsaus-2025-merkittavaa-arvonluontia-vuonna-2025-solidiumin-osakeomistusten-kokonaistuotto-oli-365-prosenttia-valtiolle-maksettiin-osinkoa-585-miljoonaa-eu/ : 2025 salkku 9,1 mrd, tuloutus 585 milj, kokonaistuotto 36,5 %, 5v annualisoitu 10,1 %. Ei osoita strategista toimintakykyä tai yksittäisten uudelleensijoitusten tuottoa. Valtion suorat myynnit ja valtionyhtiöiden divestoinnit vielä avoinna.

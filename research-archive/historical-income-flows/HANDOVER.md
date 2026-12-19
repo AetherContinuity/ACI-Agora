@@ -86,3 +86,5 @@ Ajo 50432720854 onnistui. jm-buyers/buyer-summary.json, commit 687d66e56763df627
 DIGITAL_OWNERSHIP_CASES.md: e48933827829a4bd7175cdfe6d33d7f0c4205649. AMD, DoorDash ja Sega alkuperäislähteet tarkistettu; Supercell avoin. Lisäksi jm-buyers/value-added-bridge.json (0734b31): alustava 15ad/14yn/11h9 yhdistely, ei mitattu vientiarvonlisä eikä kansantulo. Ei uutta aineistoajoa.
 
 Supercell alkuperäislähteet varmennettu ja Remedy alustavana itsenäisen listayhtiön verrokkina (ei varmennettu kotimainen määräysvalta). DIGITAL_OWNERSHIP_CASES.md commit ea5fbc2acf2dc166664c1a92968a851559a9b694. Vuoden 2016 ilmoitettu ja toteutunut omistus erotettu. Tulovirrat ja myyjien residenssi avoimia.
+
+Fortum Uniper/Venäjä täydennetty olemassa olevaan AGORA_II_SYNTHESIS_v0.1.md, commit a44e95908bddbe59f4b1ecf7f9be2b1a88054f49. Fortumin rahavirtaluvut varmennettu; TrVM 10/2026 koko teksti ei palautunut, omistajaohjauksen tiedonkulku avoin. Ei uutta tutkimushaaraa.

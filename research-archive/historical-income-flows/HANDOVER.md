@@ -68,3 +68,7 @@ WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yh
 [TN025_EXISTING_WORK_BRIDGE.md](TN025_EXISTING_WORK_BRIDGE.md): Kuopion A–G vertailu on jo Genossa. Ei rinnakkaista mallia; hyödynnä olemassa olevia tuloksia, elinkaaritalous edelleen avoin.
 
 - 19.12.2026: [THERMAL_PLATFORM_FIRST.md](THERMAL_PLATFORM_FIRST.md): TN-018/TN-025 yhteinen lämpöpuskuri ensin, nykykaluston parivertailu ennen uusia tuotantoinvestointeja. Ei ajoja eikä Geno-muutoksia.
+
+
+## 19.12.2026 – ulkopuolinen energiatutkimus ja ansaintakyky
+[ENERGY_RESEARCH_AND_NATIONAL_INCOME.md](ENERGY_RESEARCH_AND_NATIONAL_INCOME.md), commit c3702f17aeaf22444ffbebba307e2fc97588694a. LKAB/Vattenfall/Fortum, STACKIT, yliopistot, SYKE ja VM–SM-023 vertailu. VM 46.27 vs SM-023 26.6 €/MWh, rajaukset täsmäyttämättä. Lähteet uudelleen varmennettava, SYKE kokoraportti puuttuu. Ei mallimuutoksia.

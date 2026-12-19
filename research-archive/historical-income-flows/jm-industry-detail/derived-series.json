@@ -1,0 +1,3924 @@
+{
+  "source": "15ad-raw.json",
+  "source_blob": "9f30314aa90d661a8449b16fb7f00c163c7eb851",
+  "unit": "million EUR",
+  "nulls": 0,
+  "warning": "Chain-linked volumes nonadditive; overlapping aggregate rows; no causal inference; J62_J63 combined.",
+  "rows": [
+    {
+      "code": "J",
+      "label": "J Informaatio ja viestintä (58-63)",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 8219,
+            "volume2015": 7982
+          },
+          "cfc": {
+            "nominal": 1862,
+            "volume2015": 2038
+          },
+          "net": {
+            "nominal": 6357,
+            "volume2015": 5976
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 8087,
+            "volume2015": 7914
+          },
+          "cfc": {
+            "nominal": 1854,
+            "volume2015": 2022
+          },
+          "net": {
+            "nominal": 6233,
+            "volume2015": 5924
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 8208,
+            "volume2015": 8225
+          },
+          "cfc": {
+            "nominal": 1807,
+            "volume2015": 1952
+          },
+          "net": {
+            "nominal": 6401,
+            "volume2015": 6286
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 8573,
+            "volume2015": 8742
+          },
+          "cfc": {
+            "nominal": 1860,
+            "volume2015": 1957
+          },
+          "net": {
+            "nominal": 6713,
+            "volume2015": 6788
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 8949,
+            "volume2015": 9266
+          },
+          "cfc": {
+            "nominal": 1911,
+            "volume2015": 1959
+          },
+          "net": {
+            "nominal": 7038,
+            "volume2015": 7305
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 9295,
+            "volume2015": 9578
+          },
+          "cfc": {
+            "nominal": 1971,
+            "volume2015": 1994
+          },
+          "net": {
+            "nominal": 7324,
+            "volume2015": 7584
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 9820,
+            "volume2015": 9975
+          },
+          "cfc": {
+            "nominal": 2044,
+            "volume2015": 2051
+          },
+          "net": {
+            "nominal": 7776,
+            "volume2015": 7924
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 10285,
+            "volume2015": 10285
+          },
+          "cfc": {
+            "nominal": 2111,
+            "volume2015": 2111
+          },
+          "net": {
+            "nominal": 8174,
+            "volume2015": 8174
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 10679,
+            "volume2015": 10476
+          },
+          "cfc": {
+            "nominal": 2187,
+            "volume2015": 2174
+          },
+          "net": {
+            "nominal": 8492,
+            "volume2015": 8302
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 11332,
+            "volume2015": 10941
+          },
+          "cfc": {
+            "nominal": 2273,
+            "volume2015": 2228
+          },
+          "net": {
+            "nominal": 9059,
+            "volume2015": 8713
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 11711,
+            "volume2015": 11236
+          },
+          "cfc": {
+            "nominal": 2417,
+            "volume2015": 2336
+          },
+          "net": {
+            "nominal": 9294,
+            "volume2015": 8900
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 12305,
+            "volume2015": 11612
+          },
+          "cfc": {
+            "nominal": 2548,
+            "volume2015": 2424
+          },
+          "net": {
+            "nominal": 9757,
+            "volume2015": 9187
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 12670,
+            "volume2015": 12111
+          },
+          "cfc": {
+            "nominal": 2532,
+            "volume2015": 2383
+          },
+          "net": {
+            "nominal": 10138,
+            "volume2015": 9727
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 13796,
+            "volume2015": 13375
+          },
+          "cfc": {
+            "nominal": 2581,
+            "volume2015": 2384
+          },
+          "net": {
+            "nominal": 11215,
+            "volume2015": 10994
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 14029,
+            "volume2015": 13624
+          },
+          "cfc": {
+            "nominal": 2705,
+            "volume2015": 2412
+          },
+          "net": {
+            "nominal": 11324,
+            "volume2015": 11216
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 15062,
+            "volume2015": 14327
+          },
+          "cfc": {
+            "nominal": 2854,
+            "volume2015": 2444
+          },
+          "net": {
+            "nominal": 12208,
+            "volume2015": 11897
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 15885,
+            "volume2015": 14849
+          },
+          "cfc": {
+            "nominal": 3114,
+            "volume2015": 2598
+          },
+          "net": {
+            "nominal": 12771,
+            "volume2015": 12257
+          }
+        }
+      ]
+    },
+    {
+      "code": "J58",
+      "label": "58 Kustannustoiminta",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 1456,
+            "volume2015": 1598
+          },
+          "cfc": {
+            "nominal": 156,
+            "volume2015": 175
+          },
+          "net": {
+            "nominal": 1300,
+            "volume2015": 1423
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 1569,
+            "volume2015": 1705
+          },
+          "cfc": {
+            "nominal": 162,
+            "volume2015": 180
+          },
+          "net": {
+            "nominal": 1407,
+            "volume2015": 1525
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 1598,
+            "volume2015": 1723
+          },
+          "cfc": {
+            "nominal": 177,
+            "volume2015": 194
+          },
+          "net": {
+            "nominal": 1421,
+            "volume2015": 1529
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 1647,
+            "volume2015": 1813
+          },
+          "cfc": {
+            "nominal": 199,
+            "volume2015": 214
+          },
+          "net": {
+            "nominal": 1448,
+            "volume2015": 1599
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 1742,
+            "volume2015": 1882
+          },
+          "cfc": {
+            "nominal": 222,
+            "volume2015": 233
+          },
+          "net": {
+            "nominal": 1520,
+            "volume2015": 1648
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 1889,
+            "volume2015": 1976
+          },
+          "cfc": {
+            "nominal": 238,
+            "volume2015": 245
+          },
+          "net": {
+            "nominal": 1651,
+            "volume2015": 1731
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 2133,
+            "volume2015": 2160
+          },
+          "cfc": {
+            "nominal": 250,
+            "volume2015": 252
+          },
+          "net": {
+            "nominal": 1883,
+            "volume2015": 1908
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 2466,
+            "volume2015": 2466
+          },
+          "cfc": {
+            "nominal": 261,
+            "volume2015": 261
+          },
+          "net": {
+            "nominal": 2205,
+            "volume2015": 2205
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 2630,
+            "volume2015": 2518
+          },
+          "cfc": {
+            "nominal": 280,
+            "volume2015": 277
+          },
+          "net": {
+            "nominal": 2350,
+            "volume2015": 2241
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 2551,
+            "volume2015": 2343
+          },
+          "cfc": {
+            "nominal": 299,
+            "volume2015": 292
+          },
+          "net": {
+            "nominal": 2252,
+            "volume2015": 2052
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 2448,
+            "volume2015": 2225
+          },
+          "cfc": {
+            "nominal": 319,
+            "volume2015": 308
+          },
+          "net": {
+            "nominal": 2129,
+            "volume2015": 1920
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 2466,
+            "volume2015": 2140
+          },
+          "cfc": {
+            "nominal": 343,
+            "volume2015": 324
+          },
+          "net": {
+            "nominal": 2123,
+            "volume2015": 1821
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 2642,
+            "volume2015": 2266
+          },
+          "cfc": {
+            "nominal": 362,
+            "volume2015": 329
+          },
+          "net": {
+            "nominal": 2280,
+            "volume2015": 1941
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 3250,
+            "volume2015": 2867
+          },
+          "cfc": {
+            "nominal": 384,
+            "volume2015": 346
+          },
+          "net": {
+            "nominal": 2866,
+            "volume2015": 2521
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 3189,
+            "volume2015": 2718
+          },
+          "cfc": {
+            "nominal": 399,
+            "volume2015": 351
+          },
+          "net": {
+            "nominal": 2790,
+            "volume2015": 2368
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 3371,
+            "volume2015": 2827
+          },
+          "cfc": {
+            "nominal": 438,
+            "volume2015": 369
+          },
+          "net": {
+            "nominal": 2933,
+            "volume2015": 2459
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 3653,
+            "volume2015": 3057
+          },
+          "cfc": {
+            "nominal": 553,
+            "volume2015": 448
+          },
+          "net": {
+            "nominal": 3100,
+            "volume2015": 2610
+          }
+        }
+      ]
+    },
+    {
+      "code": "J59_J60",
+      "label": "59, 60 Audiovisuaalinen toiminta",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 779,
+            "volume2015": 927
+          },
+          "cfc": {
+            "nominal": 246,
+            "volume2015": 293
+          },
+          "net": {
+            "nominal": 533,
+            "volume2015": 633
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 794,
+            "volume2015": 902
+          },
+          "cfc": {
+            "nominal": 255,
+            "volume2015": 295
+          },
+          "net": {
+            "nominal": 539,
+            "volume2015": 607
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 847,
+            "volume2015": 936
+          },
+          "cfc": {
+            "nominal": 267,
+            "volume2015": 300
+          },
+          "net": {
+            "nominal": 580,
+            "volume2015": 635
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 853,
+            "volume2015": 894
+          },
+          "cfc": {
+            "nominal": 283,
+            "volume2015": 306
+          },
+          "net": {
+            "nominal": 570,
+            "volume2015": 588
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 823,
+            "volume2015": 862
+          },
+          "cfc": {
+            "nominal": 295,
+            "volume2015": 309
+          },
+          "net": {
+            "nominal": 528,
+            "volume2015": 553
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 814,
+            "volume2015": 834
+          },
+          "cfc": {
+            "nominal": 299,
+            "volume2015": 308
+          },
+          "net": {
+            "nominal": 515,
+            "volume2015": 526
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 874,
+            "volume2015": 883
+          },
+          "cfc": {
+            "nominal": 296,
+            "volume2015": 300
+          },
+          "net": {
+            "nominal": 578,
+            "volume2015": 583
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 911,
+            "volume2015": 911
+          },
+          "cfc": {
+            "nominal": 300,
+            "volume2015": 300
+          },
+          "net": {
+            "nominal": 611,
+            "volume2015": 611
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 906,
+            "volume2015": 867
+          },
+          "cfc": {
+            "nominal": 310,
+            "volume2015": 304
+          },
+          "net": {
+            "nominal": 596,
+            "volume2015": 563
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 950,
+            "volume2015": 919
+          },
+          "cfc": {
+            "nominal": 321,
+            "volume2015": 309
+          },
+          "net": {
+            "nominal": 629,
+            "volume2015": 609
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 1010,
+            "volume2015": 961
+          },
+          "cfc": {
+            "nominal": 332,
+            "volume2015": 315
+          },
+          "net": {
+            "nominal": 678,
+            "volume2015": 646
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 1020,
+            "volume2015": 957
+          },
+          "cfc": {
+            "nominal": 343,
+            "volume2015": 318
+          },
+          "net": {
+            "nominal": 677,
+            "volume2015": 638
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 992,
+            "volume2015": 910
+          },
+          "cfc": {
+            "nominal": 353,
+            "volume2015": 324
+          },
+          "net": {
+            "nominal": 639,
+            "volume2015": 585
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 1056,
+            "volume2015": 965
+          },
+          "cfc": {
+            "nominal": 368,
+            "volume2015": 330
+          },
+          "net": {
+            "nominal": 688,
+            "volume2015": 634
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 1081,
+            "volume2015": 989
+          },
+          "cfc": {
+            "nominal": 384,
+            "volume2015": 333
+          },
+          "net": {
+            "nominal": 697,
+            "volume2015": 655
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 1121,
+            "volume2015": 998
+          },
+          "cfc": {
+            "nominal": 401,
+            "volume2015": 337
+          },
+          "net": {
+            "nominal": 720,
+            "volume2015": 660
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 1181,
+            "volume2015": 1038
+          },
+          "cfc": {
+            "nominal": 416,
+            "volume2015": 347
+          },
+          "net": {
+            "nominal": 765,
+            "volume2015": 690
+          }
+        }
+      ]
+    },
+    {
+      "code": "J61",
+      "label": "61 Televiestintä",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 2213,
+            "volume2015": 1433
+          },
+          "cfc": {
+            "nominal": 878,
+            "volume2015": 943
+          },
+          "net": {
+            "nominal": 1335,
+            "volume2015": 655
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 2256,
+            "volume2015": 1569
+          },
+          "cfc": {
+            "nominal": 849,
+            "volume2015": 920
+          },
+          "net": {
+            "nominal": 1407,
+            "volume2015": 768
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 2197,
+            "volume2015": 1684
+          },
+          "cfc": {
+            "nominal": 799,
+            "volume2015": 859
+          },
+          "net": {
+            "nominal": 1398,
+            "volume2015": 889
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 2133,
+            "volume2015": 1812
+          },
+          "cfc": {
+            "nominal": 810,
+            "volume2015": 843
+          },
+          "net": {
+            "nominal": 1323,
+            "volume2015": 1005
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 2138,
+            "volume2015": 2011
+          },
+          "cfc": {
+            "nominal": 814,
+            "volume2015": 821
+          },
+          "net": {
+            "nominal": 1324,
+            "volume2015": 1199
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 2200,
+            "volume2015": 2205
+          },
+          "cfc": {
+            "nominal": 808,
+            "volume2015": 806
+          },
+          "net": {
+            "nominal": 1392,
+            "volume2015": 1400
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 2105,
+            "volume2015": 2154
+          },
+          "cfc": {
+            "nominal": 799,
+            "volume2015": 795
+          },
+          "net": {
+            "nominal": 1306,
+            "volume2015": 1360
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 2097,
+            "volume2015": 2097
+          },
+          "cfc": {
+            "nominal": 780,
+            "volume2015": 780
+          },
+          "net": {
+            "nominal": 1317,
+            "volume2015": 1317
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 2156,
+            "volume2015": 2127
+          },
+          "cfc": {
+            "nominal": 761,
+            "volume2015": 765
+          },
+          "net": {
+            "nominal": 1395,
+            "volume2015": 1362
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 2206,
+            "volume2015": 2143
+          },
+          "cfc": {
+            "nominal": 771,
+            "volume2015": 762
+          },
+          "net": {
+            "nominal": 1435,
+            "volume2015": 1381
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 2293,
+            "volume2015": 2238
+          },
+          "cfc": {
+            "nominal": 773,
+            "volume2015": 751
+          },
+          "net": {
+            "nominal": 1520,
+            "volume2015": 1485
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 2318,
+            "volume2015": 2197
+          },
+          "cfc": {
+            "nominal": 775,
+            "volume2015": 746
+          },
+          "net": {
+            "nominal": 1543,
+            "volume2015": 1449
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 2295,
+            "volume2015": 2253
+          },
+          "cfc": {
+            "nominal": 751,
+            "volume2015": 725
+          },
+          "net": {
+            "nominal": 1544,
+            "volume2015": 1525
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 2387,
+            "volume2015": 2408
+          },
+          "cfc": {
+            "nominal": 775,
+            "volume2015": 729
+          },
+          "net": {
+            "nominal": 1612,
+            "volume2015": 1677
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 2316,
+            "volume2015": 2423
+          },
+          "cfc": {
+            "nominal": 837,
+            "volume2015": 747
+          },
+          "net": {
+            "nominal": 1479,
+            "volume2015": 1673
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 2441,
+            "volume2015": 2702
+          },
+          "cfc": {
+            "nominal": 859,
+            "volume2015": 737
+          },
+          "net": {
+            "nominal": 1582,
+            "volume2015": 1988
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 2572,
+            "volume2015": 2925
+          },
+          "cfc": {
+            "nominal": 860,
+            "volume2015": 727
+          },
+          "net": {
+            "nominal": 1712,
+            "volume2015": 2255
+          }
+        }
+      ]
+    },
+    {
+      "code": "J62_J63",
+      "label": "62, 63 Tietojenkäsittelypalvelu",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 3771,
+            "volume2015": 4202
+          },
+          "cfc": {
+            "nominal": 582,
+            "volume2015": 621
+          },
+          "net": {
+            "nominal": 3189,
+            "volume2015": 3581
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 3468,
+            "volume2015": 3806
+          },
+          "cfc": {
+            "nominal": 588,
+            "volume2015": 623
+          },
+          "net": {
+            "nominal": 2880,
+            "volume2015": 3180
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 3566,
+            "volume2015": 3920
+          },
+          "cfc": {
+            "nominal": 564,
+            "volume2015": 596
+          },
+          "net": {
+            "nominal": 3002,
+            "volume2015": 3324
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 3940,
+            "volume2015": 4254
+          },
+          "cfc": {
+            "nominal": 568,
+            "volume2015": 593
+          },
+          "net": {
+            "nominal": 3372,
+            "volume2015": 3663
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 4246,
+            "volume2015": 4522
+          },
+          "cfc": {
+            "nominal": 580,
+            "volume2015": 595
+          },
+          "net": {
+            "nominal": 3666,
+            "volume2015": 3931
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 4392,
+            "volume2015": 4559
+          },
+          "cfc": {
+            "nominal": 626,
+            "volume2015": 635
+          },
+          "net": {
+            "nominal": 3766,
+            "volume2015": 3926
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 4708,
+            "volume2015": 4780
+          },
+          "cfc": {
+            "nominal": 699,
+            "volume2015": 704
+          },
+          "net": {
+            "nominal": 4009,
+            "volume2015": 4077
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 4811,
+            "volume2015": 4811
+          },
+          "cfc": {
+            "nominal": 770,
+            "volume2015": 770
+          },
+          "net": {
+            "nominal": 4041,
+            "volume2015": 4041
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 4987,
+            "volume2015": 4964
+          },
+          "cfc": {
+            "nominal": 836,
+            "volume2015": 828
+          },
+          "net": {
+            "nominal": 4151,
+            "volume2015": 4136
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 5625,
+            "volume2015": 5548
+          },
+          "cfc": {
+            "nominal": 882,
+            "volume2015": 865
+          },
+          "net": {
+            "nominal": 4743,
+            "volume2015": 4684
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 5960,
+            "volume2015": 5836
+          },
+          "cfc": {
+            "nominal": 993,
+            "volume2015": 962
+          },
+          "net": {
+            "nominal": 4967,
+            "volume2015": 4875
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 6501,
+            "volume2015": 6356
+          },
+          "cfc": {
+            "nominal": 1087,
+            "volume2015": 1035
+          },
+          "net": {
+            "nominal": 5414,
+            "volume2015": 5321
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 6741,
+            "volume2015": 6724
+          },
+          "cfc": {
+            "nominal": 1066,
+            "volume2015": 1004
+          },
+          "net": {
+            "nominal": 5675,
+            "volume2015": 5723
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 7103,
+            "volume2015": 7126
+          },
+          "cfc": {
+            "nominal": 1054,
+            "volume2015": 978
+          },
+          "net": {
+            "nominal": 6049,
+            "volume2015": 6158
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 7443,
+            "volume2015": 7511
+          },
+          "cfc": {
+            "nominal": 1085,
+            "volume2015": 979
+          },
+          "net": {
+            "nominal": 6358,
+            "volume2015": 6547
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 8129,
+            "volume2015": 7833
+          },
+          "cfc": {
+            "nominal": 1156,
+            "volume2015": 999
+          },
+          "net": {
+            "nominal": 6973,
+            "volume2015": 6852
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 8479,
+            "volume2015": 7862
+          },
+          "cfc": {
+            "nominal": 1285,
+            "volume2015": 1074
+          },
+          "net": {
+            "nominal": 7194,
+            "volume2015": 6796
+          }
+        }
+      ]
+    },
+    {
+      "code": "M",
+      "label": "M Ammatillinen, tieteellinen ja tekninen toiminta (69-75)",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 7654,
+            "volume2015": 9057
+          },
+          "cfc": {
+            "nominal": 1212,
+            "volume2015": 1401
+          },
+          "net": {
+            "nominal": 6442,
+            "volume2015": 7657
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 7525,
+            "volume2015": 8544
+          },
+          "cfc": {
+            "nominal": 1254,
+            "volume2015": 1403
+          },
+          "net": {
+            "nominal": 6271,
+            "volume2015": 7141
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 7755,
+            "volume2015": 8617
+          },
+          "cfc": {
+            "nominal": 1251,
+            "volume2015": 1378
+          },
+          "net": {
+            "nominal": 6504,
+            "volume2015": 7239
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 8397,
+            "volume2015": 9076
+          },
+          "cfc": {
+            "nominal": 1295,
+            "volume2015": 1392
+          },
+          "net": {
+            "nominal": 7102,
+            "volume2015": 7684
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 8774,
+            "volume2015": 9173
+          },
+          "cfc": {
+            "nominal": 1341,
+            "volume2015": 1405
+          },
+          "net": {
+            "nominal": 7433,
+            "volume2015": 7769
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 8950,
+            "volume2015": 9137
+          },
+          "cfc": {
+            "nominal": 1362,
+            "volume2015": 1396
+          },
+          "net": {
+            "nominal": 7588,
+            "volume2015": 7741
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 8893,
+            "volume2015": 8969
+          },
+          "cfc": {
+            "nominal": 1356,
+            "volume2015": 1378
+          },
+          "net": {
+            "nominal": 7537,
+            "volume2015": 7591
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 9164,
+            "volume2015": 9164
+          },
+          "cfc": {
+            "nominal": 1354,
+            "volume2015": 1354
+          },
+          "net": {
+            "nominal": 7810,
+            "volume2015": 7810
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 9258,
+            "volume2015": 9151
+          },
+          "cfc": {
+            "nominal": 1349,
+            "volume2015": 1325
+          },
+          "net": {
+            "nominal": 7909,
+            "volume2015": 7826
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 9809,
+            "volume2015": 9584
+          },
+          "cfc": {
+            "nominal": 1330,
+            "volume2015": 1296
+          },
+          "net": {
+            "nominal": 8479,
+            "volume2015": 8289
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 10439,
+            "volume2015": 10056
+          },
+          "cfc": {
+            "nominal": 1311,
+            "volume2015": 1271
+          },
+          "net": {
+            "nominal": 9128,
+            "volume2015": 8786
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 10861,
+            "volume2015": 10255
+          },
+          "cfc": {
+            "nominal": 1379,
+            "volume2015": 1301
+          },
+          "net": {
+            "nominal": 9482,
+            "volume2015": 8955
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 11018,
+            "volume2015": 10337
+          },
+          "cfc": {
+            "nominal": 1428,
+            "volume2015": 1326
+          },
+          "net": {
+            "nominal": 9590,
+            "volume2015": 9013
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 11745,
+            "volume2015": 10938
+          },
+          "cfc": {
+            "nominal": 1488,
+            "volume2015": 1359
+          },
+          "net": {
+            "nominal": 10257,
+            "volume2015": 9580
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 12374,
+            "volume2015": 11283
+          },
+          "cfc": {
+            "nominal": 1587,
+            "volume2015": 1407
+          },
+          "net": {
+            "nominal": 10787,
+            "volume2015": 9878
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 12609,
+            "volume2015": 11413
+          },
+          "cfc": {
+            "nominal": 1681,
+            "volume2015": 1437
+          },
+          "net": {
+            "nominal": 10928,
+            "volume2015": 9977
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 12880,
+            "volume2015": 11183
+          },
+          "cfc": {
+            "nominal": 1748,
+            "volume2015": 1457
+          },
+          "net": {
+            "nominal": 11132,
+            "volume2015": 9723
+          }
+        }
+      ]
+    },
+    {
+      "code": "M69_M70",
+      "label": "69, 70 Liikkeenjohdon palvelut",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 2171,
+            "volume2015": 2476
+          },
+          "cfc": {
+            "nominal": 129,
+            "volume2015": 140
+          },
+          "net": {
+            "nominal": 2042,
+            "volume2015": 2336
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 2222,
+            "volume2015": 2459
+          },
+          "cfc": {
+            "nominal": 135,
+            "volume2015": 145
+          },
+          "net": {
+            "nominal": 2087,
+            "volume2015": 2313
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 2401,
+            "volume2015": 2623
+          },
+          "cfc": {
+            "nominal": 134,
+            "volume2015": 145
+          },
+          "net": {
+            "nominal": 2267,
+            "volume2015": 2478
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 2695,
+            "volume2015": 2879
+          },
+          "cfc": {
+            "nominal": 143,
+            "volume2015": 153
+          },
+          "net": {
+            "nominal": 2552,
+            "volume2015": 2727
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 2896,
+            "volume2015": 3018
+          },
+          "cfc": {
+            "nominal": 156,
+            "volume2015": 166
+          },
+          "net": {
+            "nominal": 2740,
+            "volume2015": 2853
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 2956,
+            "volume2015": 3022
+          },
+          "cfc": {
+            "nominal": 168,
+            "volume2015": 175
+          },
+          "net": {
+            "nominal": 2788,
+            "volume2015": 2847
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 2976,
+            "volume2015": 3007
+          },
+          "cfc": {
+            "nominal": 166,
+            "volume2015": 172
+          },
+          "net": {
+            "nominal": 2810,
+            "volume2015": 2835
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 3083,
+            "volume2015": 3083
+          },
+          "cfc": {
+            "nominal": 171,
+            "volume2015": 171
+          },
+          "net": {
+            "nominal": 2912,
+            "volume2015": 2912
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 3106,
+            "volume2015": 3040
+          },
+          "cfc": {
+            "nominal": 170,
+            "volume2015": 168
+          },
+          "net": {
+            "nominal": 2936,
+            "volume2015": 2872
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 3452,
+            "volume2015": 3309
+          },
+          "cfc": {
+            "nominal": 168,
+            "volume2015": 164
+          },
+          "net": {
+            "nominal": 3284,
+            "volume2015": 3145
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 3675,
+            "volume2015": 3484
+          },
+          "cfc": {
+            "nominal": 173,
+            "volume2015": 167
+          },
+          "net": {
+            "nominal": 3502,
+            "volume2015": 3316
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 3833,
+            "volume2015": 3561
+          },
+          "cfc": {
+            "nominal": 192,
+            "volume2015": 185
+          },
+          "net": {
+            "nominal": 3641,
+            "volume2015": 3376
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 4115,
+            "volume2015": 3786
+          },
+          "cfc": {
+            "nominal": 213,
+            "volume2015": 203
+          },
+          "net": {
+            "nominal": 3902,
+            "volume2015": 3584
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 4440,
+            "volume2015": 4072
+          },
+          "cfc": {
+            "nominal": 238,
+            "volume2015": 225
+          },
+          "net": {
+            "nominal": 4202,
+            "volume2015": 3848
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 4736,
+            "volume2015": 4170
+          },
+          "cfc": {
+            "nominal": 274,
+            "volume2015": 250
+          },
+          "net": {
+            "nominal": 4462,
+            "volume2015": 3921
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 4809,
+            "volume2015": 4437
+          },
+          "cfc": {
+            "nominal": 297,
+            "volume2015": 261
+          },
+          "net": {
+            "nominal": 4512,
+            "volume2015": 4177
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 5031,
+            "volume2015": 4404
+          },
+          "cfc": {
+            "nominal": 308,
+            "volume2015": 266
+          },
+          "net": {
+            "nominal": 4723,
+            "volume2015": 4138
+          }
+        }
+      ]
+    },
+    {
+      "code": "M69",
+      "label": "69 Lakiasiain- ja laskentatoimen palvelut",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 1209,
+            "volume2015": 1461
+          },
+          "cfc": {
+            "nominal": 57,
+            "volume2015": 67
+          },
+          "net": {
+            "nominal": 1152,
+            "volume2015": 1394
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 1275,
+            "volume2015": 1470
+          },
+          "cfc": {
+            "nominal": 58,
+            "volume2015": 65
+          },
+          "net": {
+            "nominal": 1217,
+            "volume2015": 1405
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 1352,
+            "volume2015": 1521
+          },
+          "cfc": {
+            "nominal": 56,
+            "volume2015": 63
+          },
+          "net": {
+            "nominal": 1296,
+            "volume2015": 1458
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 1434,
+            "volume2015": 1550
+          },
+          "cfc": {
+            "nominal": 61,
+            "volume2015": 67
+          },
+          "net": {
+            "nominal": 1373,
+            "volume2015": 1484
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 1483,
+            "volume2015": 1553
+          },
+          "cfc": {
+            "nominal": 65,
+            "volume2015": 70
+          },
+          "net": {
+            "nominal": 1418,
+            "volume2015": 1483
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 1539,
+            "volume2015": 1588
+          },
+          "cfc": {
+            "nominal": 71,
+            "volume2015": 74
+          },
+          "net": {
+            "nominal": 1468,
+            "volume2015": 1514
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 1621,
+            "volume2015": 1634
+          },
+          "cfc": {
+            "nominal": 69,
+            "volume2015": 72
+          },
+          "net": {
+            "nominal": 1552,
+            "volume2015": 1562
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 1677,
+            "volume2015": 1677
+          },
+          "cfc": {
+            "nominal": 72,
+            "volume2015": 72
+          },
+          "net": {
+            "nominal": 1605,
+            "volume2015": 1605
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 1694,
+            "volume2015": 1647
+          },
+          "cfc": {
+            "nominal": 72,
+            "volume2015": 72
+          },
+          "net": {
+            "nominal": 1622,
+            "volume2015": 1575
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 1780,
+            "volume2015": 1691
+          },
+          "cfc": {
+            "nominal": 69,
+            "volume2015": 69
+          },
+          "net": {
+            "nominal": 1711,
+            "volume2015": 1622
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 1887,
+            "volume2015": 1790
+          },
+          "cfc": {
+            "nominal": 70,
+            "volume2015": 69
+          },
+          "net": {
+            "nominal": 1817,
+            "volume2015": 1720
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 1995,
+            "volume2015": 1856
+          },
+          "cfc": {
+            "nominal": 78,
+            "volume2015": 76
+          },
+          "net": {
+            "nominal": 1917,
+            "volume2015": 1780
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 2108,
+            "volume2015": 1920
+          },
+          "cfc": {
+            "nominal": 90,
+            "volume2015": 86
+          },
+          "net": {
+            "nominal": 2018,
+            "volume2015": 1835
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 2286,
+            "volume2015": 2069
+          },
+          "cfc": {
+            "nominal": 101,
+            "volume2015": 94
+          },
+          "net": {
+            "nominal": 2185,
+            "volume2015": 1976
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 2435,
+            "volume2015": 2121
+          },
+          "cfc": {
+            "nominal": 111,
+            "volume2015": 101
+          },
+          "net": {
+            "nominal": 2324,
+            "volume2015": 2021
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 2417,
+            "volume2015": 2007
+          },
+          "cfc": {
+            "nominal": 120,
+            "volume2015": 105
+          },
+          "net": {
+            "nominal": 2297,
+            "volume2015": 1902
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 2522,
+            "volume2015": 2002
+          },
+          "cfc": {
+            "nominal": 120,
+            "volume2015": 103
+          },
+          "net": {
+            "nominal": 2402,
+            "volume2015": 1900
+          }
+        }
+      ]
+    },
+    {
+      "code": "M70",
+      "label": "70 Pääkonttorien toiminta; liikkeenjohdon konsultointi",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 962,
+            "volume2015": 1023
+          },
+          "cfc": {
+            "nominal": 72,
+            "volume2015": 74
+          },
+          "net": {
+            "nominal": 890,
+            "volume2015": 949
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 947,
+            "volume2015": 999
+          },
+          "cfc": {
+            "nominal": 77,
+            "volume2015": 80
+          },
+          "net": {
+            "nominal": 870,
+            "volume2015": 919
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 1049,
+            "volume2015": 1109
+          },
+          "cfc": {
+            "nominal": 78,
+            "volume2015": 82
+          },
+          "net": {
+            "nominal": 971,
+            "volume2015": 1026
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 1261,
+            "volume2015": 1329
+          },
+          "cfc": {
+            "nominal": 82,
+            "volume2015": 86
+          },
+          "net": {
+            "nominal": 1179,
+            "volume2015": 1243
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 1413,
+            "volume2015": 1464
+          },
+          "cfc": {
+            "nominal": 91,
+            "volume2015": 96
+          },
+          "net": {
+            "nominal": 1322,
+            "volume2015": 1368
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 1417,
+            "volume2015": 1432
+          },
+          "cfc": {
+            "nominal": 97,
+            "volume2015": 101
+          },
+          "net": {
+            "nominal": 1320,
+            "volume2015": 1331
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 1355,
+            "volume2015": 1374
+          },
+          "cfc": {
+            "nominal": 97,
+            "volume2015": 100
+          },
+          "net": {
+            "nominal": 1258,
+            "volume2015": 1274
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 1406,
+            "volume2015": 1406
+          },
+          "cfc": {
+            "nominal": 99,
+            "volume2015": 99
+          },
+          "net": {
+            "nominal": 1307,
+            "volume2015": 1307
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 1412,
+            "volume2015": 1393
+          },
+          "cfc": {
+            "nominal": 98,
+            "volume2015": 96
+          },
+          "net": {
+            "nominal": 1314,
+            "volume2015": 1297
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 1672,
+            "volume2015": 1620
+          },
+          "cfc": {
+            "nominal": 99,
+            "volume2015": 95
+          },
+          "net": {
+            "nominal": 1573,
+            "volume2015": 1525
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 1788,
+            "volume2015": 1695
+          },
+          "cfc": {
+            "nominal": 103,
+            "volume2015": 98
+          },
+          "net": {
+            "nominal": 1685,
+            "volume2015": 1598
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 1838,
+            "volume2015": 1707
+          },
+          "cfc": {
+            "nominal": 114,
+            "volume2015": 109
+          },
+          "net": {
+            "nominal": 1724,
+            "volume2015": 1598
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 2007,
+            "volume2015": 1868
+          },
+          "cfc": {
+            "nominal": 123,
+            "volume2015": 117
+          },
+          "net": {
+            "nominal": 1884,
+            "volume2015": 1751
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 2154,
+            "volume2015": 2004
+          },
+          "cfc": {
+            "nominal": 137,
+            "volume2015": 130
+          },
+          "net": {
+            "nominal": 2017,
+            "volume2015": 1874
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 2301,
+            "volume2015": 2051
+          },
+          "cfc": {
+            "nominal": 163,
+            "volume2015": 149
+          },
+          "net": {
+            "nominal": 2138,
+            "volume2015": 1902
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 2392,
+            "volume2015": 2438
+          },
+          "cfc": {
+            "nominal": 177,
+            "volume2015": 156
+          },
+          "net": {
+            "nominal": 2215,
+            "volume2015": 2282
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 2509,
+            "volume2015": 2407
+          },
+          "cfc": {
+            "nominal": 188,
+            "volume2015": 164
+          },
+          "net": {
+            "nominal": 2321,
+            "volume2015": 2242
+          }
+        }
+      ]
+    },
+    {
+      "code": "M71",
+      "label": "71 Arkkitehti- ja insinööripalvelut; tekninen testaus ja analysointi",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 3001,
+            "volume2015": 3474
+          },
+          "cfc": {
+            "nominal": 233,
+            "volume2015": 255
+          },
+          "net": {
+            "nominal": 2768,
+            "volume2015": 3222
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 2801,
+            "volume2015": 3096
+          },
+          "cfc": {
+            "nominal": 241,
+            "volume2015": 258
+          },
+          "net": {
+            "nominal": 2560,
+            "volume2015": 2838
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 2757,
+            "volume2015": 2979
+          },
+          "cfc": {
+            "nominal": 241,
+            "volume2015": 256
+          },
+          "net": {
+            "nominal": 2516,
+            "volume2015": 2722
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 2937,
+            "volume2015": 3100
+          },
+          "cfc": {
+            "nominal": 255,
+            "volume2015": 268
+          },
+          "net": {
+            "nominal": 2682,
+            "volume2015": 2832
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 3016,
+            "volume2015": 3092
+          },
+          "cfc": {
+            "nominal": 263,
+            "volume2015": 271
+          },
+          "net": {
+            "nominal": 2753,
+            "volume2015": 2821
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 3064,
+            "volume2015": 3102
+          },
+          "cfc": {
+            "nominal": 263,
+            "volume2015": 267
+          },
+          "net": {
+            "nominal": 2801,
+            "volume2015": 2835
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 3071,
+            "volume2015": 3087
+          },
+          "cfc": {
+            "nominal": 267,
+            "volume2015": 269
+          },
+          "net": {
+            "nominal": 2804,
+            "volume2015": 2818
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 3239,
+            "volume2015": 3239
+          },
+          "cfc": {
+            "nominal": 276,
+            "volume2015": 276
+          },
+          "net": {
+            "nominal": 2963,
+            "volume2015": 2963
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 3348,
+            "volume2015": 3377
+          },
+          "cfc": {
+            "nominal": 298,
+            "volume2015": 294
+          },
+          "net": {
+            "nominal": 3050,
+            "volume2015": 3083
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 3554,
+            "volume2015": 3556
+          },
+          "cfc": {
+            "nominal": 309,
+            "volume2015": 302
+          },
+          "net": {
+            "nominal": 3245,
+            "volume2015": 3254
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 3749,
+            "volume2015": 3649
+          },
+          "cfc": {
+            "nominal": 306,
+            "volume2015": 295
+          },
+          "net": {
+            "nominal": 3443,
+            "volume2015": 3354
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 3871,
+            "volume2015": 3724
+          },
+          "cfc": {
+            "nominal": 318,
+            "volume2015": 300
+          },
+          "net": {
+            "nominal": 3553,
+            "volume2015": 3424
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 3833,
+            "volume2015": 3710
+          },
+          "cfc": {
+            "nominal": 326,
+            "volume2015": 303
+          },
+          "net": {
+            "nominal": 3507,
+            "volume2015": 3408
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 4034,
+            "volume2015": 3903
+          },
+          "cfc": {
+            "nominal": 334,
+            "volume2015": 306
+          },
+          "net": {
+            "nominal": 3700,
+            "volume2015": 3597
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 4211,
+            "volume2015": 4034
+          },
+          "cfc": {
+            "nominal": 354,
+            "volume2015": 315
+          },
+          "net": {
+            "nominal": 3857,
+            "volume2015": 3721
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 4373,
+            "volume2015": 4065
+          },
+          "cfc": {
+            "nominal": 378,
+            "volume2015": 327
+          },
+          "net": {
+            "nominal": 3995,
+            "volume2015": 3738
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 4381,
+            "volume2015": 3926
+          },
+          "cfc": {
+            "nominal": 402,
+            "volume2015": 338
+          },
+          "net": {
+            "nominal": 3979,
+            "volume2015": 3588
+          }
+        }
+      ]
+    },
+    {
+      "code": "M72",
+      "label": "72 Tieteellinen tutkimus ja kehittäminen",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 1336,
+            "volume2015": 1647
+          },
+          "cfc": {
+            "nominal": 777,
+            "volume2015": 931
+          },
+          "net": {
+            "nominal": 559,
+            "volume2015": 712
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 1379,
+            "volume2015": 1619
+          },
+          "cfc": {
+            "nominal": 800,
+            "volume2015": 918
+          },
+          "net": {
+            "nominal": 579,
+            "volume2015": 697
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 1428,
+            "volume2015": 1638
+          },
+          "cfc": {
+            "nominal": 801,
+            "volume2015": 899
+          },
+          "net": {
+            "nominal": 627,
+            "volume2015": 737
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 1540,
+            "volume2015": 1705
+          },
+          "cfc": {
+            "nominal": 818,
+            "volume2015": 891
+          },
+          "net": {
+            "nominal": 722,
+            "volume2015": 814
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 1620,
+            "volume2015": 1729
+          },
+          "cfc": {
+            "nominal": 841,
+            "volume2015": 886
+          },
+          "net": {
+            "nominal": 779,
+            "volume2015": 843
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 1686,
+            "volume2015": 1749
+          },
+          "cfc": {
+            "nominal": 852,
+            "volume2015": 874
+          },
+          "net": {
+            "nominal": 834,
+            "volume2015": 876
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 1607,
+            "volume2015": 1636
+          },
+          "cfc": {
+            "nominal": 846,
+            "volume2015": 858
+          },
+          "net": {
+            "nominal": 761,
+            "volume2015": 777
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 1583,
+            "volume2015": 1583
+          },
+          "cfc": {
+            "nominal": 828,
+            "volume2015": 828
+          },
+          "net": {
+            "nominal": 755,
+            "volume2015": 755
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 1517,
+            "volume2015": 1485
+          },
+          "cfc": {
+            "nominal": 801,
+            "volume2015": 784
+          },
+          "net": {
+            "nominal": 716,
+            "volume2015": 701
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 1437,
+            "volume2015": 1415
+          },
+          "cfc": {
+            "nominal": 772,
+            "volume2015": 752
+          },
+          "net": {
+            "nominal": 665,
+            "volume2015": 664
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 1561,
+            "volume2015": 1536
+          },
+          "cfc": {
+            "nominal": 751,
+            "volume2015": 731
+          },
+          "net": {
+            "nominal": 810,
+            "volume2015": 807
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 1681,
+            "volume2015": 1594
+          },
+          "cfc": {
+            "nominal": 784,
+            "volume2015": 736
+          },
+          "net": {
+            "nominal": 897,
+            "volume2015": 860
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 1693,
+            "volume2015": 1574
+          },
+          "cfc": {
+            "nominal": 803,
+            "volume2015": 741
+          },
+          "net": {
+            "nominal": 890,
+            "volume2015": 835
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 1772,
+            "volume2015": 1604
+          },
+          "cfc": {
+            "nominal": 824,
+            "volume2015": 744
+          },
+          "net": {
+            "nominal": 948,
+            "volume2015": 863
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 1782,
+            "volume2015": 1587
+          },
+          "cfc": {
+            "nominal": 856,
+            "volume2015": 752
+          },
+          "net": {
+            "nominal": 926,
+            "volume2015": 838
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 1767,
+            "volume2015": 1518
+          },
+          "cfc": {
+            "nominal": 896,
+            "volume2015": 757
+          },
+          "net": {
+            "nominal": 871,
+            "volume2015": 762
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 1789,
+            "volume2015": 1486
+          },
+          "cfc": {
+            "nominal": 927,
+            "volume2015": 760
+          },
+          "net": {
+            "nominal": 862,
+            "volume2015": 726
+          }
+        }
+      ]
+    },
+    {
+      "code": "M73",
+      "label": "73 Mainostoiminta ja markkinatutkimus",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 588,
+            "volume2015": 625
+          },
+          "cfc": {
+            "nominal": 39,
+            "volume2015": 43
+          },
+          "net": {
+            "nominal": 549,
+            "volume2015": 582
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 576,
+            "volume2015": 591
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 44
+          },
+          "net": {
+            "nominal": 535,
+            "volume2015": 547
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 615,
+            "volume2015": 631
+          },
+          "cfc": {
+            "nominal": 40,
+            "volume2015": 43
+          },
+          "net": {
+            "nominal": 575,
+            "volume2015": 588
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 633,
+            "volume2015": 643
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 43
+          },
+          "net": {
+            "nominal": 592,
+            "volume2015": 600
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 637,
+            "volume2015": 629
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 42
+          },
+          "net": {
+            "nominal": 596,
+            "volume2015": 587
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 600,
+            "volume2015": 584
+          },
+          "cfc": {
+            "nominal": 38,
+            "volume2015": 39
+          },
+          "net": {
+            "nominal": 562,
+            "volume2015": 545
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 598,
+            "volume2015": 583
+          },
+          "cfc": {
+            "nominal": 37,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 561,
+            "volume2015": 545
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 597,
+            "volume2015": 597
+          },
+          "cfc": {
+            "nominal": 38,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 559,
+            "volume2015": 559
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 622,
+            "volume2015": 603
+          },
+          "cfc": {
+            "nominal": 39,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 583,
+            "volume2015": 565
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 648,
+            "volume2015": 632
+          },
+          "cfc": {
+            "nominal": 37,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 611,
+            "volume2015": 596
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 662,
+            "volume2015": 630
+          },
+          "cfc": {
+            "nominal": 37,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 625,
+            "volume2015": 594
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 654,
+            "volume2015": 624
+          },
+          "cfc": {
+            "nominal": 38,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 616,
+            "volume2015": 588
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 599,
+            "volume2015": 575
+          },
+          "cfc": {
+            "nominal": 39,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 560,
+            "volume2015": 539
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 671,
+            "volume2015": 657
+          },
+          "cfc": {
+            "nominal": 40,
+            "volume2015": 37
+          },
+          "net": {
+            "nominal": 631,
+            "volume2015": 620
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 703,
+            "volume2015": 708
+          },
+          "cfc": {
+            "nominal": 42,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 661,
+            "volume2015": 671
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 702,
+            "volume2015": 670
+          },
+          "cfc": {
+            "nominal": 46,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 656,
+            "volume2015": 629
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 701,
+            "volume2015": 658
+          },
+          "cfc": {
+            "nominal": 47,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 654,
+            "volume2015": 617
+          }
+        }
+      ]
+    },
+    {
+      "code": "M74_M75",
+      "label": "74, 75 Muut liike-elämän palvelut ja eläinlääkintä",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 558,
+            "volume2015": 873
+          },
+          "cfc": {
+            "nominal": 34,
+            "volume2015": 35
+          },
+          "net": {
+            "nominal": 524,
+            "volume2015": 845
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 547,
+            "volume2015": 817
+          },
+          "cfc": {
+            "nominal": 37,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 510,
+            "volume2015": 782
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 554,
+            "volume2015": 768
+          },
+          "cfc": {
+            "nominal": 35,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 519,
+            "volume2015": 735
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 592,
+            "volume2015": 761
+          },
+          "cfc": {
+            "nominal": 38,
+            "volume2015": 38
+          },
+          "net": {
+            "nominal": 554,
+            "volume2015": 725
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 605,
+            "volume2015": 709
+          },
+          "cfc": {
+            "nominal": 40,
+            "volume2015": 40
+          },
+          "net": {
+            "nominal": 565,
+            "volume2015": 670
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 644,
+            "volume2015": 683
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 603,
+            "volume2015": 643
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 641,
+            "volume2015": 657
+          },
+          "cfc": {
+            "nominal": 40,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 601,
+            "volume2015": 616
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 662,
+            "volume2015": 662
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 621,
+            "volume2015": 621
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 665,
+            "volume2015": 646
+          },
+          "cfc": {
+            "nominal": 41,
+            "volume2015": 41
+          },
+          "net": {
+            "nominal": 624,
+            "volume2015": 605
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 718,
+            "volume2015": 672
+          },
+          "cfc": {
+            "nominal": 44,
+            "volume2015": 42
+          },
+          "net": {
+            "nominal": 674,
+            "volume2015": 630
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 792,
+            "volume2015": 755
+          },
+          "cfc": {
+            "nominal": 44,
+            "volume2015": 42
+          },
+          "net": {
+            "nominal": 748,
+            "volume2015": 712
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 822,
+            "volume2015": 750
+          },
+          "cfc": {
+            "nominal": 47,
+            "volume2015": 44
+          },
+          "net": {
+            "nominal": 775,
+            "volume2015": 706
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 778,
+            "volume2015": 688
+          },
+          "cfc": {
+            "nominal": 47,
+            "volume2015": 44
+          },
+          "net": {
+            "nominal": 731,
+            "volume2015": 644
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 828,
+            "volume2015": 698
+          },
+          "cfc": {
+            "nominal": 52,
+            "volume2015": 49
+          },
+          "net": {
+            "nominal": 776,
+            "volume2015": 650
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 942,
+            "volume2015": 778
+          },
+          "cfc": {
+            "nominal": 61,
+            "volume2015": 54
+          },
+          "net": {
+            "nominal": 881,
+            "volume2015": 724
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 958,
+            "volume2015": 714
+          },
+          "cfc": {
+            "nominal": 64,
+            "volume2015": 53
+          },
+          "net": {
+            "nominal": 894,
+            "volume2015": 661
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 978,
+            "volume2015": 699
+          },
+          "cfc": {
+            "nominal": 64,
+            "volume2015": 54
+          },
+          "net": {
+            "nominal": 914,
+            "volume2015": 646
+          }
+        }
+      ]
+    },
+    {
+      "code": "M74",
+      "label": "74 Muut erikoistuneet palvelut liike-elämälle",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 472,
+            "volume2015": 778
+          },
+          "cfc": {
+            "nominal": 32,
+            "volume2015": 33
+          },
+          "net": {
+            "nominal": 440,
+            "volume2015": 753
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 455,
+            "volume2015": 717
+          },
+          "cfc": {
+            "nominal": 34,
+            "volume2015": 35
+          },
+          "net": {
+            "nominal": 421,
+            "volume2015": 687
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 454,
+            "volume2015": 657
+          },
+          "cfc": {
+            "nominal": 33,
+            "volume2015": 34
+          },
+          "net": {
+            "nominal": 421,
+            "volume2015": 626
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 483,
+            "volume2015": 647
+          },
+          "cfc": {
+            "nominal": 35,
+            "volume2015": 35
+          },
+          "net": {
+            "nominal": 448,
+            "volume2015": 614
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 487,
+            "volume2015": 587
+          },
+          "cfc": {
+            "nominal": 36,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 451,
+            "volume2015": 551
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 516,
+            "volume2015": 561
+          },
+          "cfc": {
+            "nominal": 36,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 480,
+            "volume2015": 526
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 516,
+            "volume2015": 538
+          },
+          "cfc": {
+            "nominal": 35,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 481,
+            "volume2015": 502
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 525,
+            "volume2015": 525
+          },
+          "cfc": {
+            "nominal": 36,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 489,
+            "volume2015": 489
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 525,
+            "volume2015": 507
+          },
+          "cfc": {
+            "nominal": 36,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 489,
+            "volume2015": 471
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 570,
+            "volume2015": 521
+          },
+          "cfc": {
+            "nominal": 38,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 532,
+            "volume2015": 484
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 626,
+            "volume2015": 574
+          },
+          "cfc": {
+            "nominal": 37,
+            "volume2015": 35
+          },
+          "net": {
+            "nominal": 589,
+            "volume2015": 539
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 651,
+            "volume2015": 566
+          },
+          "cfc": {
+            "nominal": 40,
+            "volume2015": 37
+          },
+          "net": {
+            "nominal": 611,
+            "volume2015": 529
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 577,
+            "volume2015": 483
+          },
+          "cfc": {
+            "nominal": 39,
+            "volume2015": 36
+          },
+          "net": {
+            "nominal": 538,
+            "volume2015": 447
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 610,
+            "volume2015": 481
+          },
+          "cfc": {
+            "nominal": 43,
+            "volume2015": 39
+          },
+          "net": {
+            "nominal": 567,
+            "volume2015": 443
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 720,
+            "volume2015": 554
+          },
+          "cfc": {
+            "nominal": 50,
+            "volume2015": 43
+          },
+          "net": {
+            "nominal": 670,
+            "volume2015": 511
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 698,
+            "volume2015": 479
+          },
+          "cfc": {
+            "nominal": 53,
+            "volume2015": 43
+          },
+          "net": {
+            "nominal": 645,
+            "volume2015": 437
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 701,
+            "volume2015": 462
+          },
+          "cfc": {
+            "nominal": 54,
+            "volume2015": 45
+          },
+          "net": {
+            "nominal": 647,
+            "volume2015": 419
+          }
+        }
+      ]
+    },
+    {
+      "code": "M75",
+      "label": "75 Eläinlääkintäpalvelut",
+      "years": [
+        {
+          "year": 2008,
+          "gross": {
+            "nominal": 86,
+            "volume2015": 109
+          },
+          "cfc": {
+            "nominal": 2,
+            "volume2015": 2
+          },
+          "net": {
+            "nominal": 84,
+            "volume2015": 108
+          }
+        },
+        {
+          "year": 2009,
+          "gross": {
+            "nominal": 92,
+            "volume2015": 111
+          },
+          "cfc": {
+            "nominal": 3,
+            "volume2015": 3
+          },
+          "net": {
+            "nominal": 89,
+            "volume2015": 108
+          }
+        },
+        {
+          "year": 2010,
+          "gross": {
+            "nominal": 100,
+            "volume2015": 117
+          },
+          "cfc": {
+            "nominal": 2,
+            "volume2015": 2
+          },
+          "net": {
+            "nominal": 98,
+            "volume2015": 115
+          }
+        },
+        {
+          "year": 2011,
+          "gross": {
+            "nominal": 109,
+            "volume2015": 119
+          },
+          "cfc": {
+            "nominal": 3,
+            "volume2015": 3
+          },
+          "net": {
+            "nominal": 106,
+            "volume2015": 116
+          }
+        },
+        {
+          "year": 2012,
+          "gross": {
+            "nominal": 118,
+            "volume2015": 125
+          },
+          "cfc": {
+            "nominal": 4,
+            "volume2015": 4
+          },
+          "net": {
+            "nominal": 114,
+            "volume2015": 121
+          }
+        },
+        {
+          "year": 2013,
+          "gross": {
+            "nominal": 128,
+            "volume2015": 123
+          },
+          "cfc": {
+            "nominal": 5,
+            "volume2015": 5
+          },
+          "net": {
+            "nominal": 123,
+            "volume2015": 119
+          }
+        },
+        {
+          "year": 2014,
+          "gross": {
+            "nominal": 125,
+            "volume2015": 121
+          },
+          "cfc": {
+            "nominal": 5,
+            "volume2015": 5
+          },
+          "net": {
+            "nominal": 120,
+            "volume2015": 116
+          }
+        },
+        {
+          "year": 2015,
+          "gross": {
+            "nominal": 137,
+            "volume2015": 137
+          },
+          "cfc": {
+            "nominal": 5,
+            "volume2015": 5
+          },
+          "net": {
+            "nominal": 132,
+            "volume2015": 132
+          }
+        },
+        {
+          "year": 2016,
+          "gross": {
+            "nominal": 140,
+            "volume2015": 139
+          },
+          "cfc": {
+            "nominal": 5,
+            "volume2015": 5
+          },
+          "net": {
+            "nominal": 135,
+            "volume2015": 134
+          }
+        },
+        {
+          "year": 2017,
+          "gross": {
+            "nominal": 148,
+            "volume2015": 152
+          },
+          "cfc": {
+            "nominal": 6,
+            "volume2015": 6
+          },
+          "net": {
+            "nominal": 142,
+            "volume2015": 146
+          }
+        },
+        {
+          "year": 2018,
+          "gross": {
+            "nominal": 166,
+            "volume2015": 182
+          },
+          "cfc": {
+            "nominal": 7,
+            "volume2015": 7
+          },
+          "net": {
+            "nominal": 159,
+            "volume2015": 175
+          }
+        },
+        {
+          "year": 2019,
+          "gross": {
+            "nominal": 171,
+            "volume2015": 186
+          },
+          "cfc": {
+            "nominal": 7,
+            "volume2015": 7
+          },
+          "net": {
+            "nominal": 164,
+            "volume2015": 179
+          }
+        },
+        {
+          "year": 2020,
+          "gross": {
+            "nominal": 201,
+            "volume2015": 217
+          },
+          "cfc": {
+            "nominal": 8,
+            "volume2015": 8
+          },
+          "net": {
+            "nominal": 193,
+            "volume2015": 209
+          }
+        },
+        {
+          "year": 2021,
+          "gross": {
+            "nominal": 218,
+            "volume2015": 232
+          },
+          "cfc": {
+            "nominal": 9,
+            "volume2015": 10
+          },
+          "net": {
+            "nominal": 209,
+            "volume2015": 222
+          }
+        },
+        {
+          "year": 2022,
+          "gross": {
+            "nominal": 222,
+            "volume2015": 233
+          },
+          "cfc": {
+            "nominal": 11,
+            "volume2015": 11
+          },
+          "net": {
+            "nominal": 211,
+            "volume2015": 222
+          }
+        },
+        {
+          "year": 2023,
+          "gross": {
+            "nominal": 260,
+            "volume2015": 255
+          },
+          "cfc": {
+            "nominal": 11,
+            "volume2015": 10
+          },
+          "net": {
+            "nominal": 249,
+            "volume2015": 245
+          }
+        },
+        {
+          "year": 2024,
+          "gross": {
+            "nominal": 277,
+            "volume2015": 259
+          },
+          "cfc": {
+            "nominal": 10,
+            "volume2015": 9
+          },
+          "net": {
+            "nominal": 267,
+            "volume2015": 250
+          }
+        }
+      ]
+    }
+  ]
+}

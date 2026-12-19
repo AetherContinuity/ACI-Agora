@@ -40,3 +40,6 @@ TUIKE_IRELAND_CASES.md: Tuike Finland ja Irlannin GNI*, lähteet, tunnusluvut ja
 
 ## Työjärjestyksen muutos
 HISTORICAL_EVENTS.md on ensisijainen jatkopolku: konkreettinen taloushistoriallinen rekonstruktio, ei yleisten tunnuslukujen laajentaminen. Nokia, metsäteollisuus ja avoin metalliteollisuuden vertailutapaus. Lue myös vastanäyttö.
+
+## Tulonlähteiden korvautuminen
+INCOME_REPLACEMENT.md yhdistää tapahtumahistorian aiempaan reaaliseen toimialalaskentaan. Seuraavaksi omaisuuslajit ja tulon kohdistuminen; ei uusia yleismittareita.

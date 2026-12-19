@@ -19,10 +19,46 @@ jobs:
           root = pathlib.Path('research-archive/historical-income-flows/jm-buyers')
           root.mkdir(parents=True, exist_ok=True)
           base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/'
-          for table, dataset in [('14yn','StatFin/pt/'), ('11h9','StatFin_Passiivi/pt/')]:
-              url = base + dataset + table + '.px'
-              with urllib.request.urlopen(url, timeout=60) as response:
-                  meta = json.load(response)
+          import urllib.parse, time
+          def get(url):
+              print('GET', url, flush=True)
+              try:
+                  with urllib.request.urlopen(url, timeout=60) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  print('GET HTTP', error.code, error.read().decode(errors='replace'), flush=True)
+                  raise
+          config = get(base + '?config')
+          (root / 'api-config.json').write_text(json.dumps(config, ensure_ascii=False, indent=2))
+          for table, database in [('14yn','StatFin'), ('11h9','StatFin_Passiivi')]:
+              listing = get(base + database + '/?query=' + table)
+              (root / (table + '-search.json')).write_text(json.dumps(listing, ensure_ascii=False, indent=2))
+              candidates = []
+              for item in listing:
+                  if table in str(item.get('id','')) or str(item.get('text','')).startswith(table):
+                      for key in ('path','id'):
+                          value = item.get(key)
+                          if isinstance(value,str) and value.endswith('.px'):
+                              candidates.append(value.strip('/'))
+              candidates.extend([table + '.px', 'pt/' + table + '.px'])
+              if table == '11h9':
+                  candidates.append('pt/statfinpas_pt_pxt_11h9_2021.px')
+              else:
+                  candidates.append('pt/statfin_pt_pxt_14yn.px')
+              meta = None
+              for candidate in dict.fromkeys(candidates):
+                  url = base + (candidate if candidate.startswith(database + '/') else database + '/' + candidate)
+                  try:
+                      meta = get(url)
+                      if isinstance(meta,dict) and 'variables' in meta:
+                          break
+                  except urllib.error.HTTPError:
+                      continue
+              if not isinstance(meta,dict) or 'variables' not in meta:
+                  raise RuntimeError('No verified metadata for ' + table)
+              dataset = url[len(base):]
+              (root / (table + '-source-url.txt')).write_text(url)
+
               (root / (table + '-metadata.json')).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding='utf-8')
               import itertools, math
               variables = meta['variables']
@@ -34,7 +70,7 @@ jobs:
                   if not values:
                       raise ValueError('Empty selection: ' + var['code'])
                   chunks.append([values])
-              while math.prod(max(map(len,c)) for c in chunks) > 5000:
+              while math.prod(max(map(len,c)) for c in chunks) > min(5000, int(config.get('maxValues',5000))):
                   i = max(range(len(chunks)), key=lambda i:max(map(len,chunks[i])))
                   chunks[i] = [part for c in chunks[i] for part in (c[:(len(c)+1)//2],c[(len(c)+1)//2:]) if part]
               for n, selection in enumerate(itertools.product(*chunks)):
@@ -42,6 +78,7 @@ jobs:
                   body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
                   stem = f'{table}-{n:03d}'
                   (root / (stem + '-query.json')).write_text(body.decode(), encoding='utf-8')
+                  time.sleep(0.5)
                   req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
                   try:
                       with urllib.request.urlopen(req, timeout=60) as response:
@@ -50,7 +87,7 @@ jobs:
                       print('HTTP',error.code,error.read().decode(errors='replace'),flush=True)
                       if error.code != 403:
                           raise
-                      proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=' + dataset + table + '.px'
+                      proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=' + urllib.parse.quote(dataset, safe='/')
                       req = urllib.request.Request(proxy, data=body, headers={'Content-Type':'application/json','User-Agent':'curl/8.5.0'})
                       with urllib.request.urlopen(req, timeout=60) as response:
                           raw = json.load(response)

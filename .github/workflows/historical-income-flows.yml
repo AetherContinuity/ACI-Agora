@@ -12,11 +12,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch source metadata and current-price series
+      - name: Fetch source metadata and J/M detailed series
         shell: python
         run: |
           import json, pathlib, urllib.request, urllib.error, datetime
-          root = pathlib.Path('research-archive/historical-income-flows/industry-income')
+          root = pathlib.Path('research-archive/historical-income-flows/jm-industry-detail')
           root.mkdir(parents=True, exist_ok=True)
           base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'
           for table in ['15ad']:
@@ -29,17 +29,17 @@ jobs:
                   code = var['code']
                   values = var['values']
                   if code == 'timeperiod_y':
-                      values = [v for v in values if v.isdigit() and 1975 <= int(v) <= 2025]
+                      values = [v for v in values if v.isdigit() and 2008 <= int(v) <= 2024]
                   elif code.startswith('sektoriluokitus'):
                       values = [v for v in values if v in ['S1']]
                   elif code.startswith('taloustoimi') and table == '15ad':
-                      values = [v for v in values if v in ['B1GPH','B1NPH','D1K','B2N','B3N','B13N','P51CK']]
+                      values = [v for v in values if v in ['B1GPH','B1NPH','P51CK']]
                   elif code.startswith('toimiala'):
-                      values = [v for v in values if v in ['SSS','A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','C26','C16','C17','C24','C28']]
+                      values = [v for v in values if v in ['J','J58','J59_J60','J61','J62_J63','M','M69_M70','M69','M70','M71','M72','M73','M74_M75','M74','M75']]
                   elif code == 'contentscode':
-                      values = [v for v,t in zip(values,var['valueTexts']) if v == 'ntp-cp' or 'käyp' in t.lower()]
+                      values = [v for v,t in zip(values,var['valueTexts']) if v in ['ntp-cp','ntp-vv_hinta_2015']]
                       if not values:
-                          raise ValueError('Current-price measure not identified: ' + table)
+                          raise ValueError('Price measure not identified: ' + table)
                   query.append({'code':code,'selection':{'filter':'item','values':values}})
               body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
               req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
@@ -55,18 +55,18 @@ jobs:
                   with urllib.request.urlopen(req, timeout=120) as response:
                       raw = json.load(response)
               (root / (table + '-raw.json')).write_text(json.dumps(raw, ensure_ascii=False), encoding='utf-8')
-          (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base,'years':[1975,2025]}, indent=2))
+          (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base,'years':[2008,2024]}, indent=2))
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: historical-industry-income
-          path: research-archive/historical-income-flows/
+          name: jm-industry-detail
+          path: research-archive/historical-income-flows/jm-industry-detail/
       - name: Archive successful retrieval on research branch
-        if: always() && github.ref == 'refs/heads/research/historical-income-flows'
+        if: success() && github.ref == 'refs/heads/research/historical-income-flows'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ ! -d research-archive/historical-income-flows ]; then exit 0; fi
-          git add research-archive/historical-income-flows
+          git add research-archive/historical-income-flows/jm-industry-detail
           git commit -m "Archive historical income flow source responses" || exit 0
           git push

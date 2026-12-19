@@ -53,3 +53,7 @@ AGORA_II_SYNTHESIS_v0.1.md on ensisijainen yhteenveto. Ei uusia tutkimushaaroja 
 
 ## 19.12.2026 – koordinoitu investointimalli
 [COORDINATED_INVESTMENT_MAP.md](COORDINATED_INVESTMENT_MAP.md) kokoaa aiemman vaihtoehdon ja myöhemmän tutkimusnäytön. Commit aa97d30b69f6419bf730a553bca4e6ac29da740f. Ei uutta tutkimushaaraa eikä laskentaa; vanhat oletukset ja alkuperäinen helmikuun muistio tarkistamatta. Agora II:n laadunvarmistus edelleen kesken.
+
+
+## MESA-tarkastukset 19.12.2026
+[MESA_MODEL_AUDIT.md](MESA_MODEL_AUDIT.md) ja [MESA_ENERGY_BALANCE_CHECK.md](MESA_ENERGY_BALANCE_CHECK.md): vanhan T-001-laskurin kassavirta ja polttoainetase eivät riitä kannattavuusnäytöksi. Ehdollinen 150 MWe / 45 % sähköhyötysuhde: oma metanoli mahdollistaa 249–498 h/v, ei 3942 h/v. Seuraavaksi tarkista TN-022 ja brownfield-vertailu; ei uutta tutkimushaaraa.

@@ -24,24 +24,37 @@ jobs:
               with urllib.request.urlopen(url, timeout=60) as response:
                   meta = json.load(response)
               (root / (table + '-metadata.json')).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding='utf-8')
-              query = []
-              for var in meta['variables']:
+              import itertools, math
+              variables = meta['variables']
+              chunks = []
+              for var in variables:
                   values = var['values']
-                  query.append({'code':var['code'],'selection':{'filter':'item','values':values}})
-              body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
-              (root / (table + '-query.json')).write_text(body.decode(), encoding='utf-8')
-              req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
-              try:
-                  with urllib.request.urlopen(req, timeout=120) as response:
-                      raw = json.load(response)
-              except urllib.error.HTTPError as error:
-                  if error.code != 403:
-                      raise
-                  proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=' + dataset + table + '.px'
-                  req = urllib.request.Request(proxy, data=body, headers={'Content-Type':'application/json','User-Agent':'curl/8.5.0'})
-                  with urllib.request.urlopen(req, timeout=120) as response:
-                      raw = json.load(response)
-              (root / (table + '-raw.json')).write_text(json.dumps(raw, ensure_ascii=False), encoding='utf-8')
+                  if var.get('time') or var['code'].startswith('time'):
+                      values = [v for v in values if v in ['2015','2021','2024']]
+                  if not values:
+                      raise ValueError('Empty selection: ' + var['code'])
+                  chunks.append([values])
+              while math.prod(max(map(len,c)) for c in chunks) > 5000:
+                  i = max(range(len(chunks)), key=lambda i:max(map(len,chunks[i])))
+                  chunks[i] = [part for c in chunks[i] for part in (c[:(len(c)+1)//2],c[(len(c)+1)//2:]) if part]
+              for n, selection in enumerate(itertools.product(*chunks)):
+                  query = [{'code':v['code'],'selection':{'filter':'item','values':vals}} for v,vals in zip(variables,selection)]
+                  body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
+                  stem = f'{table}-{n:03d}'
+                  (root / (stem + '-query.json')).write_text(body.decode(), encoding='utf-8')
+                  req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
+                  try:
+                      with urllib.request.urlopen(req, timeout=60) as response:
+                          raw = json.load(response)
+                  except urllib.error.HTTPError as error:
+                      print('HTTP',error.code,error.read().decode(errors='replace'),flush=True)
+                      if error.code != 403:
+                          raise
+                      proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=' + dataset + table + '.px'
+                      req = urllib.request.Request(proxy, data=body, headers={'Content-Type':'application/json','User-Agent':'curl/8.5.0'})
+                      with urllib.request.urlopen(req, timeout=60) as response:
+                          raw = json.load(response)
+                  (root / (stem + '-raw.json')).write_text(json.dumps(raw, ensure_ascii=False), encoding='utf-8')
           (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base}, indent=2))
       - uses: actions/upload-artifact@v4
         if: always()

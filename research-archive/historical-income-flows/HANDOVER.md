@@ -46,3 +46,6 @@ INCOME_REPLACEMENT.md yhdistää tapahtumahistorian aiempaan reaaliseen toimiala
 
 ## Ruotsi vastatapauksena
 SWEDEN_COUNTERCASE.md: riippumaton Sitra/ETLA-vertailu tukee investointirakenteen ja markkinatuotannon eriytymistä; ei kausaalista todistetta. Rajattu vertailu, ei uutta tutkimuslinjaa.
+
+## Vaiheen päätössynteesi
+AGORA_II_SYNTHESIS_v0.1.md on ensisijainen yhteenveto. Ei uusia tutkimushaaroja ennen katselmointia. Avoimet virheet ja kausaaliset rajat säilytetty.

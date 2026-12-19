@@ -49,3 +49,7 @@ SWEDEN_COUNTERCASE.md: riippumaton Sitra/ETLA-vertailu tukee investointirakentee
 
 ## Vaiheen päätössynteesi
 AGORA_II_SYNTHESIS_v0.1.md on ensisijainen yhteenveto. Ei uusia tutkimushaaroja ennen katselmointia. Avoimet virheet ja kausaaliset rajat säilytetty.
+
+
+## 19.12.2026 – koordinoitu investointimalli
+[COORDINATED_INVESTMENT_MAP.md](COORDINATED_INVESTMENT_MAP.md) kokoaa aiemman vaihtoehdon ja myöhemmän tutkimusnäytön. Commit aa97d30b69f6419bf730a553bca4e6ac29da740f. Ei uutta tutkimushaaraa eikä laskentaa; vanhat oletukset ja alkuperäinen helmikuun muistio tarkistamatta. Agora II:n laadunvarmistus edelleen kesken.

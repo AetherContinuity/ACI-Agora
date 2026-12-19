@@ -1,0 +1,1 @@
+https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/statfinpas_pt_pxt_11h9_2021.px

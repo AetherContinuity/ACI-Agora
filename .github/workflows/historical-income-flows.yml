@@ -12,61 +12,48 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch source metadata and J/M detailed series
+      - name: Fetch source metadata and domestic output buyer matrices
         shell: python
         run: |
           import json, pathlib, urllib.request, urllib.error, datetime
-          root = pathlib.Path('research-archive/historical-income-flows/jm-industry-detail')
+          root = pathlib.Path('research-archive/historical-income-flows/jm-buyers')
           root.mkdir(parents=True, exist_ok=True)
-          base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin/ntp/'
-          for table in ['15ad']:
-              url = base + table + '.px'
+          base = 'https://pxdata.stat.fi/PxWeb/api/v1/fi/'
+          for table, dataset in [('14yn','StatFin/pt/'), ('11h9','StatFin_Passiivi/pt/')]:
+              url = base + dataset + table + '.px'
               with urllib.request.urlopen(url, timeout=60) as response:
                   meta = json.load(response)
               (root / (table + '-metadata.json')).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding='utf-8')
               query = []
               for var in meta['variables']:
-                  code = var['code']
                   values = var['values']
-                  if code == 'timeperiod_y':
-                      values = [v for v in values if v.isdigit() and 2008 <= int(v) <= 2024]
-                  elif code.startswith('sektoriluokitus'):
-                      values = [v for v in values if v in ['S1']]
-                  elif code.startswith('taloustoimi') and table == '15ad':
-                      values = [v for v in values if v in ['B1GPH','B1NPH','P51CK']]
-                  elif code.startswith('toimiala'):
-                      values = [v for v in values if v in ['J','J58','J59_J60','J61','J62_J63','M','M69_M70','M69','M70','M71','M72','M73','M74_M75','M74','M75']]
-                  elif code == 'contentscode':
-                      values = [v for v,t in zip(values,var['valueTexts']) if v in ['ntp-cp','ntp-vv_hinta_2015']]
-                      if not values:
-                          raise ValueError('Price measure not identified: ' + table)
-                  query.append({'code':code,'selection':{'filter':'item','values':values}})
+                  query.append({'code':var['code'],'selection':{'filter':'item','values':values}})
               body = json.dumps({'query':query,'response':{'format':'json-stat2'}}).encode()
-              req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
               (root / (table + '-query.json')).write_text(body.decode(), encoding='utf-8')
+              req = urllib.request.Request(url, data=body, headers={'Content-Type':'application/json'})
               try:
                   with urllib.request.urlopen(req, timeout=120) as response:
                       raw = json.load(response)
               except urllib.error.HTTPError as error:
                   if error.code != 403:
                       raise
-                  proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=StatFin/ntp/' + table + '.px'
+                  proxy = 'https://aci-pxweb-proxy.ruotsalainen-marko.workers.dev/?up=statfin&p=' + dataset + table + '.px'
                   req = urllib.request.Request(proxy, data=body, headers={'Content-Type':'application/json','User-Agent':'curl/8.5.0'})
                   with urllib.request.urlopen(req, timeout=120) as response:
                       raw = json.load(response)
               (root / (table + '-raw.json')).write_text(json.dumps(raw, ensure_ascii=False), encoding='utf-8')
-          (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base,'years':[2008,2024]}, indent=2))
+          (root / 'retrieval.json').write_text(json.dumps({'retrieved_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':base}, indent=2))
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: jm-industry-detail
-          path: research-archive/historical-income-flows/jm-industry-detail/
+          name: jm-buyers
+          path: research-archive/historical-income-flows/jm-buyers/
       - name: Archive successful retrieval on research branch
         if: success() && github.ref == 'refs/heads/research/historical-income-flows'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ ! -d research-archive/historical-income-flows ]; then exit 0; fi
-          git add research-archive/historical-income-flows/jm-industry-detail
+          git add research-archive/historical-income-flows/jm-buyers
           git commit -m "Archive historical income flow source responses" || exit 0
           git push

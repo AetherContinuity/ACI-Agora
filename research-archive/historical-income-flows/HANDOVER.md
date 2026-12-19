@@ -80,3 +80,7 @@ WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yh
 
 ## J/M ostajarakenne 19.12.2026
 Ajo 50432720854 onnistui. jm-buyers/buyer-summary.json, commit 687d66e56763df627955e9620366ab208e8edde1. 14yn 2021/2024 ja 11h9 2015/2021, käypähintainen kotimaisen tuotoksen käyttö. J62_J63 suora vientiosuus 26.2% (2015), 48.0% (2024); M69_M70 17.4% -> 28.0%; M71 12.0% -> 12.1%. Vastanäyttö pelkälle kotimaiselle uudelleenjärjestelylle. 2021 aineistoversiot eroavat (J62_J63 vienti 8025.794 vs 7587.497 M€). Ei NVA-, GNI- eikä välillisen viennin mittari. 2008 puuttuu. M69 ja M70 eivät erotu. Ei päätelmää ulkoistamisen osuudesta.
+
+
+## Digitaalinen omistus
+DIGITAL_OWNERSHIP_CASES.md: e48933827829a4bd7175cdfe6d33d7f0c4205649. AMD, DoorDash ja Sega alkuperäislähteet tarkistettu; Supercell avoin. Lisäksi jm-buyers/value-added-bridge.json (0734b31): alustava 15ad/14yn/11h9 yhdistely, ei mitattu vientiarvonlisä eikä kansantulo. Ei uutta aineistoajoa.

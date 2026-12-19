@@ -76,3 +76,7 @@ WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yh
 
 ## J/M alatoimialat 19.12.2026
 [jm-industry-detail/derived-series.json](jm-industry-detail/derived-series.json), commit fd152a18f83409cc651ac595d0ff0561348c29f4, raw blob 9f30314aa90d661a8449b16fb7f00c163c7eb851. 15ad, 2008–2024, 15 toimialariviä, 3 taloustointa, 2 hintasarjaa, 0 null. Reaalinen NVA muutos M€: J +6281, J62_J63 +3215, J61 +1600, J58 +1187; M +2066, M70 +1293, M69 +506, M71 +366, M72 +14. Aiempi J +6296 ja M +2082 poikkeavat hieman; vuosikerta täsmäytettävä. Ketjutetut volyymit epäadditiivisia, päällekkäiset aggregaatit. M72 ei koko T&K; J62_J63 ei erottele DC:tä. Ei näyttöä ulkoistamisen osuudesta. Työtunnit ja vienti avoinna.
+
+
+## J/M ostajarakenne 19.12.2026
+Ajo 50432720854 onnistui. jm-buyers/buyer-summary.json, commit 687d66e56763df627955e9620366ab208e8edde1. 14yn 2021/2024 ja 11h9 2015/2021, käypähintainen kotimaisen tuotoksen käyttö. J62_J63 suora vientiosuus 26.2% (2015), 48.0% (2024); M69_M70 17.4% -> 28.0%; M71 12.0% -> 12.1%. Vastanäyttö pelkälle kotimaiselle uudelleenjärjestelylle. 2021 aineistoversiot eroavat (J62_J63 vienti 8025.794 vs 7587.497 M€). Ei NVA-, GNI- eikä välillisen viennin mittari. 2008 puuttuu. M69 ja M70 eivät erotu. Ei päätelmää ulkoistamisen osuudesta.

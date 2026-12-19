@@ -94,3 +94,5 @@ TrVM 10/2026 vp PDF varmennettu s. 4–14, 18–20; synteesi täydennetty commit
 SOLIDIUM_TRANSACTION_BASELINE.md: 2011–25 alustava transaktiopoiminta bed950b; 2025 tuloutus 585 = 363 osinko + 222 pääomanpalautus, SVOP täsmää, lähteet kirjattu commit 85690b936a6e6799e128cca9ddfb35e405c72a3a. Koko aikasarja ja budjettikäyttö avoinna.
 
 STATE_ASSET_FLOWS.md: momentin 13.03.01 toteutumat 2023–25 ja Valtiokonttorin LKP-erottelu, commit 775b226326213cd5dac60383ea1e2ee88a0ebd71. Seuraavaksi 2011–25 tiliparit ja vuosittainen täsmäytys; käyttökohteet avoinna.
+
+- 2026-12-19: More is more -hypoteesi ja kuuden lähtövuoden nettovastetesti kirjattu synteesiin (commit 6091ef09ecd13a3ba3286901134895e43f75bfae). Seuraava rajattu koe: CFC vs toteutunut kunnossapito vs korjausvelka ja palvelutaso, ilman kaksoislaskentaa; ei uutta tutkimushaaraa.

@@ -43,3 +43,6 @@ HISTORICAL_EVENTS.md on ensisijainen jatkopolku: konkreettinen taloushistorialli
 
 ## Tulonlähteiden korvautuminen
 INCOME_REPLACEMENT.md yhdistää tapahtumahistorian aiempaan reaaliseen toimialalaskentaan. Seuraavaksi omaisuuslajit ja tulon kohdistuminen; ei uusia yleismittareita.
+
+## Ruotsi vastatapauksena
+SWEDEN_COUNTERCASE.md: riippumaton Sitra/ETLA-vertailu tukee investointirakenteen ja markkinatuotannon eriytymistä; ei kausaalista todistetta. Rajattu vertailu, ei uutta tutkimuslinjaa.

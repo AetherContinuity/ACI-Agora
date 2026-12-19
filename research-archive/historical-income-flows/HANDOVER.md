@@ -60,3 +60,6 @@ AGORA_II_SYNTHESIS_v0.1.md on ensisijainen yhteenveto. Ei uusia tutkimushaaroja 
 
 
 TN-022 katselmus: [TN022_AUDIT.md](TN022_AUDIT.md). 20 MW PEM:n ideaalinen synteettisen metaanin enimmäistuotanto noin 88.6 GWh/v; 70 €/MWh vertailuhinnalla 6.2 M€/v bruttosäästö ennen kustannuksia. 15–35 M€/v vaatii lisäperustelut. CAPEX-erittely säilytetään lähtöaineistona.
+
+
+WP-019: [WP019_AUDIT.md](WP019_AUDIT.md). Retrofit CAPEX keskipiste -25 %, ei yhdenmukaista suorituskykyä; 20–50 MW PEM metaanin bruttokorvausarvo TTF 30 €/MWh 2.66–6.64 M€/v ennen kustannuksia. IRR ei jäljitettävissä. §07 suojausesimerkin 50 % korjaus 7.5 M€/v. Julkaisut ennallaan.

@@ -57,3 +57,6 @@ AGORA_II_SYNTHESIS_v0.1.md on ensisijainen yhteenveto. Ei uusia tutkimushaaroja 
 
 ## MESA-tarkastukset 19.12.2026
 [MESA_MODEL_AUDIT.md](MESA_MODEL_AUDIT.md) ja [MESA_ENERGY_BALANCE_CHECK.md](MESA_ENERGY_BALANCE_CHECK.md): vanhan T-001-laskurin kassavirta ja polttoainetase eivät riitä kannattavuusnäytöksi. Ehdollinen 150 MWe / 45 % sähköhyötysuhde: oma metanoli mahdollistaa 249–498 h/v, ei 3942 h/v. Seuraavaksi tarkista TN-022 ja brownfield-vertailu; ei uutta tutkimushaaraa.
+
+
+TN-022 katselmus: [TN022_AUDIT.md](TN022_AUDIT.md). 20 MW PEM:n ideaalinen synteettisen metaanin enimmäistuotanto noin 88.6 GWh/v; 70 €/MWh vertailuhinnalla 6.2 M€/v bruttosäästö ennen kustannuksia. 15–35 M€/v vaatii lisäperustelut. CAPEX-erittely säilytetään lähtöaineistona.

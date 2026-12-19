@@ -1,0 +1,10 @@
+# WP-019 modernisointikatselmus v0.1
+19.12.2026. Lähde https://aethercontinuity.org/papers/wp-019-sgfa-retrofit-regional-economics.html, v0.1 28.4.2026, sivulla myöhempiä joulukuun päivityksiä; merkitty internal draft.
+
+CAPEX: sähkökattila ja varasto 10–20 M€, PEM 40–100 M€, metanointi ja CO2 15–40 M€, summa 65–160 M€ vs greenfield 120–180 M€. Keskipisteet 112.5 vs 150 M€ (-25 %), ei yhdenmukaista suorituskykyä. Abstraktin 30–40 % ja §05:n 10–30 % säästöarviot ristiriitaisia. Olemassa olevan verkon välttäminen ei ole inkrementaalinen säästö jos vertailukin käyttää verkkoa. Jäljellä oleva käyttöikä, korjausvelka, integraatio ja vaihtoehtoiskäyttö puuttuvat.
+
+20–50 MW PEM, 55 MWh/t H2, ideaalinen metanointi, 13.9 MWh/t CH4: 88.6–221.4 GWh/v metaania täydellä käyttöasteella; TTF 30 €/MWh bruttokorvausarvo 2.66–6.64 M€/v ennen kustannuksia. Pelkän elektrolyysisähkön rajahinta noin 15.16 €/MWh, jos metaanin arvo 30 €/MWh eikä lämpö- tai muita tuloja. 50 MW FCR-D up * 3.50 €/MW/h *8760 =1.533 M€/v teoreettisella 100 % saatavuudella; ei varma tulolattia, kelpoisuus ja markkinavolyymi tarkistettava. 100 M€ investoinnin 12–16 % IRR vaatisi 20 vuoden tasaisella kassavirralla ilman jäännösarvoa noin 13.39–16.87 M€/v; WP-019 ei esitä jäljitettävää kassavirtasarjaa. Ei osoitettu kannattamattomuutta.
+
+§07: 1 TWh kokonaiskulutus, 50 % suojaus, 15 €/MWh hintashokki -> 7.5 M€/v jos koko vuoden, ei 15 M€; 15 M€ vastaa täyttä 1 TWh suojattua määrää. Vältetty tuontimeno ei kokonaisuudessaan ole alueen nettotuloa, kotimaiset ja tuodut tuotantopanokset vähennettävä. Vakuutusarvo erotettava kassavirrasta, shokin kesto ja todennäköisyys. Viiden alueen integraatioprosentit eivät ole validoituja mittareita. Ulkoisia hintoja ja hanketietoja ei varmennettu tässä katselmuksessa.
+
+Säilytetään olemassa olevan omaisuuden ja ekosysteemin periaate. Seuraava vertailu: sama lämpö- ja sähköpalvelu, nykyisen CHP:n jatkaminen vs modulaarinen modernisointi vs uusi laitos. Ei uusia tutkimushaaroja tai muutoksia julkaisuihin.

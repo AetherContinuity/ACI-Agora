@@ -66,5 +66,17 @@
   "ivanov": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 1.2
+  },
+  "kekkonen": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.25
+  },
+  "vayrynen": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.1
+  },
+  "tekoaly": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.85
   }
 }

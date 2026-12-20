@@ -22,5 +22,9 @@
   "frangimesteri": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 0.83
+  },
+  "stiller": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.04
   }
 }

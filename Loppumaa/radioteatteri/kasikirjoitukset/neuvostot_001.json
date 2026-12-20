@@ -1,0 +1,97 @@
+[
+  {
+    "role": "kertoja",
+    "text": "HannuDiHannu yritti saada PowerPoint-esityksen dioja sopimaan yhteen.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Oletko koskaan ajatellut, että tämä maa voisi toimia paremmin ilman esityksiä?",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Oletko sinä koskaan ajatellut, että tämä maa voisi toimia paremmin ilman meitä?",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri keskeytti keskustelun. Tänään oli tarkoitus juhlia demokratiaa. Lanseeraustilaisuus järjestettiin Loppumaan kansallisessa konferenssikeskuksessa. Salissa oli enemmän koristeltuja pöytäliinoja kuin osallistujia. Näyttämön yläpuolelle oli ripustettu Petterin kuva ja uuden hallintomallin tunnuslause. Valta teille, ohjat meille.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Hyvät kansalaiset, tänään alkaa uusi aikakausi Loppumaan historiassa!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Yleisössä istuva nuori nainen nosti kätensä.",
+    "pause": 650
+  },
+  {
+    "role": "nainen",
+    "text": "Miten neuvostomme päätökset hyväksytään, jos meillä ei ole budjettia?",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Juuri siksi me olemme täällä hallituksessa. Te ehdotatte, ja me hyväksymme.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Tilaisuus keskeytyi, kun Petterin avustaja saapui lavalle ja kuiskasi jotakin hänen korvaansa.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Pieni tekninen ongelma, hyvät ystävät. Palaan aivan pian.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kokoushuoneessa Petteri piteli päätään.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Kuinka budjettimme voi olla jo loppu? Paikallisneuvostoja ei ole vielä edes virallisesti perustettu!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Riga Bites luetteli menot. Koristelut, banderollit ja PowerPoint-esitys.",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Ja ne muistikirjat.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Jokaiselle neuvostolle oli painatettu omat muistikirjat. Markovic katseli menoluetteloa.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Eikö tästä juuri pitänyt päästä eroon?",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Hallitus päätti myöntää paikallisneuvostoille symbolisia resursseja. Edustajille jaettiin tyhjät budjettiraportit. Petteri palasi näyttämölle.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Hyvät ystävät, tämä on vasta alku.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Markovic ei epäillyt sitä hetkeäkään.",
+    "pause": 650
+  }
+]

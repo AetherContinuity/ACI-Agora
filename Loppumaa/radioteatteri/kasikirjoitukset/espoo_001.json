@@ -1,0 +1,92 @@
+[
+  {
+    "role": "kertoja",
+    "text": "E-Spoon kaupunki oli iltahämärässä kuin palapeli, jonka palaset eivät aivan sopineet yhteen. Kadut olivat täydellisesti linjassa, mutta täysin autiot.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Tämä paikka tuntuu väärältä.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Kaikki tuntuu väärältä, kun olemme hereillä.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Juhlasalin kattoa kiersi valtava diskopallo. Frangimesteri nousi lavalle oranssissa kaavussaan.",
+    "pause": 650
+  },
+  {
+    "role": "frangimesteri",
+    "text": "Tervetuloa, ystävät! Tänään juhlimme merkitystä ja merkityksettömyyttä!",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Kuulostaa lupaavalta.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ruben Stiller keskusteli Roman Schatzin kanssa. Anna Kontula jakoi pamflettejaan.",
+    "pause": 650
+  },
+  {
+    "role": "frangimesteri",
+    "text": "Takaperin kävely alkaa nyt!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ihmiset alkoivat kompuroida taaksepäin. Kukaan ei ollut varma, olivatko ovet sisään- vai uloskäyntejä.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ruben Stiller huomautti lakonisesti: Tämä on metafora elämästä.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Illan seuraava ohjelmanumero oli Valheiden labyrintti.",
+    "pause": 650
+  },
+  {
+    "role": "frangimesteri",
+    "text": "Marko, sinun vuorosi!",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Kerran kävelin Jupiterin pinnalla ilman suojapukua ja selvisin hengissä.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Minä olin kerran avaruusaluksen kapteeni ja lensin suoraan mustaan aukkoon, ja selvisin takaisin!",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Minä pelastin kerran maailman korjaamalla rikkinäisen polkupyörän ketjun. Se oli ratkaiseva hetki ihmiskunnan historiassa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Lavalle ilmestyi valtava hehkuva mekanismi, joka näytti enemmän taideteokselta kuin koneelta.",
+    "pause": 1800
+  },
+  {
+    "role": "antivix",
+    "text": "Se on Ståhlbergin laite.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Miksi se on täällä? Tämä ei voi olla sattumaa.",
+    "pause": 650
+  }
+]

@@ -612,6 +612,73 @@ Madame DuPontin viimeinen kommentti jäi lyhyeksi.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4047–4083 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi; Hannun ja Markovicin kahdenkeskinen keskustelu 4074–4078 jätetty tästä versiosta pois, palautettava tarvittaessa seuraavan luvun jatkuvuuden vuoksi. -->
 
+
+## Luku 20 – Huippukokous vai viimeinen yritys?
+
+Petteri katseli itseään pienestä käsipeilistä ja harjoitteli puhettaan.
+
+– Hyvät naiset ja herrat, tämä maa seisoo vallankumouksen kynnyksellä. Ei, ei. Tämä maa on jo ylittänyt kynnyksen.
+
+Hän mietti hetken.
+
+– Tämä maa tanssii uuden demokratian polkua.
+
+Se kuulosti hyvältä.
+
+Toisaalla HannuDiHannu ja Markovic keskustelivat tulevasta huippukokouksesta.
+
+– Ehkä voimme saada tarkastusryhmän puolellemme ja painostaa Petteriä tekemään jotain järkevää, Hannu ehdotti.
+
+– Tai voimme vain antaa hänen puhua itsensä ulos asemastaan.
+
+Myös Barrikadi-Berta valmistautui kokoukseen.
+
+– Vaadimme kansallista siirtymistä kangaskasseihin. Lisäksi jokainen katuvalo maalataan sateenkaaren väreihin.
+
+– Mutta Berta, eikö se kuulosta liian järkevältä?
+
+– Hyvä huomio. Lisätään, että jokainen lamppu soittaa ohikulkijoille Beethovenin sinfoniaa.
+
+Huippukokouksen juhlasali oli koristeltu uusilla iskulauseilla.
+
+**YHDESSÄ TULEVAISUUTEEN.**
+
+**DEMOKRATIA, MUTTA TYYLILLÄ.**
+
+Petteri saapui näyttävässä oranssissa puvussa.
+
+– Liikennekartion ja Ferrarin risteytys, Markovic mutisi.
+
+Petteri aloitti puheensa.
+
+– Hallituksemme ja paikallisneuvostot työskentelevät yhdessä kuin hyvin öljytty koneisto.
+
+Yleisöstä nousi mies.
+
+– Voitteko sitoutua siihen, että jokainen paikallisneuvosto saa henkilökohtaisen kokin, joka valmistaa ainoastaan vegaanisia herkkuja?
+
+– Tämä on juuri sitä luovaa ajattelua, jota paikallisneuvostot edustavat. Harkitsemme tätä ehdottomasti.
+
+Seuraavaksi ehdotettiin viikoittaista onnittelukorttia jokaiselle kansalaiselle sekä kansallisen pehmolelupäivän perustamista.
+
+– Jokainen idea on tärkeä ja jokainen ääni ansaitsee tulla kuulluksi. Tämä on demokratian ydin, Petteri vakuutti.
+
+Kokous päättyi mielenosoittajien protestilauluun.
+
+Madame DuPont pyysi HannuDiHannun ja Markovicin luokseen.
+
+– Tämä hallitus on poikkeuksellinen, mutta ei ehkä sillä tavalla, jota kansainvälinen yhteisö arvostaa.
+
+– Olemme samaa mieltä, Hannu vastasi.
+
+– Jos ette tee jotain, tämä hallitus kaatuu ennen kuin reforminne alkavat edes näkyä.
+
+Petteri oli sillä välin palannut käsipeilinsä ääreen.
+
+– Pieni takaisku, mutta suuri voitto visiolle. Historia muistaa minut sankarina.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4098–4133 (nollapohjainen indeksi). Tiivistetty dialogi ja kerronta. Luvun 19 poistettua keskustelua ei palautettu erillisenä, koska luvun 20 keskustelu kattaa saman juonellisen siirtymän. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

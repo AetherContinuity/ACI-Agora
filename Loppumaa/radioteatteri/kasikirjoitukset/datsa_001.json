@@ -85,6 +85,26 @@
     "pause": 650
   },
   {
+    "role": "ivanov",
+    "text": "En sano, että se on väärin. Pikemminkin päinvastoin.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Eli se on oikein?",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Jos siltä näyttää, niin se onkin.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "HannuDiHannu heitti lisää löylyä. Asia katsottiin loppuun käsitellyksi.",
+    "pause": 650
+  },
+  {
     "role": "kertoja",
     "text": "Saunan jälkeen siirryttiin olohuoneeseen. Pöytä notkui Veltostoliiton perinteisiä herkkuja.",
     "pause": 650

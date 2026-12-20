@@ -1,0 +1,22 @@
+{
+  "kertoja": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.08
+  },
+  "hannu": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1
+  },
+  "markovic": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.13
+  },
+  "jboy": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.91
+  },
+  "antivix": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.18
+  }
+}

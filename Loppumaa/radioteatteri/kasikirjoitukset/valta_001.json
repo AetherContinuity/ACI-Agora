@@ -1,0 +1,92 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Kun Ståhlbergin laite häiriintyi kesken matkan, joukkio löysi itsensä yhtäkkiä täysin erilaisesta todellisuudesta. Loppumaa ei ollutkaan kaunis utopia, vaan mutkikas ja kaoottinen valtio. Petteri istui hallituksen kokoushuoneen pöydän päässä. Riga Bites oli valtiovarainministeri ja HannuDiHannu sisäministeri.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Hyvät kollegat. Meidän on tänään käsiteltävä kysymys paikallisesta päätöksenteosta. Vallan hajauttaminen on aihe, joka vaatii... tarkkaa harkintaa.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Petteri, tämä kaavio osoittaa selvästi, että hajauttaminen ei ole vain kallista, vaan myös täysin sekavaa. Tässä vaiheessa se vain lisää byrokratiaa.",
+    "pause": 650
+  },
+  {
+    "role": "riga",
+    "text": "Mutta rakas Marko, byrokratia on juuri se, mikä pitää tämän hallinnon kasassa. Ilman sitä meillä ei olisi mitään valvottavaa – ja sehän olisi katastrofi.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Anteeksi, mutta ulkona on joukko mielenosoittajia. He haluavat perustaa oman hallituksensa.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Oman hallituksensa? Kuinka se muka toimisi?",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "He sanovat, että he haluavat päätöksenteon takaisin kansalaisten käsiin. Ilmeisesti he ovat kyllästyneet meihin – tai lähinnä sinuun, Petteri.",
+    "pause": 650
+  },
+  {
+    "role": "riga",
+    "text": "Miten viehättävää. Mutta jos he ottavat vallan, kuka valvoo heidän budjettiaan? Minä olen ainoa, joka ymmärtää, miten näitä numeroita manipuloidaan – siis hallitaan.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Tämä ei ole ongelma, vaan tilaisuus. Meidän on osoitettava, että hallituksemme on sekä tehokas että kuuntelee kansaa.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Ja miten aiot tehdä sen? Toinen kaavio? Kolmas komitea? Neljäs vuoden kestävä tutkimusraportti?",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Ei, Marko. Aion perustaa työryhmän selvittämään asiaa.",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Ehkä meidän pitäisi vain kuunnella heitä? Joskus asiat ovat yksinkertaisempia kuin miltä ne näyttävät.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Huoneeseen laskeutui hiljaisuus.",
+    "pause": 1800
+  },
+  {
+    "role": "riga",
+    "text": "Kuunnella kansaa? Kuinka naurettavan radikaali idea.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kokouksen päätyttyä joukkio lähti ulos kohtaamaan mielenosoittajat. Valta kansalle! Alas byrokratia! Petteri ulos! Keski-ikäinen nainen astui esiin.",
+    "pause": 650
+  },
+  {
+    "role": "nainen",
+    "text": "Me emme tarvitse teidän komiteoitanne. Me tarvitsemme ratkaisuja. Vallan on palattava kansalle!",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Hyvä rouva, ratkaisut ovat juuri se, mitä tarjoamme. Mutta joskus ratkaisut vaativat... aikaa.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Tämä ei tule päättymään hyvin.",
+    "pause": 650
+  }
+]

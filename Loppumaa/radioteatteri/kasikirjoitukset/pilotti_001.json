@@ -1,0 +1,77 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Perjantai oli alkanut aivan tavanomaisesti. Hannu oli lähtenyt töistä hieman neljän jälkeen.",
+    "pause": 700
+  },
+  {
+    "role": "markovic",
+    "text": "No niin."
+  },
+  {
+    "role": "hannu",
+    "text": "Niinpä."
+  },
+  {
+    "role": "markovic",
+    "text": "Olutta?"
+  },
+  {
+    "role": "hannu",
+    "text": "Mielellään."
+  },
+  {
+    "role": "kertoja",
+    "text": "Antivix saapui hieman myöhemmin ja J-Boy viimeisenä, mukanaan sanomalehti."
+  },
+  {
+    "role": "jboy",
+    "text": "Tässä sanotaan, että olemme menossa oikeaan suuntaan."
+  },
+  {
+    "role": "markovic",
+    "text": "Missä me sitten olemme?"
+  },
+  {
+    "role": "jboy",
+    "text": "Sitä tässä ei sanota.",
+    "pause": 1200
+  },
+  {
+    "role": "hannu",
+    "text": "Niin muuten. Minun on pitänyt kertoa teille yhdestä laitteesta."
+  },
+  {
+    "role": "markovic",
+    "text": "Minkälaisesta?"
+  },
+  {
+    "role": "hannu",
+    "text": "Vaikea sanoa."
+  },
+  {
+    "role": "jboy",
+    "text": "Mihin sitä käytetään?"
+  },
+  {
+    "role": "hannu",
+    "text": "Ei ole vielä selvinnyt."
+  },
+  {
+    "role": "antivix",
+    "text": "Kuka sen on rakentanut?"
+  },
+  {
+    "role": "hannu",
+    "text": "Marsalkka Stoolberg.",
+    "pause": 1800
+  },
+  {
+    "role": "markovic",
+    "text": "Ahaa."
+  },
+  {
+    "role": "kertoja",
+    "text": "Ilta oli vielä nuori."
+  }
+]

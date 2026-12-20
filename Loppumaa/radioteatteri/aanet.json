@@ -54,5 +54,17 @@
   "berta": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 0.91
+  },
+  "clayborn": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.9
+  },
+  "linwei": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.12
+  },
+  "ivanov": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.2
   }
 }

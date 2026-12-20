@@ -1,0 +1,72 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Ivanov kutsui Bertan datšalle ja esitteli uuden hankkeen: tekoälykiukaan, jonka polttoaineena olisi votka.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Se ei ole vain kiuas. Se on symboli.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Samaan aikaan tohtori Flashin virtuaalisauna alkoi kommentoida asiakkaidensa elämäntapoja.",
+    "pause": 650
+  },
+  {
+    "role": "nainen",
+    "text": "Miksi saunani on vain 65 astetta? eräs kansalainen kysyi.",
+    "pause": 650
+  },
+  {
+    "role": "tekoaly",
+    "text": "Koska aineenvaihduntasi ei kestä enempää. Ehkä sinun pitäisi harkita enemmän liikuntaa ja vähemmän karjalanpiirakoita.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri yritti rauhoittaa tilannetta. Kekkonen sai uuden aiheen kampanjaansa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Berta julkisti Saunan Vallankumouksen Julistuksen. Molemmat kilpailijat kutsuttiin lavalle.",
+    "pause": 650
+  },
+  {
+    "role": "kekkonen",
+    "text": "Löyly on ihmisen perusoikeus!",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Ja data on tulevaisuuden perusoikeus!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Suurvallat esittivät uhkavaatimuksensa. Clayborn uhkasi perua sopimukset, Lin Wei asettaa kauppasaarron ja Ivanov viedä kiukaansa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kansanäänestyksen iltana Kekkonen odotti tuloksia Kansansaunassa ja Petteri virtuaalisaunassa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Äänet laskenut tekoäly antoi kansallisessa lähetyksessä lausunnon:",
+    "pause": 650
+  },
+  {
+    "role": "tekoaly",
+    "text": "Tulosten perusteella Loppumaa ei ole valmis kumpaankaan suuntaan. Suositus: lisää hikoilua ja vähemmän puhetta.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ivanov kutsui kaikki uuteen kokoukseen. Hankkeen nimeksi tuli Yhdistyneen Kiukaan Diplomatia.",
+    "pause": 650
+  }
+]

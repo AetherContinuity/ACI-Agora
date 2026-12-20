@@ -288,6 +288,61 @@ J-Boy kumartui Markovicin puoleen.
 
 – Tämä ei tule päättymään hyvin.
 
+
+## Luku 14 – Paikallisneuvostojen suuri lanseeraus
+
+HannuDiHannu yritti saada PowerPoint-esityksen dioja sopimaan yhteen.
+
+– Oletko koskaan ajatellut, että tämä maa voisi toimia paremmin ilman esityksiä? Markovic kysyi.
+
+– Oletko sinä koskaan ajatellut, että tämä maa voisi toimia paremmin ilman meitä?
+
+Petteri keskeytti keskustelun. Tänään oli tarkoitus juhlia demokratiaa.
+
+Lanseeraustilaisuus järjestettiin Loppumaan kansallisessa konferenssikeskuksessa. Salissa oli enemmän koristeltuja pöytäliinoja kuin osallistujia.
+
+Näyttämön yläpuolelle oli ripustettu Petterin kuva ja uuden hallintomallin tunnuslause.
+
+**VALTA TEILLE, OHJAT MEILLE.**
+
+Petteri nousi lavalle.
+
+– Hyvät kansalaiset, tänään alkaa uusi aikakausi Loppumaan historiassa!
+
+Yleisössä istuva nuori nainen nosti kätensä.
+
+– Miten neuvostomme päätökset hyväksytään, jos meillä ei ole budjettia?
+
+– Juuri siksi me olemme täällä hallituksessa. Te ehdotatte, ja me hyväksymme.
+
+Tilaisuus keskeytyi, kun Petterin avustaja saapui lavalle ja kuiskasi jotakin hänen korvaansa.
+
+– Pieni tekninen ongelma, hyvät ystävät. Palaan aivan pian.
+
+Kokoushuoneessa Petteri piteli päätään.
+
+– Kuinka budjettimme voi olla jo loppu? Paikallisneuvostoja ei ole vielä edes virallisesti perustettu!
+
+Riga Bites luetteli menot. Koristelut, banderollit ja PowerPoint-esitys.
+
+– Ja ne muistikirjat, HannuDiHannu muistutti.
+
+Jokaiselle neuvostolle oli painatettu omat muistikirjat.
+
+Markovic katseli menoluetteloa.
+
+– Eikö tästä juuri pitänyt päästä eroon?
+
+Hallitus päätti myöntää paikallisneuvostoille symbolisia resursseja. Edustajille jaettiin tyhjät budjettiraportit.
+
+Petteri palasi näyttämölle.
+
+– Hyvät ystävät, tämä on vasta alku.
+
+Markovic ei epäillyt sitä hetkeäkään.
+
+<!-- Toimitettu Luomisen tuska.docx:n kappaleista 3817–3842 (nollasta alkava indeksi). Tiivistetty dialogi ja uusi viimeinen lause. Luvun 13 rinnakkaisversioiden vertailu ja siirtymä paikallisneuvostoihin vielä tarkistettava. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

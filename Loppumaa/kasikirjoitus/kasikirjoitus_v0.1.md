@@ -734,6 +734,55 @@ Petteri nousi pienoismallin raunioista.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4148–4177 (nollapohjainen indeksi). Tiivistetty dialogi ja kerronta; kustannusarvion tarkastelu toimituksellinen lisäys. Patsaan kaatuminen toistaa luvun 19 motiivia myös alkuperäisaineistossa; arvioidaan myöhemmin. -->
 
+
+## Luku 22 – Patsaan vastustus ja hallituksen sisäinen vallankaappaus
+
+Barrikadi-Berta kannattajineen oli leiriytynyt patsaan rakennuspaikalle. Alue oli koristeltu julisteilla.
+
+**EI EGOA MEIDÄN TORILLE.**
+
+**LOPPUMAA TARVITSEE VALOJA, EI VEISTOKSIA!**
+
+Petteri oli kutsunut koolle ylimääräisen hallituksen kokouksen.
+
+– Hyvät kollegat, älkää antako mielenosoitusten hämätä. Tämä patsas on kansakuntamme tulevaisuuden symboli, ja me olemme sen rakentajia.
+
+– Tulevaisuus näyttää olevan hyvin kiiltävä ja hyvin kallis, Riga Bites huomautti.
+
+– Petteri, jos kansa vastustaa sinua, mitä tämä patsas oikeastaan symboloi? Markovic kysyi.
+
+– Se symboloi heidän unelmaansa, jota he eivät vielä tiedä omakseen.
+
+HannuDiHannu ei sanonut mitään.
+
+Markovic ja Hannu olivat jo keskustelleet muiden ministerien kanssa. Hallituksen enemmistö oli valmis kannattamaan epäluottamuslausetta.
+
+Seuraavassa kokouksessa Markovic pyysi puheenvuoron.
+
+– Petteri, tämä maa ei tarvitse monumentteja. Tämä maa tarvitsee johtajuutta, joka kuuntelee kansaansa. Minä esitän epäluottamuslausetta.
+
+Kokoushuoneessa vallitsi hiljaisuus.
+
+– Epäluottamuslause? Minä olen johtaja, joka on tuonut visioita tähän maahan!
+
+– Mutta visiot eivät maksa katuvaloja, Riga Bites vastasi.
+
+Epäluottamuslause hyväksyttiin.
+
+Petteri piti vielä viimeisen puheen medialle.
+
+– Tämä on vain väliaikaista. Suuret johtajat ymmärretään vasta myöhemmin. Minä olen Loppumaan historia!
+
+Markovic ja HannuDiHannu ottivat väliaikaisesti hallituksen johdon.
+
+Heidän ensimmäinen päätöksensä oli keskeyttää patsashanke ja ohjata resurssit peruspalveluihin.
+
+Rakennuspaikalla juhlittiin.
+
+Barrikadi-Berta oli jo ryhtynyt suunnittelemaan kansan omaa monumenttia.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4192–4226 (nollapohjainen indeksi). Tiivistetty dialogi, Hannun sisäinen monologi korvattu hiljaisuudella, Bertan lehdistötilaisuus jätetty pois ja loppu siirretty alkuperäisestä jatkosuunnitelmasta kohtaukseen. Tekijän alkuperäinen ohje kappaleessa 4231: lisää huumoria ja siirry vähitellen suurvaltapolitiikkaan (Shattered States, kolossaalinen Posliinivaltio, Veltostoliitto). -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

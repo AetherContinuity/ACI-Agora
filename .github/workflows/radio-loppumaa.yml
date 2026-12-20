@@ -1,6 +1,12 @@
 name: Radio Loppumaa
 on:
   workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode identifier or all'
+        default: pilotti_001
+        required: true
+        type: string
   push:
     paths:
       - '.github/workflows/radio-loppumaa.yml'
@@ -9,7 +15,7 @@ permissions:
 jobs:
   pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     defaults:
       run:
         working-directory: Loppumaa/radioteatteri
@@ -30,69 +36,31 @@ jobs:
           for file in fi_FI-harri-medium.onnx fi_FI-harri-medium.onnx.json; do
             curl --fail --location --retry 3 "$base/$file" -o "models/$file"
           done
-      - name: Render pilot
+      - name: Validate and render
+        env:
+          EPISODE: ${{ inputs.episode || 'pilotti_001' }}
         run: |
-          python studio.py pilotti_001
-          python aanimaisema.py
-          python studio.py kontula_001
-          python studio.py espoo_001
-          python studio.py stoolberg_001
-          python studio.py pakomatka_001
-          python studio.py levy_001
-          python studio.py valta_001
-          python studio.py neuvostot_001
-          python studio.py delegaatio_001
-          python studio.py raportti_001
-          python studio.py suunnitelma_001
-          python studio.py reformi_001
-          python studio.py tarkkailijat_001
-          python studio.py huippukokous_001
-          python studio.py patsas_001
-          python studio.py vallankaappaus_001
-          python studio.py diplomaatit_001
-          python studio.py shakkinappula_001
-          python studio.py politiikka_001
-          python studio.py datsa_001
-          python studio.py jalkihoyryt_001
-          python studio.py paluu_001
-          python studio.py saunaparlamentti_001
-          python studio.py viimeinen_loyly_001
-          python studio.py kansanaanestys_001
-          if [ -f musiikki/Chanson.mp3 ]; then
-            ffmpeg -y -i valmiit/delegaatio_001.wav -stream_loop -1 -i musiikki/Chanson.mp3 -filter_complex '[1:a]volume=0.06[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 128k valmiit/delegaatio_001_musiikki.mp3
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          voices = json.loads(Path("aanet.json").read_text())
+          for p in Path("kasikirjoitukset").glob("*.json"):
+              for line in json.loads(p.read_text()):
+                  assert line["role"] in voices, (p, line)
+          PY
+          if [ "$EPISODE" = all ]; then
+            for file in kasikirjoitukset/*.json; do
+              python studio.py "$(basename "$file" .json)"
+            done
+          else
+            python studio.py "$EPISODE"
           fi
-          if [ -f musiikki/BeerDelight.mp3 ]; then
-            ffmpeg -y -i valmiit/kontula_001.wav -stream_loop -1 -i musiikki/BeerDelight.mp3 -filter_complex '[1:a]volume=0.07[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 128k valmiit/kontula_001_musiikki.mp3
+          if [ -f valmiit/pilotti_001.wav ]; then
+            python aanimaisema.py
           fi
-          ffprobe -v error -show_format valmiit/pilotti_001_miksaus.mp3
       - uses: actions/upload-artifact@v4
         with:
-          name: radio-loppumaa-pilotti-001
-          path: |
-            Loppumaa/radioteatteri/valmiit/pilotti_001*
-            Loppumaa/radioteatteri/valmiit/kontula_001*
-            Loppumaa/radioteatteri/valmiit/espoo_001*
-            Loppumaa/radioteatteri/valmiit/stoolberg_001*
-            Loppumaa/radioteatteri/valmiit/pakomatka_001*
-            Loppumaa/radioteatteri/valmiit/levy_001*
-            Loppumaa/radioteatteri/valmiit/valta_001*
-            Loppumaa/radioteatteri/valmiit/neuvostot_001*
-            Loppumaa/radioteatteri/valmiit/delegaatio_001*
-            Loppumaa/radioteatteri/valmiit/raportti_001*
-            Loppumaa/radioteatteri/valmiit/suunnitelma_001*
-            Loppumaa/radioteatteri/valmiit/reformi_001*
-            Loppumaa/radioteatteri/valmiit/tarkkailijat_001*
-            Loppumaa/radioteatteri/valmiit/huippukokous_001*
-            Loppumaa/radioteatteri/valmiit/patsas_001*
-            Loppumaa/radioteatteri/valmiit/vallankaappaus_001*
-            Loppumaa/radioteatteri/valmiit/diplomaatit_001*
-            Loppumaa/radioteatteri/valmiit/shakkinappula_001*
-            Loppumaa/radioteatteri/valmiit/politiikka_001*
-            Loppumaa/radioteatteri/valmiit/datsa_001*
-            Loppumaa/radioteatteri/valmiit/jalkihoyryt_001*
-            Loppumaa/radioteatteri/valmiit/paluu_001*
-            Loppumaa/radioteatteri/valmiit/saunaparlamentti_001*
-            Loppumaa/radioteatteri/valmiit/viimeinen_loyly_001*
-            Loppumaa/radioteatteri/valmiit/kansanaanestys_001*
+          name: radio-loppumaa-audio
+          path: Loppumaa/radioteatteri/valmiit/*
           if-no-files-found: error
           retention-days: 14

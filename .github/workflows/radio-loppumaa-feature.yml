@@ -1,0 +1,60 @@
+name: Loppumaa - continuous radio play
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/radio-loppumaa-feature.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 50573561819
+          pattern: odessa-series-batch-*
+          path: audio
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 50572763070
+          name: radio-loppumaa-audio
+          path: kontula
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Assemble in narrative order
+        run: |
+          python - <<'PY'
+          import pathlib, subprocess, json
+          order="pilotti kontula espoo stoolberg pakomatka levy valta neuvostot delegaatio raportti suunnitelma reformi tarkkailijat huippukokous patsas vallankaappaus diplomaatit shakkinappula politiikka datsa jalkihoyryt paluu saunaparlamentti viimeinen_loyly kansanaanestys suurvaltapeli muskettisankarit festivaali labyrintti paljastus".split()
+          out=pathlib.Path("feature"); out.mkdir()
+          tmp=pathlib.Path("assembly"); tmp.mkdir()
+          def find(root,name):
+              hits=list(pathlib.Path(root).rglob(name))
+              assert len(hits)==1,(name,hits)
+              return hits[0]
+          sources=[find("kontula","odessa_tunnus.mp3")]
+          for name in order:
+              sources.append(find("kontula","kontula_pubmix.wav") if name=="kontula" else find("audio",name+"_001.wav"))
+          chapters=[]; elapsed=0
+          for i,src in enumerate(sources):
+              dst=tmp/f"{i:02}.wav"
+              subprocess.run(["ffmpeg","-v","error","-y","-i",str(src),"-af","apad=pad_dur=1.2","-ar","48000","-ac","2","-c:a","pcm_s24le",str(dst)],check=True)
+              duration=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(dst)]))
+              chapters.append({"title":"Asematunnus" if i==0 else order[i-1],"start_seconds":round(elapsed,3),"duration_seconds":round(duration,3)})
+              elapsed+=duration
+          manifest=tmp/"concat.txt"
+          manifest.write_text("".join("file '"+p.name+"'\n" for p in sorted(tmp.glob("*.wav"))))
+          wav=out/"LOPPUMAA.wav"
+          subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","1","-i",str(manifest),"-af","loudnorm=I=-16:TP=-1.5:LRA=11","-ar","48000","-ac","2","-c:a","pcm_s24le",str(wav)],check=True)
+          subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-b:a","192k","-metadata","title=LOPPUMAA","-metadata","artist=Radioteaterski à Odessa",str(out/"LOPPUMAA.mp3")],check=True)
+          (out/"chapters.json").write_text(json.dumps({"duration_seconds":elapsed,"chapters":chapters},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LOPPUMAA-continuous-radio-play
+          path: feature/
+          retention-days: 14

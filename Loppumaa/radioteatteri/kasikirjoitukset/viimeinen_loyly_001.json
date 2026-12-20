@@ -1,0 +1,67 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Kansanäänestyksen lähestyessä kampanjointi kiihtyi.",
+    "pause": 650
+  },
+  {
+    "role": "kekkonen",
+    "text": "Seuraavaksi Petteri vie teiltä vedenkin! Kekkonen julisti.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Tulevaisuudessa kaikki hikoilevat vain, jos tekoäly sen sallii! Petteri vastasi.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Markovic ehdotti tekoälyohjattua kiuasta kompromissiksi.",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Kuka haluaisi hikoilla tekoälyn valvovan silmän alla? Hannu kysyi.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ivanov kutsui osapuolet viimeiseen löylyyn.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Sauna ei valehtele. Hiki kertoo, kuka on oikeassa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri yritti kieltäytyä. Ivanov lähetti hänelle pullon votkaa ja uuden kutsun.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Saunassa Petterin tekoälyohjatut hansikkaat sulivat. Laulukilpailussa Ivanov julisti voittajaksi Bertan. Filosofisessa osuudessa Kekkonen siteerasi Kalevalaa ja Petteri puhui tekoälystä.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Mitä seuraavaksi? Tekoälyllinen votka? Ivanov kuiskasi Lin Weille.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Berta ehdotti, että tekoäly ohjaisi lämpötilaa mutta ihmiset säilyttäisivät päätösvallan.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Tämä nainen voisi johtaa Veltostoliittoa, Ivanov totesi.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kekkonen järjesti löylyn ja yhteisöllisyyden päivän. Petteri avasi virtuaalisaunan, joka kaatui kesken ensimmäisen lähetyksen.",
+    "pause": 650
+  }
+]

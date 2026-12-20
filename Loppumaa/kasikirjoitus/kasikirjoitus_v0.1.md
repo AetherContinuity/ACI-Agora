@@ -1319,6 +1319,137 @@ Kekkonen nauroi. Petteri kutsui turvallisuushenkilöstön.
 
 <!-- Lähde: Luomisen tuska.docx 4740–4762. Luvun ensimmäinen puolisko, toimitus jatkuu Antivixin performanssista (4764). Tekijän ohje 4735: enemmän draamaa sekä J-Boy, Rinato del Ataturf ja Antivix mukaan. -->
 
+
+Antivix oli tuonut pääkaupungin torille tyhjän kiukaan.
+
+– Tämä kiuas edustaa kaikkea, mitä me luulemme tietävämme. Mutta onko tämä kiuas edes olemassa? Ja jos on, miksi se on täällä? Ja jos ei ole, miksi se silti vaikuttaa meihin?
+
+Yleisöä alkoi kerääntyä. Iltapäivällä kaupungilla marssi jo joukko kansalaisia, joiden kylteissä luki:
+
+**MITÄ EDES ON SAUNA?**
+
+Suurvallat seurasivat tapahtumia huolestuneina.
+
+Ivanov halusi kutsua kolmikon datšalleen. He ansaitsivat hänen mielestään votkaa ja viisautta.
+
+Illalla kolmikko kokoontui Kansansaunassa.
+
+– Rinato, sinä puhut kansalle. Antivix, sinä herätät kysymyksiä. Ja minä hoidan pesäpallomailan ja tennissukan, J-Boy sanoi.
+
+Tehtävänjako oli selvä.
+
+<!-- Lähde: Luomisen tuska.docx 4764–4777, nollapohjainen kappaleindeksi. Tiivistetty; viimeinen virke toimituksellinen. -->
+
+## Luku 34 – Suuri Löylyn ja Tieteen Festivaali
+
+Festivaalin keskelle rakennettiin valtava kupolimainen sauna tekoälykiukaineen. Barrikadi-Berta osallistui järjestelyihin, Ivanov antoi salaisia neuvoja.
+
+– Tämä ei ole vain festivaali. Tämä on vallankumous! Rinato julisti.
+
+Avajaisissa J-Boy nousi lavalle.
+
+– Löyly edustaa perinteitä, ja tiede tulevaisuutta. Yhdessä ne voivat olla jotain suurempaa.
+
+Clayborn toi mukanaan löylykäyttäytymistä analysoivan tekoälyn, Lin Wei tuhansia katuvaloja ja Ivanov rauhanvotkaa. Miss Zetta esitteli robottisaunamestareita. Sir Alfred Thistle järjesti teekutsut.
+
+Antivixin lavalla oli tyhjä kiuas ja savukone.
+
+– Jos löyly on lämmintä ja tekoäly kylmää, miksi me pelkäämme niiden yhdistämistä?
+
+Kesken Rinaton puheen kiukaan yhteyteen piilotettu robotti alkoi puhua.
+
+– Sauna on vanhanaikainen. Tulevaisuus kuuluu Petterille ja tekoälylle!
+
+Robotti alkoi höyrytä. J-Boy teki pesäpallomailallaan lopun esityksestä.
+
+– Ei mikään kone tule pilaamaan saunaa!
+
+Illalla Rinato julisti Loppumaan kykenevän yhdistämään löylyn ja tieteen ilman suurvaltojen ohjausta. Yleisö lauloi yhdistelmää Maan korvessa kulkevi lapsosen tie -laulusta ja Internationaalista.
+
+Kekkonen ja Petteri joutuivat tunnustamaan festivaalin menestyksen.
+
+– Loppumaa on löytänyt sielunsa, Ivanov sanoi. – Nyt on meidän vuoromme oppia heiltä.
+
+<!-- Lähde: Luomisen tuska.docx 4792–4828. Tiivistetty. -->
+
+## Luku 35 – Juonien labyrintti
+
+Claybornin uusi tekoäly Apollo X oli tarkoitettu hallitsemaan kansalaisten käsitystä todellisuudesta.
+
+– Tämä on tulevaisuuden demokratia.
+
+Ensimmäinen tehtävä päättyi järjestelmän ylikuormittumiseen sen yrittäessä analysoida Ivanovin votkan koostumusta.
+
+Lin Wein Valvova Valo -hanke puolestaan varusti katuvalot piilotetuilla kameroilla ja mikrofoneilla.
+
+Antivix ilmestyi torille jättimäiseksi katuvaloksi pukeutuneena.
+
+– Valo ei koskaan ole pelkkä valo!
+
+Ivanovin rauhanvotkakin osoittautui epäilyttäväksi. Rinato tunnisti siinä kotikaupunkinsa kadonneen rakibaarin juoman maun.
+
+– Mitä sinä piilottelet, Ivanov?
+
+– Salaisuuksia ei pidä paljastaa heti, ystäväni. Mutta löyly kertoo totuuden.
+
+Miss Zettan Paketit Kansalle -ohjelma tarjosi ilmaisia toimituksia ja pyrki tekemään kansalaiset riippuvaisiksi Amaziniquen palveluista.
+
+J-Boy sai juonesta vihiä tilattuaan pesäpallomailan varaosia.
+
+– Nyt tämä on henkilökohtaista.
+
+Petteri ja Kekkonen suunnittelivat yhteistä puoluetta, joka yhdistäisi saunan ja teknologian ainakin näennäisesti.
+
+– Ja kun kansa riitelee löylystä ja tekoälystä, me nautimme rauhassa karjalanpiirakoita, Kekkonen sanoi.
+
+Kolmikko kokoontui jälleen Kansansaunassa.
+
+– Tämä on sota järkeä vastaan, ja me olemme järjen viimeinen linja, Rinato totesi.
+
+– Mutta entä jos järkeä ei ole koskaan ollutkaan? Antivix kysyi.
+
+<!-- Lähde: Luomisen tuska.docx 4841–4875. Tiivistetty. Tekijän ohje 4838: Lisätään juonittelua. -->
+
+## Luku 36 – Suuri paljastusoperaatio
+
+Ivanovin datšalla järjestettiin Rauhan Löyly ja Vodka -juhla. Kaikki suurvaltojen ja megakorporaatioiden edustajat olivat paikalla.
+
+– Rauha alkaa saunasta ja päättyy votkaan. Tässä välissä on vain hyviä aikeita! Ivanov julisti.
+
+Kekkonen ja Petteri istuivat syrjässä. Clayborn ja Miss Zetta seurasivat Loppumaan poliitikkoja.
+
+J-Boyn toiminnan seurauksena pihan katuvalot alkoivat välkkyä ja niiden piilotetut kamerat paljastuivat.
+
+Rinato nousi puhujapönttöön.
+
+– Hyvät Loppumaan ystävät ja viholliset! Tänään näette, kuka todella veti naruista.
+
+Saunan ulkopuolella Antivix oli pukeutunut jättimäiseksi votkapulloksi.
+
+– Rauhan vodka – vai kansan hallinta? Kuka todella hyötyy, kun sauna lämpenee?
+
+Näyttöihin ilmestyivät tiedot Valvova Valo -hankkeesta, Apollo X:stä ja Amaziniquen ilmaispaketeista.
+
+Myös Ivanovin votkan salaisuus paljastui: sen tarkoituksena oli tehdä kansasta riippuvainen.
+
+– Mutta ystäväni, votka on elämä, ja elämä tarvitsee hieman hallintaa, Ivanov puolustautui.
+
+Pääkaupungissa kansalaiset lähtivät kaduille.
+
+– Ei valoja! Ei tekoälyä! Ei votkaa! Vain sauna ja vapaus!
+
+Clayborn julisti tilanteen sodaksi.
+
+– Ei – tämä on vain valon heikkoutta, Lin Wei vastasi.
+
+– Meillä oli sopimus! Nyt kaikki paketit perutaan! Miss Zetta huusi.
+
+Ivanov oli kadonnut saunan takaovesta.
+
+Joukkio oli voitokas mutta väsynyt.
+
+<!-- Lähde: Luomisen tuska.docx 4889–4933. Tiivistetty. Alkuperäinen päättyy kesken virkkeeseen "Joukkio, voitokkaana mutta väsyneenä,"; toimituksessa virke päätetty, ei keksitty jatkotapahtumia. Tekijän ohje 4886: Joukkion vastaisku. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

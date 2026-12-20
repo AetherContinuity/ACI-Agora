@@ -41,3 +41,36 @@ Varoitus voimakkaasta UV-säteilystä.
 Uutisten jälkeen alkoivat soida Entisten nuorten sävelmät.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 381–409 ja tekijän nimikorjaus 413 (nollapohjainen indeksi). Tiivistetty ensimmäinen toimituserä; sääennusteen sanamuoto toimituksellinen. Aterian yksityiskohtainen kuvaus, neliminuuttinen uutislähetys ja yön tapahtumat jäävät täydennettäviksi alkuperäisten rinnakkaisversioiden tarkastamisen jälkeen. Sijoitus trilogiaan avoin. -->
+
+
+## Seitsemän ruokalajin illallinen
+
+Ensimmäisinä saapuivat muikut. Ne oli paistettu voissa, ja HannuDiHannu totesi niiden olevan kunnollisia.
+
+Mämmi tarjoiltiin kerman kanssa. J-Boy tilasi lisää olutta.
+
+Karjalanpaistin, sultsinoiden ja kalakukon saapuessa televisiossa käsiteltiin valtion omaisuuden myyntiä.
+
+– Myyvätkö ne vedenkin? Antivix kysyi.
+
+– Ilmeisesti, Markovic vastasi.
+
+HannuDiHannu pyysi tarjoilijalta kannullisen vettä.
+
+– Vielä kun saa.
+
+Savustettu lohi ja vispipuuro saapuivat myöhemmin. Entisten nuorten sävelmät soivat.
+
+## Seuraavana aamuna
+
+Seurue kokoontui jälleen samaan pubiin. Kukin oli viettänyt yön eri korsolaisen naisen seurassa.
+
+– Miten ilta meni? Markovic kysyi.
+
+– Hyvin kai, sanoi HannuDiHannu.
+
+J-Boy muisti erään laulun, mutta ei sitä, kuka sen oli laulanut.
+
+Antivix tilasi kahvia.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 381, 387–389, 408–409. Aterian ja aamun dialogi uutta toimituksellista luonnosta, ei alkuperäisen tekstin suoraa jäljennöstä. Kappaleissa 437–474 alkaa erillinen englanninkielinen radiokuunnelmaversio; sen täydellinen suomenkielinen toimitus vielä tekemättä. -->

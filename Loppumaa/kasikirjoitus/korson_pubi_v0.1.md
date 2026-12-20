@@ -74,3 +74,29 @@ J-Boy muisti erään laulun, mutta ei sitä, kuka sen oli laulanut.
 Antivix tilasi kahvia.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 381, 387–389, 408–409. Aterian ja aamun dialogi uutta toimituksellista luonnosta, ei alkuperäisen tekstin suoraa jäljennöstä. Kappaleissa 437–474 alkaa erillinen englanninkielinen radiokuunnelmaversio; sen täydellinen suomenkielinen toimitus vielä tekemättä. -->
+
+## Korson aamu – neljä silminnäkijää
+
+HannuDiHannu levitti pöydälle edellisen illan kuitit.
+
+– Näiden perusteella meitä on ollut täällä seitsemän.
+
+– Meitä oli neljä, J-Boy sanoi.
+
+– Niin minäkin muistelen.
+
+Antivix tarkasteli ikkunasta Korson aamuliikennettä. Markovic yritti selvittää, kenen takki hänellä oli yllään.
+
+– Käytiinkö me eilen jossain muualla?
+
+– Käveltiin ainakin johonkin suuntaan, HannuDiHannu vastasi.
+
+Tarjoilija toi kahvia ja tervehti seurueen jäseniä etunimeltä.
+
+Tämä herätti hetkellistä huolestuneisuutta.
+
+J-Boy ehdotti tapahtumien järjestämistä aikajärjestykseen. HannuDiHannu huomautti, ettei siihen ollut mitään erityistä tarvetta.
+
+Tilattiin aamupalaa.
+
+<!-- Uusi toimituksellinen kohtaus, ei alkuperäisen aineiston jäljennös. -->

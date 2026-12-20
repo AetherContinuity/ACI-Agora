@@ -26,5 +26,9 @@
   "stiller": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 1.04
+  },
+  "vartija": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.2
   }
 }

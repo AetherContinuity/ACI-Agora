@@ -30,3 +30,8 @@ Alustava jako, ei lopullinen julkaisujärjestys.
 | Matka Navetinnaan | Loppumaan asiakirjat |
 
 Ensimmäinen haara kertoo, mitä tapahtui; toinen, mitä tapahtuneesta virallisesti ilmoitettiin. Meren paino jätetään erilliseksi teokseksi. Bannanivaltio säilytetään itsenäisenä lähdeteoksena: https://github.com/AetherContinuity/ACI-Geno/blob/main/Bannanivaltio.epub . Loppumaan hyväksytty epilogi säilytetään. Seuraava toimitusvaihe: jäljellä olevien kertomushaarojen ja rinnakkaisversioiden inventointi ennen yhdistelyä.
+
+
+## Toimituksellinen päätös 20.12.2026
+
+Aiempi kuuden teoksen rakenne on alustava eikä enää sido toimitusta. Bannanivaltiota ei sisällytetä kokonaisena Loppumaahan. Alkuperäinen teos säilytetään muuttamattomana; valikoidut satiiriset katkelmat voidaan sijoittaa uutisiin, tiedotteisiin tai sivujuonteisiin. Lopullinen valinta tehdään alkuperäistekstin perusteella. Painopiste on lukukäsikirjoituksen v0.2 viimeistelyssä ja kuvituksessa.

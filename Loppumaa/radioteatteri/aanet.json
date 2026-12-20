@@ -18,5 +18,9 @@
   "antivix": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 1.18
+  },
+  "frangimesteri": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.83
   }
 }

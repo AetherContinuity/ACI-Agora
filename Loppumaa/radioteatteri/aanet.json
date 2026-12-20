@@ -78,5 +78,17 @@
   "tekoaly": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 0.85
+  },
+  "zetta": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.86
+  },
+  "thistle": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.24
+  },
+  "rinato": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.06
   }
 }

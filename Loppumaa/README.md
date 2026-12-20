@@ -17,3 +17,16 @@ Luomisen tuska (Word, aiemman inventaarion mukaan 513 sivua), Kontulan tapahtumi
 
 ## Jatko
 Tarkista koeluvut alkuperäistä vasten, täydennä puuttuvat jaksot, vertaile rinnakkaisversiot. Käsikirjoitus v0.1 on keskustelussa syntynyt luonnos, ei lähdeuskolliseksi varmennettu editio. Numerointi on väliaikainen.
+
+
+## Kaksihaarainen trilogia – hyväksytty työskentelyrakenne
+
+Alustava jako, ei lopullinen julkaisujärjestys.
+
+| Henkilöiden maailma | Instituutioiden maailma |
+|---|---|
+| Loppumaa | Bannanivaltio |
+| Jupiterin Lunatorium | Terra Nullius |
+| Matka Navetinnaan | Loppumaan asiakirjat |
+
+Ensimmäinen haara kertoo, mitä tapahtui; toinen, mitä tapahtuneesta virallisesti ilmoitettiin. Meren paino jätetään erilliseksi teokseksi. Bannanivaltio säilytetään itsenäisenä lähdeteoksena: https://github.com/AetherContinuity/ACI-Geno/blob/main/Bannanivaltio.epub . Loppumaan hyväksytty epilogi säilytetään. Seuraava toimitusvaihe: jäljellä olevien kertomushaarojen ja rinnakkaisversioiden inventointi ennen yhdistelyä.

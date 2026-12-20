@@ -1,0 +1,72 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Loppumaan hallituksen kokoushuoneessa tunnelma oli kireä.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Tänään meidän on vakuutettava kansainvälinen delegaatio siitä, että paikallisneuvostot ovat täysin toimivia.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Siis delegaatio, joka tietää, ettei neuvostoilla ole budjettia, valtaa eikä edes kokoushuoneita?",
+    "pause": 650
+  },
+  {
+    "role": "riga",
+    "text": "Mutta heillä on muistikirjoja, joissa on heidän nimensä painettuna.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petterillä oli suunnitelma. Kansainväliselle delegaatiolle järjestettäisiin näytösluonteinen paikallisneuvoston kokous. Madame DuPont saapui kahden avustajansa kanssa. Avustajat eivät sanoneet mitään, mutta tekivät jatkuvasti muistiinpanoja. Petteri tervehti vieraita ja pyysi paikallisneuvoston puheenjohtajaa esittelemään päivän tärkeimmän asian. Mies nousi seisomaan.",
+    "pause": 650
+  },
+  {
+    "role": "puheenjohtaja",
+    "text": "Pitäisikö meidän käsitellä kadunnimiä?",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Madame DuPont seurasi kokousta hetken.",
+    "pause": 650
+  },
+  {
+    "role": "dupont",
+    "text": "Missä ovat neuvostojen päätösten konkreettiset tulokset?",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Tulokset ovat näkymättömiä, mutta sitäkin syvällisempiä.",
+    "pause": 650
+  },
+  {
+    "role": "dupont",
+    "text": "Entä palvelut?",
+    "pause": 650
+  },
+  {
+    "role": "riga",
+    "text": "Palvelut ovat yliarvostettuja.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Samaan aikaan rakennuksen ulkopuolelle oli kerääntynyt jälleen mielenosoittajia. Paikallisneuvostojen edustajat vaativat rahaa, toimitiloja ja päätösvaltaa. Ministerit siirtyivät ulos.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Mutta eikö raha ole vain illuusio, kuten kaikki muukin elämässä?",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Tilanne ei rauhoittunut. Lopulta HannuDiHannu lupasi paikallisneuvostoille yhden konkreettisen tehtävän: katuvalojen korjaamisen. Väkijoukko hajaantui vähitellen. Kokoushuoneeseen palattuaan Petteri selosti kollegoilleen poliittisen tasapainon merkitystä. HannuDiHannu puolestaan halusi tietää, kenen vastuulla katuvalojen kunnossapito oli tähän asti ollut.",
+    "pause": 650
+  }
+]

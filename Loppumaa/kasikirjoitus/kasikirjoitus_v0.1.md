@@ -679,6 +679,61 @@ Petteri oli sillä välin palannut käsipeilinsä ääreen.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4098–4133 (nollapohjainen indeksi). Tiivistetty dialogi ja kerronta. Luvun 19 poistettua keskustelua ei palautettu erillisenä, koska luvun 20 keskustelu kattaa saman juonellisen siirtymän. -->
 
+
+## Luku 21 – Loppumaan ikuinen patsas
+
+Petteri oli kutsunut uskollisimmat tukijansa kokoushuoneeseen. Hänellä oli suunnitelma, joka ratkaisisi kaikki hallituksen ongelmat.
+
+*Loppumaan ikuinen patsas.*
+
+– Tämä ei ole vain patsas. Tämä on symboli. Symboli siitä, että Loppumaa seisoo vahvana vastoinkäymisistä huolimatta.
+
+– Petteri, tämä maa ei seiso vahvana. Tämä maa istuu rikkinäisellä tuolilla, Markovic huomautti.
+
+Riga Bites tarkasteli kustannusarviota.
+
+– Kuinka aiot maksaa tästä?
+
+– Patsas rahoitetaan vapaaehtoisilla lahjoituksilla. Kansalaiset tulevat rakastamaan tätä ideaa.
+
+– Ne kansalaiset, jotka leiriytyvät tuossa ulkona? HannuDiHannu kysyi.
+
+Barrikadi-Berta oli puolestaan päättänyt, että mielenosoittajat pukeutuisivat patsaan eri osiksi.
+
+– Sinä olet patsaan pää, koska olet hyvä puhumaan turhaa. Sinä voit olla vasen jalka. Meidän pitää näyttää, että se on jo murtunut.
+
+Samaan aikaan Markovic ja HannuDiHannu tapasivat hallituksen vanhassa arkistohuoneessa.
+
+– Meidän täytyy saada Petteri syrjään. Tämä ei voi jatkua.
+
+– Mutta miten? Hän on kuin kiipeilijä, joka ei tajua olevansa jo rotkon reunalla.
+
+– Ehkä meidän ei tarvitse työntää häntä.
+
+Miehet päättivät antaa Petterille julkisesti täyden tukensa. Hankkeen yksityiskohdat toimitettaisiin myös kansainväliselle tarkastusryhmälle ja mielenosoittajille.
+
+Patsaan julkistamistilaisuudessa Petteri seisoi pienoismallin vieressä.
+
+– Tämä patsas tulee olemaan maailman kahdeksas ihme. Se on korkeampi kuin Eiffel-torni, kestävämpi kuin pyramidi ja kauniimpi kuin Michelangelon Daavid.
+
+Mielenosoittajat saapuivat kantaen valtavaa pahvista patsasta.
+
+Sen kyljessä luki:
+
+**VAPAAEHTOISET LAHJOITUKSET – YKSI SENTTI KERRALLAAN.**
+
+Eräs mielenosoittajista kompastui. Pahvipatsas kaatui Petterin pienoismallin päälle.
+
+Madame DuPont seurasi tapahtumia ilmeettömänä.
+
+– Tämä hallitus on… ainutlaatuinen.
+
+Petteri nousi pienoismallin raunioista.
+
+– Hyvät ystävät, tämä on juuri sitä demokratian voimaa, jota patsas symboloi! Me kaadumme, mutta nousemme aina vahvempina!
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4148–4177 (nollapohjainen indeksi). Tiivistetty dialogi ja kerronta; kustannusarvion tarkastelu toimituksellinen lisäys. Patsaan kaatuminen toistaa luvun 19 motiivia myös alkuperäisaineistossa; arvioidaan myöhemmin. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

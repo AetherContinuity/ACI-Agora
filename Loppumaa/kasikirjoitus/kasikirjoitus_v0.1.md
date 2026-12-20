@@ -272,6 +272,22 @@ Ehdotus herätti kokoushuoneessa hämmennystä.
 
 Riga Bites nauroi.
 
+Kokouksen päätyttyä ministerit lähtivät ulos.
+
+Rakennuksen edustalle oli kokoontunut joukko kansalaisia. Kylteissä vaadittiin valtaa kansalle, byrokratian vähentämistä ja Petterin poistumista.
+
+Keski-ikäinen nainen astui esiin.
+
+– Me emme tarvitse teidän komiteoitanne. Me tarvitsemme ratkaisuja.
+
+Petteri hymyili ja ojensi kätensä.
+
+– Hyvä rouva, ratkaisut ovat juuri se, mitä tarjoamme. Mutta joskus ratkaisut vaativat aikaa.
+
+J-Boy kumartui Markovicin puoleen.
+
+– Tämä ei tule päättymään hyvin.
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

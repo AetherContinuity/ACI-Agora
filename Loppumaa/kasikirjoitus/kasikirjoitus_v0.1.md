@@ -1450,6 +1450,16 @@ Joukkio oli voitokas mutta väsynyt.
 
 <!-- Lähde: Luomisen tuska.docx 4889–4933. Tiivistetty. Alkuperäinen päättyy kesken virkkeeseen "Joukkio, voitokkaana mutta väsyneenä,"; toimituksessa virke päätetty, ei keksitty jatkotapahtumia. Tekijän ohje 4886: Joukkion vastaisku. -->
 
+## Epilogi
+
+Tässä vaiheessa päätin lähteä pubiin.
+
+Lupasin kertoa loput, jos muistan.
+
+**Loppu.**
+
+<!-- Tekijän ehdottama loppu, muotoiltu keskustelussa. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

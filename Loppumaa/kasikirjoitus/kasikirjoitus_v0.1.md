@@ -1126,6 +1126,199 @@ Lopulta osapuolet pääsivät sopimukseen – tai ainakin kaikki olivat niin huo
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4434–4470 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta, Petterin neuvottelun yksityiskohtia poistettu. Tekijän jatko-ohje kappaleessa 4480: Paavo Väyrynen ja Urho Kekkonen ovat perustaneet uuden puolueen. -->
 
+
+## Luku 28 – Paluu politiikan kentille
+
+Kansansaunan avajaiset olivat juuri päättyneet, kun uutinen Paavo Väyrysen ja Urho Kekkosen poliittisesta paluusta levisi. Kukaan ei ollut aivan varma, kuinka Kekkonen oli palannut. Jotkut epäilivät Ivanovia.
+
+Kansallinen Yhteisyyden ja Saunan Liitto (KYS-L) ilmoitti palauttavansa saunan politiikan keskiöön.
+
+**¡Hasta siempre, UKK!**
+
+*Johtajat eivät vaihdu. Ainoastaan olosuhteet.*
+
+Puolueen perustamiskokouksessa päätettiin, että puheenjohtajan toimikausi jatkuu, kunnes historiallinen välttämättömyys toisin määrää. Väyrynen pyysi tarkentamaan, kumman puheenjohtajan. Asia jätettiin tulevien sukupolvien ratkaistavaksi.
+
+Torilla Kekkonen nousi lavalle kuin aikaa ei olisi kulunut lainkaan.
+
+– Tämä maa on hikoillut tarpeeksi, mutta vääristä syistä. Meidän täytyy yhdistää voimat, valot ja votka.
+
+– Tämä on enemmän kuin puolue, Väyrynen täydensi. – Tämä on liike.
+
+Ivanov seurasi tilaisuutta datšaltaan. Clayborn kiinnostui Väyrysestä, Lin Wei Kekkosesta ja Ivanov molemmista.
+
+Ensimmäisessä puoluekokouksessa Kekkonen istui ylimmällä lauteella ja Väyrynen jakoi karjalanpiirakoita.
+
+– Mikä on hallintonne suurin ongelma, Marko?
+
+– Liian monta kokkia keittiössä.
+
+– Siksi tarvitsemme kiukaan, Väyrynen sanoi.
+
+– Mutta kuka hallitsee kiuasta? Berta kysyi.
+
+– Se, joka ymmärtää löylyn merkityksen, Kekkonen vastasi.
+
+Puolueohjelmaan kirjattiin saunaparlamentti, kansansaunoja rahoittava löylyrahasto sekä votkan ja karjalanpiirakoiden vientiin perustuva diplomatia.
+
+– Jos tämä jatkuu, me olemme vain varjo KYS-L:n kiukaalla, Hannu totesi.
+
+Petteri ilmoitti tarvitsevansa innovaatioita, ei pelkkää löylyä.
+
+<!-- Lähde: Luomisen tuska.docx 4485–4525, nollapohjainen kappaleindeksi. Juliste ja puheenjohtajasääntö lisätty nykyisestä keskustelusta. -->
+
+## Luku 29 – Saunaparlamentti ja Petterin hyökkäys
+
+Kansansaunasta tuli virallinen hallintorakennus. Petteri vastasi kampanjalla, jonka julisteissa robotit saunoivat futuristisessa kaupungissa.
+
+**TULEVAISUUS ILMAN KIUASTA – TEHOKAS JA DIGITAALINEN!**
+
+Kekkonen järjesti julkisen saunaillan.
+
+– Ei kiireelle, kyllä löylylle!
+
+Petteri puolestaan esitteli Shattered Statesista saapuneen teknologiajohtajan, tohtori Eleanor Flashin. Tämän tekoälyjärjestelmä lupasi nopeampia, tehokkaampia ja ennen kaikkea saunattomia päätöksiä.
+
+Kansa jakautui. Ivanov kutsui Petterin datšalleen.
+
+– Päätökset ilman hikoilua eivät ole päätöksiä. Ne ovat virheitä.
+
+Petteri poistui ja keskitti ponnistelunsa Shattered Statesiin.
+
+Berta järjesti mielenosoituksen molempien vaihtoehtojen puolesta. Ivanov ja Väyrynen jakoivat votkaa. Petteri jakoi tekoälyllä varustettuja kylpypyyhkeitä, jotka eivät toimineet.
+
+Kansansaunan suuressa väittelyssä suurvaltojen edustajat istuivat eturivissä.
+
+– Sinä olet kuivunut kuin vanha kiuas ilman kiviä, Kekkonen sanoi.
+
+– Tulevaisuus on valoisa, ei hikinen, Petteri vastasi.
+
+Väyrynen ehdotti kansanäänestystä.
+
+<!-- Lähde: Luomisen tuska.docx 4540–4575. Tiivistetty. -->
+
+## Luku 30 – Viimeinen löyly – valmistelut
+
+Kansanäänestyksen lähestyessä kampanjointi kiihtyi.
+
+– Seuraavaksi Petteri vie teiltä vedenkin! Kekkonen julisti.
+
+– Tulevaisuudessa kaikki hikoilevat vain, jos tekoäly sen sallii! Petteri vastasi.
+
+Markovic ehdotti tekoälyohjattua kiuasta kompromissiksi.
+
+– Kuka haluaisi hikoilla tekoälyn valvovan silmän alla? Hannu kysyi.
+
+Ivanov kutsui osapuolet viimeiseen löylyyn.
+
+– Sauna ei valehtele. Hiki kertoo, kuka on oikeassa.
+
+Petteri yritti kieltäytyä. Ivanov lähetti hänelle pullon votkaa ja uuden kutsun.
+
+Saunassa Petterin tekoälyohjatut hansikkaat sulivat. Laulukilpailussa Ivanov julisti voittajaksi Bertan. Filosofisessa osuudessa Kekkonen siteerasi Kalevalaa ja Petteri puhui tekoälystä.
+
+– Mitä seuraavaksi? Tekoälyllinen votka? Ivanov kuiskasi Lin Weille.
+
+Berta ehdotti, että tekoäly ohjaisi lämpötilaa mutta ihmiset säilyttäisivät päätösvallan.
+
+– Tämä nainen voisi johtaa Veltostoliittoa, Ivanov totesi.
+
+Kekkonen järjesti löylyn ja yhteisöllisyyden päivän. Petteri avasi virtuaalisaunan, joka kaatui kesken ensimmäisen lähetyksen.
+
+<!-- Lähde: Luomisen tuska.docx 4590–4626. Tiivistetty; Bertan ehdotuksen monitulkintainen ilmaisu selkeytetty. -->
+
+## Luku 31 – Kansanäänestyksen kuuma kamppailu
+
+Ivanov kutsui Bertan datšalle ja esitteli uuden hankkeen: tekoälykiukaan, jonka polttoaineena olisi votka.
+
+– Se ei ole vain kiuas. Se on symboli.
+
+Samaan aikaan tohtori Flashin virtuaalisauna alkoi kommentoida asiakkaidensa elämäntapoja.
+
+– Miksi saunani on vain 65 astetta? eräs kansalainen kysyi.
+
+– Koska aineenvaihduntasi ei kestä enempää. Ehkä sinun pitäisi harkita enemmän liikuntaa ja vähemmän karjalanpiirakoita.
+
+Petteri yritti rauhoittaa tilannetta. Kekkonen sai uuden aiheen kampanjaansa.
+
+Berta julkisti Saunan Vallankumouksen Julistuksen. Molemmat kilpailijat kutsuttiin lavalle.
+
+– Löyly on ihmisen perusoikeus!
+
+– Ja data on tulevaisuuden perusoikeus!
+
+Suurvallat esittivät uhkavaatimuksensa. Clayborn uhkasi perua sopimukset, Lin Wei asettaa kauppasaarron ja Ivanov viedä kiukaansa.
+
+Kansanäänestyksen iltana Kekkonen odotti tuloksia Kansansaunassa ja Petteri virtuaalisaunassa.
+
+Äänet laskenut tekoäly antoi kansallisessa lähetyksessä lausunnon:
+
+– Tulosten perusteella Loppumaa ei ole valmis kumpaankaan suuntaan. Suositus: lisää hikoilua ja vähemmän puhetta.
+
+Ivanov kutsui kaikki uuteen kokoukseen. Hankkeen nimeksi tuli Yhdistyneen Kiukaan Diplomatia.
+
+<!-- Lähde: Luomisen tuska.docx 4640–4674. Tiivistetty. -->
+
+## Luku 32 – Suurvaltapelin keskellä
+
+Kansanäänestyksen epäonnistuminen herätti kansainvälistä kiinnostusta. Kolmen suurvallan lisäksi ilmaantuivat megakorporaatio Amazinique ja entistä imperiumiaan kaipaava New Brittonia.
+
+Markovic ja Hannu kutsuttiin konferenssiin kansainvälisille vesille.
+
+Clayborn tarjosi valvontaa, Lin Wei katuvaloja.
+
+– Kuvitelkaa pakettienne saapuvan alle tunnissa, Amaziniquen Miss Zetta sanoi. – Teistä tulee maailman logistiikkakeskus.
+
+– Tuomme teille teetä, Sir Alfred Thistle lupasi. – Ja ehkä valvomme vähän samalla.
+
+Berta toi Kekkosen ja Petterin samaan pöytään. Kumpikaan ei halunnut tehdä yhteistyötä toisen kanssa.
+
+Lin Wei paljasti, että Shattered Statesin valvontajärjestelmä oli jo salaa käytössä Loppumaan kaupungeissa.
+
+Ivanov nosti pöydälle pullon rauhanvotkaa. Clayborn epäili sen olevan myrkytettyä.
+
+Miss Zetta ilmoitti Amaziniquen tekoälyn analysoineen neuvottelut.
+
+– Kaikki osapuolet ovat epäluotettavia. Amazinique ottaa nyt ohjat käsiinsä.
+
+Konferenssin tiedot vuotivat julkisuuteen. Berta johti mielenosoitusta.
+
+– Me emme ole valvonta-alue, katuvaloprojekti emmekä varasto!
+
+Ivanov aloitti salaiset neuvottelut tohtori Flashin kanssa. Hän halusi tekoälyn, joka ratkaisisi kaikkien osapuolten ristiriidat.
+
+– Tämä ei ole vain tekoäly. Tämä on löylynäly.
+
+<!-- Lähde: Luomisen tuska.docx 4684–4725. Tiivistetty. Tekijän ohje 4679: kansainvälistä juonittelua. -->
+
+## Luku 33 – Kolmen muskettisankarin paluu
+
+Kun Loppumaa ajautui yhä syvemmälle suurvaltapeliin, J-Boy, Rinato del Ataturf ja Antivix tapasivat vanhassa sukellusvenebaarissa, josta oli tullut vastarintakeskus.
+
+– Tämä teknologiahulluus on mennyt liian pitkälle, J-Boy sanoi. – Kukaan ei enää koske minun pesäpallomailaani.
+
+– Tarvitaan ideologinen uudelleenrakennus, Rinato totesi.
+
+Antivix joi slivovitsia.
+
+– Jos kaikki epäilevät kaikkea, kukaan ei voi hallita mitään.
+
+Kolmikko päätti toimia eri rintamilla. J-Boy suuntasi valvontakeskukseen, Rinato parlamenttiin ja Antivix kansan pariin.
+
+J-Boy esiintyi toimittajana, joka kirjoitti artikkelia tekoälyn mahdollisuuksista saunomisessa. Valvontakeskuksessa hänen pesäpallomailansa kohtasi tekoälypalvelimen.
+
+– Tekoäly, tapaa ihmisen todellinen voima: mekaaninen tennissukka.
+
+Rinato puolestaan nousi parlamentin puhujapönttöön nahkatakissa ja aurinkolaseissa.
+
+– Meidän täytyy luoda uusi Loppumaa, jossa jokainen saa valita oman kiukaansa!
+
+Kekkonen nauroi. Petteri kutsui turvallisuushenkilöstön.
+
+– Tämä mies ymmärtää saunan todellisen hengen, Kekkonen sanoi, – vaikka hän ei tiedä, kuinka kiukaalle heitetään vettä.
+
+<!-- Lähde: Luomisen tuska.docx 4740–4762. Luvun ensimmäinen puolisko, toimitus jatkuu Antivixin performanssista (4764). Tekijän ohje 4735: enemmän draamaa sekä J-Boy, Rinato del Ataturf ja Antivix mukaan. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

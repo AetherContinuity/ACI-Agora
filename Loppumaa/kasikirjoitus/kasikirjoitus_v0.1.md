@@ -392,6 +392,51 @@ HannuDiHannu puolestaan halusi tietää, kenen vastuulla katuvalojen kunnossapit
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 3857–3889, nollapohjainen indeksi. Tiivistetty dialogi, avustajien lukumäärä ja viimeinen lause toimituksellisia lisäyksiä. Alkuperäisen lopun Markovicin ja Rigan vuorosanat jätetty tästä koeluvusta pois. -->
 
+
+## Luku 16 – Raportti ja uusi kriisi
+
+Madame DuPontin raportti oli saapunut.
+
+Markovic luki ääneen sen tiivistelmän. Paikallisneuvostojen järjestelmä vaikutti olevan suunniteltu enemmän hallituksen imagon rakentamiseen kuin todellisten ongelmien ratkaisemiseen.
+
+– Pelkkää kansainvälistä jargonia. Miksi kukaan ottaisi sen vakavasti? Petteri kysyi.
+
+– Ehkä siksi, että raportti päätyy kaikkien suurimpien lehtien etusivuille, Riga Bites vastasi.
+
+– Ja ehkä siksi, että se on täysin totta, HannuDiHannu lisäsi.
+
+Petteri päätti järjestää lehdistötilaisuuden. Paikallisneuvostojen järjestelmä esiteltäisiin visionäärisenä lähestymistapana, joka oli vielä kehitysvaiheessa.
+
+– Kehitysvaiheessa? Sehän tarkoittaa, ettei meillä ole mitään konkreettista, Riga huomautti.
+
+– Täsmälleen.
+
+Sillä välin HannuDiHannu ja Markovic ryhtyivät valmistelemaan katuvalojen korjaamista.
+
+– Meidän täytyy vain vaihtaa nämä lamput. Se ei ole politiikkaa, se on logistiikkaa.
+
+– Jos tämä epäonnistuu, Petteri löytää tavan syyttää siitä meitä, Markovic sanoi.
+
+– Ja jos se onnistuu, Petteri ottaa kunnian, Riga lisäsi.
+
+Työkaluja puuttui. Budjetin käytöstä vallitsi epäselvyys.
+
+Kaksi katuvaloa saatiin kuitenkin toimimaan.
+
+Hallitus järjesti uuden lehdistötilaisuuden.
+
+– Katuvalot ovat vasta alku! Paikallisneuvostot ovat osoittaneet, että ne voivat tehdä konkreettisia muutoksia yhteisöissään, Petteri julisti.
+
+Markovic kumartui Rigan puoleen.
+
+– Hän puhuu kahdesta valosta. Kahdesta.
+
+Yleisö taputti kohteliaasti.
+
+Madame DuPont nyökkäsi hitaasti.
+
+<!-- Lähde tarkistettu: Luomisen tuska.docx, kappaleet 3904–3940 (nollapohjainen indeksi). Tiivistetty dialogi ja poistettu ensimmäisen lehdistötilaisuuden yksityiskohdat sekä selittävä loppukerronta. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

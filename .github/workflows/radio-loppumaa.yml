@@ -33,10 +33,11 @@ jobs:
       - name: Render pilot
         run: |
           python studio.py pilotti_001
-          ffprobe -v error -show_format valmiit/pilotti_001.mp3
+          python aanimaisema.py
+          ffprobe -v error -show_format valmiit/pilotti_001_miksaus.mp3
       - uses: actions/upload-artifact@v4
         with:
           name: radio-loppumaa-pilotti-001
-          path: Loppumaa/radioteatteri/valmiit/pilotti_001.*
+          path: Loppumaa/radioteatteri/valmiit/pilotti_001*
           if-no-files-found: error
           retention-days: 14

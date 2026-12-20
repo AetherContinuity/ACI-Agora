@@ -9,7 +9,7 @@ permissions:
 jobs:
   pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     defaults:
       run:
         working-directory: Loppumaa/radioteatteri
@@ -43,6 +43,11 @@ jobs:
           python studio.py neuvostot_001
           python studio.py delegaatio_001
           python studio.py raportti_001
+          python studio.py suunnitelma_001
+          python studio.py reformi_001
+          python studio.py tarkkailijat_001
+          python studio.py huippukokous_001
+          python studio.py patsas_001
           if [ -f musiikki/Chanson.mp3 ]; then
             ffmpeg -y -i valmiit/delegaatio_001.wav -stream_loop -1 -i musiikki/Chanson.mp3 -filter_complex '[1:a]volume=0.06[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 128k valmiit/delegaatio_001_musiikki.mp3
           fi
@@ -64,5 +69,10 @@ jobs:
             Loppumaa/radioteatteri/valmiit/neuvostot_001*
             Loppumaa/radioteatteri/valmiit/delegaatio_001*
             Loppumaa/radioteatteri/valmiit/raportti_001*
+            Loppumaa/radioteatteri/valmiit/suunnitelma_001*
+            Loppumaa/radioteatteri/valmiit/reformi_001*
+            Loppumaa/radioteatteri/valmiit/tarkkailijat_001*
+            Loppumaa/radioteatteri/valmiit/huippukokous_001*
+            Loppumaa/radioteatteri/valmiit/patsas_001*
           if-no-files-found: error
           retention-days: 14

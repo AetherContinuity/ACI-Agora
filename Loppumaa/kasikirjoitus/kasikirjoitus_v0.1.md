@@ -494,6 +494,63 @@ Myöhemmin Markovic ja HannuDiHannu seurasivat mielenosoitusta kokoushuoneen ikk
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 3955–3983 (nollapohjainen indeksi), tarkistettu alkuperäisestä tiedostosta. Tiivistetty dialogi ja kerronta, poistettu väliotsikot ja Petterin erovaatimuksen eksplisiittinen torjunta; tapahtumajärjestys säilytetty. -->
 
+
+## Luku 18 – Reformiohjelman suuri julkistus
+
+Hallitus oli valmistellut uuden reformiohjelman. Se oli saanut nimekseen *Loppumaan uusi suunta*.
+
+Ohjelma sisälsi enemmän yhteistyötä ja parempia mahdollisuuksia.
+
+– Tämä on meidän tiekarttamme menestykseen! Petteri julisti.
+
+– Tuo tiekartta on täynnä sokeita pisteitä ja kuoppia, Markovic kuiskasi HannuDiHannulle.
+
+– Mutta hei, ainakin meillä on kartta. Toisin kuin budjetti.
+
+Riga Bites luki ääneen ohjelman ensimmäisen kohdan.
+
+– Luomme paremman yhteistyömallin paikallisneuvostojen ja hallituksen välille. Eli annamme heille enemmän paperitöitä, mutta ei edelleenkään rahaa?
+
+– Juuri niin! Paperityö luo tunnetta siitä, että asiat etenevät.
+
+Julkistustilaisuus järjestettiin kaupungin keskusaukiolla.
+
+– Missä on budjetti? joku huusi yleisöstä.
+
+– Budjetti on jatkuvan kehityksen alla. Mutta tärkeintä on visio.
+
+Markovic nojautui Riga Bitesin puoleen.
+
+– Kuinka monta kertaa Petteri voi sanoa ”visio” ennen kuin joku heittää häntä tomaatilla?
+
+Aukiolle saapui vanha harmonikansoittaja. Hän alkoi soittaa surumielistä kappaletta.
+
+Barrikadi-Bertan johdolla mielenosoittajat yhtyivät lauluun.
+
+Petteri yritti jatkaa puhettaan.
+
+– Marko, miksi he laulavat? Tämä on julkistus, ei konsertti.
+
+– Ehkä siksi, että musiikki on lohdullisempaa kuin sinun reformiohjelmasi.
+
+Tilaisuuden jälkeen ministerit palasivat kokoushuoneeseen.
+
+– Me emme voi jatkaa näin, HannuDiHannu sanoi. – Tämä ei ole enää hallintoa. Tämä on pelkkää näytelmää.
+
+– Hannu, näytelmä on hallintoa. Ihmiset eivät halua totuutta, he haluavat tarinoita.
+
+Riga Bites oli hetken hiljaa.
+
+– Meidän täytyy tehdä jotain konkreettista. Mutta mitä me voimme tehdä ilman resursseja?
+
+Puhelin soi.
+
+Kansainvälinen tarkastusryhmä oli matkalla Loppumaahan.
+
+Petteri päätti järjestää vieraille kiertueen.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 3998–4031 (nollapohjainen indeksi), tarkistettu Word-tiedostosta. Tiivistetty kerronta ja dialogi; laulun sanat, Markovicin loppupuhe ja Petterin kiertueen perustelut jätetty pois tästä versiosta. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

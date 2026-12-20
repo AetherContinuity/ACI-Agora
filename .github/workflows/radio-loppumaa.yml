@@ -52,7 +52,7 @@ jobs:
             python odessa.py
             python casting_kontula.py
             python pubimix.py
-            ffmpeg -y -i valmiit/odessa_tunnus.mp3 -i valmiit/kontula_pubmix.wav -filter_complex '[0:a]aresample=44100,aformat=channel_layouts=mono,apad=pad_dur=1[a];[1:a]aresample=44100,aformat=channel_layouts=mono[b];[a][b]concat=n=2:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 192k valmiit/odessa_kontula_lahetys.mp3
+            python master_kontula.py
           elif [ "$EPISODE" = odessa ]; then
             python odessa.py
           elif [ "$EPISODE" = kontula_casting ]; then

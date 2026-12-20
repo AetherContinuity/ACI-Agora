@@ -1,0 +1,277 @@
+# Loppumaa – käsikirjoitus v0.1
+
+20.12.2026. Keskustelussa toimitettu koelukusarja. Prologi on uusi; muut jaksot sisältävät aiempien katkelmien toimitusta ja uusia lisäyksiä. Alkuperäistä PDF:ää ei tässä tallennusvaiheessa voitu uudelleen varmentaa. Ei lopullinen numerointi.
+
+## Prologi – Perjantai
+
+Perjantai oli alkanut aivan tavanomaisesti. HannuDiHannu oli lähtenyt töistä hieman neljän jälkeen. Eräs laakerointi oli jäänyt mietityttämään, mutta siihen ehtisi palata maanantaina.
+
+Markovic oli jo ravintolassa. Antivix saapui hieman myöhemmin ja J-Boy viimeisenä, mukanaan sanomalehti, jonka sisältöön hän oli tyytymätön.
+
+Tilattiin oluet.
+
+J-Boy levitti lehden pöydälle. Maailman tilasta keskusteltiin ensimmäiseen tuoppiin saakka. Toisen aikana siirryttiin kotimaisiin kysymyksiin.
+
+Kolmannen kohdalla HannuDiHannu muisti erään laitteen, josta hänen oli pitänyt kertoa muille.
+
+Se oli Marsalkka Ståhlbergin rakentama.
+
+Ilta oli vielä nuori.
+
+## Kontulan tapahtumista
+
+Kontulan Pub 98:ssa oli elämää. Seinillä riippui valokuvia ajoilta, jolloin tulevaisuus oli vielä edessä.
+
+Marko Markovic asettui nurkkapöytään ja kaatoi itselleen viskin.
+
+– Johnnie Walker, vanha ystävä. Meillä on jälleen edessä ilta, jota kukaan ei ymmärrä.
+
+Tanssilattialla J-Boy tanssi Margaret Thatcherin kanssa. Antivix oli saanut parikseen Vappu Pimiän ja vaikutti poikkeuksellisen tyytyväiseltä.
+
+John Cleese tanssi Erika Wikmanin kanssa tavalla, joka asetti ihmisen tuki- ja liikuntaelimistölle huomattavia vaatimuksia.
+
+HannuDiHannu ja Sari Essayah olivat puolestaan löytäneet yhteisen rytmin.
+
+Myöhemmin keskusteltiin kristillisdemokratiasta, buddhalaisuudesta ja Veikko Huovisen Veitikasta. Keskustelu ei johtanut minkäänlaiseen synteesiin.
+
+Jokainen oli esittänyt oman versionsa maailman tilasta, mutta yhteistä säveltä ei löytynyt – eikä tarkoitus ollutkaan.
+
+HannuDiHannu järjesteli kolikoita pöydällä.
+
+– Ehkä meidän pitäisi lähteä liikkeelle. Liike on elämää, kuten pyöräilyssä. Jos et liiku, kaadut.
+
+Markovic tyhjensi lasinsa.
+
+He poistuivat ravintolasta. Askeleet eivät olleet suoria, mutta suunta oli selvä.
+
+E-Spoo odotti.
+
+## Luku 10 – E-Spoon Frangifrantastics-illanvietto
+
+E-Spoon kadut olivat suoria ja autioita. Rakennukset olivat uusia, mutta yhdessäkään ikkunassa ei palanut valo.
+
+– Tämä paikka tuntuu väärältä, Antivix sanoi.
+
+– Kaikki tuntuu väärältä, kun olemme hereillä, J-Boy vastasi ja kiristi hikinauhaansa.
+
+Keskusaukiolla sijaitsi suuri juhlasali. Frangifrantastics-lahkon jäsenet olivat kokoontuneet viettämään iltaa.
+
+Frangimesteri nousi lavalle oranssissa kaavussaan.
+
+– Tervetuloa, ystävät! Tänään juhlimme merkitystä ja merkityksettömyyttä!
+
+– Kuulostaa lupaavalta, Markovic totesi.
+
+Ruben Stiller keskusteli Roman Schatzin kanssa. Anna Kontula jakoi pamfletteja.
+
+Kattoon oli ripustettu huomattavan suuri diskopallo.
+
+Illan ensimmäinen ohjelmanumero oli takaperin kävely. Frangimesterin annettua merkin juhlaväki lähti liikkeelle. Ulko-ovien kohdalla syntyi ruuhka, sillä kukaan ei enää tiennyt, oliko saapumassa vai poistumassa.
+
+– Tämä on metafora elämästä, Stiller huomautti.
+
+Myöhemmin Anna Kontula ojensi Markovicille pamfletin.
+
+**VALLANKUMOUS ALKAA AJATUKSESTA.**
+
+Markovic tarkasteli paperia.
+
+– Mutta mitä tapahtuu, kun ajatukset loppuvat?
+
+Kontula siirtyi seuraavan juhlavieraan luo.
+
+Illan seuraava ohjelmanumero oli Valheiden labyrintti. Osallistujien tehtävänä oli esittää uskomattomia kertomuksia, joista yleisön tuli tunnistaa lähimpänä totuutta oleva.
+
+Frangimesteri toimi tuomarina.
+
+– Marko, sinun vuorosi! Frangimesteri huudahti.
+
+Markovic astui yleisön eteen.
+
+– Kerran kävelin Jupiterin pinnalla ilman suojapukua ja selvisin hengissä.
+
+Yleisö nauroi.
+
+– Tuo ei ole mitään, J-Boy huusi. – Minä olin kerran avaruusaluksen kapteeni ja lensin suoraan mustaan aukkoon. Tulin takaisinkin.
+
+Frangimesteri nyökkäsi hyväksyvästi.
+
+– Entä sinä, HannuDiHannu?
+
+HannuDiHannu pyöritteli kädessään mutteria.
+
+– Minä pelastin kerran maailman korjaamalla rikkinäisen polkupyörän ketjun.
+
+Seuraleikki jatkui.
+
+Lavalle tuotiin suuri mekanismi. Siinä oli hammasrattaita ja putkia, joista osa ei näyttänyt johtavan mihinkään.
+
+Antivix kalpeni.
+
+– Se on Ståhlbergin laite.
+
+Markovic tunnisti sen.
+
+Laitteen kylkeen oli kiinnitetty messinkilaatta.
+
+**TIEDE, TAIDE, TOTUUS – JA KAIKKI SIINÄ VÄLILLÄ.**
+
+Frangimesteri ei kuitenkaan vielä ollut valmis luopumaan seuraleikeistä.
+
+– Kuinka monta oravaa tarvitaan vaihtamaan hehkulamppu?
+
+Roman Schatz mietti hetken.
+
+– Vain yksi, mutta se tarvitsee apua filosofilta ymmärtääkseen, miksi lamppu piti vaihtaa.
+
+Tämän jälkeen Frangimesteri siirtyi laitteen luo.
+
+– Hyvät ystävät. Tämä laite on vastaus kysymyksiin, joita ette uskalla kysyä.
+
+HannuDiHannu tarkasteli mekanismia epäluuloisesti.
+
+Frangimesteri käänsi vipua.
+
+Kone alkoi väristä. Hammasrattaat liikkuivat ja salin täytti ääni, jota oli vaikea sijoittaa musiikin ja konevaurion väliselle alueelle.
+
+– Ehkä tämä on se hetki, jolloin maailma muuttuu, Ruben Stiller sanoi. – Tai sitten tämä on vain hieno illuusio.
+
+Kone alkoi kipinöidä.
+
+– Tämä on vain alkua! Frangimesteri huusi.
+
+Anna Kontula vaati laitteen pysäyttämistä.
+
+HannuDiHannu tarttui yhteen sen liikkuvista osista ja yritti kääntää sitä vastakkaiseen suuntaan.
+
+Hän oli aikaisemminkin joutunut korjaamaan muiden suunnittelemia laitteita.
+
+Valo voimistui. Juhlijat liikkuivat hitaasti kohti konetta. Kukaan ei enää tanssinut.
+
+Frangimesteri kohotti kätensä.
+
+– Antakaa itsenne valon vietäväksi!
+
+HannuDiHannu jatkoi työskentelyään. Hän ei tuntenut laitteen toimintaperiaatetta, mutta oli havainnut siinä osan, joka pyöri hänen mielestään väärään suuntaan.
+
+Hetken kuluttua kone pysähtyi.
+
+Salissa vallitsi hiljaisuus. Juhlijat makasivat lattialla. Diskopallo pyöri edelleen.
+
+Frangimesteri katseli ympärilleen.
+
+– Te ette ymmärrä. Tämän oli tarkoitus näyttää totuus.
+
+Markovic puki takkinsa.
+
+– Meidän on lähdettävä.
+
+Kukaan ei vastustanut ehdotusta.
+
+## Luku 11 – Pakomatka ja uusia kysymyksiä
+
+E-Spoon katuvalot välkkyivät. Juhlasalista kantautui vielä ajoittain huutoja ja matalaa jyrinää.
+
+– Se valo ei ollut pelkkää sähköä, Antivix sanoi.
+
+HannuDiHannu ei vastannut. Hänellä ei ollut ollut mukanaan mittalaitteita.
+
+J-Boy käveli hetken muiden edellä.
+
+– Ståhlberg tiesi, mitä teki. Frangimesteri ei.
+
+Syrjäisellä aukiolla heitä odotti Ruben Stiller. Hän nojasi lyhtypylvääseen ja hymyili.
+
+– Tiesin, että selviäisitte.
+
+– Olisit voinut mainita asiasta aikaisemmin, HannuDiHannu sanoi.
+
+Stiller kohautti olkapäitään.
+
+– Ståhlbergin laite ei ole pelkästään kone. Se on testi. Te olette ensimmäiset, jotka läpäisivät sen.
+
+– Mitä siinä testattiin? Markovic kysyi.
+
+– Sitä, kuinka pitkälle olette valmiita menemään saadaksenne selville totuuden.
+
+HannuDiHannu katseli takaisin juhlasalin suuntaan.
+
+Hän olisi mielellään nähnyt laitteen kytkentäkaavion.
+
+## Luku 12 – Metallinen levy
+
+Aurinko oli nousemassa, kun ystävykset pysähtyivät vanhan rautatiesillan alle.
+
+Antivix tarkasteli Stilleriltä saamaansa metallilevyä.
+
+– Ei tämä ainakaan kartta ole. Ei koordinaatteja eikä mitään muutakaan hyödyllistä.
+
+– Ehkä se on symbolinen, J-Boy sanoi.
+
+Markovic tutki levyn kaiverruksia.
+
+– Jonkinlainen avain.
+
+Sillan alta kuului askelia. Neljä oranssipukuista vartijaa lähestyi heitä.
+
+– Ei hyvä, HannuDiHannu totesi.
+
+Vartijat halusivat levyn takaisin. Markovic ei ollut halukas luovuttamaan sitä, vaikka ei tiennytkään, mitä sillä tehtiin.
+
+HannuDiHannu järjesti sillan sisäänkäynnille esteen. Antivix kaivoi repustaan taskulampun.
+
+Hetkeä myöhemmin ystävykset juoksivat jälleen.
+
+Metsäaukealla he pysähtyivät tutkimaan levyä uudestaan. Sen käyttötarkoitus oli edelleen epäselvä, mutta kysyntää sillä näytti olevan.
+
+## Luku 13 – Vallan perimmäinen tarkoitus
+
+Ståhlbergin laite häiriintyi kesken matkan.
+
+Seuraavaksi HannuDiHannu huomasi olevansa sisäministeri.
+
+Hänellä oli yllään tumma puku, joka kiristi hartioista. Markovic istui hänen vieressään ja piteli kädessään monimutkaista kaaviota.
+
+Pöydän päässä istui pääministeri Petteri. Valtiovarainministeri Riga Bites selaili asiakirjoja.
+
+– Hyvät kollegat. Tänään käsittelemme paikallista päätöksentekoa, Petteri aloitti.
+
+Markovic levitti kaavion pöydälle.
+
+– Tämä järjestely lisää kustannuksia ja byrokratiaa.
+
+Riga Bites vilkaisi kaaviota.
+
+– Mutta ilman byrokratiaa meillä ei olisi mitään valvottavaa.
+
+Ovi avautui. Sisään astui J-Boy, joka oli sillä välin nimitetty kansalaisten valituksia käsittelevän osaston johtajaksi.
+
+– Ulkona on mielenosoittajia. Haluavat perustaa oman hallituksensa.
+
+– Oman hallituksensa? Petteri ihmetteli.
+
+– Ovat ilmeisesti kyllästyneet meihin.
+
+Riga Bites laski asiakirjat pöydälle.
+
+– Kuka siinä tapauksessa valvoisi heidän budjettiaan?
+
+Petteri nousi tuolistaan ja käveli hetken edestakaisin.
+
+– Tämä ei ole ongelma vaan tilaisuus. Meidän on osoitettava, että kuuntelemme kansaa.
+
+– Miten? Markovic kysyi.
+
+– Perustamme työryhmän.
+
+HannuDiHannu oli ollut tähän asti hiljaa.
+
+– Entä jos menisimme ulos kysymään, mitä asiaa heillä on?
+
+Ehdotus herätti kokoushuoneessa hämmennystä.
+
+Riga Bites nauroi.
+
+---
+
+Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

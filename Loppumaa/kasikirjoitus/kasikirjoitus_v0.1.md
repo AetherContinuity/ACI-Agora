@@ -783,6 +783,67 @@ Barrikadi-Berta oli jo ryhtynyt suunnittelemaan kansan omaa monumenttia.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4192–4226 (nollapohjainen indeksi). Tiivistetty dialogi, Hannun sisäinen monologi korvattu hiljaisuudella, Bertan lehdistötilaisuus jätetty pois ja loppu siirretty alkuperäisestä jatkosuunnitelmasta kohtaukseen. Tekijän alkuperäinen ohje kappaleessa 4231: lisää huumoria ja siirry vähitellen suurvaltapolitiikkaan (Shattered States, kolossaalinen Posliinivaltio, Veltostoliitto). -->
 
+
+## Luku 23 – Kansan monumentti ja ensimmäiset diplomaatit
+
+Petterin kaatumisen kunniaksi mielenosoittajat olivat rakentaneet pahvista ja kierrätysmateriaaleista valtavan Petteriä esittävän nuken. Sillä oli kultainen kruunu ja kädessään rikkoutunut katuvalo.
+
+– Katso tätä mestariteosta, Berta sanoi Markovicille. – Tämä on meidän vastauksemme Petterin egoon.
+
+– Se on vaikuttava. Vaikka en tiedä, kestääkö se ensimmäistä sadetta.
+
+– Toisin kuin teidän hallintonne, tämä kestää kansan tuen!
+
+Markovic ja HannuDiHannu olivat juuri ryhtyneet järjestelemään peruspalveluita uudelleen, kun hallituksen kokoushuoneeseen ilmestyi Shattered Statesin diplomaatti, Mr. Clayborn.
+
+– Hyvät herrat ja rouvat, Shattered States on hyvin kiinnostunut Loppumaan ainutlaatuisesta hallintomallista.
+
+– Luuleeko hän, että ainutlaatuinen tarkoittaa toimivaa? Markovic kuiskasi Hannulle.
+
+– Älä pilaa tätä. Heillä on rahaa ja resursseja.
+
+Clayborn tarjosi tukea paikallisneuvostojen kehittämiseen. Ehtona oli digitaalisen seurantajärjestelmän käyttöönotto, jonka avulla jokainen kansalainen olisi helposti saavutettavissa.
+
+Samaan aikaan kolossaalisen Posliinivaltion suurlähettiläs Lin Wei järjesti lehdistötilaisuuden. Hänen maansa halusi Loppumaasta virallisen kauppakumppanin sillä ehdolla, että Loppumaa käyttäisi yksinomaan Posliinivaltiossa valmistettuja katuvaloja.
+
+– Yksi lamppu kerrallaan valaistaan demokratian polku.
+
+Myös Veltostoliitto lähestyi hallitusta. Suurlähettiläs Comrade Ivanov tarjosi kirjeitse korkealuokkaisia konsultointipalveluja hallinnon vakauttamiseksi.
+
+HannuDiHannu luki kirjeen kahdesti.
+
+– Haluavatko he auttaa meitä vai vakoilla meitä?
+
+– Kyllä. Molemmat.
+
+### Diplomaattinen illallinen
+
+Suurvaltojen edustajat kutsuttiin yhteiselle illalliselle Loppumaan kansalliseen juhlasaliin.
+
+Mr. Clayborn vaati kaikkia ruokailijoita kirjautumaan digitaaliseen sovellukseen ennen aterian aloittamista.
+
+Lin Wei oli tuonut mukanaan oman kokkinsa. Hän ei suostunut syömään mitään, mikä ei täyttänyt Posliinivaltion standardeja.
+
+Ivanov oli tuonut mukanaan suuren pullon vodkaa.
+
+Neuvottelujen kuluessa Ivanov ryhtyi järjestämään juomalaulukilpailua.
+
+– Tämä ei ole tapa järjestää kansainvälistä diplomatiaa, Clayborn protestoi.
+
+– Diplomatia on aina parempaa, kun mukana on lauluja ja juomaa!
+
+Tarjoilijoiksi pukeutuneet Barrikadi-Bertan kannattajat alkoivat jakaa pöytiin manifesteja.
+
+– Jos nämä suurvallat saavat tahtonsa läpi, Loppumaasta tulee pelkkä pelinappula heidän shakkipeleissään, Berta julisti.
+
+Ivanov nousi seisomaan.
+
+– Tämä maa tarvitsee vahvaa johtajuutta. Kuten Veltostoliitto! Näytän teille, kuinka tanssia kazatskia!
+
+Illallisen alkuperäiseen ohjelmaan ei ollut sisältynyt tanssia.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4236–4268 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta. Kirjeen lukeminen kahdesti ja viimeinen lause toimituksellisia lisäyksiä. Jatkosuunnitelma 4270–4273 jätetty seuraavaan lukuun. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

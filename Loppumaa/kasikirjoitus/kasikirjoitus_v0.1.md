@@ -844,6 +844,73 @@ Illallisen alkuperäiseen ohjelmaan ei ollut sisältynyt tanssia.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4236–4268 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta. Kirjeen lukeminen kahdesti ja viimeinen lause toimituksellisia lisäyksiä. Jatkosuunnitelma 4270–4273 jätetty seuraavaan lukuun. -->
 
+
+## Luku 24 – Kolmen suurvallan shakkinappula
+
+Diplomaattisen illallisen jälkeen Markovic ja HannuDiHannu kokoontuivat pohtimaan tilannetta.
+
+– Shattered States haluaa valvoa jokaista liikettämme. Posliinivaltio vaatii katuvaloprojektia, johon meillä ei ole varaa. Ja Veltostoliitto… en tiedä, mitä he haluavat, mutta Ivanov näyttää viihtyvän täällä liian hyvin.
+
+– Ehkä meidän täytyy valita puolemme, Hannu sanoi.
+
+– Jos valitsemme yhden, suututtamme kaksi muuta.
+
+Samaan aikaan Petteri valmisteli poliittista paluutaan kartanossaan kaupungin laidalla. Hän oli perustamassa uutta puoluetta, jonka nimeksi tulisi *Visioiden Loppumaa*.
+
+Hän oli kutsunut Ivanovin vieraakseen.
+
+– Minä näen maailman sellaisena kuin se voisi olla, en sellaisena kuin se on.
+
+– Visio on hyvä. Mutta vodka on parempi. Näytä minulle ensin, kuinka nostamme maan ekonomian.
+
+Petteri oli tilannut jättimäisen vaalijulisteen, jossa hänen kasvonsa oli asetettu auringonlaskua vasten.
+
+**TULEVAISUUS ON NYT!**
+
+Barrikadi-Berta oli kuullut julkistamistilaisuudesta. Hän kutsui kannattajansa koolle.
+
+– Jos hän haluaa kansan tukea, annetaan hänelle sitä. Mutta vääristä syistä.
+
+### Kolme tarjousta
+
+Mr. Clayborn kutsui Markovicin ja HannuDiHannun suurlähetystöönsä.
+
+– Jos ette ota käyttöön digitaalista valvontajärjestelmäämme, voimme vetäytyä kokonaan.
+
+– Entä jos järjestelmä ei sovi kansalaisillemme? Markovic kysyi.
+
+– Sitten se sopii entistä paremmin. He eivät ymmärrä, mikä on heidän parhaakseen, mutta me ymmärrämme.
+
+Posliinivaltion Lin Wei puolestaan toimitti yksityiskohtaisen suunnitelman katuvalaistuksen uudistamisesta.
+
+Uudet katuvalot seuraisivat turvallisuutta, sääolosuhteita ja liikennettä.
+
+Yhden katuvalon hinta oli 500 000 valuuttaa.
+
+– Ehkä voimme ostaa heiltä taskulamppuja, Markovic ehdotti.
+
+Veltostoliiton tarjous oli huomattavasti edullisempi. Ivanov lupasi toimittaa kaikki tarvittavat katuvalot ilmaiseksi, mikäli Loppumaa hyväksyisi Veltostoliiton hallintomallin.
+
+– Meillä on hyvä systeemi. Kaikki tekevät, mitä johtaja sanoo. Demokratia on liian hidas. Valot syttyvät nopeammin näin.
+
+### Petterin paluu
+
+Petterin uuden puolueen julkistamistilaisuuteen saapui runsaasti innostuneita kannattajia.
+
+Barrikadi-Berta nousi näyttämölle heidän edustajanaan.
+
+Kannattajat vaativat ilmaista kaviaaria kaikille kansalaisille sekä Petterin jättimäisen patsaan rakentamista hänen omalle takapihalleen.
+
+– Me olemme täällä tukemassa Petteriä! Berta julisti.
+
+Petteri seisoi auringonlaskua esittävän julisteensa edessä hämmentyneenä.
+
+Ivanov seurasi tilaisuutta huvittuneena.
+
+– Tämä mies… hän on täysi show.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4283–4317 (nollapohjainen indeksi). Tiivistetty dialogi ja yhdistetty väliotsikoita. Ivanovin vierailu kartanossa ja julisteen sijoitus lavalle toimituksellisia tulkintoja. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

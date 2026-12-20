@@ -122,3 +122,23 @@ HannuDiHannu tilasi toisen kahvin.
 J-Boy teki muistikirjaansa merkinnän: *HannuDiHannun osalta tutkinta päättynyt. Aineisto ei ole julkinen.*
 
 <!-- Uusi toimituksellinen kohtaus, ei alkuperäisen aineiston jäljennös. -->
+
+## Matka jatkuu
+
+HannuDiHannu taitteli kuitit taskuunsa.
+
+– Mihinkäs seuraavaksi? Antivix kysyi.
+
+– Kontulaan, Markovic vastasi.
+
+J-Boy tiedusteli, mitä Kontulassa oli.
+
+– Pubi.
+
+Vastaus tyydytti kaikkia.
+
+HannuDiHannu palautti kahvikuppinsa tiskille ja lähetti tekstiviestin.
+
+Matkaan lähdettiin puolenpäivän jälkeen.
+
+<!-- Uusi toimituksellinen siirtymä. Alkuperäinen Kontulan tapahtumista alkaa -PDF, s. 1, sijoittaa Pub 98:n tapahtumat Korson jälkeen. Jatko on käsikirjoitus_v0.1.md:n Kontulan kohtaus. Radiokuunnelman täydennys edelleen avoin. -->

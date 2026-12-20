@@ -16,32 +16,95 @@ Pubissa tilattiin paistettuja muikkuja, mämmiä, karjalanpaistia, sultsinoita, 
 
 Televisiosta alkoivat uutiset.
 
-## Uutiset
+## Uutiset – laajennettu radiokuunnelma
 
-Hyvää iltaa.
+*Fiktiivinen satiiri. Haastattelut ja lausumat ovat keksittyjä.*
 
-Toimittaja Ripsu Rupunen Koskinen haastatteli tänään Björn Wahlroosia valtion omaisuuden myynnistä. Tarkastelussa olivat veden, ilman ja asukkaiden käyttöoikeudet.
+*Tunnusmusiikki.*
 
-Erika Wikman ja Vappu Pimiä valitsevat seuraavan Revenneiden Valtioiden presidentin.
+**Ripsu Rupunen Koskinen:** Hyvää iltaa. Hallitus selvittää jälleen valtion omaisuuden myyntimahdollisuuksia. Tällä kertaa tarkastelussa ovat vesi, ilma ja asukkaiden käyttöoikeudet.
 
-Valtio ottaa lisää velkaa kattaakseen eteläisten jäsenvaltioiden rotariklubien jäsenten ravintolalaskut.
+Studiossamme on talousvaikuttaja Björn Wahlroos.
 
-Kansainvälinen valuuttakomissio on ilmaissut huolensa Loppumaan velkaantumisesta.
+– Mitä hyötyä kansalaisille olisi ilman yksityistämisestä?
 
-Ano Turtiainen haastattelee Sari Essajahvea metsien hoidon huippumaasta ja silakoiden palauttamisesta Itämereen niiden sukupuuton jälkeen.
+**Wahlroos:** Kilpailun vapauttaminen mahdollistaisi nykyistä tehokkaamman hengittämisen.
 
-Suurten ikäluokkien aiheuttamien rahoituspaineiden vuoksi eläkeikää suunnitellaan nostettavaksi 1 478 vuoteen.
+**Ripsu:** Ilmahan on tällä hetkellä ilmaista.
 
-## Sää
+**Wahlroos:** Juuri siinä piilee sen kaupallinen potentiaali.
 
-Sadetta, ajoittain runsasta. Paikoin kuuroittaista sadetta. Myöhemmin yhtenäisempää vesisadetta.
+**Ripsu:** Entä kansalaiset, joilla ei ole varaa hengittää?
 
-Varoitus voimakkaasta UV-säteilystä.
+**Wahlroos:** Heille syntyisi kannustin parantaa taloudellista asemaansa.
 
-Uutisten jälkeen alkoivat soida Entisten nuorten sävelmät.
+*Paperin kahinaa.*
 
-<!-- Lähde: Luomisen tuska.docx, kappaleet 381–409 ja tekijän nimikorjaus 413 (nollapohjainen indeksi). Tiivistetty ensimmäinen toimituserä; sääennusteen sanamuoto toimituksellinen. Aterian yksityiskohtainen kuvaus, neliminuuttinen uutislähetys ja yön tapahtumat jäävät täydennettäviksi alkuperäisten rinnakkaisversioiden tarkastamisen jälkeen. Sijoitus trilogiaan avoin. -->
+### Revenneiden Valtioiden presidentinvaalit
 
+**Ripsu:** Erika Wikman ja Vappu Pimiä on valittu päättämään Revenneiden Valtioiden seuraavasta presidentistä.
+
+**Vappu Pimiä:** Meillä on ollut aivan ihania ehdokkaita. Valinta tulee olemaan todella vaikea.
+
+**Erika Wikman:** Persoonallisuus ratkaisee. Presidentin täytyy ottaa tila haltuun.
+
+**Ripsu:** Entä ulko- ja turvallisuuspolitiikka?
+
+**Vappu:** Siihen palataan finaalilähetyksessä.
+
+### Talousuutiset
+
+Loppumaa ottaa lisää velkaa maksaakseen eteläisten jäsenvaltioiden rotariklubien jäsenten ravintolalaskut.
+
+Valtiovarainministeriön mukaan järjestely on välttämätön kansainvälisen luottamuksen säilyttämiseksi.
+
+Kansainvälinen valuuttakomissio on puolestaan ilmaissut huolensa Loppumaan velkaantumisesta ja suosittelee ravintolalaskujen rahoittamiseen osallistuvien kotitalouksien kulutuksen vähentämistä.
+
+### Metsät ja Itämeri
+
+**Ano Turtiainen:** Olemme täällä Sari Essajahven kanssa keskustelemassa suomalaisesta metsänhoidosta. Olemmeko edelleen metsänhoidon huippumaa?
+
+**Essajahve:** Ehdottomasti. Meillä on kansainvälisesti tunnustettua osaamista.
+
+**Ano:** Entä metsät?
+
+**Essajahve:** Niiden osalta tilanne vaihtelee alueittain.
+
+**Ano:** Silakka on kuollut sukupuuttoon Itämerestä. Miten se aiotaan palauttaa?
+
+**Essajahve:** Olemme perustaneet hankkeen, jossa selvitetään palauttamisen edellytyksiä.
+
+**Ano:** Mistä ne silakat saadaan?
+
+**Essajahve:** Se on hankkeen keskeinen tutkimuskysymys.
+
+### Eläkeuudistus
+
+Hallitus valmistelee vanhuuseläkeiän nostamista 1 478 vuoteen.
+
+Uudistuksen tavoitteena on turvata eläkejärjestelmän rahoitus suurten ikäluokkien aiheuttamien menopaineiden kasvaessa.
+
+Alustavien laskelmien mukaan uudistus vähentäisi vanhuuseläkkeellä olevien määrää huomattavasti.
+
+Työmarkkinajärjestöt pitävät tavoitetta kunnianhimoisena mutta välttämättömänä.
+
+Siirtymäajan yksityiskohdista neuvotellaan.
+
+### Sää
+
+Yöllä sataa vettä. Aamuyöstä sateet muuttuvat paikoin runsassateisiksi.
+
+Aamulla on odotettavissa sadekuuroja, jotka iltapäivällä muuttuvat yhtenäiseksi vesisateeksi.
+
+Illalla sateet jatkuvat.
+
+Koko maassa varoitetaan voimakkaasta UV-säteilystä.
+
+**Ripsu:** Kiitos seurastanne. Seuraavaksi kuulemme hartaita sävelmiä entisille nuorille.
+
+*Tunnusmusiikki.*
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 381, 413, 437–485 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Uusi suomenkielinen toimituksellinen sovitus, ei sanatarkka käännös. Kaikki kuusi tekijän määräämää uutisaihetta mukana. Kestoa ei ole mitattu. -->
 
 ## Seitsemän ruokalajin illallinen
 

@@ -52,4 +52,59 @@ Hetken aikaa kaikki vaikutti hyvältä.
 
 <!-- Lähde: Luomisen tuska.docx, nollapohjaiset kappaleet 189–215, 262–278. Voimakkaasti tiivistetty toimituksellinen luonnos; laulunsanat jätetty pois. Tekijän alkuperäinen ohje kappaleessa 294: taiteelliset erimielisyydet, vetäytyminen mököttämään ja Ståhlbergin laitteen häiriöt johtavat kuuteen erilliseen rinnakkaistodellisuuden loppulukuun. Seuraava lähdeluku 13 alkaa kappaleesta 299. -->
 
+
+## Luku 13 – Markovicin paratiisi
+
+Markovic seisoi keskellä loputtomia kukkapeltoja. Taivaan värit vaihtuivat jatkuvasti. Ihmiset tanssivat, maalasivat ja soittivat musiikkia.
+
+Mitään sääntöjä ei ollut.
+
+Markovic yritti löytää jonkun, joka tietäisi, mitä seuraavaksi tapahtuu.
+
+Kukaan ei tiennyt.
+
+Lopulta hän istuutui katselemaan maisemaa.
+
+## Luku 14 – HannuDiHannun Arkadi
+
+Kaikki oli optimoitu. Jokainen liike analysoitiin ja jokainen hengenveto rekisteröitiin.
+
+Ståhlbergin laitekaan ei suostunut toimimaan ilman järjestelmän hyväksyntää.
+
+HannuDiHannu nousi seisomaan ja alkoi tanssia täysin sattumanvaraisesti.
+
+Järjestelmä kaatui.
+
+## Luku 15 – J-Boy ja loputtomat hallintomallit
+
+Jokaisella pilvellä oli oma lomakkeensa. Jokaisella auringonsäteellä oma lupansa.
+
+J-Boy täytti kaavakkeita parhaansa mukaan.
+
+Lopulta hän laski kynän pöydälle, nousi ja käveli pois.
+
+## Luku 16 – Antivixin painajainen
+
+Sota ja rauha vuorottelivat sekunnin välein.
+
+Antivix istuutui maahan ja sulki silmänsä.
+
+## Luku 17 – Petterin odysseia
+
+Kaikki odottivat Petteriltä käskyjä.
+
+Petteri puolestaan odotti ohjeita.
+
+Kukaan ei poistunut paikalta.
+
+## Luku 18 – Riga Bites
+
+Riga Bites oli maailman yksinvaltias.
+
+Kaikki oli järjestetty hänen tahtonsa mukaisesti.
+
+Maailmassa ei ollut muita ihmisiä.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 299–321 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Kuusi voimakkaasti tiivistettyä pienoiskertomusta; alkuperäiset moraaliset loppupohdinnat jätetty pois tekijän nykyisen toimitusperiaatteen mukaisesti. Petterin loppuratkaisu muutettu avoimeksi toimituksellisena valintana. Tekijän alkuperäinen huomautus kappaleessa 326: "Toisaalta voisi ajatella että tekee olonsa mahdollisimman mukavaksi ja ottaa muutaman kaljan." -->
+
 Fiktiivinen satiiri.

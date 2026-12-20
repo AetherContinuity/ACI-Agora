@@ -37,6 +37,7 @@ jobs:
           python studio.py kontula_001
           python studio.py espoo_001
           python studio.py stoolberg_001
+          python studio.py pakomatka_001
           if [ -f musiikki/BeerDelight.mp3 ]; then
             ffmpeg -y -i valmiit/kontula_001.wav -stream_loop -1 -i musiikki/BeerDelight.mp3 -filter_complex '[1:a]volume=0.07[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 128k valmiit/kontula_001_musiikki.mp3
           fi
@@ -49,5 +50,6 @@ jobs:
             Loppumaa/radioteatteri/valmiit/kontula_001*
             Loppumaa/radioteatteri/valmiit/espoo_001*
             Loppumaa/radioteatteri/valmiit/stoolberg_001*
+            Loppumaa/radioteatteri/valmiit/pakomatka_001*
           if-no-files-found: error
           retention-days: 14

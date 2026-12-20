@@ -437,6 +437,63 @@ Madame DuPont nyökkäsi hitaasti.
 
 <!-- Lähde tarkistettu: Luomisen tuska.docx, kappaleet 3904–3940 (nollapohjainen indeksi). Tiivistetty dialogi ja poistettu ensimmäisen lehdistötilaisuuden yksityiskohdat sekä selittävä loppukerronta. -->
 
+
+## Luku 17 – Suuruudenhullu suunnitelma
+
+Petteri oli levittänyt kokouspöydälle suuren piirustuksen.
+
+Vallankumouksellinen Hallintokeskus käsittäisi paikallisneuvostojen päämajat, massiivisen Petteriä esittävän patsaan sekä keinotekoisen järven, joka symboloisi byrokratian puhdistavaa voimaa.
+
+– Tämä on hallinnon Mona Lisa. Täydellisyys, joka kestää sukupolvien ajan.
+
+Markovic tarkasteli piirustusta.
+
+– Mona Lisassa ei ole miljoonien budjettivajetta.
+
+– Eihän meillä ollut varaa edes katuvaloihin, HannuDiHannu huomautti.
+
+– Voi Hannu, politiikassa on kyse visioista, ei realiteeteista, Riga Bites vastasi.
+
+Petteri nousi seisomaan.
+
+– Tämä on perintö, jonka jätämme jälkeemme.
+
+J-Boy saapui kokoushuoneeseen ja laski raportin pöydälle.
+
+– Mielenosoittajat ovat tuoneet telttoja. He eivät aio lähteä.
+
+– Täydellistä! Petteri huudahti.
+
+Markovic katsoi häntä.
+
+– Eivät he sinne sinua kehumaan ole tulleet.
+
+– Mutta he tuovat mediahuomiota.
+
+Ministerit päättivät kohdata mielenosoittajat. Heitä vastassa oli nainen, joka tunnettiin nimellä Barrikadi-Berta.
+
+– Paikallisneuvostoista piti tulla demokratian symboli. Ne ovat pelkkiä tyhjiä kuoria!
+
+– Hallinto on kuin viini, Petteri selitti. – Se paranee ajan myötä.
+
+– Tämä hallitus muistuttaa lähinnä käynyttä maitoa.
+
+Markovic pyysi Bertaa esittämään konkreettiset vaatimuksensa.
+
+– Budjetti, todellinen päätösvalta ja Petterin ero.
+
+– Ensimmäiset kaksi ovat neuvoteltavissa, Petteri vastasi.
+
+Neuvottelut päättyivät tuloksettomina.
+
+Myöhemmin Markovic ja HannuDiHannu seurasivat mielenosoitusta kokoushuoneen ikkunasta.
+
+– Tämä voi päättyä vain huonosti, HannuDiHannu sanoi.
+
+– Kyllä, mutta ainakin meillä on hyvä näkymä kaaokseen.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 3955–3983 (nollapohjainen indeksi), tarkistettu alkuperäisestä tiedostosta. Tiivistetty dialogi ja kerronta, poistettu väliotsikot ja Petterin erovaatimuksen eksplisiittinen torjunta; tapahtumajärjestys säilytetty. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

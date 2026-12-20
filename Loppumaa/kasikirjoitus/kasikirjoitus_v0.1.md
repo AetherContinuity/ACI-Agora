@@ -972,6 +972,95 @@ Suurvaltojen edustajat vaikenivat.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4329–4364 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta, poistettu väliotsikot. Tekijän jatko-ohje kappaleessa 4374: siirrytään jossain vaiheessa Ivanovin datsalle saunomaan, votkan juonnin ja filosofoinnin merkeissä. -->
 
+
+## Luku 26 – Kutsu datšalle
+
+Ivanov oli tullut siihen tulokseen, ettei Loppumaan kriisiä voitu ratkaista kokoushuoneessa.
+
+– Teidän ongelmanne on, että te ajattelette liikaa. Me Veltostoliitossa tiedämme, että parhaat päätökset tehdään saunassa ja votkan äärellä.
+
+Barrikadi-Berta vaati päästä mukaan. Kansan äänen oli kuuluttava myös saunassa.
+
+Ivanovin datša sijaitsi syrjäisessä metsikössä. Pihalla seisoi valtava Ivanovia esittävä patsas, jolla oli toisessa kädessään kirves ja toisessa votkapullo.
+
+Markovic pysähtyi katselemaan patsasta.
+
+– Tämä mies on joko nero tai hullu.
+
+– Miksi ei molempia? HannuDiHannu kysyi.
+
+Ivanov odotti vieraitaan pihalla Veltostoliiton kansallissymboleilla koristellussa kylpytakissa.
+
+– Tervetuloa! Tänään me unohdamme politiikan ja keskitymme siihen, mikä tekee elämästä elämisen arvoista: kuumuus, votka ja totuus.
+
+### Löylyssä
+
+Ivanov heitti kiukaalle lisää vettä.
+
+– Elämä on kuin sauna. Kuuma, joskus sietämätön, mutta aina parempi votkan kanssa.
+
+– Ja mitä tehdä, kun sauna tulee liian kuumaksi? Berta kysyi.
+
+– Silloin juodaan lisää votkaa ja esitetään, että kaikki on hyvin!
+
+HannuDiHannu siirtyi alemmalle lauteelle.
+
+Ivanov jatkoi.
+
+– Demokratia on kuin sipuli. Jokainen kerros tuo lisää kyyneliä. Mutta lopussa… ei mitään!
+
+Hetken aikaa kuului vain kiukaan sihinä.
+
+### Votka ja filosofia
+
+Saunan jälkeen siirryttiin olohuoneeseen. Pöytä notkui Veltostoliiton perinteisiä herkkuja.
+
+– Marko, kerro minulle, mikä on Loppumaan suurin ongelma?
+
+– Ehkä se, että me yritämme olla kaikkea kaikille. Lopulta olemme vain sekaisin.
+
+Ivanov pudisti päätään.
+
+– Ei. Suurin ongelmanne on, että teillä ei ole kunnollista kansallislaulua. Hyvä kansallislaulu ratkaisee puolet ongelmista!
+
+Berta nousi lausumaan runoa.
+
+– Löylyssä totuus palaa! Votkassa kansa parantaa haavansa! Petteri on menneisyyttä – me olemme tulevaisuus!
+
+Ivanov kohotti lasiaan.
+
+Myöhemmin illalla hän esitti ratkaisunsa kansainväliseen kriisiin.
+
+– Hyväksykää meidän katuvalomme, mutta asettakaa niihin teidän valvontakameranne ja Posliinivaltion lamput. Kaikki voittavat!
+
+– Entä kansa? Voittavatko he jotain? Markovic kysyi.
+
+– Totta kai. He voittavat lisää valoa ja vähemmän pimeyttä.
+
+Clayborn ja Lin Wei olivat ajautuneet väittelyyn.
+
+– Valvonta tuo järjestystä.
+
+– Valot symboloivat järjestystä. Teidän valvontanne on vain varjo valosta.
+
+Ivanov nauroi.
+
+– Te molemmat olette väärässä. Votka tuo järjestystä!
+
+### Aamu datšalla
+
+Aamulla metsä oli hiljainen. Vieraat olivat enemmän tai vähemmän huonovointisia, mutta tunnelma oli yllättävän toiveikas.
+
+Ivanov saattoi heidät pihalle.
+
+– Muistakaa: ratkaisut löytyvät aina saunasta. Tulkaa takaisin, kun tarvitsette lisää vastauksia.
+
+HannuDiHannu katseli vielä kerran pihalla seisovaa patsasta.
+
+Kotimatkalla ei juuri puhuttu.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4379–4419 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi; alempi laude, kiukaan sihinä, aamun metsän hiljaisuus ja kotimatkan loppukuva toimituksellisia lisäyksiä. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

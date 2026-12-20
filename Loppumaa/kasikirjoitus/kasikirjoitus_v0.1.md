@@ -911,6 +911,67 @@ Ivanov seurasi tilaisuutta huvittuneena.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4283–4317 (nollapohjainen indeksi). Tiivistetty dialogi ja yhdistetty väliotsikoita. Ivanovin vierailu kartanossa ja julisteen sijoitus lavalle toimituksellisia tulkintoja. -->
 
+
+## Luku 25 – Politiikan pyörteissä
+
+Kolmen suurvallan edustajat saapuivat Markovicin ja HannuDiHannun luokse yhtä aikaa.
+
+– Demokratiaa ei voi rakentaa ilman järjestelmää, joka suojelee sitä. Meidän valvontajärjestelmämme on teidän ainoa toivonne, Clayborn aloitti.
+
+– Ilman Posliinivaltion katuvaloja ette voi edistää turvallisuutta. Valot ovat valvontaa tehokkaampia, Lin Wei huomautti.
+
+Ivanov pudisti päätään.
+
+– Turvallisuus? Valot? Ei, te tarvitsette johtajan. Vahvan johtajan, kuten Petterin, mutta ilman Petteriä.
+
+Markovic kumartui Hannun puoleen.
+
+– Tämä ei ole enää diplomatiaa. Tämä on huutokauppa, ja me olemme myytävänä.
+
+– Tai panttivankeina. Riippuu näkökulmasta.
+
+Barrikadi-Berta oli puolestaan järjestänyt pääkaupungissa suuren vapaudenmarssin.
+
+– Shattered States haluaa valvoa kaikkea! Posliinivaltio haluaa hallita katujamme! Ja Veltostoliitto… no, he haluavat kaiken muun.
+
+Kasvavan kansalaispaineen vuoksi hallitus kutsui suurvaltojen edustajat yhteiseen neuvotteluun.
+
+Ivanov saapui ensimmäisenä ja avasi vodkapullon.
+
+– Diplomatia ilman juomaa on kuin maa ilman valoja. Pimeää ja tylsää.
+
+Clayborn ja Lin Wei saapuivat myöhemmin.
+
+– Teidän turvallisuutenne riippuu teknologisesta valvonnasta, Clayborn totesi.
+
+– Turvallisuus ilman katuvaloja? Absurdia. Valot symboloivat järjestystä ja valistusta.
+
+– Symbolit ovat hyviä. Mutta vodka on parempaa.
+
+Samaan aikaan Petteri oli käynnistänyt uuden mainoskampanjan.
+
+**PETTERI – MIES, JOKA TIETÄÄ, MITÄ LOPPUMAA TARVITSEE.**
+
+**TULEVAISUUS ILMAN KOMPROMISSEJA!**
+
+Petteri oli lähestynyt salaisesti kaikkia kolmea suurvaltaa ja luvannut niille tukensa vastineeksi paluustaan pääministeriksi.
+
+Neuvottelut keskeytyivät, kun Barrikadi-Bertan kannattajat saapuivat kokoushuoneeseen tarjoilijoiksi pukeutuneina.
+
+He jakoivat suurvaltojen edustajille kansan oman sopimusehdotuksen.
+
+1. Kaikki katuvalot maalataan sateenkaaren väreihin.
+2. Vodkaa jaetaan ilmaiseksi kaikille täysi-ikäisille.
+3. Jokainen valvontakamera asetetaan näyttämään luonto-ohjelmia.
+
+– Jos haluatte tehdä yhteistyötä Loppumaan kanssa, teidän on hyväksyttävä nämä ehdot!
+
+Suurvaltojen edustajat vaikenivat.
+
+– Rauhoitutaan kaikki, Markovic sanoi. – Tämä on luova ehdotus, mutta ehkä voimme palata alkuperäisiin aiheisiin?
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4329–4364 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta, poistettu väliotsikot. Tekijän jatko-ohje kappaleessa 4374: siirrytään jossain vaiheessa Ivanovin datsalle saunomaan, votkan juonnin ja filosofoinnin merkeissä. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

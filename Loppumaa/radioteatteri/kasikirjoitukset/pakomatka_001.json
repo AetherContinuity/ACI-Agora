@@ -1,0 +1,77 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Joukkio liikkui nopeasti läpi E-Spoon tyhjien katujen. Kaukana heidän takanaan juhlasalista kantautui yhä etäisiä huutoja ja koneen synkkä jyrinä.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Se valo... Se ei ollut pelkkää sähköä. Se teki jotakin ihmisille. Näittekö heidän katseensa?",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Se valo oli jotain, mitä emme ymmärrä – mutta meidän on ymmärrettävä, jos aiomme selvitä tästä.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Ehkä Ståhlberg tiesi, mitä teki, kun jätti laitteen jälkeensä. Mutta Frangimesteri... hän käytti sitä väärin. Hän ei edes tiennyt, mitä teki.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Joukkio pysähtyi syrjäisessä kuja-aukeassa, jossa Ruben Stiller odotti heitä, nojaillen ränsistyneeseen lyhtypylvääseen.",
+    "pause": 650
+  },
+  {
+    "role": "stiller",
+    "text": "Tiesin, että te selviäisitte ulos sieltä. Te ette kuulu Frangifrantasticsin joukkoon. Te olette... erilaisia.",
+    "pause": 650
+  },
+  {
+    "role": "hannu",
+    "text": "Jos tiedät niin paljon, miksi et kertonut meille, mitä oli tulossa?",
+    "pause": 650
+  },
+  {
+    "role": "stiller",
+    "text": "Joissakin tarinoissa on parempi, että sankarit löytävät vastaukset itse. Mutta jos haluatte tietää totuuden, Ståhlbergin laite ei ole vain kone. Se on testi – ja te olette ensimmäisiä, jotka läpäisivät sen.",
+    "pause": 650
+  },
+  {
+    "role": "markovic",
+    "text": "Testi mihin?",
+    "pause": 650
+  },
+  {
+    "role": "stiller",
+    "text": "Ei pelkästään älykkyyteen tai rohkeuteen. Vaan siihen, kuinka pitkälle olette valmiita menemään saadaksenne selville totuuden.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ruben ojensi heille pienen metallisen levyn, jossa oli outoja kaiverruksia.",
+    "pause": 650
+  },
+  {
+    "role": "stiller",
+    "text": "Tämä on kartta – mutta ei sellainen, jota luetaan silmillä. Tämä kartta avaa seuraavan osan matkasta, jos uskallatte katsoa sinne, minne se osoittaa.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Se näyttää enemmän koristeelta kuin kartalta.",
+    "pause": 650
+  },
+  {
+    "role": "stiller",
+    "text": "Kaikki, mikä näyttää yksinkertaiselta, voi olla jotain paljon enemmän. Jos ette ymmärrä sitä nyt, tulette ymmärtämään myöhemmin.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "He jättivät Ruben Stillerin taakseen ja suuntasivat kaupungin laitamille. He eivät kuitenkaan tienneet, että Frangimesteri ja hänen lahkonsa eivät olleet valmiita päästämään heitä niin helposti pakoon.",
+    "pause": 650
+  }
+]

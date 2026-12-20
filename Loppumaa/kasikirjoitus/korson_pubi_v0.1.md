@@ -99,4 +99,26 @@ J-Boy ehdotti tapahtumien järjestämistä aikajärjestykseen. HannuDiHannu huom
 
 Tilattiin aamupalaa.
 
+– Muistatko sinä viime yöstä mitään? J-Boy kysyi.
+
+– Muistan.
+
+– No?
+
+– En näe tarpeelliseksi laatia siitä raporttia.
+
+HannuDiHannu voiteli leipänsä ja hymyili tyytyväisenä.
+
+– Oliko ilta siis onnistunut? Markovic kysyi.
+
+– Erittäin.
+
+– Entä jatkotoimenpiteet?
+
+– Sovittu.
+
+HannuDiHannu tilasi toisen kahvin.
+
+J-Boy teki muistikirjaansa merkinnän: *HannuDiHannun osalta tutkinta päättynyt. Aineisto ei ole julkinen.*
+
 <!-- Uusi toimituksellinen kohtaus, ei alkuperäisen aineiston jäljennös. -->

@@ -4,7 +4,7 @@ on:
     inputs:
       episode:
         description: 'Episode identifier or all'
-        default: kontula_casting
+        default: odessa
         required: true
         type: string
   push:
@@ -38,7 +38,7 @@ jobs:
           done
       - name: Validate and render
         env:
-          EPISODE: ${{ inputs.episode || 'kontula_casting' }}
+          EPISODE: ${{ inputs.episode || 'odessa' }}
         run: |
           python - <<'PY'
           import json
@@ -48,7 +48,9 @@ jobs:
               for line in json.loads(p.read_text()):
                   assert line["role"] in voices, (p, line)
           PY
-          if [ "$EPISODE" = kontula_casting ]; then
+          if [ "$EPISODE" = odessa ]; then
+            python odessa.py
+          elif [ "$EPISODE" = kontula_casting ]; then
             python studio.py kontula_001
             python casting_kontula.py
           elif [ "$EPISODE" = all ]; then

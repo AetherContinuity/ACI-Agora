@@ -4,7 +4,7 @@ on:
     inputs:
       episode:
         description: 'Episode identifier or all'
-        default: odessa
+        default: odessa_kontula
         required: true
         type: string
   push:
@@ -38,7 +38,7 @@ jobs:
           done
       - name: Validate and render
         env:
-          EPISODE: ${{ inputs.episode || 'odessa' }}
+          EPISODE: ${{ inputs.episode || 'odessa_kontula' }}
         run: |
           python - <<'PY'
           import json
@@ -48,7 +48,11 @@ jobs:
               for line in json.loads(p.read_text()):
                   assert line["role"] in voices, (p, line)
           PY
-          if [ "$EPISODE" = odessa ]; then
+          if [ "$EPISODE" = odessa_kontula ]; then
+            python odessa.py
+            python casting_kontula.py
+            ffmpeg -y -i valmiit/odessa_tunnus.mp3 -i valmiit/kontula_casting.wav -filter_complex '[0:a]aresample=44100,aformat=channel_layouts=mono,apad=pad_dur=1[a];[1:a]aresample=44100,aformat=channel_layouts=mono[b];[a][b]concat=n=2:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11' -b:a 192k valmiit/odessa_kontula_lahetys.mp3
+          elif [ "$EPISODE" = odessa ]; then
             python odessa.py
           elif [ "$EPISODE" = kontula_casting ]; then
             python studio.py kontula_001

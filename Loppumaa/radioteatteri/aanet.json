@@ -50,5 +50,9 @@
   "puheenjohtaja": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 1.17
+  },
+  "berta": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 0.91
   }
 }

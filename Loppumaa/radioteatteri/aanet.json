@@ -42,5 +42,13 @@
   "nainen": {
     "model": "models/fi_FI-harri-medium.onnx",
     "length_scale": 0.88
+  },
+  "dupont": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.08
+  },
+  "puheenjohtaja": {
+    "model": "models/fi_FI-harri-medium.onnx",
+    "length_scale": 1.17
   }
 }

@@ -343,6 +343,55 @@ Markovic ei epäillyt sitä hetkeäkään.
 
 <!-- Toimitettu Luomisen tuska.docx:n kappaleista 3817–3842 (nollasta alkava indeksi). Tiivistetty dialogi ja uusi viimeinen lause. Luvun 13 rinnakkaisversioiden vertailu ja siirtymä paikallisneuvostoihin vielä tarkistettava. -->
 
+
+## Luku 15 – Kansainvälinen delegaatio ja paikallisneuvostojen kapina
+
+Loppumaan hallituksen kokoushuoneessa tunnelma oli kireä.
+
+– Tänään meidän on vakuutettava kansainvälinen delegaatio siitä, että paikallisneuvostot ovat täysin toimivia, Petteri sanoi.
+
+– Siis delegaatio, joka tietää, ettei neuvostoilla ole budjettia, valtaa eikä edes kokoushuoneita? Markovic kysyi.
+
+– Mutta heillä on muistikirjoja, joissa on heidän nimensä painettuna, Riga Bites muistutti.
+
+Petterillä oli suunnitelma. Kansainväliselle delegaatiolle järjestettäisiin näytösluonteinen paikallisneuvoston kokous.
+
+Madame DuPont saapui kahden avustajansa kanssa. Avustajat eivät sanoneet mitään, mutta tekivät jatkuvasti muistiinpanoja.
+
+Petteri tervehti vieraita ja pyysi paikallisneuvoston puheenjohtajaa esittelemään päivän tärkeimmän asian.
+
+Mies nousi seisomaan.
+
+– Pitäisikö meidän käsitellä kadunnimiä?
+
+Madame DuPont seurasi kokousta hetken.
+
+– Missä ovat neuvostojen päätösten konkreettiset tulokset?
+
+– Tulokset ovat näkymättömiä, mutta sitäkin syvällisempiä, Petteri vastasi.
+
+– Entä palvelut?
+
+– Palvelut ovat yliarvostettuja, Riga Bites totesi.
+
+Samaan aikaan rakennuksen ulkopuolelle oli kerääntynyt jälleen mielenosoittajia. Paikallisneuvostojen edustajat vaativat rahaa, toimitiloja ja päätösvaltaa.
+
+Ministerit siirtyivät ulos.
+
+– Mutta eikö raha ole vain illuusio, kuten kaikki muukin elämässä? Petteri kysyi väkijoukolta.
+
+Tilanne ei rauhoittunut.
+
+Lopulta HannuDiHannu lupasi paikallisneuvostoille yhden konkreettisen tehtävän: katuvalojen korjaamisen.
+
+Väkijoukko hajaantui vähitellen.
+
+Kokoushuoneeseen palattuaan Petteri selosti kollegoilleen poliittisen tasapainon merkitystä.
+
+HannuDiHannu puolestaan halusi tietää, kenen vastuulla katuvalojen kunnossapito oli tähän asti ollut.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 3857–3889, nollapohjainen indeksi. Tiivistetty dialogi, avustajien lukumäärä ja viimeinen lause toimituksellisia lisäyksiä. Alkuperäisen lopun Markovicin ja Rigan vuorosanat jätetty tästä koeluvusta pois. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

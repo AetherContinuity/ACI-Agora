@@ -1,0 +1,67 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Kansansaunasta tuli virallinen hallintorakennus. Petteri vastasi kampanjalla, jonka julisteissa robotit saunoivat futuristisessa kaupungissa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "TULEVAISUUS ILMAN KIUASTA – TEHOKAS JA DIGITAALINEN!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kekkonen järjesti julkisen saunaillan.",
+    "pause": 650
+  },
+  {
+    "role": "kekkonen",
+    "text": "Ei kiireelle, kyllä löylylle!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri puolestaan esitteli Shattered Statesista saapuneen teknologiajohtajan, tohtori Eleanor Flashin. Tämän tekoälyjärjestelmä lupasi nopeampia, tehokkaampia ja ennen kaikkea saunattomia päätöksiä.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kansa jakautui. Ivanov kutsui Petterin datšalleen.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Päätökset ilman hikoilua eivät ole päätöksiä. Ne ovat virheitä.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri poistui ja keskitti ponnistelunsa Shattered Statesiin.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Berta järjesti mielenosoituksen molempien vaihtoehtojen puolesta. Ivanov ja Väyrynen jakoivat votkaa. Petteri jakoi tekoälyllä varustettuja kylpypyyhkeitä, jotka eivät toimineet.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kansansaunan suuressa väittelyssä suurvaltojen edustajat istuivat eturivissä.",
+    "pause": 650
+  },
+  {
+    "role": "kekkonen",
+    "text": "Sinä olet kuivunut kuin vanha kiuas ilman kiviä, Kekkonen sanoi.",
+    "pause": 650
+  },
+  {
+    "role": "petteri",
+    "text": "Tulevaisuus on valoisa, ei hikinen, Petteri vastasi.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Väyrynen ehdotti kansanäänestystä.",
+    "pause": 650
+  }
+]

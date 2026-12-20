@@ -1,0 +1,87 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Claybornin uusi tekoäly Apollo X oli tarkoitettu hallitsemaan kansalaisten käsitystä todellisuudesta.",
+    "pause": 650
+  },
+  {
+    "role": "clayborn",
+    "text": "Tämä on tulevaisuuden demokratia.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ensimmäinen tehtävä päättyi järjestelmän ylikuormittumiseen sen yrittäessä analysoida Ivanovin votkan koostumusta.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Lin Wein Valvova Valo -hanke puolestaan varusti katuvalot piilotetuilla kameroilla ja mikrofoneilla.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Antivix ilmestyi torille jättimäiseksi katuvaloksi pukeutuneena.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Valo ei koskaan ole pelkkä valo!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Ivanovin rauhanvotkakin osoittautui epäilyttäväksi. Rinato tunnisti siinä kotikaupunkinsa kadonneen rakibaarin juoman maun.",
+    "pause": 650
+  },
+  {
+    "role": "rinato",
+    "text": "Mitä sinä piilottelet, Ivanov?",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Salaisuuksia ei pidä paljastaa heti, ystäväni. Mutta löyly kertoo totuuden.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Miss Zettan Paketit Kansalle -ohjelma tarjosi ilmaisia toimituksia ja pyrki tekemään kansalaiset riippuvaisiksi Amaziniquen palveluista.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "J-Boy sai juonesta vihiä tilattuaan pesäpallomailan varaosia.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Nyt tämä on henkilökohtaista.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Petteri ja Kekkonen suunnittelivat yhteistä puoluetta, joka yhdistäisi saunan ja teknologian ainakin näennäisesti.",
+    "pause": 650
+  },
+  {
+    "role": "kekkonen",
+    "text": "Ja kun kansa riitelee löylystä ja tekoälystä, me nautimme rauhassa karjalanpiirakoita, Kekkonen sanoi.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kolmikko kokoontui jälleen Kansansaunassa.",
+    "pause": 650
+  },
+  {
+    "role": "rinato",
+    "text": "Tämä on sota järkeä vastaan, ja me olemme järjen viimeinen linja, Rinato totesi.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Mutta entä jos järkeä ei ole koskaan ollutkaan? Antivix kysyi.",
+    "pause": 650
+  }
+]

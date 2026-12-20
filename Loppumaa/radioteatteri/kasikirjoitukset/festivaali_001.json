@@ -1,0 +1,72 @@
+[
+  {
+    "role": "kertoja",
+    "text": "Festivaalin keskelle rakennettiin valtava kupolimainen sauna tekoälykiukaineen. Barrikadi-Berta osallistui järjestelyihin, Ivanov antoi salaisia neuvoja.",
+    "pause": 650
+  },
+  {
+    "role": "rinato",
+    "text": "Tämä ei ole vain festivaali. Tämä on vallankumous! Rinato julisti.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Avajaisissa J-Boy nousi lavalle.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Löyly edustaa perinteitä, ja tiede tulevaisuutta. Yhdessä ne voivat olla jotain suurempaa.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Clayborn toi mukanaan löylykäyttäytymistä analysoivan tekoälyn, Lin Wei tuhansia katuvaloja ja Ivanov rauhanvotkaa. Miss Zetta esitteli robottisaunamestareita. Sir Alfred Thistle järjesti teekutsut.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Antivixin lavalla oli tyhjä kiuas ja savukone.",
+    "pause": 650
+  },
+  {
+    "role": "antivix",
+    "text": "Jos löyly on lämmintä ja tekoäly kylmää, miksi me pelkäämme niiden yhdistämistä?",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kesken Rinaton puheen kiukaan yhteyteen piilotettu robotti alkoi puhua.",
+    "pause": 650
+  },
+  {
+    "role": "tekoaly",
+    "text": "Sauna on vanhanaikainen. Tulevaisuus kuuluu Petterille ja tekoälylle!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Robotti alkoi höyrytä. J-Boy teki pesäpallomailallaan lopun esityksestä.",
+    "pause": 650
+  },
+  {
+    "role": "jboy",
+    "text": "Ei mikään kone tule pilaamaan saunaa!",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Illalla Rinato julisti Loppumaan kykenevän yhdistämään löylyn ja tieteen ilman suurvaltojen ohjausta. Yleisö lauloi yhdistelmää Maan korvessa kulkevi lapsosen tie -laulusta ja Internationaalista.",
+    "pause": 650
+  },
+  {
+    "role": "kertoja",
+    "text": "Kekkonen ja Petteri joutuivat tunnustamaan festivaalin menestyksen.",
+    "pause": 650
+  },
+  {
+    "role": "ivanov",
+    "text": "Loppumaa on löytänyt sielunsa, Ivanov sanoi. – Nyt on meidän vuoromme oppia heiltä.",
+    "pause": 650
+  }
+]

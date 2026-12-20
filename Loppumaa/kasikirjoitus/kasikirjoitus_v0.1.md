@@ -551,6 +551,67 @@ Petteri päätti järjestää vieraille kiertueen.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 3998–4031 (nollapohjainen indeksi), tarkistettu Word-tiedostosta. Tiivistetty kerronta ja dialogi; laulun sanat, Markovicin loppupuhe ja Petterin kiertueen perustelut jätetty pois tästä versiosta. -->
 
+
+## Luku 19 – Kansainväliset tarkkailijat
+
+Petteri luki kansainvälisen tarkastusryhmän raportin otsikon ääneen.
+
+*Loppumaan hallituksen hallinnollinen ilveilys – tapaustutkimus epäonnistuneista paikallisneuvostoista.*
+
+– Tämä on täysin perusteetonta! Kuka kehtaa kutsua täydellistä suunnitelmaani ilveilyksi?
+
+– Ehkä se, joka näki järjestämäsi paikallisneuvoston kokouksen, Markovic arveli.
+
+– Tai se, joka huomasi, että katuvaloprojektimme tuotti kaksi lamppua ja molemmat palavat väärään suuntaan, Riga Bites lisäsi.
+
+Petteri paiskasi raportin pöydälle.
+
+– Tämä ei ole ongelma, vaan mahdollisuus.
+
+– Entä jos keskittyisimme korjaamaan ongelmat sen sijaan, että piilottelemme niitä? HannuDiHannu kysyi.
+
+– Hannu, tämä ei ole aika idealismille. Tämä on aika strategialle.
+
+Petteri päätti esitellä tarkastajille kolme menestystarinaa: paikallisneuvostojen toimintaa, hallituksen tehokkuutta ja paikallisen kulttuurin kukoistusta.
+
+– Mitä aiot näyttää heille paikallisneuvostoista? Markovic kysyi.
+
+– Huoneen täynnä ihmisiä, jotka pitävät kokouksen.
+
+– Entä hallituksen tehokkuus?
+
+– Minä pidän heille puheen.
+
+Kiertueen ensimmäisessä kohteessa Madame DuPont tiedusteli paikallisneuvoston päivän asialistaa.
+
+Eräs neuvoston jäsen nousi ja luki paperista:
+
+– Tänään keskustelemme siitä, pitäisikö kylämme lipputangon olla punainen vai sininen.
+
+– Miten tämä liittyy paikallisneuvoston tavoitteisiin?
+
+– Juuri tässä on demokratian kauneus, Petteri kiirehti selittämään. – Pienet päätökset ovat suurten päätösten perusta.
+
+Sillä välin Barrikadi-Bertan kannattajat olivat vaihtaneet ulkona hallituksen banderollit.
+
+**PETTERIN PATSAS – ENEMMÄN EGOA KUIN BETONIA.**
+
+**BUDJETTI: NÄKYMÄTÖN JA ILMAINEN.**
+
+Kiertueen viimeisenä päivänä järjestettiin kulttuurifestivaali. Kansantanssiesityksen aikana eräs tanssijoista kompastui ja kaatoi Petterin patsaan pienoismallin.
+
+Yleisö nauroi.
+
+Petteri nousi välittömästi seisomaan.
+
+– Tämä on symboli! Symboli siitä, että hallintomme on valmis kaatumaan ja nousemaan yhä vahvempana!
+
+Madame DuPontin viimeinen kommentti jäi lyhyeksi.
+
+– Hallinnon tila on… luova.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4047–4083 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi; Hannun ja Markovicin kahdenkeskinen keskustelu 4074–4078 jätetty tästä versiosta pois, palautettava tarvittaessa seuraavan luvun jatkuvuuden vuoksi. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

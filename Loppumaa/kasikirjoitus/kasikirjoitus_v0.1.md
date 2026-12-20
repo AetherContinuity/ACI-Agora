@@ -1061,6 +1061,71 @@ Kotimatkalla ei juuri puhuttu.
 
 <!-- Lähde: Luomisen tuska.docx, kappaleet 4379–4419 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi; alempi laude, kiukaan sihinä, aamun metsän hiljaisuus ja kotimatkan loppukuva toimituksellisia lisäyksiä. -->
 
+
+## Luku 27 – Saunan jälkihöyryt
+
+Datšan illanvieton jälkeen Markovic ja HannuDiHannu palasivat pääkaupunkiin. Ivanovin ehdotus oli jäänyt askarruttamaan heitä.
+
+– Luulen, että Ivanov saattaa olla jonkinlainen nero. Tai sitten hän vain juo enemmän kuin ajattelee, Hannu sanoi.
+
+– Ehkä molempia.
+
+Miehet pohtivat mahdollisuutta yhdistää suurvaltojen vaatimukset yhdeksi hankkeeksi.
+
+– Valon ja Valvonnan Liitto?
+
+– Tai Saunadiplomatian Suurhanke.
+
+Samaan aikaan Barrikadi-Berta suunnitteli valtavaa julkista saunaa keskelle pääkaupunkia.
+
+– Sauna ei ole vain paikka. Se on symboli siitä, miten voimme hikoilla yhdessä ja löytää yhteisiä ratkaisuja!
+
+– Mutta kuka maksaa tämän saunan? eräs mielenosoittaja kysyi.
+
+– Ei se ole tärkeää! Tämä on kansan sauna. Me kaikki maksamme sen.
+
+### Diplomaattinen sekasorto
+
+Lin Wei esitti videoviestissään uuden kompromissiehdotuksen.
+
+– Posliinivaltio ehdottaa, että jokainen katuvalo varustetaan sekä valvontakameralla että Ivanovin votkapullotelineellä. Näin voimme kunnioittaa kaikkien kulttuurisia erityispiirteitä.
+
+Clayborn vastasi happamasti.
+
+– Votkapullot ja valvontakamerat eivät kuulu samaan lauseeseen.
+
+Ivanov lähetti kaikille osapuolille viestin.
+
+– Minä sanoin jo, että votka ratkaisee kaiken. Valot ovat vain koriste.
+
+Myös Petteri oli ryhtynyt kehittämään hanketta. Hän esitteli suurvaltojen edustajille Loppumaan Suuren Katuvaloprojektin.
+
+Katuvalot vaihtaisivat väriä kansainvälisen yhteistyökumppanin mukaan. Sininen Shattered Statesille, punainen Veltostoliitolle ja kultainen Posliinivaltiolle.
+
+### Kansansaunan avajaiset
+
+Berta oli onnistunut rakennuttamaan kansansaunan keskelle kaupunkia.
+
+Avajaisiin saapui kutsumattomana vieraana Ivanov, joka oli tuonut mukanaan improvisoidun saunakvartetin.
+
+– Ivanov, tämä ei ole paikka juomalauluille! Tämä on kansan keskustelun tila.
+
+– Keskustelu on parempaa, kun mukana on lauluja. Ja votkaa.
+
+Markovic ja HannuDiHannu kutsuivat kaikki osapuolet kansansaunaan viimeiseen neuvotteluun.
+
+– Ehdotamme projektia, joka yhdistää valot, valvonnan ja yhteisöllisyyden, Markovic aloitti.
+
+– Ja missä sauna on tässä yhtälössä? Berta kysyi.
+
+– Sauna on kaikkialla, Hannu vastasi.
+
+Neuvottelut jatkuivat pitkälle yöhön.
+
+Lopulta osapuolet pääsivät sopimukseen – tai ainakin kaikki olivat niin huonossa kunnossa, etteivät muistaneet, mistä oli sovittu.
+
+<!-- Lähde: Luomisen tuska.docx, kappaleet 4434–4470 (nollapohjainen indeksi), tarkistettu alkuperäisestä. Tiivistetty dialogi ja kerronta, Petterin neuvottelun yksityiskohtia poistettu. Tekijän jatko-ohje kappaleessa 4480: Paavo Väyrynen ja Urho Kekkonen ovat perustaneet uuden puolueen. -->
+
 ---
 
 Fiktiivinen satiiri. Todellisten henkilöiden esiintyminen ei tarkoita, että kuvatut tapahtumat olisivat tapahtuneet.

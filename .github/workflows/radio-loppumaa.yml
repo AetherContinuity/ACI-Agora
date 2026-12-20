@@ -1,0 +1,42 @@
+name: Radio Loppumaa
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/radio-loppumaa.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: Loppumaa/radioteatteri
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install audio tools
+        run: |
+          python -m pip install piper-tts==1.2.0
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Download Finnish voice
+        run: |
+          mkdir -p models
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fi/fi_FI/harri/medium
+          for file in fi_FI-harri-medium.onnx fi_FI-harri-medium.onnx.json; do
+            curl --fail --location --retry 3 "$base/$file" -o "models/$file"
+          done
+      - name: Render pilot
+        run: |
+          python studio.py pilotti_001
+          ffprobe -v error -show_format valmiit/pilotti_001.mp3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radio-loppumaa-pilotti-001
+          path: Loppumaa/radioteatteri/valmiit/pilotti_001.*
+          if-no-files-found: error
+          retention-days: 14

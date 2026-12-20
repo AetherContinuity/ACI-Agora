@@ -20,3 +20,14 @@ Lataa mallin .onnx ja .onnx.json tiedostot hakemistosta https://huggingface.co/r
 ```
 
 Tulokset: valmiit/pilotti_001.wav ja .mp3. Tarkista Piperin komentorivivalitsimet komennolla piper --help, jos asennettu versio poikkeaa oletetusta. Prototyyppiä ei ole ajettu Lenovolla eikä äänenlaatua ole varmennettu. Äänimallit ja tuotetut äänitiedostot jätetään versionhallinnan ulkopuolelle.
+
+
+## Radioteaterski à Odessa
+
+Radio Loppumaan kansainvälinen kuunnelmaosasto.
+
+*Taiteellisesti riippumaton. Teknisesti toimintakykyinen. Taloudellisesta tilanteesta ei ole varmuutta.*
+
+Lähetyskieli on pääsääntöisesti suomi. Kuuntelijan vastuulle jää arvioida, milloin.
+
+Ivanov vastaa fiktiivisistä kulttuurisuhteista ja HannuDiHannu teknisestä kunnossapidosta. Äänitunnuksen suunnitelma: harmonikka, lasien kilinä ja satamahinaajan sumutorvi. Äänitunnusta ei ole vielä tuotettu.
